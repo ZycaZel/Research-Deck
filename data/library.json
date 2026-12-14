@@ -7137,6 +7137,534 @@
     }
    ],
    "updated": "2026-12-14"
+  },
+  {
+   "id": "ibrx-earnings-call-latest",
+   "title": "ImmunityBio, Inc. (IBRX): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Anktiva (bladder cancer drug) product revenue $48.7 million, up 53% year over year but down about 4% from Q2, ending eight straight quarters of growth [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), reported early November 2026\n- Guidance direction: None\n## 5 biggest takeaways\n- 1. Anktiva (bladder cancer drug) product revenue $48.7 million, up 53% year over year but down about 4% from Q2, ending eight straight quarters of growth [1]\n- 2. Revenue missed consensus (about $59 to $61 million, depending on source); shares fell about 18% [1][2]\n- 3. Net loss $184.6 million, inflated by about $106.6 million of other expense, mostly fair-value losses on convertible notes and warrants [3]\n- 4. FDA expanded the label to papillary-only tumours; a supplemental application for BCG-naive patients is planned in Q4 2026 [4]\n- 5. Management said Anktiva revenue will take time to cover expenses and more funding will be needed [3]\n## Revenue\nProduct revenue $48.7 million versus about $50.7 million in Q2 (-4%) and +53% year over year [1][4].\n## Margins\nProduct gross margin stays very high (near 100% of product revenue on Yahoo data). Operating loss rose to $78.0 million from $55.6 million a year earlier [3].\n## Guidance\nNo revenue guidance. Regulatory milestone: supplemental BLA for BCG-naive bladder cancer in Q4 2026 [4].\n## Management tone (interpretation)\nPositive on adoption and label growth (interpretation), with little explanation of the sequential dip in coverage.\n## Analyst concerns\nNo analyst Q&A transcript found. The sequential revenue decline and the need for more funding were the main concerns in coverage [1][3].\n## Positive surprises\n- Label expansion\n- First European patients treated\n- Year-over-year growth still above 50%\n## Negative surprises\n- First quarter-over-quarter decline in two years\n- Big revenue miss versus consensus\n- More funding needed (dilution risk)\n## What investors should watch next\n- Q4 Anktiva revenue: does growth resume?\n- BCG-naive filing in Q4 2026\n- Financing terms\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Anktiva product revenue (vs prior quarter) | $48.7M | about $50.7M | -4% | Ended eight quarters of growth |\n| Revenue (vs consensus) | about $48.8M | about $59-61M | about -20% | Big miss drove the share drop |\n| Operating loss (vs year-ago) | $78.0M | $55.6M | +$22.4M | Costs still well above sales |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] IBRX Q3 earnings miss, Anktiva sales decline q/q, stock down 18% (Zacks), 2026-11: https://www.zacks.com/stock/news/3027294/ibrx-q3-earnings-miss-anktiva-sales-decline-q-q-stock-down-18\n- [2] ImmunityBio Q3 results versus estimates (Benzinga), 2026-11: https://www.benzinga.com/node/63041433\n- [3] ImmunityBio Q3 2026 earnings summary (Quartr), 2026-11: https://quartr.com/events/immunitybio-inc-ibrx-q3-2026_onPh7tAd\n- [4] ImmunityBio Q3 2026 press release (SEC 8-K), 2026-11: https://www.sec.gov/Archives/edgar/data/0001326110/000132611026000057/ibrx-202657x8kexhibit991.htm",
+   "tickers": [
+    "IBRX"
+   ],
+   "sectors": [
+    "Oncology biotech"
+   ],
+   "takes": [
+    {
+     "sym": "IBRX",
+     "t": "Latest call: Anktiva (bladder cancer drug) product revenue $48.7 million, up 53% year over year but down about 4% from Q2, ending eight straight quarters of growth [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "mram-earnings-call-latest",
+   "title": "Everspin Technologies, Inc. (MRAM): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Record revenue $20.6 million versus $14.1 million a year earlier (about +47%) [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), call Oct 28, 2026\n- Guidance direction: Q4 guide given\n## 5 biggest takeaways\n- 1. Record revenue $20.6 million versus $14.1 million a year earlier (about +47%) [1][2]\n- 2. GAAP net loss $7.2 million because of $6.0 million of litigation costs and a $2.7 million regulatory provision; non-GAAP EPS $0.12 [2]\n- 3. Q4 guidance: revenue $21.5 to $22.5 million, non-GAAP EPS $0.13 to $0.18 [2]\n- 4. Strong interest after a CXL MRAM demonstration, with repeat customer visits; use cases hoped for by late 2026 or early 2027 [1]\n- 5. Litigation costs expected to stay high in Q4, then fall significantly in 2027 [1]\n## Revenue\nRevenue $20.6 million versus $18.7 million in Q2 (+10%), driven by industrial automation, data center, medical and energy management [1].\n## Margins\nGross margin about 51% versus 54% in Q2 (Yahoo data). GAAP operating margin turned more negative because of legal and regulatory charges [2].\n## Guidance\nQ4 2026 revenue $21.5 to $22.5 million; non-GAAP EPS $0.13 to $0.18 [2].\n## Management tone (interpretation)\nPositive on demand and new products (interpretation).\n## Analyst concerns\nOnly one Q&A item was found: interest in the CXL MRAM demo. Coverage also focused on how long legal costs will last [1].\n## Positive surprises\n- Record revenue\n- Q4 guide implies further growth\n- New data center (CXL) interest\n## Negative surprises\n- Litigation and regulatory charges\n- Gross margin dipped\n## What investors should watch next\n- Q4 revenue versus guide\n- Legal costs in 2027\n- Gresham fab qualification (2H 2027) and 256Mb xSPI prototype (1H 2027)\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $20.6M | $18.7M | +10% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 51.4% | 53.9% | -2.5 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | -38.4% | -23.4% | -15.0 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | -$7.2M | -$3.6M | -$3.6M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$1.0M | -$1.7M | +$0.6M | Cash left after capital spending |\n| Revenue (vs year-ago) | $20.6M | $14.1M | +47% | Demand for MRAM is growing |\n| Litigation and regulatory charges | $8.7M | n/a | One-off | Why GAAP shows a loss |\n| Q4 revenue guide midpoint (vs Q3) | $22.0M | $20.6M | +7% | Next quarter's bar |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Everspin Q3 2026 earnings call transcript (Webull/Motley Fool), 2026-10-28: https://www.webull.com/news/15828063425397760\n- [2] Everspin Q3 2026 press release (SEC 8-K), 2026-10-28: https://www.sec.gov/Archives/edgar/data/0001438423/000162828026067890/mram-20260930xexx991.htm",
+   "tickers": [
+    "MRAM"
+   ],
+   "sectors": [
+    "Memory chips"
+   ],
+   "takes": [
+    {
+     "sym": "MRAM",
+     "t": "Latest call: Record revenue $20.6 million versus $14.1 million a year earlier (about +47%) [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "inod-earnings-call-latest",
+   "title": "Innodata Inc. (INOD): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue $95.6 million, up 53%; net income $10.3 million [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), call Nov 5-6, 2026\n- Guidance direction: Raised\n## 5 biggest takeaways\n- 1. Revenue $95.6 million, up 53%; net income $10.3 million [1][2]\n- 2. 2026 growth guidance raised to at least 42% from 40%, despite a roughly $12 million Q4 hit from a large customer program that ended in October [1]\n- 3. A new hyperscaler customer is expected to contribute over $20 million in 2027 [1]\n- 4. Gross margin fell to about 37% from 46% in Q2 (Yahoo data); management reaffirmed a 40% adjusted gross margin target [3]\n- 5. Shares fell about 4% after the report [4]\n## Revenue\nRevenue $95.6 million versus $92.1 million in Q2 (+4%) and +53% year over year [2].\n## Margins\nGross margin about 37% versus 46% in Q2, and operating margin about 9% versus 17% (Yahoo data). Project mix and investments drive quarterly swings [3].\n## Guidance\n2026 revenue growth at least 42%. Guidance only includes active programs and confirmed awards; 2027 guidance comes with Q4 results [1].\n## Management tone (interpretation)\nConfident but careful (interpretation): management stressed that guidance excludes unawarded deals.\n## Analyst concerns\nCraig-Hallum asked about redeploying workers after a programme cancellation (staff needs differ by project). BWS Financial asked if replacement programmes were confirmed (several in advanced talks). Maxim asked about margins (40% target reaffirmed) [3]. Management declined to give margins on replacement work for its largest customer [5].\n## Positive surprises\n- Guidance raised again\n- New hyperscaler customer\n- Growth above 50%\n## Negative surprises\n- Large program ended in October\n- Margins down sharply versus Q2\n- Customer concentration\n## What investors should watch next\n- Replacement programs for the cancelled work\n- 2027 guidance with Q4 results\n- Gross margin back toward 40%\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $95.6M | $92.1M | +4% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 37.2% | 46.1% | -8.9 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | 9.1% | 17.2% | -8.2 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | $10.3M | $14.4M | -$4.1M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$86.4M | $124.3M | -$210.7M | Cash left after capital spending |\n| Revenue (vs year-ago) | $95.6M | about $62.5M | +53% | Demand for AI training data |\n| 2026 growth guide (new vs old) | 42%+ | 40%+ | +2 pts | Outlook raised |\n| Q4 revenue lost from ended program | about $12M | n/a | New | Shows customer concentration risk |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Innodata Q3 2026 earnings summary (Quartr), 2026-11: https://quartr.com/events/innodata-inc-inod-q3-2026_ofOxEB2y\n- [2] Innodata reports $95.6 million Q3 revenue (Crypto Briefing), 2026-11: https://cryptobriefing.com/innodata-q3-revenue-up-53-percent/\n- [3] Innodata Q3 earnings call highlights (Zacks), 2026-11: https://www.zacks.com/stock/news/3026099/innodata-q3-earnings-call-highlights-growth-outlook-and-ai-expansion\n- [4] INOD Q3 2026 results and reaction (AllInvestView), 2026-11: https://www.allinvestview.com/earnings/INOD/q3-2026/\n- [5] Innodata Q3 2026 call transcript (TradingKey), 2026-11: https://www.tradingkey.com/news/transcripts/262293847-",
+   "tickers": [
+    "INOD"
+   ],
+   "sectors": [
+    "AI data services"
+   ],
+   "takes": [
+    {
+     "sym": "INOD",
+     "t": "Latest call: Revenue $95.6 million, up 53%; net income $10.3 million [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "vicr-earnings-call-latest",
+   "title": "Vicor Corporation (VICR): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue $197.1 million, up 79%; net income $63.3 million ($1.33 per share) [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), call Oct 20, 2026\n- Guidance direction: Partial (product, royalties)\n## 5 biggest takeaways\n- 1. Revenue $197.1 million, up 79%; net income $63.3 million ($1.33 per share) [1]\n- 2. Backlog $406 million, up 7% from Q2 and 166% year over year; book-to-bill above one [1][2]\n- 3. First licence granted for its vertical power delivery (VPD) technology to an AI equipment maker [1]\n- 4. New sites (Fab-2, Fab-3) could support over five times Fab-1 capacity; Fab-2 equipment arrives in Q2 2027, funded without outside capital [2]\n- 5. Q4 product revenue expected up about 10%, plus at least $43 million of royalty revenue [2]\n## Revenue\nRevenue $197.1 million versus $143.4 million in Q2 (+38%) [1].\n## Margins\nGross margin about 68% versus 58% in Q2, and operating margin about 37% versus 24% (Yahoo data), helped by high-margin royalties and licensing.\n## Guidance\nNo firm consolidated revenue forecast because licensing income varies; Q4 product revenue about +10% and royalties at least $43 million [2][3].\n## Management tone (interpretation)\nConfident (interpretation), with the CEO acknowledging near-term production limits [3].\n## Analyst concerns\nAnalysts focused on the Fab-2 and Fab-3 expansion and whether it matches hyperscaler demand. Coverage reports the CEO said licensing variability prevents a firm consolidated revenue forecast [2][3].\n## Positive surprises\n- Revenue up 79%\n- Backlog up 166%\n- First VPD licence\n## Negative surprises\n- Production capacity limited until new fabs\n- Licensing income is lumpy\n## What investors should watch next\n- Fab-2 equipment in Q2 2027\n- More licences or legal wins\n- Q4 product revenue and royalties\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $197.1M | $143.4M | +38% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 68.3% | 58.0% | +10.3 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | 36.6% | 24.3% | +12.3 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | $63.3M | $49.8M | +$13.5M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | $34.0M | $23.0M | +$11.1M | Cash left after capital spending |\n| Backlog (vs year-ago) | $406M | about $153M | +166% | Orders waiting to be shipped |\n| Revenue (vs year-ago) | $197.1M | about $110M | +79% | Size of the jump |\n| Q4 royalty revenue (guide) | at least $43M | n/a | n/a | High-margin income from licensing |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Vicor Q3 2026 results (Finviz/press release), 2026-10-20: https://finviz.com/news/404384/vicor-corporation-reports-results-for-the-third-quarter-ended-september-30-2026\n- [2] Vicor Q3 earnings call highlights (MarketBeat), 2026-10-20: https://www.marketbeat.com/instant-alerts/transcript-vicor-q3-earnings-call-highlights-2026-10-20/\n- [3] Vicor Q3 2026 earnings summary (Quartr), 2026-10: https://quartr.com/events/vicor-corporation-vicr-q3-2026_3YdksFvi",
+   "tickers": [
+    "VICR"
+   ],
+   "sectors": [
+    "Power components for AI"
+   ],
+   "takes": [
+    {
+     "sym": "VICR",
+     "t": "Latest call: Revenue $197.1 million, up 79%; net income $63.3 million ($1.33 per share) [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "axti-earnings-call-latest",
+   "title": "AXT, Inc. (AXTI): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Record revenue $73.4 million, up 54% from Q2 and 162% year over year [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), late October 2026\n- Guidance direction: Q4 outlook (permit-based)\n## 5 biggest takeaways\n- 1. Record revenue $73.4 million, up 54% from Q2 and 162% year over year [1]\n- 2. Indium phosphide (InP) substrate sales $54.3 million, mostly for data center optical chips [1]\n- 3. About $90 million of Q4 revenue is covered by existing Chinese export permits or shipments that need none (CFO) [2]\n- 4. Backlog above $500 million; Lumentum supply agreement with a $43.5 million prepayment [2]\n- 5. InP capacity targeted to double again in 2027 [3]\n## Revenue\nRevenue $73.4 million versus $47.6 million in Q2 (+54%) [1].\n## Margins\nGross margin about 56% versus 45% in Q2; operating margin about 39% versus 22% (Yahoo data).\n## Guidance\nAbout $90 million of Q4 revenue, supported by permits already granted [2].\n## Management tone (interpretation)\nConfident (interpretation), but every outlook depends on China export permits.\n## Analyst concerns\nNo transcript of the analyst Q&A was found. Export permits are the dominant risk: in January 2026 AXT cut its outlook because China issued fewer InP permits than expected [2].\n## Positive surprises\n- Revenue nearly tripled year over year\n- Margins jumped\n- Large backlog and customer prepayment\n## Negative surprises\n- Production is in China and depends on export permits\n- Permit shortfalls have hurt results before\n## What investors should watch next\n- Q4 revenue versus about $90 million\n- New export permit decisions\n- 2027 capacity expansion\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $73.4M | $47.6M | +54% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 56.0% | 44.9% | +11.1 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | 38.7% | 21.9% | +16.8 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | $25.7M | $11.1M | +$14.6M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | $87.7M | $3.6M | +$84.1M | Cash left after capital spending |\n| InP substrate revenue | $54.3M | n/a | Record | Key input for AI optical links |\n| Q4 revenue covered by permits | about $90M | $73.4M (Q3) | +23% | Visibility depends on Chinese approvals |\n| Backlog | over $500M | n/a | n/a | Orders already placed |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] AXTI Q3 earnings beat on record InP sales and margin gains (Zacks), 2026-10: https://zacks.com/stock/news/3019890/axti-q3-earnings-beat-on-record-inp-sales-and-margin-gains\n- [2] AXT announces third quarter 2026 financial results (Finviz/press release), 2026-10: https://finviz.com/news/412101/axt-inc-announces-third-quarter-2026-financial-results\n- [3] AXT Q3 2026 earnings summary (Quartr), 2026-10: https://quartr.com/events/axt-inc-axti-q3-2026_3seBTPSg",
+   "tickers": [
+    "AXTI"
+   ],
+   "sectors": [
+    "Compound semiconductor materials"
+   ],
+   "takes": [
+    {
+     "sym": "AXTI",
+     "t": "Latest call: Record revenue $73.4 million, up 54% from Q2 and 162% year over year [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "mxl-earnings-call-latest",
+   "title": "MaxLinear, Inc. (MXL): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue $218.1 million, up 29% from Q2 and 72% year over year; infrastructure revenue up 210% [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), call Oct 22, 2026\n- Guidance direction: Q4 guide given; optical raised\n## 5 biggest takeaways\n- 1. Revenue $218.1 million, up 29% from Q2 and 72% year over year; infrastructure revenue up 210% [1]\n- 2. 2026 optical data center revenue outlook raised to $250 to $270 million; the whole increase of over $50 million came from Keystone chips [1][2]\n- 3. Q4 guidance: revenue $240 to $260 million; non-GAAP gross margin 59% to 62% [1]\n- 4. Optical products are booked through 2027 and into 2028, with 26 to 28 week lead times [2]\n- 5. The CFO declined to give 2027 guidance but expects MaxLinear to outgrow the optical market [2]\n## Revenue\nRevenue $218.1 million versus $168.8 million in Q2 (+29%) [1].\n## Margins\nGross margin about 59% (Yahoo GAAP); operating margin turned positive at about 14% from -2% in Q2 (Yahoo data).\n## Guidance\nQ4 revenue $240 to $260 million; GAAP gross margin 58% to 61%; non-GAAP 59% to 62% [1].\n## Management tone (interpretation)\nConfident (interpretation): demand visibility into 2028.\n## Analyst concerns\nAnalysts asked about 2027 growth and bookings; management gave no number but cited bookings into 2028 [2]. A full question list was not found.\n## Positive surprises\n- Optical outlook raised by over $50 million\n- Back to operating profit\n- Long booking visibility\n## Negative surprises\n- Broadband and connectivity expected to decline seasonally in Q4 [1]\n- Free cash flow negative in Q3 (Yahoo data)\n## What investors should watch next\n- Q4 revenue versus $240 to $260 million\n- Rushmore production in 2027\n- 2027 outlook in the Q4 report\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $218.1M | $168.8M | +29% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 58.7% | 57.8% | +0.9 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | 14.0% | -2.4% | +16.4 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | $28.9M | $1.8M | +$27.1M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$23.2M | $1.7M | -$24.9M | Cash left after capital spending |\n| 2026 optical data center revenue outlook | $250-270M | about $200M or less (prior) | +over $50M | The AI growth engine |\n| Q4 revenue guide midpoint (vs Q3) | $250M | $218.1M | +15% | Next quarter's bar |\n| Optical lead times | 26-28 weeks | n/a | Long | Demand exceeds supply |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] MaxLinear Q3 2026 earnings summary (Quartr), 2026-10-22: https://quartr.com/events/maxlinear-inc-mxl-q3-2026_ozX1HTQ3\n- [2] What MaxLinear said on its Q3 earnings call (MarketBeat), 2026-10-22: https://marketbeat.com/instant-alerts/transcript-what-maxlinear-mxl-said-on-its-q3-earnings-call-2026-10-22\n- [3] MaxLinear fiscal 3Q26 results (StorageNewsletter), 2026-10-30: https://www.storagenewsletter.com/2026/10/30/maxlinear-fiscal-3q26-financial-results/",
+   "tickers": [
+    "MXL"
+   ],
+   "sectors": [
+    "AI networking chips"
+   ],
+   "takes": [
+    {
+     "sym": "MXL",
+     "t": "Latest call: Revenue $218.1 million, up 29% from Q2 and 72% year over year; infrastructure revenue up 210% [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "ipwr-earnings-call-latest",
+   "title": "Ideal Power Inc. (IPWR): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue about $7,000; net loss widened to $3.6 million from $2.9 million [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), call Nov 12, 2026\n- Guidance direction: None\n## 5 biggest takeaways\n- 1. Revenue about $7,000; net loss widened to $3.6 million from $2.9 million [1][2]\n- 2. B-TRAN (bidirectional power switch) sales funnel grew to about $450 million [1]\n- 3. Showed an intelligent circuit breaker prototype built with Power Integrations and began shipping reference design kits [1]\n- 4. Cash $38.3 million at Sep 30 [1]\n- 5. Earnings Whispers said Q4 milestone slippage overshadowed the funnel [3]\n## Revenue\nRevenue about $7,000; the product is still pre-commercial [1].\n## Margins\nNot meaningful. Operating expenses $3.9 million versus $3.0 million a year earlier [1].\n## Guidance\nNo financial guidance.\n## Management tone (interpretation)\nPromotional about the funnel (interpretation); a \"funnel\" is not orders.\n## Analyst concerns\nNo Q&A transcript found. Coverage questioned slipping milestones and how the funnel converts to revenue [3].\n## Positive surprises\n- Partnership with Power Integrations\n- Cash runway of several years at current burn\n## Negative surprises\n- Almost no revenue\n- Milestones slipping\n- Share count has more than doubled over a year (dilution)\n## What investors should watch next\n- First volume orders\n- Circuit breaker commercialization timing\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $0.0M | $0.0M | +21% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | -39.5% | 30.9% | -70.4 pts | Pricing power and production costs |\n| Net income (vs prior quarter) | -$3.6M | -$3.4M | -$0.2M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$2.9M | -$2.5M | -$0.4M | Cash left after capital spending |\n| Revenue | about $7K | about $6K (Q2) | n/a | Still pre-commercial |\n| Sales funnel | about $450M | n/a | Larger | Potential, not orders |\n| Cash | $38.3M | n/a | n/a | Funding runway |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Ideal Power reports third quarter 2026 financial results (Finviz), 2026-11-12: https://finviz.com/news/421834/ideal-power-reports-third-quarter-2026-financial-results\n- [2] Ideal Power posts $3.6 million Q3 net loss (Quiver Quant), 2026-11: https://www.quiverquant.com/news/Ideal+Power+Posts+%243.6+Million+Third-Quarter+Net+Loss+as+Revenue+Reaches+%247%2C000\n- [3] Ideal Power: Q4 milestone slippage overshadows a $450 million funnel (Earnings Whispers via Finviz), 2026-11: https://finviz.com/news/421964/ideal-powers-per-share-loss-narrows-on-dilution-but-q4-milestone-slippage-overshadows-a-450-million-funnel",
+   "tickers": [
+    "IPWR"
+   ],
+   "sectors": [
+    "Micro-cap: power semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "IPWR",
+     "t": "Latest call: Revenue about $7,000; net loss widened to $3.6 million from $2.9 million [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "fcel-earnings-call-latest",
+   "title": "FuelCell Energy, Inc. (FCEL): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "The latest full call is from September; fiscal Q4 2026 results and a call come on Dec 17, 2026 [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 fiscal 2026 (quarter to Jul 31, 2026), released Sep 2, 2026; fiscal Q4 results due Dec 17, 2026\n- Guidance direction: None (results Dec 17)\n## 5 biggest takeaways\n- 1. The latest full call is from September; fiscal Q4 2026 results and a call come on Dec 17, 2026 [1]\n- 2. First data center capacity reservation: a planned 75 MW project in Texas [2]\n- 3. Agreement with Fit Energy for up to 380 MW across four phases for data centers [2]\n- 4. Committed backlog about $1.3 billion; cash $737.3 million [2]\n- 5. Target of positive adjusted EBITDA in fiscal Q4 2027, if awarded backlog converts to committed backlog [2]\n## Revenue\nRevenue $33.0 million versus $35.6 million in the prior quarter (-7%, Yahoo data) [2].\n## Margins\nGross margin about -74% (a loss on each dollar of sales) versus -36% in the prior quarter (Yahoo data). Still far from profitable.\n## Guidance\nDelivery of the initial 30 MW phase expected in fiscal Q4 2026; adjusted EBITDA breakeven targeted for fiscal Q4 2027 [2].\n## Management tone (interpretation)\nHopeful about data centers (interpretation).\n## Analyst concerns\nNot reviewed for this call; the Dec 17 call is the next checkpoint.\n## Positive surprises\n- First data center deals\n- Large cash balance\n## Negative surprises\n- Deeply negative gross margin\n- Revenue fell\n- Long history of losses and dilution\n## What investors should watch next\n- Dec 17, 2026 results: revenue, margins, backlog\n- Phase 0 (30 MW) delivery status\n- Conversion of data center reservations into firm orders\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-04-30) | $33.0M | $35.6M | -7% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | -74.2% | -36.3% | -37.9 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | -141.4% | -99.3% | -42.1 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | -$44.5M | -$77.9M | +$33.4M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$19.4M | -$33.0M | +$13.6M | Cash left after capital spending |\n| Committed backlog | about $1.3B | n/a | n/a | Future revenue under contract |\n| Data center capacity reserved | 75 MW | 0 MW | New | First step into AI power |\n| Cash | $737.3M | n/a | n/a | Funding runway |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] FuelCell Energy to release fiscal 2026 results on Dec 17, 2026 (Finviz), 2026-12: https://finviz.com/news/427790/fuelcell-energy-to-release-fourth-quarter-and-fiscal-year-2026-results-conference-call-on-december-17-2026\n- [2] FuelCell Energy Q3 fiscal 2026 press release (SEC 8-K), 2026-09-02: https://www.sec.gov/Archives/edgar/data/0000886128/000110465926104498/fcel-20260902xex99d1.htm",
+   "tickers": [
+    "FCEL"
+   ],
+   "sectors": [
+    "Fuel cells and on-site power"
+   ],
+   "takes": [
+    {
+     "sym": "FCEL",
+     "t": "Latest call: The latest full call is from September; fiscal Q4 2026 results and a call come on Dec 17, 2026 [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "stx-earnings-call-latest",
+   "title": "Seagate Technology Holdings plc (STX): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue about $4.23 billion, above consensus; non-GAAP EPS a record $7.68; non-GAAP gross margin 57.8% [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q1 fiscal 2027 (quarter to Oct 2, 2026), call Oct 27, 2026\n- Guidance direction: Q2 guide given\n## 5 biggest takeaways\n- 1. Revenue about $4.23 billion, above consensus; non-GAAP EPS a record $7.68; non-GAAP gross margin 57.8% [1][2]\n- 2. Fiscal Q2 guidance: revenue $4.8 billion plus or minus $0.1 billion, EPS $9.20 plus or minus $0.20 [2]\n- 3. Build-to-order contracts set nearline drive volumes and prices through calendar 2027; 2028 talks start in coming quarters [1]\n- 4. Record 198 exabytes of nearline capacity shipped; HAMR drives ramping, with the 50TB-plus Mosaic 5 in customer qualification late in calendar 2027 [1][3]\n- 5. Free cash flow about $1.5 billion; about $1.2 billion of debt retired [4]\n## Revenue\nRevenue $4.23 billion versus $3.63 billion in the prior quarter (+17%); data center sales up 63% year over year [1][5].\n## Margins\nGAAP gross margin about 57% versus 52% (Yahoo data); operating margin about 49% versus 43%. Prices are rising, partly because component costs are higher [1].\n## Guidance\nFiscal Q2 2027 revenue $4.8 billion plus or minus $0.1 billion; non-GAAP EPS $9.20 plus or minus $0.20 [2].\n## Management tone (interpretation)\nVery confident (interpretation): pricing locked in through 2027.\n## Analyst concerns\nMorgan Stanley asked why cost-per-terabyte reductions are slowing even as pricing improves; management stressed disciplined capacity and coordinated customer shipments [1]. A full Q&A transcript was not found.\n## Positive surprises\n- Record EPS\n- Pricing contracted through 2027\n- Large free cash flow and debt paydown\n## Negative surprises\n- Cost-per-terabyte improvement slowing\n- Industry history of boom and bust cycles (assumption)\n## What investors should watch next\n- Fiscal Q2 revenue versus $4.8 billion\n- 2028 pricing negotiations\n- HAMR share of exabytes\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $4.23B | $3.63B | +17% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 57.3% | 52.3% | +5.0 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | 48.9% | 43.1% | +5.8 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | $1.76B | $1.29B | +$467.0M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | $1.48B | $1.12B | +$361.0M | Cash left after capital spending |\n| Revenue (fiscal Q2 guide vs Q1) | $4.8B | $4.23B | +13% | Next quarter's bar |\n| Non-GAAP EPS (Q2 guide vs Q1) | $9.20 | $7.68 | +20% | Profit growth expected to continue |\n| Nearline exabytes shipped | 198 EB | n/a | Record | Demand for cloud storage capacity |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Seagate Q1 earnings call highlights strong demand and HAMR expansion (Zacks), 2026-10: https://www.zacks.com/stock/news/3017300/seagate-q1-earnings-call-highlights-strong-demand-and-hamr-expansion\n- [2] Seagate tops Q1 2027 estimates, guides to $4.8B (24/7 Wall St.), 2026-10: https://247wallst.com/cards/seagate-technology-q1-2027-earnings-stx-01m5zg90mk29dvmt5zgqe2kcj1\n- [3] Seagate: hyperscalers hot for HAMR (Blocks & Files), 2026-10-29: https://www.blocksandfiles.com/disk/2026/10/29/seagate-hyperscalers-hot-for-hamr/5306231\n- [4] Seagate reports fiscal Q1 2027 results (Finviz), 2026-10: https://finviz.com/news/409313/seagate-technology-reports-fiscal-first-quarter-2027-financial-results\n- [5] Seagate posts record $7.68 EPS as data center sales jump 63% (FourWeekMBA), 2026-10: https://fourweekmba.com/ai-seagate-posts-record-7-68-eps-as-data-center-sales-jump-63/",
+   "tickers": [
+    "STX"
+   ],
+   "sectors": [
+    "Data storage"
+   ],
+   "takes": [
+    {
+     "sym": "STX",
+     "t": "Latest call: Revenue about $4.23 billion, above consensus; non-GAAP EPS a record $7.68; non-GAAP gross margin 57.8% [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "qsi-earnings-call-latest",
+   "title": "Quantum-Si incorporated (QSI): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue $212,000 versus $552,000 a year earlier, as customers wait for the new Proteus platform [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), call Nov 5, 2026\n- Guidance direction: None (launch Q2 2027)\n## 5 biggest takeaways\n- 1. Revenue $212,000 versus $552,000 a year earlier, as customers wait for the new Proteus platform [1]\n- 2. Net loss narrowed to $22.3 million from $35.7 million; about 20% of staff cut [1]\n- 3. Proteus launch still targeted for Q2 2027; pre-orders with deposits now open [1][2]\n- 4. Interim data showed about 30 times more sequencing output per chamber than Platinum Pro [1]\n- 5. Cash $149.4 million, runway into Q4 2028; some Proteus parts have longer lead times because of AI demand [1]\n## Revenue\nRevenue $212,000 versus $344,000 in Q2 (Yahoo data) and $552,000 a year earlier [1].\n## Margins\nNot meaningful at this revenue level; adjusted EBITDA -$17.0 million.\n## Guidance\nNo revenue guidance; Proteus launch Q2 2027 [1].\n## Management tone (interpretation)\nFocused on execution (interpretation).\n## Analyst concerns\nNo analyst Q&A transcript found. Earnings Whispers called the bear case \"legitimate\" because the company is effectively pre-revenue for two to three more quarters [3].\n## Positive surprises\n- Narrower loss after cost cuts\n- Long cash runway\n- Strong Proteus technical data\n## Negative surprises\n- Revenue shrinking\n- Supply-chain lead times for Proteus parts\n## What investors should watch next\n- Proteus launch on time in Q2 2027\n- Pre-order volume\n- Cash burn\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $0.2M | $0.3M | -38% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 34.9% | 50.0% | -15.1 pts | Pricing power and production costs |\n| Net income (vs prior quarter) | -$22.3M | -$23.5M | +$1.2M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$20.6M | -$18.5M | -$2.1M | Cash left after capital spending |\n| Revenue (vs year-ago) | $212K | $552K | -62% | Customers waiting for the new product |\n| Net loss (vs year-ago) | $22.3M | $35.7M | -$13.4M | Cost cuts working |\n| Cash runway | into Q4 2028 | n/a | n/a | Time to make Proteus succeed |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Quantum-Si reports Q3 2026 results (Finviz/press release), 2026-11-05: https://finviz.com/news/417693/quantum-si-reports-third-quarter-2026-financial-results-and-provides-business-update\n- [2] Quantum-Si Q3 earnings call highlights (MarketBeat), 2026-11-05: https://www.marketbeat.com/instant-alerts/transcript-quantum-si-q3-earnings-call-highlights-2026-11-05/\n- [3] Quantum-Si: Proteus execution is now the whole story (Earnings Whispers via Finviz), 2026-11: https://finviz.com/news/418184/quantum-si-beats-on-a-narrower-loss-as-platinum-revenue-fades-proteus-execution-is-now-the-whole-story",
+   "tickers": [
+    "QSI"
+   ],
+   "sectors": [
+    "Life science tools"
+   ],
+   "takes": [
+    {
+     "sym": "QSI",
+     "t": "Latest call: Revenue $212,000 versus $552,000 a year earlier, as customers wait for the new Proteus platform [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "aloy-earnings-call-latest",
+   "title": "REalloys Inc. (ALOY): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "REalloys (not the private nuclear firm Aalo) reported revenue of about $0.4 million from its Euclid facility [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), reported mid-November 2026\n- Guidance direction: None\n## 5 biggest takeaways\n- 1. REalloys (not the private nuclear firm Aalo) reported revenue of about $0.4 million from its Euclid facility [1][2]\n- 2. Net loss $30.5 million, mostly stock-based compensation [2]\n- 3. Non-binding term sheet with the US Army for a heavy rare earth processing site at Tooele Army Depot, Utah; the lease may not fit every planned facility, so other sites are under review [1]\n- 4. Cash $116.2 million at quarter end and $106.4 million on Nov 13 [2]\n- 5. Commercial processing targeted around Q3 2027 [2]\n## Revenue\nRevenue about $0.4 million versus $0.8 million in Q2 (Yahoo data) [1].\n## Margins\nNot meaningful at this revenue level.\n## Guidance\nNo financial guidance; Tooele intake targeted around Q3 2027 [2].\n## Management tone (interpretation)\nNot available: no call transcript or summary found.\n## Analyst concerns\nNo analyst coverage of a call was found. Only one secondary source reported the Q3 figures, so they should be checked against the 10-Q [1].\n## Positive surprises\n- Army term sheet for a processing site\n- Over $100 million of cash\n## Negative surprises\n- Term sheet is non-binding\n- Revenue tiny and falling\n- Cash fell about $10 million in six weeks after quarter end\n## What investors should watch next\n- Binding Tooele lease\n- Funding for the processing plant\n- Q4 10-K disclosures\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $0.4M | $0.8M | -49% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 36.3% | 59.1% | -22.8 pts | Pricing power and production costs |\n| Net income (vs prior quarter) | -$30.5M | -$36.8M | +$6.3M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$6.2M | -$15.6M | +$9.4M | Cash left after capital spending |\n| Revenue (vs prior quarter) | about $0.4M | about $0.8M | -49% | Tiny existing business |\n| Cash (Nov 13 vs Sep 30) | $106.4M | $116.2M | -$9.8M | Spending pace |\n| Tooele status | Non-binding term sheet | n/a | New | Key step toward a US processing plant |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] REalloys Q3 2026 report (MiniChart), 2026-11: https://www.minichart.com.sg/?p=4295106150\n- [2] REalloys Q3 2026 earnings summary (Quartr), 2026-11: https://quartr.com/events/realloys-inc-aloy-q3-2026_oCYbcAaI",
+   "tickers": [
+    "ALOY"
+   ],
+   "sectors": [
+    "Rare earths"
+   ],
+   "takes": [
+    {
+     "sym": "ALOY",
+     "t": "Latest call: REalloys (not the private nuclear firm Aalo) reported revenue of about $0.4 million from its Euclid facility [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "be-earnings-call-latest",
+   "title": "Bloom Energy Corporation (BE): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue $1.24 billion, up 138%, beating the $1.07 billion consensus; non-GAAP EPS $0.94 versus $0.71 expected [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), reported Oct 22, 2026\n- Guidance direction: Raised\n## 5 biggest takeaways\n- 1. Revenue $1.24 billion, up 138%, beating the $1.07 billion consensus; non-GAAP EPS $0.94 versus $0.71 expected [1][2]\n- 2. 2026 revenue guidance raised for the third time this year, to $4.4 to $4.6 billion from $3.9 to $4.2 billion [1]\n- 3. Non-GAAP operating income guide $960 million to $1.03 billion; EPS $3.10 to $3.40; gross margin about 34% [1]\n- 4. Free cash flow about -$181 million in Q3 as working capital grew (sources differ on cash flow measures) [3]\n- 5. Management highlighted demand for on-site power beyond AI data centers and more manufacturing capacity [2]\n## Revenue\nRevenue $1.24 billion versus $1.07 billion in Q2 (+16%) [1].\n## Margins\nGross margin about 34% (steady); operating margin about 18% versus 17% (Yahoo data).\n## Guidance\n2026 revenue $4.4 to $4.6 billion; non-GAAP EPS $3.10 to $3.40; non-GAAP gross margin about 34% [1].\n## Management tone (interpretation)\nVery confident (interpretation): the stock rose about 18% after the report [4].\n## Analyst concerns\nNo Q3 2026 Q&A list was found. Cash flow and capacity expansion were the main issues in coverage [2][3].\n## Positive surprises\n- Big revenue and EPS beat\n- Third guidance raise this year\n- Stock up about 18%\n## Negative surprises\n- Negative free cash flow this quarter\n- Working capital build\n## What investors should watch next\n- Q4 revenue implied by the full-year guide\n- Cash flow turning positive\n- Manufacturing capacity additions\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $1.24B | $1.07B | +16% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 33.8% | 33.4% | +0.4 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | 18.2% | 17.1% | +1.1 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | $250.3M | $196.3M | +$54.0M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$180.6M | $174.8M | -$355.4M | Cash left after capital spending |\n| 2026 revenue guide (new vs old midpoint) | $4.5B | $4.05B | +$450M | Raised outlook |\n| Revenue (vs consensus) | $1.24B | $1.07B | +16% | Size of the beat |\n| Free cash flow (vs prior quarter) | about -$181M | about +$175M | about -$355M | Growth is consuming cash |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Bloom Energy record Q3 2026, raises guidance (Finviz/press release), 2026-10-22: https://finviz.com/news/406808/bloom-energy-reports-record-third-quarter-2026-financial-results-and-raises-full-year-2026-guidance\n- [2] Bloom Energy Q3 earnings call highlights guidance hike and capacity plan (Zacks), 2026-10: https://www.zacks.com/stock/news/3017009/bloom-energy-q3-earnings-call-highlights-guidance-hike-&-capacity-plan\n- [3] Bloom Energy revenue soars 138% as cash flow slips (Crypto Briefing), 2026-10: https://cryptobriefing.com/bloom-energy-revenue-soars-cash-flow-dips/\n- [4] Bloom Energy just jumped 18% after earnings (Yahoo Finance), 2026-10: https://finance.yahoo.com/news/bloom-energy-nyse-just-jumped-003821868.html",
+   "tickers": [
+    "BE"
+   ],
+   "sectors": [
+    "On-site power for AI"
+   ],
+   "takes": [
+    {
+     "sym": "BE",
+     "t": "Latest call: Revenue $1.24 billion, up 138%, beating the $1.07 billion consensus; non-GAAP EPS $0.94 versus $0.71 expected [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "iren-earnings-call-latest",
+   "title": "IREN Limited (IREN): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue $228 million, up 66% from the prior quarter; AI cloud revenue nearly tripled to about $200 million [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q1 fiscal 2027 (quarter to Sep 30, 2026), call Nov 5, 2026\n- Guidance direction: ARR target delayed\n## 5 biggest takeaways\n- 1. Revenue $228 million, up 66% from the prior quarter; AI cloud revenue nearly tripled to about $200 million [1]\n- 2. The target of more than $4 billion ARR slipped to January, possibly February, 2027 after a Microsoft-requested design change and supplier timing [2]\n- 3. Revenue backlog $20.3 billion, about two-thirds with investment-grade customers [1][2]\n- 4. About $15 billion of capex remains for the fiscal year, about $6 billion of it still to be financed [2]\n- 5. Net loss $263 million; the stock still rose about 10% after hours at one point [2]\n## Revenue\nRevenue $228 million versus $137 million in the prior quarter (+66%) [1].\n## Margins\nGross margin about 65% (Yahoo data). Operating loss narrowed but remains large as depreciation and costs ramp (Yahoo data). Free cash flow about -$4.4 billion from GPU and data center spending (Yahoo data).\n## Guidance\nARR above $4 billion by January or February 2027; remaining fiscal 2027 capex about $15 billion [2].\n## Management tone (interpretation)\nConfident on demand (interpretation), framing the delay as timing, not weaker demand [2].\n## Analyst concerns\nA Macquarie analyst pressed on the delays; management cited customer-requested networking upgrades and equipment delivery delays. BTIG asked about the lower spending path, and Goldman Sachs asked how lower spending fits with capacity targets; management said it could defer some development [2].\n## Positive surprises\n- AI cloud revenue nearly tripled\n- Large backlog with strong customers\n## Negative surprises\n- ARR target slipped\n- $6 billion of financing still needed\n- Large net loss\n## What investors should watch next\n- ARR reaching $4 billion in Jan-Feb 2027\n- Financing announcements\n- Microsoft deployment progress\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $228.0M | $137.2M | +66% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 65.4% | 62.3% | +3.1 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | -84.2% | -102.5% | +18.3 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | -$263.0M | -$684.0M | +$421.0M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$4.36B | -$167.1M | -$4.19B | Cash left after capital spending |\n| Revenue backlog | $20.3B | n/a | n/a | Contracted future revenue |\n| ARR target timing | Jan-Feb 2027 | end of 2026 | 1-2 months later | Shows execution risk |\n| Capex still to finance | about $6B | n/a | n/a | Funding risk |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] IREN reports Q1 FY27 results (GlobeNewswire), 2026-11-05: https://globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html\n- [2] IREN FY2027 Q1 call: CEO addresses Microsoft delivery delay (Tiger Brokers), 2026-11: https://www.itiger.com/news/1107534645\n- [3] IREN Q1 2027 earnings summary (Quartr), 2026-11: https://quartr.com/events/iren-limited-iren-q1-2027_F97UH0n4",
+   "tickers": [
+    "IREN"
+   ],
+   "sectors": [
+    "AI cloud (neocloud)"
+   ],
+   "takes": [
+    {
+     "sym": "IREN",
+     "t": "Latest call: Revenue $228 million, up 66% from the prior quarter; AI cloud revenue nearly tripled to about $200 million [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "ampx-earnings-call-latest",
+   "title": "Amprius Technologies, Inc. (AMPX): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue $39.1 million, up 83% [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), call Nov 11, 2026\n- Guidance direction: Revenue raised; EBITDA cut\n## 5 biggest takeaways\n- 1. Revenue $39.1 million, up 83% [1]\n- 2. 2026 revenue outlook raised to $145 million, but adjusted EBITDA outlook cut to at least $2.5 million from over $4 million because of extra operating costs [1][2]\n- 3. Gross margin 26.9% versus 27.3% in Q2 and 15% a year earlier; freight was a \"painful\" 11% of revenue [3]\n- 4. 2030 revenue target raised to $800 million from $600 million [3]\n- 5. $75 million US Department of War contract to retrofit a domestic production line [1]\n## Revenue\nRevenue $39.1 million versus $34.0 million in Q2 (+15%) [1].\n## Margins\nGross margin 26.9%, slightly below Q2; adjusted EBITDA -$1.0 million versus +$0.2 million a year earlier [3].\n## Guidance\n2026 revenue about $145 million; adjusted EBITDA at least $2.5 million [1].\n## Management tone (interpretation)\nGrowth-focused (interpretation), accepting higher costs.\n## Analyst concerns\nOppenheimer asked about the higher 2030 target of $800 million; Craig-Hallum asked whether Amprius can hold market share as demand grows [3].\n## Positive surprises\n- Revenue up 83%\n- Revenue outlook raised\n- Government contract for US production\n## Negative surprises\n- EBITDA outlook cut\n- High freight costs\n- Margins flat\n## What investors should watch next\n- US production line progress\n- Freight costs\n- Q4 EBITDA\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $39.1M | $34.0M | +15% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 26.9% | 27.3% | -0.4 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | -12.1% | -12.6% | +0.6 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | -$3.5M | -$3.2M | -$0.3M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$13.0M | -$4.7M | -$8.3M | Cash left after capital spending |\n| 2026 adjusted EBITDA outlook (new vs old) | at least $2.5M | over $4M | about -$1.5M | Profit outlook lowered |\n| Freight (% of revenue) | 11% | n/a | High | A cost drag on margins |\n| 2030 revenue target (new vs old) | $800M | $600M | +$200M | Long-term ambition raised |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Amprius Q3 2026 results (Finviz/press release), 2026-11-10: https://finviz.com/news/420554/amprius-technologies-reports-third-quarter-2026-financial-results-and-recent-business-highlights\n- [2] Amprius beats on revenue but EBITDA guidance cut (Earnings Whispers via Finviz), 2026-11: https://finviz.com/news/421090/amprius-beats-on-revenue-and-raises-again-but-stalled-margins-and-an-ebitda-guidance-cut-undercut-the-scale-story\n- [3] Amprius Q3 earnings call highlights (Zacks), 2026-11: https://zacks.com/stock/news/3028964/amprius-q3-earnings-call-highlights-margin-push-and-u-s-expansion",
+   "tickers": [
+    "AMPX"
+   ],
+   "sectors": [
+    "Batteries"
+   ],
+   "takes": [
+    {
+     "sym": "AMPX",
+     "t": "Latest call: Revenue $39.1 million, up 83% [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "mp-earnings-call-latest",
+   "title": "MP Materials Corp. (MP): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue $147.7 million, up 176%; NdPr output 1,018 tons (+41%); adjusted EBITDA $41.1 million [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), reported Nov 5, 2026\n- Guidance direction: Production outlook\n## 5 biggest takeaways\n- 1. Revenue $147.7 million, up 176%; NdPr output 1,018 tons (+41%); adjusted EBITDA $41.1 million [1]\n- 2. Included a $31.6 million one-time sale to a US aerospace and defense customer [2]\n- 3. GM magnet qualification done; saleable magnet deliveries begin Q4 [1]\n- 4. Customer requests for quotes exceed the planned capacity of the 10X magnet plant (7,000 tons a year, commissioning late 2028) [3]\n- 5. Management said the Pentagon price floor and offtake deals are binding and unaffected by the election; magnet profits stay modest in 2027 and should show in 2028 [3]\n## Revenue\nRevenue $147.7 million, up 176% year over year, including a $31.6 million one-time sale [1][2].\n## Margins\nAdjusted EBITDA $41.1 million [1]. Magnetics EBITDA expected to remain modest in 2027 [3].\n## Guidance\nNdPr output above 5,000 tons a year in 2027 despite planned downtime (JPMorgan question) [3].\n## Management tone (interpretation)\nMeasured and confident (interpretation): a \"measured\" magnet ramp.\n## Analyst concerns\nJPMorgan asked about production (above 5,000 tons a year in 2027). Baird asked about accounting for internal heavy rare earth use (intercompany revenue eliminated). William Blair's question drew out that quote requests exceed 10X capacity [3].\n## Positive surprises\n- Revenue nearly tripled\n- Strong 10X demand\n- Binding government price floor\n## Negative surprises\n- One-time sale flattered revenue\n- Magnet profits small until 2028\n## What investors should watch next\n- First saleable magnet deliveries (Q4)\n- 10X construction\n- Price floor payments\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs year-ago) | $147.7M | about $53.5M | +176% | Includes a one-time $31.6M sale |\n| NdPr output (vs year-ago) | 1,018 t | about 722 t | +41% | Core rare earth production |\n| 10X planned magnet capacity | 7,000 t/yr | n/a | Late 2028 | Next big growth step |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] MP Materials reports Q3 2026 results (Morningstar/Business Wire), 2026-11-05: https://www.morningstar.com/news/business-wire/20261105634092/mp-materials-reports-third-quarter-2026-results\n- [2] MP Materials Q3 2026: revenue surges 176% (24/7 Wall St.), 2026-11: https://247wallst.com/cards/mp-materials-q3-2026-earnings-mp-01m6pw5rybxy1nbkfz55feqnyy\n- [3] MP Q3 earnings call highlights measured magnet ramp-up and 10X demand (Zacks), 2026-11: https://zacks.com/stock/news/3026486/mp-q3-earnings-call-highlights-measured-magnet-ramp-up-and-10x-demand",
+   "tickers": [
+    "MP"
+   ],
+   "sectors": [
+    "Rare earths"
+   ],
+   "takes": [
+    {
+     "sym": "MP",
+     "t": "Latest call: Revenue $147.7 million, up 176%; NdPr output 1,018 tons (+41%); adjusted EBITDA $41.1 million [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "te-earnings-call-latest",
+   "title": "T1 Energy Inc. (TE): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Net sales about $197 million; gross margin 8.5%; net loss to common $41.6 million [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), call Nov 12-13, 2026\n- Guidance direction: Output guide; ramp delayed\n## 5 biggest takeaways\n- 1. Net sales about $197 million; gross margin 8.5%; net loss to common $41.6 million [1][2]\n- 2. G2_Austin solar cell fab ramp pushed to mid-2027; Phase 1 production expected in Q2 2027 depending on financing [2][3]\n- 3. Negotiating a mainly debt-based financing package under exclusivity; no assurance it closes [3]\n- 4. Signed nearly 1.6 GW of new supply contracts after the Section 232 tariff proclamation [3]\n- 5. Unrestricted cash $59.5 million; a $50.4 million offering served as a bridge [1][3]\n## Revenue\nNet sales $196.6 million versus $250.1 million in Q2 (-21%, Yahoo data) [1].\n## Margins\nGross margin 8.5% versus about 20% in Q2 (Yahoo data).\n## Guidance\n2026 module output 4.0 to 4.2 GW; G2 Phase 1 production Q2 2027 subject to financing [1][3].\n## Management tone (interpretation)\nApologetic on delays (interpretation): the CEO acknowledged investor frustration [3].\n## Analyst concerns\nDuring ROTH Capital's Q&A, analysts questioned financing delays and what they mean for G2's schedule [3].\n## Positive surprises\n- 1.6 GW of new contracts\n- Strong US demand for domestic solar\n## Negative surprises\n- Financing not yet secured\n- Sales and margins fell versus Q2\n- Thin unrestricted cash\n## What investors should watch next\n- G2_Austin financing close\n- Q4 output versus 4.0 to 4.2 GW\n- Cell fab construction pace\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $196.6M | $250.1M | -21% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 8.5% | 19.6% | -11.1 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | -27.7% | -9.1% | -18.6 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | -$40.6M | -$43.5M | +$3.0M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$161.1M | -$131.2M | -$29.9M | Cash left after capital spending |\n| Gross margin (vs prior quarter) | 8.5% | about 19.6% | -11 pts | Profitability dropped |\n| Unrestricted cash | $59.5M | n/a | Low | Funding pressure |\n| New offtake contracts | about 1.6 GW | n/a | New | Demand for US-made modules |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] T1 Energy reports Q3 2026 results (StockAnalysis/GlobeNewswire), 2026-11-12: https://stockanalysis.com/news/pr/2680-t1-energy-reports-third-quarter-2026-results/\n- [2] T1 Energy pushes cell fab ramp to mid-2027 (pv magazine USA), 2026-11-13: https://pv-magazine-usa.com/2026/11/13/t1-energy-pushes-cell-fab-ramp-to-mid-2027-reports-197-million-net-sales-in-q3/\n- [3] T1 Energy (TE) Q3 2026 earnings call transcript (Mitrade), 2026-11-13: https://www.mitrade.com/insights/news/live-news/article-8-2251571-20261113",
+   "tickers": [
+    "TE"
+   ],
+   "sectors": [
+    "Solar manufacturing"
+   ],
+   "takes": [
+    {
+     "sym": "TE",
+     "t": "Latest call: Net sales about $197 million; gross margin 8.5%; net loss to common $41.6 million [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "avav-earnings-call-latest",
+   "title": "AeroVironment, Inc. (AVAV): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Record revenue $549.5 million, up 16%; non-GAAP EPS $0.89 [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q2 fiscal 2027 (quarter to Oct 31, 2026), call Dec 8, 2026\n- Guidance direction: Raised\n## 5 biggest takeaways\n- 1. Record revenue $549.5 million, up 16%; non-GAAP EPS $0.89 [1][2]\n- 2. Funded backlog a record $2.0 billion, up 80%; bookings $1.2 billion (book-to-bill 2.2) [3]\n- 3. Fiscal 2027 guidance raised: revenue $2.175 to $2.275 billion; non-GAAP EPS $3.50 to $3.82 [1]\n- 4. A $17 million charge for the Switchblade 600 Block 1 transition; adjusted gross margin still 31% [4]\n- 5. Free cash flow -$99 million and expected negative for the year; the second half must deliver about $1.15 to $1.25 billion of revenue [1][5]\n## Revenue\nRevenue $549.5 million versus $480.5 million in fiscal Q1 (+14%) and +16% year over year [1].\n## Margins\nAdjusted gross margin 31% despite the $17 million Switchblade charge [4].\n## Guidance\nFiscal 2027 revenue $2.175 to $2.275 billion; non-GAAP EPS $3.50 to $3.82 [1].\n## Management tone (interpretation)\nConfident (interpretation), pointing to the record backlog.\n## Analyst concerns\nNo list of analyst questions was found. Coverage flagged missing Switchblade order figures, whether a new $940 million multiyear contract replaces the old Switchblade deal, the heavy second half, and fixing a BlueHalo IT control weakness (expected in 1H 2027) [5].\n## Positive surprises\n- Backlog up 80%\n- Guidance raised\n- Book-to-bill 2.2\n## Negative surprises\n- Switchblade transition charge\n- Negative free cash flow\n- Back-half loaded year\n## What investors should watch next\n- Second-half revenue delivery\n- Switchblade 600 Block 2 ramp\n- Material weakness remediation\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Funded backlog (vs year-ago) | $2.0B | about $1.1B | +80% | Orders already funded by customers |\n| Revenue (vs prior quarter) | $549.5M | $480.5M | +14% | Sequential growth |\n| Book-to-bill | 2.2 | n/a | Strong | Orders far above shipments |\n| Free cash flow (quarter) | -$99M | n/a | Negative | Growth is using cash |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] AeroVironment announces fiscal 2027 Q2 results (Finviz/press release), 2026-12-08: https://finviz.com/news/431455/aerovironment-announces-fiscal-2027-second-quarter-results\n- [2] AeroVironment reports $550M Q2 FY27 revenue (GovConWire), 2026-12: https://www.govconwire.com/articles/aerovironment-q2-fiscal-2027-record-revenue-raised-guidance-macquarie\n- [3] AeroVironment Q2 2027 earnings summary (Quartr), 2026-12: https://quartr.com/events/aerovironment-inc-avav-q2-2027_3PSnG47K\n- [4] AeroVironment (AVAV) Q2 2027 earnings call transcript (Mitrade), 2026-12-09: https://www.mitrade.com/insights/news/live-news/article-8-2306164-20261209\n- [5] AeroVironment Q2 2027 earnings review (Finsee), 2026-12: https://finsee.ai/earnings/avav/2027/q2/en/",
+   "tickers": [
+    "AVAV"
+   ],
+   "sectors": [
+    "Defense drones"
+   ],
+   "takes": [
+    {
+     "sym": "AVAV",
+     "t": "Latest call: Record revenue $549.5 million, up 16%; non-GAAP EPS $0.89 [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "bldp-earnings-call-latest",
+   "title": "Ballard Power Systems Inc. (BLDP): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue $22.5 million, down 31% and about 30% below the roughly $32 million consensus [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), reported Nov 16, 2026\n- Guidance direction: Long-term targets\n## 5 biggest takeaways\n- 1. Revenue $22.5 million, down 31% and about 30% below the roughly $32 million consensus [1][2]\n- 2. Gross margin 20%, up 5 points year over year on pricing and cost cuts [1]\n- 3. Operating expenses down 20% after restructuring; adjusted EBITDA -$12.4 million [1]\n- 4. Order backlog $180.6 million (+15% versus Q2) but the 12-month orderbook fell 17% to $61.4 million [1]\n- 5. Targets positive adjusted EBITDA in Q4 2027 and full-year profit in 2028, with about 30% yearly revenue growth in 2027-2028 [1]\n## Revenue\nRevenue $22.5 million versus $20.6 million in Q2 (+9%) but -31% year over year [1].\n## Margins\nGross margin 20% versus 15% a year earlier [1].\n## Guidance\nProfitability targets: Q4 2027 and full-year 2028 [1].\n## Management tone (interpretation)\nDisciplined (interpretation): focused on costs and margins.\n## Analyst concerns\nNo analyst Q&A transcript found. Coverage focused on the revenue miss and the falling near-term orderbook [2].\n## Positive surprises\n- Gross margin up 5 points\n- Costs down 20%\n- Cash $373.9 million\n## Negative surprises\n- Revenue far below consensus\n- Near-term orderbook down 17%\n## What investors should watch next\n- Orders in Q4\n- Progress toward EBITDA breakeven\n- Bus and rail fuel cell demand\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $22.5M | $20.6M | +9% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 20.2% | 19.8% | +0.4 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | -70.4% | -61.5% | -8.9 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | -$21.1M | -$20.3M | -$0.8M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$37.4M | -$12.2M | -$25.2M | Cash left after capital spending |\n| Revenue (vs consensus) | $22.5M | about $32M | about -30% | A big miss |\n| 12-month orderbook (vs Q2) | $61.4M | about $74.4M | -17% | Revenue visibility for next year |\n| Gross margin (vs year-ago) | 20% | 15% | +5 pts | Cost cuts working |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Ballard reports Q3 2026 results (Morningstar/PR Newswire), 2026-11-16: https://www.morningstar.com/news/pr-newswire/20261116va98136/ballard-reports-q3-2026-results\n- [2] Ballard misses big in Q3 2026 as revenue drops 31% (24/7 Wall St.), 2026-11: https://247wallst.com/cards/ballard-power-systems-q3-2026-earnings-bldp-01m7j5keyzvd1s8bt8qq8eafsw",
+   "tickers": [
+    "BLDP"
+   ],
+   "sectors": [
+    "Fuel cells"
+   ],
+   "takes": [
+    {
+     "sym": "BLDP",
+     "t": "Latest call: Revenue $22.5 million, down 31% and about 30% below the roughly $32 million consensus [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "skyq-earnings-call-latest",
+   "title": "Sky Quarry Inc. (SKYQ): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue only about $30,000 because the Eagle Springs refinery was offline for boiler repairs from Q4 2025 to September 2026 [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), 10-Q filed Nov 16, 2026 (no call found)\n- Guidance direction: None (going-concern warning)\n## 5 biggest takeaways\n- 1. Revenue only about $30,000 because the Eagle Springs refinery was offline for boiler repairs from Q4 2025 to September 2026 [1][2]\n- 2. Net loss about $3.9 million ($0.44 per share) [1]\n- 3. Going-concern warning: cash would fund operations only into early December 2026, with a $2 million note coming due [2][3]\n- 4. Refinery restarted Oct 10 and ran about 350 barrels a day by Nov 13 [2]\n- 5. A lawsuit seeking $2.77 million has a hearing set for Dec 22 [2]\n## Revenue\nRevenue about $30,000 versus $1.3 million a year earlier [1].\n## Margins\nNot meaningful. G&A rose to $2.92 million from $1.50 million [2].\n## Guidance\nNone.\n## Management tone (interpretation)\nNot available: no earnings call found.\n## Analyst concerns\nNo analyst coverage. The 10-Q itself raises the key concern: cash only into early December [3].\n## Positive surprises\n- Refinery back running\n## Negative surprises\n- Near-zero revenue for the quarter\n- Cash nearly exhausted\n- Pending lawsuit\n## What investors should watch next\n- New financing in December\n- Refinery throughput\n- Dec 22 court hearing\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Net income (vs prior quarter) | -$3.9M | -$4.1M | +$0.2M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$3.3M | -$4.8M | +$1.5M | Cash left after capital spending |\n| Revenue (vs year-ago) | about $30K | $1.34M | -98% | Refinery was shut |\n| Cash runway | into early Dec 2026 | n/a | Critical | Risk of default or dilution |\n| Refinery throughput | about 350 bpd | 0 (offline) | Restarted | Revenue should resume |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Sky Quarry Q3 2026 earnings summary (Quartr), 2026-11: https://quartr.com/events/sky-quarry-inc-skyq-q3-2026_FgtZPOzp\n- [2] Sky Quarry Q3 2026: refinery reaches 350 barrels a day as cash runway ends in early December (Panabee), 2026-11: https://www.panabee.com/news/sky-quarry-earnings-q3-2026\n- [3] Sky Quarry says cash will last only into early December (AltStreet), 2026-11-16: https://altstreet.investments/news/sky-quarry-says-cash-will-last-only-into-early-december-as-2-million-note-comes-due-2026-11-16",
+   "tickers": [
+    "SKYQ"
+   ],
+   "sectors": [
+    "Micro-cap: recycling and refining"
+   ],
+   "takes": [
+    {
+     "sym": "SKYQ",
+     "t": "Latest call: Revenue only about $30,000 because the Eagle Springs refinery was offline for boiler repairs from Q4 2025 to September 2026 [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "uuuu-earnings-call-latest",
+   "title": "Energy Fuels Inc. (UUUU): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Sold 320,000 pounds of uranium at $88.90 per pound; revenue $29.2 million [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), reported Nov 4, 2026\n- Guidance direction: None (milestones)\n## 5 biggest takeaways\n- 1. Sold 320,000 pounds of uranium at $88.90 per pound; revenue $29.2 million [1]\n- 2. Uranium segment profitable for a third straight quarter; realized price up 10% from Q2 [1][2]\n- 3. Net loss $52.4 million, mostly mark-to-market losses on securities [1]\n- 4. Donald (Australia) rare earth project decision slipped to December; final government approvals and a conditional letter of support for up to A$80 million of debt [3]\n- 5. Heavy rare earth Phase 1B and 1C completion expected in early 2028 [2]\n## Revenue\nRevenue $29.2 million versus $25.1 million in Q2 (+16%) [1].\n## Margins\nGross margin about 61% versus 57% (Yahoo data). The net loss was driven by non-cash investment losses [1].\n## Guidance\nDonald final investment decision targeted around year-end 2026 [3].\n## Management tone (interpretation)\nSteady (interpretation): emphasis on rare earth expansion.\n## Analyst concerns\nGoldman Sachs asked about a disputed customer contract at VAC (an acquisition target); management said it was already reflected in the deal valuation [2]. The Sumter magnet arbitration result is still pending [3].\n## Positive surprises\n- Uranium segment profitable\n- Higher realized prices\n- Donald approvals in hand\n## Negative surprises\n- Large net loss\n- Donald decision slipped\n- VAC acquisition contract dispute\n## What investors should watch next\n- Donald final investment decision\n- VAC acquisition close (early 2027)\n- Uranium sales volumes\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $29.2M | $25.1M | +16% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 61.3% | 57.4% | +3.8 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | -55.8% | -79.0% | +23.2 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | -$52.2M | -$33.4M | -$18.8M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$35.3M | -$38.3M | +$3.0M | Cash left after capital spending |\n| Uranium realized price | $88.90/lb | about $80.80/lb | +10% | Main profit driver today |\n| Revenue (vs prior quarter) | $29.2M | $25.1M | +16% | Sales growth |\n| Net loss | $52.4M | about $33.4M (Q2) | Larger | Mostly non-cash investment losses |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Energy Fuels announces Q3-2026 results (Morningstar/PR Newswire), 2026-11-04: https://www.morningstar.com/news/pr-newswire/20261104to89432/energy-fuels-announces-q3-2026-results\n- [2] UUUU Q3 earnings call highlights rare earth expansion plans (Zacks), 2026-11: https://zacks.com/stock/news/3025626/uuuu-q3-earnings-call-highlights-rare-earth-expansion-plans\n- [3] Energy Fuels Q3 2026 earnings review (Finsee), 2026-11: https://finsee.ai/earnings/uuuu/2026/q3/en/",
+   "tickers": [
+    "UUUU"
+   ],
+   "sectors": [
+    "Uranium and rare earths"
+   ],
+   "takes": [
+    {
+     "sym": "UUUU",
+     "t": "Latest call: Sold 320,000 pounds of uranium at $88.90 per pound; revenue $29.2 million [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "usar-earnings-call-latest",
+   "title": "USA Rare Earth, Inc. (USAR): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue $3.0 million, below the $6.5 million consensus, hurt by dysprosium and samarium shortages [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), call Nov 9, 2026\n- Guidance direction: 2027 target not reaffirmed\n## 5 biggest takeaways\n- 1. Revenue $3.0 million, below the $6.5 million consensus, hurt by dysprosium and samarium shortages [1][2]\n- 2. First magnets sold from the Stillwater, Oklahoma plant in September 2026 [3]\n- 3. Line 1b (taking capacity to 1,200 tons a year) slipped to Q2 2027 from Q1 2027 [2]\n- 4. Reported net income came from about $148 million of other income that was not clearly explained; adjusted loss $0.44 per share versus $0.19 expected [4]\n- 5. The 2027 EBITDA target was not reaffirmed; the stock fell about 10% the next day [2][4]\n## Revenue\nRevenue $3.0 million versus $5.8 million in Q2 (-48%) [1].\n## Margins\nNot meaningful; operating loss $141.4 million.\n## Guidance\nLine 1b Q2 2027; second finishing line Q1 2027; Round Top final investment decision 2H 2027 [1].\n## Management tone (interpretation)\nDefensive (interpretation), after slipping timelines.\n## Analyst concerns\nNorthland Capital asked how fast magnet sales can ramp; the CFO said prototype orders are still small. Northland also asked about Round Top, with an FID targeted for 2H 2027 [1].\n## Positive surprises\n- First commercial magnets shipped\n- About $1.16 billion of cash\n## Negative surprises\n- Revenue miss\n- Timelines slipping\n- 2027 EBITDA target not reaffirmed\n## What investors should watch next\n- Line 1b commissioning\n- Magnet order volumes\n- Serra Verde integration\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $3.0M | $5.8M | -48% | Shows whether demand grew from the prior quarter |\n| Net income (vs prior quarter) | $11.7M | -$10.3M | +$22.0M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$227.4M | -$126.6M | -$100.8M | Cash left after capital spending |\n| Revenue (vs consensus) | $3.0M | $6.5M | -54% | A big miss |\n| Line 1b start | Q2 2027 | Q1 2027 | 1 quarter later | Capacity ramp delayed |\n| Site capacity after Line 1b | 1,200 t/yr | 600 t/yr | 2x | Next growth step |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] USAR Q3 earnings call highlights (Zacks), 2026-11: https://www.zacks.com/stock/news/3027284/usar-q3-earnings-call-highlights-rare-earth-expansion-plans\n- [2] USA Rare Earth misses badly as timelines slip (Earnings Whispers via Finviz), 2026-11: https://finviz.com/news/419678/usa-rare-earth-misses-badly-as-the-serra-verde-production-pivot-arrives-alongside-slipping-timelines-and-an-unreaffirmed-2027-ebitda-target\n- [3] USA Rare Earth reports Q3 2026 results (Finviz/press release), 2026-11-09: https://finviz.com/news/419432/usa-rare-earth-reports-third-quarter-2026-financial-results\n- [4] Why USA Rare Earth stock crashed today (Motley Fool), 2026-11-10: https://fool.com/investing/2026/11/10/why-usa-rare-earth-stock-crashed-today",
+   "tickers": [
+    "USAR"
+   ],
+   "sectors": [
+    "Rare earths"
+   ],
+   "takes": [
+    {
+     "sym": "USAR",
+     "t": "Latest call: Revenue $3.0 million, below the $6.5 million consensus, hurt by dysprosium and samarium shortages [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "mnts-earnings-call-latest",
+   "title": "Momentus Inc. (MNTS): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Reported revenue about $4.8 million, but $3.2 million was moved from Q1 (no profit effect); underlying revenue about $1.6 million [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), reported mid-November 2026\n- Guidance direction: None\n## 5 biggest takeaways\n- 1. Reported revenue about $4.8 million, but $3.2 million was moved from Q1 (no profit effect); underlying revenue about $1.6 million [1][2]\n- 2. Net loss $8.5 million versus $11.1 million a year earlier, though the operating loss rose 48% to $9.3 million [1][2]\n- 3. Cash about $108.7 million at Sep 30, up from $12.8 million at the end of 2025 after financing [1]\n- 4. Vigoride 8 planned for 2027; launch slots arranged for three of the next four missions [1]\n- 5. EPS -$0.40 versus -$0.36 expected [3]\n## Revenue\nReported revenue about $4.8 million; about $1.6 million excluding the reclassification [1].\n## Margins\nNot meaningful; operating loss $9.3 million [2].\n## Guidance\nNone.\n## Management tone (interpretation)\nNot available: no call transcript found.\n## Analyst concerns\nNo analyst Q&A found. Coverage flagged the revenue reclassification and the rising operating loss [2].\n## Positive surprises\n- Cash runway much improved\n- Mission manifest filling\n## Negative surprises\n- Underlying revenue small\n- Operating loss rising\n- Heavy dilution from financing\n## What investors should watch next\n- Vigoride 8 in 2027\n- Government contract wins\n- Cash burn\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Underlying revenue | about $1.6M | n/a | n/a | Real activity excluding the accounting move |\n| Operating loss (vs year-ago) | $9.3M | about $6.3M | +48% | Costs rising |\n| Cash (Sep 30 vs Dec 31) | $108.7M | $12.8M | +$95.9M | Raised through financing |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Momentus Q3 2026 earnings summary (Quartr), 2026-11: https://quartr.com/events/momentus-inc-mnts-q3-2026_oqDCQxSF\n- [2] Momentus Q3 revenue was $4.8 million including a $3.2 million timing adjustment (Panabee), 2026-11: https://www.panabee.com/news/momentus-earnings-q3-2026\n- [3] Momentus analysis and earnings history (Yahoo Finance), 2026-12: https://finance.yahoo.com/quote/MNTS/analysis/",
+   "tickers": [
+    "MNTS"
+   ],
+   "sectors": [
+    "Micro-cap: space"
+   ],
+   "takes": [
+    {
+     "sym": "MNTS",
+     "t": "Latest call: Reported revenue about $4.8 million, but $3.2 million was moved from Q1 (no profit effect); underlying revenue about $1.6 million [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "cbrs-earnings-call-latest",
+   "title": "Cerebras Systems Inc. (CBRS): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "GAAP revenue $210.8 million, up 55%; core revenue $230.9 million, up 70% [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), call Nov 12, 2026\n- Guidance direction: Raised\n## 5 biggest takeaways\n- 1. GAAP revenue $210.8 million, up 55%; core revenue $230.9 million, up 70% [1][2]\n- 2. Q4 core revenue guide $310 to $330 million; 2026 core revenue $940 to $960 million; revenue expected to roughly triple in 2027 [1][3]\n- 3. Remaining performance obligations about $26.1 billion, much of it tied to OpenAI; Microsoft signed as a customer [4][5]\n- 4. Core gross margin 41% beat the 38% to 40% guide; Q4 core margin guide 47% to 49%. GAAP gross margin only 20% because of warrant costs [4]\n- 5. Getting data centers ready is the main constraint; rented-back capacity weighs on margins through mid-2027 [4][6]\n## Revenue\nGAAP revenue $210.8 million versus $180.1 million in Q2 (+17%); revenue was below some estimates [2].\n## Margins\nCore gross margin 41%; GAAP gross margin 20% versus 40.6% a year earlier [4].\n## Guidance\nQ4 core revenue $310 to $330 million; Q4 core gross margin 47% to 49%; full-year core gross margin 42% to 44% [3][4].\n## Management tone (interpretation)\nVery bullish on 2027 (interpretation), candid about data center delays.\n## Analyst concerns\nCoverage (Zacks) said the call spotlighted capacity delays and 2027 growth [6]. Customer concentration in OpenAI is the main issue flagged for the next filing [4]. A full question list was not found.\n## Positive surprises\n- Huge backlog\n- 2026 outlook raised\n- Microsoft as a new customer\n## Negative surprises\n- Heavy reliance on OpenAI\n- Data center readiness delays\n- GAAP margins much lower than core margins\n## What investors should watch next\n- Q4 core revenue versus $310 to $330 million\n- Customer concentration disclosure in the 10-Q/10-K\n- Data center capacity coming online\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $210.8M | $180.1M | +17% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 20.0% | 14.2% | +5.8 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | -106.3% | -265.0% | +158.6 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | -$161.2M | -$450.5M | +$289.3M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$838.6M | -$476.7M | -$361.9M | Cash left after capital spending |\n| Core revenue (vs year-ago) | $230.9M | about $136M | +70% | Underlying growth |\n| Remaining performance obligations | about $26.1B | n/a | n/a | Contracted future revenue |\n| Core gross margin (Q4 guide vs Q3) | 47-49% | 41% | +6 to 8 pts | Margins expected to rise |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Cerebras delivers record Q3 2026 revenue (Finviz/press release), 2026-11-12: https://finviz.com/news/422151/cerebras-systems-delivers-record-revenue-in-third-quarter-2026-raises-full-year-outlook\n- [2] Cerebras Q3 2026 revenue below estimates (Crypto Briefing), 2026-11: https://cryptobriefing.com/cerebras-q3-2026-earnings-revenue-miss/\n- [3] Cerebras raises 2026 outlook, sees revenue tripling in 2027 (InvestingLive), 2026-11: https://investinglive.com/stocks/cerebras-raises-2026-outlook-sees-revenue-tripling-in-2027-as-26bn-backlog-builds/\n- [4] Cerebras earnings: margins and data centre shortage (The Next Web), 2026-11: https://thenextweb.com/news/cerebras-earnings-margin-data-centre-shortage\n- [5] Cerebras secures Microsoft as a customer (DatacenterDynamics), 2026-11: https://www.datacenterdynamics.com/en/news/cerebras-secures-microsoft-as-a-customer/\n- [6] CBRS Q3 earnings call spotlights capacity delays and 2027 growth (Zacks), 2026-11: https://zacks.com/stock/news/3030335/cbrs-q3-earnings-call-spotlights-capacity-delays-and-2027-growth",
+   "tickers": [
+    "CBRS"
+   ],
+   "sectors": [
+    "AI semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "CBRS",
+     "t": "Latest call: GAAP revenue $210.8 million, up 55%; core revenue $230.9 million, up 70% [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "se-earnings-call-latest",
+   "title": "Sea Limited (SE): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue about $8.6 billion, up 43%; adjusted EBITDA $931 million [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), call Nov 10-11, 2026\n- Guidance direction: None\n## 5 biggest takeaways\n- 1. Revenue about $8.6 billion, up 43%; adjusted EBITDA $931 million [1][2]\n- 2. EPS of $0.78 was described as a miss; shares fell nearly 9% [3]\n- 3. Shopee adjusted EBITDA a record $269 million, up 45% [2]\n- 4. A standalone listing of Monee (the fintech arm) is possible within one to three years; an extra $1 billion buyback approved [1][2]\n- 5. Monee loan book $12.6 billion with 44 million active credit users; 90-day NPL ratio 1.3% [2]\n## Revenue\nRevenue $8.58 billion versus $7.79 billion in Q2 (+10%) and +43% year over year (one source gives $8.99 billion) [1][2].\n## Margins\nGross margin about 46% (steady); operating margin about 7.7% versus 8.4% in Q2 (Yahoo data). Coverage noted rising AI costs and tough e-commerce competition [4].\n## Guidance\nNo numeric guidance found in coverage.\n## Management tone (interpretation)\nConfident on Shopee profitability (interpretation), but no date given for peak investment.\n## Analyst concerns\nAnalysts asked what remains before Monee can become independent, and when Shopee's peak investment period ends; management gave no peak timing and said EBITDA should keep improving year over year [2].\n## Positive surprises\n- Revenue growth above 40%\n- Shopee record profit\n- More buybacks\n## Negative surprises\n- EPS miss\n- Operating margin dipped\n- Rising AI and competition costs\n## What investors should watch next\n- Shopee margin trend\n- Monee credit quality (NPLs)\n- Monee listing steps\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $8.58B | $7.79B | +10% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 45.9% | 45.6% | +0.3 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | 7.7% | 8.4% | -0.6 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | $490.8M | $440.8M | +$50.0M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | $1.50B | $1.51B | -$5.1M | Cash left after capital spending |\n| Shopee adjusted EBITDA (vs year-ago) | $269M | about $186M | +45% | E-commerce profitability |\n| Monee 90-day NPL ratio | 1.3% | n/a | n/a | Loan quality |\n| Adjusted EBITDA | $931M | n/a | n/a | Group profitability |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Sea Limited reports Q3 2026 results (Finviz), 2026-11-10: https://finviz.com/news/419799/sea-limited-reports-third-quarter-2026-results\n- [2] Sea Q3 2026 call transcript summary (StatementDog), 2026-11: https://statementdog.com/analysis/SE/earnings_calls/322592\n- [3] Sea shares fall nearly 9% after Q3 earnings miss (Finviz), 2026-11: https://finviz.com/news/420227/sea-limited-shares-fall-nearly-9-after-q3-earnings-miss-despite-43-revenue-growth\n- [4] Sea Limited's AI bills pile up as Shopee battles rivals (Longbridge), 2026-11: https://longbridge.com/news/305018232",
+   "tickers": [
+    "SE"
+   ],
+   "sectors": [
+    "E-commerce and fintech (Southeast Asia)"
+   ],
+   "takes": [
+    {
+     "sym": "SE",
+     "t": "Latest call: Revenue about $8.6 billion, up 43%; adjusted EBITDA $931 million [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
   }
  ]
 }
