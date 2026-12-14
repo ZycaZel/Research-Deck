@@ -103,6 +103,8 @@ article.note h1{font-size:clamp(30px,5vw,46px);margin-bottom:10px}
 .md h4{font:600 17px Inter,sans-serif;margin:26px 0 6px}
 .md p{margin:0 0 12px}
 .md ul{padding-left:20px;margin:0 0 14px}
+.md table{width:100%;border-collapse:collapse;font:15px/1.45 Inter,'Noto Sans Thai',sans-serif;margin:6px 0 16px}.md th,.md td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}.md th{font-size:13px;color:var(--mute);font-weight:500}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-size:13px}}
 .md li{margin:4px 0}
 .empty{max-width:640px;padding:20px 0}
 .empty h2{margin-bottom:10px}
@@ -229,6 +231,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 <datalist id="secList"></datalist>
 <div id="toast" role="status"></div>
 
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script src="lib/lightweight-charts.js"></script>
 <script>
 {
@@ -245,7 +248,7 @@ const ST={bull:'Bullish',bear:'Bearish',watch:'Watching',neutral:'Neutral'};
 const pill=st=>st&&ST[st]?`<span class="pill ${st}"><i class="dot"></i>${ST[st]}</span>`:'';
 const safeUrl=u=>/^https:\/\//i.test(u||'')?u:'';
 const inl=s=>s.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(https:\/\/[^\s<)]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/\$([A-Z]{1,5}(?:\.[A-Z])?)\b/g,(m,t)=>`<a href="#${t.replace('.','-')}">$${t}</a>`);
-const md=t=>{let o='',ul=false;for(const l of esc(t).split('\n')){const b=l.match(/^\s*[-*•]\s+(.*)/);if(b){if(!ul){o+='<ul>';ul=true}o+='<li>'+inl(b[1])+'</li>';continue}if(ul){o+='</ul>';ul=false}if(/^#{1,4}\s/.test(l))o+='<h4>'+inl(l.replace(/^#+\s/,''))+'</h4>';else if(l.trim())o+='<p>'+inl(l)+'</p>'}return o+(ul?'</ul>':'')};
+const md=t=>{let o='',ul=false,tb=null;const endT=()=>{if(tb){o+='<div class="scroll"><table class="stack"><thead><tr>'+tb[0].map(c=>'<th>'+inl(c)+'</th>').join('')+'</tr></thead><tbody>'+tb.slice(1).map(r=>'<tr>'+r.map(c=>'<td>'+inl(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';tb=null}};for(const l of esc(t).split('\n')){if(/^\s*\|/.test(l)){if(ul){o+='</ul>';ul=false}const cells=l.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim());if(cells.every(c=>/^:?-{2,}:?$/.test(c)))continue;(tb=tb||[]).push(cells);continue}endT();const b=l.match(/^\s*[-*•]\s+(.*)/);if(b){if(!ul){o+='<ul>';ul=true}o+='<li>'+inl(b[1])+'</li>';continue}if(ul){o+='</ul>';ul=false}if(/^#{1,4}\s/.test(l))o+='<h4>'+inl(l.replace(/^#+\s/,''))+'</h4>';else if(l.trim())o+='<p>'+inl(l)+'</p>'}endT();return o+(ul?'</ul>':'')};
 
 let remote=false,T=new Map(),N=new Map(),got={t:false,n:false},failed=false;
 let pw='';try{pw=localStorage.getItem('rd-pw')||''}catch{}
