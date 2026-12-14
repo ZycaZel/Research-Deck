@@ -21,6 +21,94 @@
    ]
   },
   {
+   "id": "ALB",
+   "sym": "ALB",
+   "name": "Albemarle Corporation",
+   "sector": "Lithium",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "World's largest lithium producer; Q3 2026 profit jumped as lithium prices roughly doubled, though the stock is down about 39% over the year.",
+   "bull": [
+    "Lithium price level",
+    "Volume growth from existing projects",
+    "Cost cuts and lower capex"
+   ],
+   "bear": [
+    "Lithium price volatility",
+    "EV demand slowdowns",
+    "Chinese supply",
+    "Higher-cost inventory compressing Q4 margins [1]"
+   ],
+   "watch": [
+    "Lithium carbonate prices",
+    "Q4 margin compression",
+    "2027 volume guidance"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "AMTM",
+   "sym": "AMTM",
+   "name": "Amentum Holdings, Inc.",
+   "sector": "Government services",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Large US government engineering and technical services contractor with a $48 billion backlog, slow revenue and a new $500 million buyback.",
+   "bull": [
+    "Free cash flow used for debt paydown and buybacks",
+    "Nuclear and space program wins",
+    "Margin improvement from merger synergies"
+   ],
+   "bear": [
+    "Flat to slightly falling revenue",
+    "Government budget, shutdown and contract-recompete risk",
+    "Leverage",
+    "Thin margins leave little room for cost overruns"
+   ],
+   "watch": [
+    "Q1 fiscal 2027 revenue near $3.15 billion",
+    "Buyback execution",
+    "Large contract recompetes",
+    "Net debt"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "APP",
+   "sym": "APP",
+   "name": "AppLovin Corporation",
+   "sector": "Ad tech",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Very profitable AI-driven mobile advertising platform; revenue up 55% in Q3 2026, but the stock is about 36% below where it started the year after big swings.",
+   "bull": [
+    "Next-generation AXON models",
+    "Self-serve ad platform for e-commerce and non-gaming advertisers",
+    "Buybacks from very strong cash flow"
+   ],
+   "bear": [
+    "Short-seller and regulatory scrutiny of its data practices",
+    "Dependence on mobile gaming advertisers",
+    "Platform rules from Apple and Google",
+    "Big share price swings on small guidance changes"
+   ],
+   "watch": [
+    "Q4 2026 revenue against the guide",
+    "Non-gaming advertiser growth",
+    "Regulatory news"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
    "bear": [
     "Hardware support is a 2027 roadmap item"
    ],
@@ -86,6 +174,154 @@
    ]
   },
   {
+   "id": "FLNC",
+   "sym": "FLNC",
+   "name": "Fluence Energy, Inc.",
+   "sector": "Energy storage",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Big battery-storage system integrator with a record backlog but losses, a guidance cut and a leadership change in 2026.",
+   "bull": [
+    "Converting the $8.9 billion backlog into revenue at positive margins",
+    "Fixing the Houston manufacturing ramp",
+    "US domestic-content products that qualify for tax credits"
+   ],
+   "bear": [
+    "Execution: liquidated damages and cost overruns hit fiscal 2026 [2]",
+    "Leadership transition with no guidance yet",
+    "Thin margins in a price-competitive market",
+    "Policy changes to US clean-energy tax credits"
+   ],
+   "watch": [
+    "Fiscal 2027 guidance in February",
+    "Gross margin turning positive",
+    "Houston facility output",
+    "Cash and liquidity"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "FPS",
+   "sym": "FPS",
+   "name": "Forgent Power Solutions, Inc.",
+   "sector": "Electrical equipment",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Recently listed maker of switchgear and power distribution gear growing about 90% a year with a $3 billion backlog.",
+   "bull": [
+    "Converting the $3 billion backlog",
+    "Capacity expansion",
+    "Pricing power during equipment shortages"
+   ],
+   "bear": [
+    "Governance: controlled company, dual-class, and TRA payments to legacy owners",
+    "Short public track record",
+    "Equipment shortages could ease and pricing soften",
+    "Customer concentration in data centers"
+   ],
+   "watch": [
+    "Quarterly backlog and book-to-bill",
+    "Margin trend",
+    "Lock-up or secondary share sales"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "GLW",
+   "sym": "GLW",
+   "name": "Corning Incorporated",
+   "sector": "Optical fiber and materials",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Materials maker whose optical fiber business grew 44% on AI data center demand; working toward a $30 billion sales run rate by 2028.",
+   "bull": [
+    "AI data center fiber demand",
+    "Springboard targets: $30 billion run rate by 2028 and $40 billion by 2030 [1]",
+    "Solar and US manufacturing"
+   ],
+   "bear": [
+    "Fiber demand tied to hyperscaler spending",
+    "Display and consumer electronics cyclicality",
+    "Large swings in the stock this year",
+    "Gap between core (non-GAAP) and GAAP results"
+   ],
+   "watch": [
+    "Optical Communications growth rate",
+    "Q4 2026 core EPS versus the $0.96 to $1.00 guide",
+    "Progress toward the 2028 run-rate target"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "IAM",
+   "sym": "IAM",
+   "name": "Iambic Therapeutics, Inc.",
+   "sector": "AI drug discovery biotech",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Recently listed AI-driven cancer drug developer with an early-stage pipeline and cash runway the company says lasts through 2028.",
+   "bull": [
+    "Phase 1/1b efficacy data for IAM1363",
+    "New candidates entering the clinic",
+    "Pharma partnerships that validate the AI platform"
+   ],
+   "bear": [
+    "Clinical failure risk is high for early-stage drugs",
+    "Crowded HER2 landscape with approved competitors",
+    "Future share sales to fund later-stage trials",
+    "Short trading history since the October 2026 IPO"
+   ],
+   "watch": [
+    "IAM1363 data readouts",
+    "IND filings for IAM217 and IAM-C1",
+    "Partnership announcements",
+    "Lock-up expiry after the IPO"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "INFQ",
+   "sym": "INFQ",
+   "name": "Infleqtion, Inc.",
+   "sector": "Quantum computing",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Neutral-atom quantum computing and quantum sensing company with about $560 million of cash, small revenue and widening losses.",
+   "bull": [
+    "Meeting the 2026 revenue guide and converting RPO into revenue",
+    "Logical-qubit progress toward the 2028 target",
+    "New government sensing contracts"
+   ],
+   "bear": [
+    "Q4 needs a big step-up to hit guidance",
+    "Losses are widening fast",
+    "Technology risk: competing qubit approaches may win",
+    "Stock is down about 43% from its first-year high, showing how sentiment-driven it is"
+   ],
+   "watch": [
+    "Q4 2026 revenue against the roughly $12.5 million implied",
+    "RPO growth",
+    "Logical qubit milestones",
+    "Cash burn"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
    "bear": [
     "Valuation may already price in a big PQC cycle"
    ],
@@ -104,6 +340,93 @@
    "watch": [
     "Production orders vs announcements"
    ]
+  },
+  {
+   "id": "LEU",
+   "sym": "LEU",
+   "name": "Centrus Energy Corp.",
+   "sector": "Nuclear fuel",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "US uranium enrichment company with a $7 billion backlog; shares are down about 68% this year amid uncertainty over government HALEU funding.",
+   "bull": [
+    "Funding and contracts for a large US enrichment build-out",
+    "Long-term LEU and HALEU contracts with utilities and reactor developers",
+    "Policy support for domestic fuel supply"
+   ],
+   "bear": [
+    "Loss of DOE HALEU funding [2]",
+    "Reliance on Russian supply during the transition",
+    "Huge capital needs to build enrichment capacity",
+    "Very volatile shares"
+   ],
+   "watch": [
+    "FY2027 DOE budget outcome",
+    "Enrichment plant financing",
+    "Russian supply waivers"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "LLY",
+   "sym": "LLY",
+   "name": "Eli Lilly and Company",
+   "sector": "Pharma: obesity and diabetes",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Largest pharma company by value; Q3 2026 revenue rose 39% on Mounjaro and Zepbound and 2026 guidance was raised to $91 to $92 billion.",
+   "bull": [
+    "Continued tirzepatide volume growth",
+    "Oral obesity pill launches",
+    "New uses and international expansion"
+   ],
+   "bear": [
+    "Falling prices per patient (-15% in Q3) [1]",
+    "Competition from Novo Nordisk and new entrants",
+    "Political pressure on drug pricing",
+    "Manufacturing scale-up"
+   ],
+   "watch": [
+    "2027 guidance",
+    "Oral obesity pill uptake",
+    "Net price trend"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "LMT",
+   "sym": "LMT",
+   "name": "Lockheed Martin Corporation",
+   "sector": "Defense",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "World's largest defense contractor with a record $292 billion backlog; F-35 contract funding for later lots is unresolved.",
+   "bull": [
+    "Missile production ramps",
+    "Golden Dome and other missile-defense programs",
+    "International F-35 and munitions demand"
+   ],
+   "bear": [
+    "F-35 contract funding and fixed-price program losses",
+    "US budget and continuing-resolution delays",
+    "Program charges have hit results in past years",
+    "Political risk around defense spending priorities"
+   ],
+   "watch": [
+    "F-35 Lot 20+ contract settlement",
+    "2027 guidance in January",
+    "Program charges"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
   },
   {
    "bear": [
@@ -128,6 +451,94 @@
    ]
   },
   {
+   "id": "MOD",
+   "sym": "MOD",
+   "name": "Modexus Solutions, Inc.",
+   "sector": "AI data center infrastructure",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Thermal-management maker turning into a data center cooling company; growth is strong but this year's cash flow is negative while it builds capacity.",
+   "bull": [
+    "Ramp of new chiller lines toward the $3 billion data center capacity target",
+    "Liquid cooling and CDU adoption in AI racks",
+    "Simpler, higher-margin portfolio once Performance Technologies is separated"
+   ],
+   "bear": [
+    "Customer concentration in a handful of hyperscalers; a pause in their spending would hit orders fast",
+    "Execution: supply constraints already dented margins in Q1 fiscal 2027",
+    "Debt rose to about $724 million by Sep 30, 2026 while free cash flow turned negative",
+    "Competition from much larger HVAC and power companies"
+   ],
+   "watch": [
+    "Data center margin in fiscal Q3 2027 versus the 19% to 20% target",
+    "Progress toward 20 chiller lines",
+    "Free cash flow and debt level",
+    "Details of the Performance Technologies separation"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "MRVL",
+   "sym": "MRVL",
+   "name": "Marvell Technology, Inc.",
+   "sector": "AI semiconductors",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Data center chip company (custom AI chips, optical and networking) with revenue up 52%, a fiscal 2028 outlook above $22 billion, and a proposed all-stock deal for Lumentum.",
+   "bull": [
+    "1.6T optical ramp",
+    "Custom XPU programs including a new Tier 1 customer",
+    "Lumentum combination adding lasers and optical modules"
+   ],
+   "bear": [
+    "Customer concentration (a few hyperscalers)",
+    "Integration and dilution from a very large all-stock deal",
+    "Custom silicon programs can be won or lost per generation",
+    "Shares are about 53% below their 52-week high"
+   ],
+   "watch": [
+    "Q4 fiscal 2027 against the $3.9 billion guide",
+    "Lumentum deal terms and votes",
+    "Custom XPU customer ramps"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "NAUT",
+   "sym": "NAUT",
+   "name": "Nautilus Biotechnology, Inc.",
+   "sector": "Life science tools",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Pre-revenue proteomics platform developer; its Voyager platform launch has slipped to 2027.",
+   "bull": [
+    "Successful Voyager launch with early-access customers",
+    "Tau and AKT1 proteoform assays (planned by mid-2027)",
+    "Partnerships with pharma"
+   ],
+   "bear": [
+    "Launch delays have already happened",
+    "Funding: a raise is likely before the business can sustain itself",
+    "Customer adoption risk for a new technology",
+    "Tough tools market"
+   ],
+   "watch": [
+    "Voyager commercial launch date",
+    "Early customer data",
+    "Cash runway"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
    "bear": [
     "About 176x forward earnings",
     "About 41x trailing sales"
@@ -145,6 +556,123 @@
    "watch": [
     "Whether the post-NSA move holds"
    ]
+  },
+  {
+   "id": "NVTS",
+   "sym": "NVTS",
+   "name": "Navitas Semiconductor Corporation",
+   "sector": "Power semiconductors",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Gallium nitride and silicon carbide power chip maker pivoting to AI data center power; small revenue, large losses, about $530 million of cash.",
+   "bull": [
+    "800V AI data center design wins turning into volume",
+    "US-made GaN supply",
+    "Grid and energy infrastructure products"
+   ],
+   "bear": [
+    "Revenue is tiny relative to valuation",
+    "Design wins may take years to ramp",
+    "Big competitors with far more scale",
+    "Past large losses tied to earnouts and restructuring"
+   ],
+   "watch": [
+    "AI infrastructure revenue share",
+    "Q4 2026 revenue",
+    "Nvidia platform timing"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "OSCR",
+   "sym": "OSCR",
+   "name": "Oscar Health, Inc.",
+   "sector": "Health insurance",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Tech-focused ACA health insurer having its most profitable year, with a medical loss ratio of 84% in Q3 2026.",
+   "bull": [
+    "2027 premium increases of about 14%",
+    "Admin cost efficiency from technology",
+    "ICHRA growth"
+   ],
+   "bear": [
+    "ACA subsidy policy changes could cut enrollment",
+    "Risk adjustment estimates can reverse",
+    "Medical cost spikes",
+    "Earnings sensitivity: a 1-point MLR swing is roughly $190 million on $19 billion revenue (simple calculation)"
+   ],
+   "watch": [
+    "2027 ACA open-enrollment numbers",
+    "Q4 MLR",
+    "Subsidy legislation"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "OUST",
+   "sym": "OUST",
+   "name": "Ouster, Inc.",
+   "sector": "Lidar and physical AI sensors",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Digital lidar maker growing about 50% a year, still losing money but holding about $420 million in cash and little debt.",
+   "bull": [
+    "Rev8 sensor ramp: hundreds of units in Q3 to thousands in Q4 and tens of thousands by the end of 2027 (management) [1]",
+    "Growth in the Stereolabs camera line",
+    "Royalty income from its patent portfolio"
+   ],
+   "bear": [
+    "Price competition from Chinese lidar makers",
+    "Still burning cash: trailing free cash flow about -$97 million",
+    "Royalty revenue can be lumpy",
+    "Automotive adoption has been slower than many expected"
+   ],
+   "watch": [
+    "Q4 2026 revenue against the $61 to $64 million guide",
+    "Rev8 unit volumes",
+    "Gross margin trend",
+    "Operating cash burn"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "P",
+   "sym": "P",
+   "name": "Everpure, Inc.",
+   "sector": "Data storage",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Formerly Pure Storage, rebranded Everpure in 2026: all-flash storage company growing about 38% with a second top-five hyperscaler win.",
+   "bull": [
+    "Hyperscaler deals ramping into 2027-28",
+    "Subscription growth",
+    "AI data management software"
+   ],
+   "bear": [
+    "Hyperscaler deals can be lumpy and margin-dilutive",
+    "Competition from Dell, NetApp and VAST",
+    "NAND flash price swings",
+    "High valuation versus GAAP earnings"
+   ],
+   "watch": [
+    "Q3 fiscal 2027 results",
+    "Hyperscaler revenue disclosures",
+    "Gross margin trend"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
   },
   {
    "bear": [
@@ -170,6 +698,62 @@
     "Firewall unit growth vs price-driven growth",
     "How PQC shows up in hardware bookings"
    ]
+  },
+  {
+   "id": "PRME",
+   "sym": "PRME",
+   "name": "Prime Medicine, Inc.",
+   "sector": "Gene editing biotech",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Prime editing pioneer that started its first in-body trial in October 2026, recently raised cash, and is planning its first approval filing in 2027.",
+   "bull": [
+    "First human data from in vivo prime editing in 2027",
+    "PM359 BLA filing and potential approval",
+    "Partnerships for additional diseases"
+   ],
+   "bear": [
+    "Runway only through 2027, so more financing is likely",
+    "Clinical and safety risk of a new editing technology",
+    "Small market for ultra-rare diseases like CGD",
+    "Competition from base editing and other approaches"
+   ],
+   "watch": [
+    "Wilson disease and AATD initial data (2027)",
+    "PM359 BLA submission",
+    "Cash runway and future offerings"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "QUCY",
+   "sym": "QUCY",
+   "name": "Quantum Cyber N.V.",
+   "sector": "Micro-cap: quantum, cyber and defense",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Tiny company (about $70 million market value) that changed its name and strategy in 2026; public information is thin and inconsistent.",
+   "bull": [
+    "Evidence of real contracts or revenue from the new strategy"
+   ],
+   "bear": [
+    "Very high dilution risk given low cash and ongoing losses",
+    "Strategy pivot with unproven execution",
+    "Short-seller allegations",
+    "Inconsistent public data; Nasdaq minimum-bid-price rule if shares stay below $1"
+   ],
+   "watch": [
+    "Latest 6-K or 10-Q cash balance and share count",
+    "Any signed contracts",
+    "Nasdaq compliance notices"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
   },
   {
    "bear": [
@@ -199,6 +783,124 @@
     "Other vendors adopting the card",
     "Any SACA revenue disclosure"
    ]
+  },
+  {
+   "id": "SLS",
+   "sym": "SLS",
+   "name": "SELLAS Life Sciences Group, Inc.",
+   "sector": "Cancer vaccine biotech",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Small biotech whose leukemia vaccine galinpepimut-S met its Phase 3 survival goal in November 2026; the stock is up about 600% in a year.",
+   "bull": [
+    "BLA submission and FDA acceptance",
+    "Partnership or acquisition interest",
+    "Full data presentation at a medical meeting"
+   ],
+   "bear": [
+    "A small trial (126 patients) with p=0.035 may face FDA scrutiny",
+    "Commercial launch costs and execution for a small company",
+    "Likely equity raise to fund launch",
+    "After a large run-up, any regulatory hiccup could cause a big drop"
+   ],
+   "watch": [
+    "FDA meeting outcome",
+    "BLA submission timing (1H 2027)",
+    "Financing or partnership"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "VRT",
+   "sym": "VRT",
+   "name": "Vertiv Holdings Co",
+   "sector": "AI data center infrastructure",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Leading data center power and cooling supplier with 61% sales growth and orders more than doubling in Q3 2026.",
+   "bull": [
+    "Orders more than doubling feed 2027 revenue",
+    "Liquid cooling and high-voltage power content per rack rising",
+    "Margin expansion from scale"
+   ],
+   "bear": [
+    "Dependence on hyperscaler capex cycles",
+    "Competition from Schneider and Eaton",
+    "Supply chain and tariff costs",
+    "Large share price swings: the stock is down sharply from its high despite strong results"
+   ],
+   "watch": [
+    "Q4 2026 organic orders",
+    "2027 guidance in February",
+    "Adjusted operating margin",
+    "Hyperscaler capex commentary"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "VST",
+   "sym": "VST",
+   "name": "Vistra Corp.",
+   "sector": "Power generation and AI electricity demand",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Large Texas-centred power producer with gas, nuclear and retail power; profitable and cash generative, but its stock fell about 24% this year as forward power prices eased.",
+   "bull": [
+    "More long-term contracts with data centers at premium prices",
+    "2027 EBITDA growth from Cogentrix and new PPAs",
+    "Share buybacks funded by free cash flow"
+   ],
+   "bear": [
+    "Power prices: lower forward prices in Texas were flagged by management [1]",
+    "High debt load after acquisitions",
+    "Regulatory or political limits on data center deals with power plants",
+    "Weather and plant outages can swing quarterly results"
+   ],
+   "watch": [
+    "New data center PPAs",
+    "ERCOT forward power prices",
+    "Debt reduction versus buybacks",
+    "Q4 2026 results and confirmation of the 2027 guide"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "ZETA",
+   "sym": "ZETA",
+   "name": "Zeta Global Holdings Corp.",
+   "sector": "Marketing software",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "AI marketing platform with 21 straight beat-and-raise quarters; revenue up 46% in Q3 2026, helped by acquisitions.",
+   "bull": [
+    "Athena AI agent adoption",
+    "Cross-selling into acquired customer bases",
+    "Margin expansion toward its Rule of 40-plus goals"
+   ],
+   "bear": [
+    "Acquisitions flatter headline growth",
+    "Data privacy regulation",
+    "Concentration in large enterprise customers",
+    "Stock has nearly doubled in a year (+98%)"
+   ],
+   "watch": [
+    "Organic growth excluding acquisitions",
+    "Free cash flow conversion",
+    "Athena metrics if disclosed"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
   }
  ],
  "notes": [
@@ -274,6 +976,534 @@
     "ADTN"
    ],
    "title": "What happens when software alone is no longer enough?",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "mod-research-2026-12",
+   "title": "Modexus Solutions, Inc. (MOD): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Thermal-management maker turning into a data center cooling company; growth is strong but this year's cash flow is negative while it builds capacity.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $254.13 on 2026-12-14; 52-week range $87.84 to $323.25\n- Change over 1 year +79%; since Dec 31, 2025 +90%\n- Market value $13.52 billion; enterprise value $14.09 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $3.63 billion; latest quarter $994 million\n- Margins, last 4 quarters: gross 22%, operating 11%; net income $130 million; free cash flow -$10 million\n- Cash and short-term investments $151 million; total debt $724 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nListed on Yahoo Finance as Modexus Solutions, Inc.; its results through November 2026 were published under the Modine Manufacturing name. The company designs and builds heat-transfer equipment: chillers, coolant distribution units and air handlers for data centers, plus HVAC and heating products for buildings. It earns money by selling engineered equipment, mostly made to order, to data center operators, colocation firms and building owners. The Performance Technologies unit (vehicle and industrial cooling) is moving to discontinued operations, which leaves a business focused on climate solutions and data centers.\n## Revenue streams\n- Data Centers: chillers, CDUs and air handlers for hyperscale and colocation sites; the fastest-growing segment\n- Climate Solutions (other): commercial HVAC, heat-transfer coils, heating products\n- Performance Technologies: being reported as discontinued operations from fiscal Q3 2027\n## Industry trends\n- AI racks draw far more power per rack, which pushes cooling toward liquid and high-capacity chillers\n- Hyperscaler capital spending on data centers stayed very high through 2026\n- Supply chains for chillers and components are tight, so capacity and on-time delivery decide who wins orders\n## Competitors\nVertiv, Schneider Electric, Trane Technologies, Johnson Controls, Carrier, nVent and specialist liquid-cooling firms.\n## Financial performance (reported facts)\n- Q2 fiscal 2027 (reported Nov 3, 2026): management described record Data Center orders and backlog, and set fiscal 2027 net sales guidance at $3.1 to $3.2 billion [1]\n- Q1 fiscal 2027: supply-chain constraints limited production and temporarily cut data center margins; management targeted 19% to 20% data center margins in Q2 [2]\n- Management targets capacity for $3 billion of data center revenue by the end of fiscal 2027, across 20 chiller lines, and has spoken of 50% to 70% annual data center growth over two years [2]\n- Prior-year reference: Q3 fiscal 2026 net sales rose 31% to $805 million, with data center sales up 78% [3]\n## Valuation\n- Price to sales 3.7x; enterprise value to sales 3.9x\n- Price to earnings 104.2x\n**Analyst view (interpretation):** At about 104 times trailing earnings and 3.7 times sales, the price already assumes data center revenue keeps compounding quickly. Trailing free cash flow is slightly negative because of capacity spending and working capital, so the valuation rests on future margins rather than current cash.\n## Growth drivers\n- Ramp of new chiller lines toward the $3 billion data center capacity target\n- Liquid cooling and CDU adoption in AI racks\n- Simpler, higher-margin portfolio once Performance Technologies is separated\n## Risks\n- Customer concentration in a handful of hyperscalers; a pause in their spending would hit orders fast\n- Execution: supply constraints already dented margins in Q1 fiscal 2027\n- Debt rose to about $724 million by Sep 30, 2026 while free cash flow turned negative\n- Competition from much larger HVAC and power companies\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Data center revenue grows at the top of the 50% to 70% target range, margins recover to around 20%, and cash flow turns strongly positive as capex falls.\n- **Base:** Data center growth near the middle of the target range with some quarterly bumps; fiscal 2027 sales land inside the $3.1 to $3.2 billion guide.\n- **Bear:** Hyperscaler orders slow or shift to rivals, new lines run below plan, and the high multiple compresses toward industrial peers.\n## Research summary\nA focused bet on data center cooling demand. Reported orders and backlog are at records, but the stock price has nearly doubled this year and the valuation now needs the growth plan to work on schedule. Cash flow and margin recovery are the key evidence to watch.\n## What to watch\n- Data center margin in fiscal Q3 2027 versus the 19% to 20% target\n- Progress toward 20 chiller lines\n- Free cash flow and debt level\n- Details of the Performance Technologies separation\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Modine Reports Second Quarter Fiscal 2027 Results (Morningstar / PR Newswire), 2026-11-03: https://www.morningstar.com/news/pr-newswire/20261103cg86979/modine-reports-second-quarter-fiscal-2027-results\n- [2] Modine Q1 fiscal 2027 earnings call highlights (Nasdaq), 2026-08: https://www.nasdaq.com/articles/modine-manufacturing-q1-earnings-call-highlights\n- [3] Modine Q3 fiscal 2026 earnings call transcript (Motley Fool), 2026-05-25: https://www.fool.com/earnings/call-transcripts/2026/05/25/modine-mod-q3-2026-earnings-transcript/\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "MOD"
+   ],
+   "sectors": [
+    "AI data center infrastructure"
+   ],
+   "takes": [
+    {
+     "sym": "MOD",
+     "t": "A focused bet on data center cooling demand. Reported orders and backlog are at records, but the stock price has nearly doubled this year and the valuation now needs the growth plan to work on schedule. Cash flow and margin recovery are the key evidence to watch."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "oust-research-2026-12",
+   "title": "Ouster, Inc. (OUST): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Digital lidar maker growing about 50% a year, still losing money but holding about $420 million in cash and little debt.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $26.92 on 2026-12-14; 52-week range $16.40 to $63.79\n- Change over 1 year +22%; since Dec 31, 2025 +24%\n- Market value $1.96 billion; enterprise value $1.56 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $225 million; latest quarter $59 million\n- Margins, last 4 quarters: gross 49%, operating -26%; net income -$46 million; free cash flow -$97 million\n- Cash and short-term investments $420 million; total debt $15 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nOuster designs digital lidar sensors (3D laser scanners) and, since buying Stereolabs, stereo cameras. Customers use them in industrial automation, robotics, smart infrastructure such as traffic monitoring, and automotive. It makes money mainly by selling hardware, plus software and patent royalties. Royalties were about $3.3 million in Q3 2026, versus almost nothing a year earlier.\n## Revenue streams\n- Product sales: lidar sensors and Stereolabs cameras\n- Software (for example traffic and security analytics on top of its sensors)\n- Patent royalties from licensing its lidar IP\n## Industry trends\n- Robots, autonomous forklifts and drones need cheap, reliable 3D perception\n- Smart-city and traffic projects increasingly use lidar\n- Lidar prices keep falling, so units must grow faster than revenue\n## Competitors\nHesai, RoboSense, Luminar, Aeva, Innoviz and SICK, plus camera-only and radar approaches.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 3, 2026): revenue about $59 million, up 50% year over year, above its $54.5 to $57.5 million guidance [1]\n- Product revenue $56.0 million (+42%); patent royalties $3.3 million [1]\n- Shipped more than 27,000 units, about 7,000 of them lidar [1]\n- GAAP gross margin 43%, non-GAAP 47%; loss of $0.20 per share [1]\n- Q4 2026 guidance: $61 to $64 million, including about $3 million of royalties [1]\n## Valuation\n- Price to sales 8.7x; enterprise value to sales 6.9x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** The stock trades at about 7 times enterprise value to sales, high for a hardware company but supported by about 49% gross margins and roughly 50% growth. It has no earnings yet, so the valuation depends on reaching profitability as volumes scale.\n## Growth drivers\n- Rev8 sensor ramp: hundreds of units in Q3 to thousands in Q4 and tens of thousands by the end of 2027 (management) [1]\n- Growth in the Stereolabs camera line\n- Royalty income from its patent portfolio\n## Risks\n- Price competition from Chinese lidar makers\n- Still burning cash: trailing free cash flow about -$97 million\n- Royalty revenue can be lumpy\n- Automotive adoption has been slower than many expected\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Rev8 ramps on schedule, gross margin holds near 50%, and the company reaches breakeven while revenue grows 40% or more.\n- **Base:** Growth slows to the 30% to 40% range with losses narrowing gradually; the cash pile covers the gap.\n- **Bear:** Price pressure squeezes margins below 40%, the Rev8 ramp slips, and cash burn forces dilution.\n## Research summary\nA fast-growing sensor company with a strong balance sheet for its size. The open question is whether scale brings profits before competition erodes prices.\n## What to watch\n- Q4 2026 revenue against the $61 to $64 million guide\n- Rev8 unit volumes\n- Gross margin trend\n- Operating cash burn\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Ouster Announces Results for Third Quarter 2026 (Morningstar / Business Wire), 2026-11-03: https://www.morningstar.com/news/business-wire/20261103164281/ouster-announces-results-for-third-quarter-2026\n- [2] Ouster Q3 2026 earnings summary (Quartr), 2026-11-03: https://quartr.com/events/ouster-inc-oust-q3-2026_3gPZLdG5\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "OUST"
+   ],
+   "sectors": [
+    "Lidar and physical AI sensors"
+   ],
+   "takes": [
+    {
+     "sym": "OUST",
+     "t": "A fast-growing sensor company with a strong balance sheet for its size. The open question is whether scale brings profits before competition erodes prices."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "vst-research-2026-12",
+   "title": "Vistra Corp. (VST): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Large Texas-centred power producer with gas, nuclear and retail power; profitable and cash generative, but its stock fell about 24% this year as forward power prices eased.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $127.59 on 2026-12-14; 52-week range $110.89 to $182.56\n- Change over 1 year -24%; since Dec 31, 2025 -21%\n- Market value $42.71 billion; enterprise value $61.11 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $20.35 billion; latest quarter $5.99 billion\n- Margins, last 4 quarters: gross 42%, operating 23%; net income $2.71 billion; free cash flow $2.61 billion\n- Cash and short-term investments $2.74 billion; total debt $21.15 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nVistra owns one of the largest US fleets of power plants (natural gas, nuclear, coal, solar and batteries) and sells electricity both wholesale and directly to homes and businesses under retail brands such as TXU Energy. It earns money from the spread between its generation costs and power prices, from capacity payments for keeping plants available, and increasingly from long-term power purchase agreements (PPAs) with large users such as data centers.\n## Revenue streams\n- Wholesale power and capacity sales (ERCOT in Texas, PJM in the Mid-Atlantic, and other markets)\n- Retail electricity (TXU Energy and other brands)\n- Long-term contracts, for example a Microsoft solar PPA and a Meta operating PPA\n## Industry trends\n- Data centers, factories and electrification are lifting US electricity demand after years of stagnation\n- Nuclear and gas plants that can run around the clock have become more valuable\n- Texas has seen lower forward prices and a pause in some data center permitting [1]\n## Competitors\nConstellation Energy, NRG Energy, Talen Energy, and utilities such as NextEra and Duke in contracted generation.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 6, 2026): net income $1,140 million; Ongoing Operations Adjusted EBITDA $2,378 million, up more than 50% [1]\n- 2026 Adjusted EBITDA guidance narrowed to $7.1 to $7.5 billion; adjusted free cash flow before growth $4.3 to $4.7 billion [1]\n- 2027 Adjusted EBITDA guidance initiated at $7.7 to $8.5 billion [1]\n- Closed the Cogentrix acquisition in October 2026, adding about 5,500 MW of gas generation; signed a 20-year, 207 MW PPA with New Era Energy & Digital [1]\n## Valuation\n- Price to sales 2.1x; enterprise value to sales 3.0x\n- Price to earnings 15.8x\n- Price to free cash flow 16.4x\n**Analyst view (interpretation):** At about 16 times trailing earnings and 16 times free cash flow, Vistra looks cheaper than many AI-linked stocks. Net debt is large (about $21 billion of debt), so enterprise value is about $61 billion against a $43 billion market value.\n## Growth drivers\n- More long-term contracts with data centers at premium prices\n- 2027 EBITDA growth from Cogentrix and new PPAs\n- Share buybacks funded by free cash flow\n## Risks\n- Power prices: lower forward prices in Texas were flagged by management [1]\n- High debt load after acquisitions\n- Regulatory or political limits on data center deals with power plants\n- Weather and plant outages can swing quarterly results\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** More large data center contracts are signed, 2027 EBITDA lands at the top of guidance, and the market re-rates the stock toward contracted-utility multiples.\n- **Base:** EBITDA grows in line with the 2027 guide and buybacks continue; the stock tracks power-price sentiment.\n- **Bear:** Texas power prices keep falling and data center demand is delayed by permitting, pushing results toward the low end and pressuring a leveraged balance sheet.\n## Research summary\nA profitable, cash-rich power company whose shares fell this year on power-price worries even as reported earnings rose. Contract wins and Texas power prices are the swing factors.\n## What to watch\n- New data center PPAs\n- ERCOT forward power prices\n- Debt reduction versus buybacks\n- Q4 2026 results and confirmation of the 2027 guide\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Vistra Reports Third Quarter 2026 Results (Finviz / PR Newswire), 2026-11-06: https://finviz.com/news/418259/vistra-reports-third-quarter-2026-results\n- [2] Vistra Q3 net income and 2027 guidance (Pulse 2.0), 2026-11: https://pulse2.com/vistra-q3-net-income-rises-to-1-14-billion-and-2027-guidance-is-initiated/\n- [3] Vistra sees no shift of Texas demand toward PJM (Energynews), 2026-11: https://energynews.pro/en/vistra-sees-no-shift-of-texas-demand-toward-pjm-after-record-results\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "VST"
+   ],
+   "sectors": [
+    "Power generation and AI electricity demand"
+   ],
+   "takes": [
+    {
+     "sym": "VST",
+     "t": "A profitable, cash-rich power company whose shares fell this year on power-price worries even as reported earnings rose. Contract wins and Texas power prices are the swing factors."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "infq-research-2026-12",
+   "title": "Infleqtion, Inc. (INFQ): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Neutral-atom quantum computing and quantum sensing company with about $560 million of cash, small revenue and widening losses.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $8.88 on 2026-12-14; 52-week range $5.77 to $21.28\n- Change over 1 year -43% (listed 2026-02-17)\n- Market value $2.01 billion; enterprise value $1.55 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $39 million; latest quarter $9 million\n- Margins, last 4 quarters: gross 17%, operating -265%; net income -$81 million; free cash flow -$36 million\n- Cash and short-term investments $479 million; total debt $17 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nInfleqtion builds quantum technology based on neutral atoms (single atoms held by lasers). It sells quantum computers and access to them, quantum sensors such as atomic clocks and navigation devices, and research contracts, mostly to governments (including NASA and defense agencies) and research labs. Revenue today comes largely from government programs; the long-term goal is error-corrected quantum computers sold or rented to enterprises.\n## Revenue streams\n- Government and research contracts (NASA, defense, national labs)\n- Quantum sensing products: clocks, RF sensors, inertial navigation\n- Quantum computing systems and services\n## Industry trends\n- Governments are funding quantum computing and sensing for national security\n- The industry race is now about logical (error-corrected) qubits rather than raw qubit counts\n- Many quantum companies listed via SPAC or IPO in 2025-26, and their valuations swing widely\n## Competitors\nIonQ, Rigetti, D-Wave, Quantinuum, QuEra, Atom Computing, Pasqal, plus IBM and Google research programs.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 16, 2026): revenue about $9.1 million, up 25% year over year but down from Q2's $12.6 million because of contract timing [1]\n- Nine-month revenue $32.6 million, up 57% [1]\n- GAAP operating loss $34.5 million versus $6.7 million a year earlier [1]\n- 2026 revenue guidance kept at about $45.1 million, which implies roughly $12.5 million in Q4; remaining performance obligations $51.2 million [1]\n- Technical milestone: 30 entangled logical qubits using 80 physical qubits; targets 100 logical qubits in 2028 [1]\n## Valuation\n- Price to sales 50.9x; enterprise value to sales 39.2x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** At about 39 times enterprise value to trailing sales, the price reflects expectations for a very large future market, not current revenue. Cash of about $560 million and no debt give several years of runway at the current burn rate.\n## Growth drivers\n- Meeting the 2026 revenue guide and converting RPO into revenue\n- Logical-qubit progress toward the 2028 target\n- New government sensing contracts\n## Risks\n- Q4 needs a big step-up to hit guidance\n- Losses are widening fast\n- Technology risk: competing qubit approaches may win\n- Stock is down about 43% from its first-year high, showing how sentiment-driven it is\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Hits 2026 guidance, wins larger multi-year government programs, and shows clear progress toward 100 logical qubits, attracting enterprise customers.\n- **Base:** Revenue grows 30% to 50% a year from a small base while losses stay high; cash lasts several years.\n- **Bear:** Contract delays repeat, guidance is missed, and quantum sentiment cools, pushing the valuation down even though cash is ample.\n## Research summary\nA well-funded research-stage technology company. Its value depends on long-term quantum milestones, so news flow and sentiment drive the stock far more than current financials do.\n## What to watch\n- Q4 2026 revenue against the roughly $12.5 million implied\n- RPO growth\n- Logical qubit milestones\n- Cash burn\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Infleqtion Q3 2026 earnings (Earnings Whispers), 2026-11-16: https://www.earningswhispers.com/article/INFQ/2611163109\n- [2] Infleqtion misses as revenue slips but logical qubit milestone (Finviz), 2026-11: https://finviz.com/news/423660/infleqtion-misses-as-revenue-slips-and-losses-widen-but-early-logical-qubit-milestone-and-rpo-surge-keep-the-2027-case-intact\n- [3] Infleqtion Q3 2026 earnings summary (Quartr), 2026-11-16: https://quartr.com/events/infleqtion-inc-infq-q3-2026_FRNFKGhw\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "INFQ"
+   ],
+   "sectors": [
+    "Quantum computing"
+   ],
+   "takes": [
+    {
+     "sym": "INFQ",
+     "t": "A well-funded research-stage technology company. Its value depends on long-term quantum milestones, so news flow and sentiment drive the stock far more than current financials do."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "iam-research-2026-12",
+   "title": "Iambic Therapeutics, Inc. (IAM): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Recently listed AI-driven cancer drug developer with an early-stage pipeline and cash runway the company says lasts through 2028.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $20.20 on 2026-12-14; 52-week range $9.60 to $25.00\n- Change over 1 year +7% (listed 2026-10-15)\n- Market value $957 million; enterprise value $755 million (market value plus debt minus cash)\n- No meaningful revenue reported yet\n- Cash and short-term investments $208 million; total debt $5 million (latest balance sheet 2026-06-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nIambic Therapeutics uses AI and physics-based modelling to design small-molecule drugs, mainly for cancer. It has no product sales; value comes from its drug candidates and partnerships. Its lead drug, IAM1363, is an oral, brain-penetrant inhibitor of HER2, a protein that drives some breast, lung and other tumours. The company is backed by Nvidia and Qatar's sovereign fund among others.\n## Revenue streams\n- No product revenue yet\n- Possible future milestone and partnership payments from pharma collaborations\n- Eventually, sales of approved drugs\n## Industry trends\n- AI-designed drugs are entering clinical trials, and investors are testing whether AI shortens drug discovery\n- Biotech IPO window reopened in 2026 [3]\n- HER2-targeted oral drugs that reach the brain are a competitive area\n## Competitors\nOther HER2 drugs and developers (Enhertu from AstraZeneca and Daiichi Sankyo, zongertinib from Boehringer Ingelheim), plus AI drug platforms such as Recursion, Insilico Medicine and Isomorphic Labs.\n## Financial performance (reported facts)\n- IPO priced in mid-October 2026 at $16 per share, raising about $150 million [1]\n- Cash was $207.9 million at the end of June 2026; the company expects funding through the end of 2028 [1]\n- IAM1363 is in a Phase 1/1b basket trial in HER2-altered solid tumours; about $75 million of IPO proceeds are earmarked for it [1]\n- Planned regulatory filings for IAM217 and IAM-C1 in Q4 2026 [1]\n## Valuation\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** Market value is about $957 million against about $208 million of cash (Yahoo data), so investors assign roughly $750 million to the pipeline. With no revenue, standard ratios do not apply; value hinges on trial data.\n## Growth drivers\n- Phase 1/1b efficacy data for IAM1363\n- New candidates entering the clinic\n- Pharma partnerships that validate the AI platform\n## Risks\n- Clinical failure risk is high for early-stage drugs\n- Crowded HER2 landscape with approved competitors\n- Future share sales to fund later-stage trials\n- Short trading history since the October 2026 IPO\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** IAM1363 shows strong responses, especially in brain metastases, leading to a big partnership or a fast path to pivotal trials.\n- **Base:** Steady early data and new programs entering trials; the stock trades on biotech sentiment until a major readout.\n- **Bear:** Disappointing safety or efficacy data for IAM1363 cuts the value of the pipeline sharply.\n## Research summary\nAn early-stage biotech whose value rests on a few drug candidates and the promise of its AI platform. The upcoming clinical data are binary events for the stock.\n## What to watch\n- IAM1363 data readouts\n- IND filings for IAM217 and IAM-C1\n- Partnership announcements\n- Lock-up expiry after the IPO\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Iambic prices $150M IPO (BioWorld), 2026-10: https://www.bioworld.com/articles/734755-ai-biopharma-iambic-prices-150m-ipo\n- [2] Iambic Therapeutics prices IPO at $16, the midpoint (Renaissance Capital), 2026-10: https://www.renaissancecapital.com/IPO-Center/News/122239/small-molecule-biotech-iambic-therapeutics-priced-ipo-at-16-the-midpoint\n- [3] Nvidia, QIA-backed Iambic files for US IPO (The Star / Reuters), 2026-09-22: https://www.thestar.com.my/tech/tech-news/2026/09/22/nvidia-qia-backed-iambic-therapeutics-files-for-us-ipo-as-biotech-boom-rolls-on\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "IAM"
+   ],
+   "sectors": [
+    "AI drug discovery biotech"
+   ],
+   "takes": [
+    {
+     "sym": "IAM",
+     "t": "An early-stage biotech whose value rests on a few drug candidates and the promise of its AI platform. The upcoming clinical data are binary events for the stock."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "flnc-research-2026-12",
+   "title": "Fluence Energy, Inc. (FLNC): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Big battery-storage system integrator with a record backlog but losses, a guidance cut and a leadership change in 2026.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $5.04 on 2026-12-14; 52-week range $3.41 to $33.51\n- Change over 1 year -77%; since Dec 31, 2025 -75%\n- Market value $721 million; enterprise value $774 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-06-30: $2.63 billion; latest quarter $650 million\n- Margins, last 4 quarters: gross 9%, operating -4%; net income -$81 million; free cash flow -$132 million\n- Cash and short-term investments $339 million; total debt $392 million (latest balance sheet 2026-06-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nFluence designs and delivers grid-scale battery energy storage systems (large battery installations used by utilities and power developers) and sells software to run them. It buys battery cells and components, integrates them into its Gridstack and Smartstack products, and earns money on equipment, long-term service contracts and its Mosaic and Nispera software. Siemens and AES are major shareholders.\n## Revenue streams\n- Energy storage products (the large majority of revenue)\n- Services: long-term maintenance and performance contracts\n- Digital: Mosaic bidding software and Nispera asset-management software\n## Industry trends\n- Grid batteries are booming as solar grows and data centers need flexible power\n- US tariffs and domestic-content rules are reshaping battery supply chains\n- Chinese integrators compete hard on price outside the US\n## Competitors\nTesla Energy (Megapack), Wartsila, Sungrow, BYD, CATL-linked integrators and Powin.\n## Financial performance (reported facts)\n- Fiscal 2026 (year to Sep 30, reported Nov 23, 2026): revenue about $2.3 billion; net loss $273.9 million; adjusted EBITDA -$202.8 million [1]\n- Q4 fiscal 2026: revenue about $0.7 billion versus $1.0 billion a year earlier; gross margin -5.0% [1]\n- In September the company cut its fiscal 2026 revenue outlook to about $2.4 billion from a $3.0 billion midpoint, citing a slow ramp at its Houston contract manufacturing facility [1]\n- Orders above $6.2 billion in fiscal 2026; backlog $8.9 billion, up 68% [1]\n- No fiscal 2027 guidance; expected with the Q1 call in February; new leadership with an interim CEO [2]\n## Valuation\n- Price to sales 0.3x; enterprise value to sales 0.3x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** The stock trades at only about 0.3 times sales, which reflects losses and execution doubts rather than its backlog. Cash and liquidity were reported at about $0.9 billion, though cash figures differ across sources and should be checked in the 10-K.\n## Growth drivers\n- Converting the $8.9 billion backlog into revenue at positive margins\n- Fixing the Houston manufacturing ramp\n- US domestic-content products that qualify for tax credits\n## Risks\n- Execution: liquidated damages and cost overruns hit fiscal 2026 [2]\n- Leadership transition with no guidance yet\n- Thin margins in a price-competitive market\n- Policy changes to US clean-energy tax credits\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** The new team fixes delivery problems, gross margins recover to the low teens, and the backlog converts, so the low sales multiple re-rates sharply.\n- **Base:** Slow improvement through fiscal 2027 with revenue growing from backlog but margins only modestly positive.\n- **Bear:** More delays and penalties, a further cash drain, and the need to raise capital.\n## Research summary\nA turnaround situation: demand looks strong (record backlog), but the company failed to deliver profitably in 2026. February 2027 guidance from the new leadership is the key event.\n## What to watch\n- Fiscal 2027 guidance in February\n- Gross margin turning positive\n- Houston facility output\n- Cash and liquidity\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Fluence Energy Reports 2026 Financial Results (Morningstar / GlobeNewswire), 2026-11-23: https://www.morningstar.com/news/globe-newswire/9883258/fluence-energy-inc-reports-2026-financial-results\n- [2] Fluence Q4 2026: gross margin turns negative (24/7 Wall St.), 2026-11: https://247wallst.com/cards/fluence-energy-q4-2026-earnings-flnc-01m85490ybtnnvh5crd5h1fg32\n- [3] Fluence revenue falls 29% as orders hit record (FourWeekMBA), 2026-11: https://fourweekmba.com/ai-fluence-revenue-falls-29-as-orders-hit-a-record-3-5b/\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "FLNC"
+   ],
+   "sectors": [
+    "Energy storage"
+   ],
+   "takes": [
+    {
+     "sym": "FLNC",
+     "t": "A turnaround situation: demand looks strong (record backlog), but the company failed to deliver profitably in 2026. February 2027 guidance from the new leadership is the key event."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "prme-research-2026-12",
+   "title": "Prime Medicine, Inc. (PRME): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Prime editing pioneer that started its first in-body trial in October 2026, recently raised cash, and is planning its first approval filing in 2027.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $4.07 on 2026-12-14; 52-week range $2.67 to $5.91\n- Change over 1 year +1%; since Dec 31, 2025 +17%\n- Market value $737 million; enterprise value $787 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $7 million; latest quarter $4 million\n- Margins, last 4 quarters: gross n/a, operating -2584%; net income -$176 million; free cash flow -$159 million\n- Cash and short-term investments $61 million; total debt $110 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nPrime Medicine develops \"prime editing\", a gene-editing method that can rewrite specific DNA letters without cutting both DNA strands. It aims to cure genetic diseases with one-time treatments. It has no product sales; revenue is collaboration income (for example from Bristol Myers Squibb on CAR-T cell therapies). Value comes from its drug programs.\n## Revenue streams\n- Collaboration revenue (about $4.2 million in Q3 2026) [1]\n- Future: sales of approved therapies, starting possibly with PM359 for chronic granulomatous disease\n## Industry trends\n- Gene editing has moved from lab to approved medicine (Casgevy approved in 2023)\n- In vivo editing, inside the body, especially in the liver, is the next frontier\n- Funding for gene-editing biotechs remains selective\n## Competitors\nBeam Therapeutics (base editing), Intellia, CRISPR Therapeutics, Verve (now part of Lilly) and Editas.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 12, 2026): net loss $39.0 million versus $50.6 million a year earlier; revenue $4.2 million [1]\n- Cash and investments $74.8 million at Sep 30, 2026; a November offering raised $143.7 million gross, giving pro forma cash of about $209.5 million and runway through 2027 [1]\n- First patient dosed in a Phase 1/2 Wilson disease trial (PM577a) in October 2026; data expected 2027 [1]\n- FDA cleared the IND for PM647 (alpha-1 antitrypsin deficiency) in September 2026 [1]\n- Plans a BLA for PM359 (CGD) in the first half of 2027 [1]\n## Valuation\n- Price to sales 104.4x; enterprise value to sales 111.4x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** Market value is about $737 million. With pro forma cash near $210 million, investors value the pipeline at roughly $500 million. The November offering diluted existing shareholders.\n## Growth drivers\n- First human data from in vivo prime editing in 2027\n- PM359 BLA filing and potential approval\n- Partnerships for additional diseases\n## Risks\n- Runway only through 2027, so more financing is likely\n- Clinical and safety risk of a new editing technology\n- Small market for ultra-rare diseases like CGD\n- Competition from base editing and other approaches\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Clean, strong 2027 data in Wilson disease and AATD prove in vivo prime editing works, attracting a major pharma partner.\n- **Base:** Programs advance on schedule, with periodic equity raises funding the work.\n- **Bear:** Safety problems or weak editing efficiency in humans, forcing deep cuts and dilutive financing.\n## Research summary\nA science-driven bet on a new type of gene editing. 2027 brings the first in-body human data and a first filing; until then the stock moves with biotech sentiment and financing news.\n## What to watch\n- Wilson disease and AATD initial data (2027)\n- PM359 BLA submission\n- Cash runway and future offerings\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Prime Medicine Q3 2026 results press release (SEC 8-K), 2026-11-12: https://www.sec.gov/Archives/edgar/data/0001894562/000162828026073372/q320268-kex991xpressrelease.htm\n- [2] Prime Medicine Q3 2026 (Earnings Whispers), 2026-11-12: https://www.earningswhispers.com/epsdetails/PRME/202609\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "PRME"
+   ],
+   "sectors": [
+    "Gene editing biotech"
+   ],
+   "takes": [
+    {
+     "sym": "PRME",
+     "t": "A science-driven bet on a new type of gene editing. 2027 brings the first in-body human data and a first filing; until then the stock moves with biotech sentiment and financing news."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "vrt-research-2026-12",
+   "title": "Vertiv Holdings Co (VRT): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Leading data center power and cooling supplier with 61% sales growth and orders more than doubling in Q3 2026.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $176.81 on 2026-12-14; 52-week range $147.82 to $379.93\n- Change over 1 year +9%; since Dec 31, 2025 +9%\n- Market value $68.08 billion; enterprise value $67.72 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $13.12 billion; latest quarter $4.31 billion\n- Margins, last 4 quarters: gross 38%, operating 20%; net income $2.10 billion; free cash flow $3.11 billion\n- Cash and short-term investments $3.71 billion; total debt $3.36 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nVertiv makes the critical infrastructure inside data centers: uninterruptible power supplies (UPS), switchgear and busway, thermal management including liquid cooling, racks, and the services to maintain them. It sells to hyperscalers, colocation providers, telecoms and enterprises, and earns recurring service revenue on a large installed base.\n## Revenue streams\n- Critical power: UPS, switchgear, busway, power distribution\n- Thermal management: chillers, CDUs, liquid cooling\n- Services and spares on the installed base\n- Racks and integrated modular solutions\n## Industry trends\n- AI data centers need much more power and cooling per rack\n- Prefabricated, modular data center builds are speeding up deployment\n- Shift to higher-voltage power architectures for AI\n## Competitors\nSchneider Electric, Eaton, ABB, Johnson Controls, Modine/Modexus, nVent and Delta Electronics.\n## Financial performance (reported facts)\n- Q3 2026 (reported Oct 28, 2026): net sales $4,313 million, up 61% (55% organic); organic orders up more than 100% [1]\n- Adjusted operating margin 25.2%, up 290 basis points [1]\n- Full-year 2026 guidance raised: net sales $14.45 to $14.85 billion, adjusted EPS $7.10 to $7.20 [1]\n- Q4 2026 guidance: net sales $4.31 to $4.51 billion, 49% to 51% organic growth [1]\n- The release gave no dollar figure for backlog [2]\n## Valuation\n- Price to sales 5.2x; enterprise value to sales 5.2x\n- Price to earnings 32.4x\n- Price to free cash flow 21.9x\n**Analyst view (interpretation):** About 32 times trailing earnings and 22 times free cash flow, with net cash. That is a premium industrial valuation, but lower than many AI chip stocks given its growth rate. Shares fell from a 52-week high near $380 to about $177, so expectations have come down.\n## Growth drivers\n- Orders more than doubling feed 2027 revenue\n- Liquid cooling and high-voltage power content per rack rising\n- Margin expansion from scale\n## Risks\n- Dependence on hyperscaler capex cycles\n- Competition from Schneider and Eaton\n- Supply chain and tariff costs\n- Large share price swings: the stock is down sharply from its high despite strong results\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Doubling orders turn into 40% or more revenue growth in 2027 with margins approaching 27%, restoring the stock toward prior highs.\n- **Base:** Growth stays strong but slows as comparisons get tougher; the multiple holds near today's level.\n- **Bear:** An AI capex pause or digestion period cuts orders, and the stock de-rates to industrial averages.\n## Research summary\nOne of the clearest operational beneficiaries of AI data center building, with very strong reported growth and margins. The stock's big drawdown shows the market's worry about how long the capex cycle lasts.\n## What to watch\n- Q4 2026 organic orders\n- 2027 guidance in February\n- Adjusted operating margin\n- Hyperscaler capex commentary\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Vertiv Reports Strong Third Quarter 2026 (Vertiv investor relations), 2026-10-28: https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/\n- [2] Vertiv Q3 2026: organic orders more than doubled (24/7 Wall St.), 2026-10: https://247wallst.com/cards/vertiv-q3-2026-earnings-vrt-01m60zybj74azc2wscfpvp2ym4\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "VRT"
+   ],
+   "sectors": [
+    "AI data center infrastructure"
+   ],
+   "takes": [
+    {
+     "sym": "VRT",
+     "t": "One of the clearest operational beneficiaries of AI data center building, with very strong reported growth and margins. The stock's big drawdown shows the market's worry about how long the capex cycle lasts."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "glw-research-2026-12",
+   "title": "Corning Incorporated (GLW): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Materials maker whose optical fiber business grew 44% on AI data center demand; working toward a $30 billion sales run rate by 2028.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $103.21 on 2026-12-14; 52-week range $83.95 to $271.78\n- Change over 1 year +17%; since Dec 31, 2025 +18%\n- Market value $88.90 billion; enterprise value $95.54 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $17.72 billion; latest quarter $4.86 billion\n- Margins, last 4 quarters: gross 36%, operating 16%; net income $2.15 billion; free cash flow $2.46 billion\n- Cash and short-term investments $2.54 billion; total debt $9.17 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nCorning makes specialty glass, ceramics and optical materials. Its biggest growth engine is Optical Communications (fiber, cable and connectivity for data centers and telecoms). Other segments are Display (TV and monitor glass), Specialty Materials (Gorilla Glass for phones), Environmental (ceramic substrates for vehicle exhaust), Life Sciences and Hemlock solar polysilicon. It sells components to manufacturers and network builders.\n## Revenue streams\n- Optical Communications: about $2.38 billion in Q3 2026, roughly half of sales [1]\n- Display glass\n- Specialty Materials (Gorilla Glass)\n- Environmental, Life Sciences and Hemlock/solar\n## Industry trends\n- AI clusters use far more fiber inside data centers than traditional networks\n- US-made solar supply chain incentives\n- Display glass is a mature, price-managed market\n## Competitors\nIn optical: Prysmian, CommScope, Fujikura, Sumitomo, YOFC. In glass: AGC, Nippon Electric Glass, Schott.\n## Financial performance (reported facts)\n- Q3 2026 (reported late Oct 2026): core sales $5.08 billion, up 19%; GAAP sales $4.86 billion; core EPS $0.91 [1]\n- Optical Communications sales $2.38 billion, up 44%; generative-AI product sales roughly doubled [1]\n- Annualized sales run rate $20.3 billion, ahead of the $20 billion year-end 2026 Springboard milestone [1]\n- Q4 2026 guidance: core sales $5.2 to $5.3 billion, core EPS $0.96 to $1.00 [1]\n- Some reports flagged a GAAP revenue miss against estimates [2]\n## Valuation\n- Price to sales 5.0x; enterprise value to sales 5.4x\n- Price to earnings 41.4x\n- Price to free cash flow 36.1x\n**Analyst view (interpretation):** About 41 times trailing GAAP earnings and 5 times sales, a high multiple for Corning historically, reflecting its new AI growth profile. Note the stock is far below its 52-week high of about $272, while Yahoo shows it up 17% over one year.\n## Growth drivers\n- AI data center fiber demand\n- Springboard targets: $30 billion run rate by 2028 and $40 billion by 2030 [1]\n- Solar and US manufacturing\n## Risks\n- Fiber demand tied to hyperscaler spending\n- Display and consumer electronics cyclicality\n- Large swings in the stock this year\n- Gap between core (non-GAAP) and GAAP results\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Optical keeps growing 30% or more and Springboard targets are hit early, lifting margins and earnings.\n- **Base:** Optical grows strongly while other segments are flat; the company tracks its Springboard path.\n- **Bear:** Data center fiber orders slow after a stocking phase and the elevated multiple contracts.\n## Research summary\nA diversified materials company now driven by AI fiber demand. Results are strong and ahead of plan; how long the fiber boom lasts is the main question.\n## What to watch\n- Optical Communications growth rate\n- Q4 2026 core EPS versus the $0.96 to $1.00 guide\n- Progress toward the 2028 run-rate target\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Corning delivers outstanding third quarter results (Finviz / Business Wire), 2026-10: https://finviz.com/news/408572/corning-delivers-outstanding-third-quarter-results1\n- [2] Corning misses Q3 2026 sales expectations (StockStory), 2026-10: https://stockstory.org/us/stocks/nyse/glw/news/earnings/corning-nyseglw-misses-q3-2026-sales-expectations\n- [3] Corning Q3 2026: Optical Communications surges 44% (24/7 Wall St.), 2026-10: https://247wallst.com/cards/corning-q3-2026-earnings-glw-01m5ygjxkpmss5xt8bhdwb8b4d\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "GLW"
+   ],
+   "sectors": [
+    "Optical fiber and materials"
+   ],
+   "takes": [
+    {
+     "sym": "GLW",
+     "t": "A diversified materials company now driven by AI fiber demand. Results are strong and ahead of plan; how long the fiber boom lasts is the main question."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "fps-research-2026-12",
+   "title": "Forgent Power Solutions, Inc. (FPS): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Recently listed maker of switchgear and power distribution gear growing about 90% a year with a $3 billion backlog.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $22.39 on 2026-12-14; 52-week range $16.88 to $66.00\n- Change over 1 year -23% (listed 2026-02-05)\n- Market value $6.15 billion; enterprise value $6.65 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $1.62 billion; latest quarter $479 million\n- Margins, last 4 quarters: gross 35%, operating 14%; net income $120 million; free cash flow $122 million\n- Cash and short-term investments $200 million; total debt $704 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nForgent Power Solutions builds electrical distribution equipment (switchgear, switchboards, transformers and related systems) that moves power from the grid into data centers, utilities and industrial sites. It earns money on engineered-to-order equipment, much of it for data centers. It listed on the NYSE in February 2026 through a roughly $1.7 billion IPO priced at $27 [1].\n## Revenue streams\n- Switchgear and switchboards\n- Transformers and power distribution units\n- Equipment for utilities and industrial customers\n## Industry trends\n- Shortages of transformers and switchgear across the US grid\n- Data centers need dedicated medium-voltage equipment\n- Reshoring of electrical equipment manufacturing\n## Competitors\nEaton, Schneider Electric, ABB, Siemens, Hubbell, Powell Industries and Vertiv.\n## Financial performance (reported facts)\n- Fiscal 2026 (year to Jun 30, 2026): revenue $1,420 million, up 89%; net income $106 million; backlog $3.0 billion, up 256% [1]\n- Q4 fiscal 2026: revenue $462 million, up 94% [1]\n- Q1 fiscal 2027 (reported Nov 12, 2026): revenue and adjusted EBITDA above the high end of guidance; fiscal 2027 revenue guidance raised to $2.4 to $2.6 billion [1]\n- Structure: controlled company with dual-class Up-C shares and tax receivable agreement obligations [1]\n## Valuation\n- Price to sales 3.8x; enterprise value to sales 4.1x\n- Price to earnings 51.2x\n- Price to free cash flow 50.6x\n**Analyst view (interpretation):** About 51 times trailing earnings and 4 times sales. If fiscal 2027 revenue lands near the $2.5 billion midpoint, the price is about 2.5 times forward sales (assumption based on guidance). The stock trades below its $27 IPO price, so early buyers are under water.\n## Growth drivers\n- Converting the $3 billion backlog\n- Capacity expansion\n- Pricing power during equipment shortages\n## Risks\n- Governance: controlled company, dual-class, and TRA payments to legacy owners\n- Short public track record\n- Equipment shortages could ease and pricing soften\n- Customer concentration in data centers\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Growth stays above 50% with expanding margins as capacity comes online; the governance discount narrows.\n- **Base:** Fiscal 2027 revenue near guidance, with the stock trading in line with electrical peers.\n- **Bear:** Order slowdown as shortages ease, plus continued selling by pre-IPO holders.\n## Research summary\nA fast-growing supplier in a supply-constrained market. Reported numbers are very strong, but its governance structure and short history call for caution.\n## What to watch\n- Quarterly backlog and book-to-bill\n- Margin trend\n- Lock-up or secondary share sales\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Forgent reports record Q4 and FY2026 results (Finviz / Business Wire), 2026-09: https://finviz.com/news/391939/forgent-reports-record-fourth-quarter-and-full-year-2026-results-exceeds-high-end-of-guidance-and-enters-fiscal-2027-with-all-time-high-backlog\n- [2] Forgent fiscal Q1 2027 results above guidance (Finviz), 2026-11-12: https://finviz.com/news/421441/forgent-reports-fiscal-first-quarter-2027-results-above-high-end-of-guidance-raises-full-year-outlook-on-strong-commercial-and-operational-execution\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "FPS"
+   ],
+   "sectors": [
+    "Electrical equipment"
+   ],
+   "takes": [
+    {
+     "sym": "FPS",
+     "t": "A fast-growing supplier in a supply-constrained market. Reported numbers are very strong, but its governance structure and short history call for caution."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "amtm-research-2026-12",
+   "title": "Amentum Holdings, Inc. (AMTM): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Large US government engineering and technical services contractor with a $48 billion backlog, slow revenue and a new $500 million buyback.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $25.10 on 2026-12-14; 52-week range $17.72 to $38.11\n- Change over 1 year -14%; since Dec 31, 2025 -13%\n- Market value $6.13 billion; enterprise value $9.50 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-06-30: $14.13 billion; latest quarter $3.49 billion\n- Margins, last 4 quarters: gross 10%, operating 4%; net income $204 million; free cash flow $474 million\n- Cash and short-term investments $459 million; total debt $3.83 billion (latest balance sheet 2026-06-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nAmentum provides engineering, technical and mission services mainly to US government agencies: the Department of Energy (nuclear site management and environmental clean-up), Defense (logistics, maintenance, intelligence and space support) and NASA, plus some international and commercial work. It was formed in 2024 by merging Amentum with Jacobs' government services business. It earns money on long, cost-plus or fixed-price contracts, so revenue is steady but margins are thin.\n## Revenue streams\n- Digital Solutions: IT, intelligence, space and cyber work\n- Global Engineering Solutions: nuclear, environmental, energy and infrastructure\n- Contracts with DoD, DOE, NASA and allied governments\n## Industry trends\n- US defense and nuclear clean-up budgets are large and multi-year\n- Government efficiency reviews in 2025-26 pressured some services contracts\n- Nuclear energy revival could add work over time\n## Competitors\nLeidos, Booz Allen Hamilton, KBR, SAIC, CACI, Parsons and BWX Technologies (nuclear).\n## Financial performance (reported facts)\n- Q4 fiscal 2026 (reported Nov 23, 2026): revenue $3.62 billion, down 8%, about 9 points from an extra week in the prior-year quarter; diluted EPS $0.71 [1]\n- Fiscal 2026: revenue about $13.8 billion, net income $338 million, adjusted EBITDA $1,132 million, free cash flow $583 million; backlog $48.3 billion [1][2]\n- First-ever $500 million share repurchase authorized [1]\n- Fiscal 2027 guidance: revenue $13.8 to $14.05 billion, adjusted EPS $2.50 to $2.70, free cash flow at least $600 million [1]\n## Valuation\n- Price to sales 0.4x; enterprise value to sales 0.7x\n- Price to earnings 30.1x\n- Price to free cash flow 12.9x\n**Analyst view (interpretation):** At about 10 times the midpoint of fiscal 2027 adjusted EPS guidance (assumption: $25 price / $2.60) and roughly 10% free cash flow yield on guidance, the stock is priced like a low-growth contractor. Debt of about $3.8 billion is significant.\n## Growth drivers\n- Free cash flow used for debt paydown and buybacks\n- Nuclear and space program wins\n- Margin improvement from merger synergies\n## Risks\n- Flat to slightly falling revenue\n- Government budget, shutdown and contract-recompete risk\n- Leverage\n- Thin margins leave little room for cost overruns\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Revenue returns to mid-single-digit growth from the $48 billion backlog while buybacks and deleveraging lift EPS.\n- **Base:** Flat revenue, guidance met, steady cash returns.\n- **Bear:** Contract losses or budget cuts reduce revenue and the stock stays a value trap.\n## Research summary\nA cash-generative but slow-growing services business. The investment case is about cash flow and capital returns, not growth.\n## What to watch\n- Q1 fiscal 2027 revenue near $3.15 billion\n- Buyback execution\n- Large contract recompetes\n- Net debt\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Amentum Reports Fourth Quarter and Fiscal Year 2026 Results (Finviz), 2026-11-23: https://finviz.com/news/426500/amentum-reports-fourth-quarter-and-fiscal-year-2026-results\n- [2] Amentum reports $13.8B FY2026 revenue, $48.3B backlog (GovConWire), 2026-11: https://govconwire.com/articles/amentum-report-fy2026-revenue\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "AMTM"
+   ],
+   "sectors": [
+    "Government services"
+   ],
+   "takes": [
+    {
+     "sym": "AMTM",
+     "t": "A cash-generative but slow-growing services business. The investment case is about cash flow and capital returns, not growth."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "app-research-2026-12",
+   "title": "AppLovin Corporation (APP): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Very profitable AI-driven mobile advertising platform; revenue up 55% in Q3 2026, but the stock is about 36% below where it started the year after big swings.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $433.36 on 2026-12-14; 52-week range $225.19 to $738.01\n- Change over 1 year -36%; since Dec 31, 2025 -36%\n- Market value $143.58 billion; enterprise value $143.92 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $7.61 billion; latest quarter $2.18 billion\n- Margins, last 4 quarters: gross 89%, operating 78%; net income $5.01 billion; free cash flow $4.87 billion\n- Cash and short-term investments $3.17 billion; total debt $3.52 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nAppLovin runs an advertising platform, AppDiscovery powered by its AXON AI engine, that helps app and game developers, and increasingly e-commerce and other consumer brands, buy ads that reach users inside mobile apps. It also runs MAX, a marketplace that lets apps sell their ad space. It takes a share of advertisers' spending. It sold its own games business in 2025 to focus on advertising.\n## Revenue streams\n- Advertising: AXON-powered ad buying for app, game and consumer advertisers (nearly all revenue)\n- MAX mediation and exchange fees\n## Industry trends\n- AI-based ad targeting is replacing older methods\n- Advertisers beyond gaming are testing in-app ads\n- Privacy rules and app-store policies shape how ads can be targeted\n## Competitors\nGoogle (AdMob), Meta Audience Network, Unity, ironSource (Unity), Moloco and Liftoff.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 4, 2026): revenue $2.18 billion, up 55%; EPS $4.30 versus $3.94 consensus [1]\n- Q4 2026 guidance: revenue $2.365 to $2.395 billion [1]\n- Shares jumped more than 20% after the Q3 report, after falling sharply following the Q2 report in August [1]\n- Growth credited to the partial rollout of next-generation ad models and gaming plus consumer advertising momentum [1]\n- Some reports say the CFO stated an SEC probe into the firm was closed; not independently verified [1]\n## Valuation\n- Price to sales 18.9x; enterprise value to sales 18.9x\n- Price to earnings 28.6x\n- Price to free cash flow 29.5x\n**Analyst view (interpretation):** About 29 times trailing earnings and 29 times free cash flow, with roughly 78% operating margins (Yahoo data). That is not extreme for a business growing 50% or more, but the stock is volatile and sensitive to any growth slowdown.\n## Growth drivers\n- Next-generation AXON models\n- Self-serve ad platform for e-commerce and non-gaming advertisers\n- Buybacks from very strong cash flow\n## Risks\n- Short-seller and regulatory scrutiny of its data practices\n- Dependence on mobile gaming advertisers\n- Platform rules from Apple and Google\n- Big share price swings on small guidance changes\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Non-gaming advertisers scale quickly and growth stays above 40% into 2027, with cash flow funding big buybacks.\n- **Base:** Growth slows to the 25% to 35% range as comparisons get tougher, and margins stay very high.\n- **Bear:** Regulatory action or a platform policy change disrupts targeting, and growth and the multiple both fall.\n## Research summary\nOne of the most profitable growth companies in tech, but it carries headline and regulatory risk. Reported results remain strong; sentiment has been the main driver of its swings.\n## What to watch\n- Q4 2026 revenue against the guide\n- Non-gaming advertiser growth\n- Regulatory news\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] AppLovin Q3 2026 revenue grows 55% to $2.18B (StockAnalysis), 2026-11-04: https://stockanalysis.com/news/applovin-q3-2026-earnings/\n- [2] AppLovin Q3 2026 EPS details (Earnings Whispers), 2026-11-04: https://www.earningswhispers.com/epsdetails/APP/202609\n- [3] APP stock plunges after Q2 revenue miss; SEC probe comment (Stocktwits), 2026-08: https://stocktwits.com/news-articles/markets/equity/app-stock-plunges-28-after-hours-on-revenue-miss-and-soft-guidance-but-cfo-says-sec-probe-on-firm-now-closed/cZoI49mRJeZ\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "APP"
+   ],
+   "sectors": [
+    "Ad tech"
+   ],
+   "takes": [
+    {
+     "sym": "APP",
+     "t": "One of the most profitable growth companies in tech, but it carries headline and regulatory risk. Reported results remain strong; sentiment has been the main driver of its swings."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "naut-research-2026-12",
+   "title": "Nautilus Biotechnology, Inc. (NAUT): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Pre-revenue proteomics platform developer; its Voyager platform launch has slipped to 2027.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $2.38 on 2026-12-14; 52-week range $0.840 to $4.31\n- Change over 1 year +25%; since Dec 31, 2025 +22%\n- Market value $302 million; enterprise value $243 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $0 million; latest quarter $0 million\n- Margins, last 4 quarters: gross n/a, operating -177911%; net income -$59 million; free cash flow -$55 million\n- Cash and short-term investments $87 million; total debt $27 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nNautilus Biotechnology is developing a single-molecule protein analysis platform called Voyager, an instrument plus consumables that aims to measure proteins and their variants (proteoforms) far more completely than today's tools. The planned business model is the classic life science tools model: sell instruments, then recurring consumables and assay kits, starting with fee-for-service projects.\n## Revenue streams\n- No meaningful revenue yet\n- Planned: fee-for-service projects, then instrument sales and recurring consumables\n## Industry trends\n- Proteomics (studying all proteins) is the next big frontier after genomics\n- Pharma wants better tools to study disease biology\n- Academic research funding pressure in the US weighs on tool spending\n## Competitors\nQuantum-Si, Seer, Olink (Thermo Fisher), SomaLogic (Standard BioTools), Thermo Fisher and Bruker mass spectrometry.\n## Financial performance (reported facts)\n- Q3 2026 (reported Oct 27, 2026): operating expenses $16.9 million; cash and investments $114.3 million [1]\n- Platform not yet commercially available; instrument availability now planned for mid-2027 [1]\n- Earlier (February 2026) guidance had pointed to commercial launch starting late 2026 [2]\n## Valuation\n- Price to sales not meaningful; enterprise value to sales not meaningful\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** Market value about $302 million versus about $114 million of cash and investments; investors assign roughly $190 million to the technology. Trailing cash burn is about $55 million a year, so cash covers roughly two years.\n## Growth drivers\n- Successful Voyager launch with early-access customers\n- Tau and AKT1 proteoform assays (planned by mid-2027)\n- Partnerships with pharma\n## Risks\n- Launch delays have already happened\n- Funding: a raise is likely before the business can sustain itself\n- Customer adoption risk for a new technology\n- Tough tools market\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Voyager launches in early 2027 with strong data that wins pharma customers and a partner.\n- **Base:** Launch happens in 2027 with slow early sales and a financing round.\n- **Bear:** Further delays or weak performance data, forcing heavy dilution.\n## Research summary\nAn early-stage tools company whose value depends on one platform launch. Timelines have slipped once; the 2027 launch is make or break.\n## What to watch\n- Voyager commercial launch date\n- Early customer data\n- Cash runway\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Nautilus Biotechnology Reports Third Quarter 2026 Financial Results (Finviz), 2026-10-27: https://finviz.com/news/408484/nautilus-biotechnology-reports-third-quarter-2026-financial-results\n- [2] Nautilus unveils Voyager platform at US HUPO 2026 (Nasdaq), 2026-02: https://www.nasdaq.com/press-release/nautilus-biotechnology-unveils-voyager-platform-enabling-single-molecule-iterative\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "NAUT"
+   ],
+   "sectors": [
+    "Life science tools"
+   ],
+   "takes": [
+    {
+     "sym": "NAUT",
+     "t": "An early-stage tools company whose value depends on one platform launch. Timelines have slipped once; the 2027 launch is make or break."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "p-research-2026-12",
+   "title": "Everpure, Inc. (P): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Formerly Pure Storage, rebranded Everpure in 2026: all-flash storage company growing about 38% with a second top-five hyperscaler win.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $108.52 on 2026-12-14; 52-week range $56.78 to $157.57\n- Change over 1 year +56%; since Dec 31, 2025 +62%\n- Market value $36.17 billion; enterprise value $35.39 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-07-31: $4.26 billion; latest quarter $1.19 billion\n- Margins, last 4 quarters: gross 70%, operating 5%; net income $253 million; free cash flow $128 million\n- Cash and short-term investments $1.01 billion; total debt $225 million (latest balance sheet 2026-07-31)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nEverpure (formerly Pure Storage) sells all-flash data storage systems and software, much of it on subscription (Evergreen, Portworx), to enterprises and increasingly to hyperscale cloud companies that use its DirectFlash technology. The 2026 rebrand reflects a push from storage hardware toward AI data management [2]. Note the Yahoo listing used here is under the symbol P; earlier reports said the company kept the PSTG ticker after the rebrand [2], so check the current ticker in your broker.\n## Revenue streams\n- Product: FlashArray and FlashBlade storage systems\n- Subscription services: Evergreen, Pure as-a-Service, Portworx\n- Hyperscaler DirectFlash licensing and supply deals\n## Industry trends\n- AI training and inference need large amounts of fast storage\n- Flash is replacing hard disks in more data center tiers\n- Power efficiency per rack matters more in AI data centers\n## Competitors\nDell, NetApp, HPE, IBM, Hitachi Vantara, VAST Data and Weka.\n## Financial performance (reported facts)\n- Q2 fiscal 2027 (reported Aug 2026): revenue up 38% year over year [1]\n- Signed a second top-five hyperscaler customer; hyperscaler commitments for DirectFlash expected to extend into calendar 2028 [1][3]\n- Fiscal 2027 revenue guidance $4.3 to $4.4 billion [2]\n- Q3 fiscal 2027 results were not found in this research; check the latest release\n## Valuation\n- Price to sales 8.5x; enterprise value to sales 8.3x\n- Price to earnings 142.8x\n- Price to free cash flow 282.2x\n**Analyst view (interpretation):** About 8 times sales and 143 times trailing GAAP earnings (Yahoo data through July 2026). GAAP profits are small because of stock compensation and investment, so investors value it on growth and future margins.\n## Growth drivers\n- Hyperscaler deals ramping into 2027-28\n- Subscription growth\n- AI data management software\n## Risks\n- Hyperscaler deals can be lumpy and margin-dilutive\n- Competition from Dell, NetApp and VAST\n- NAND flash price swings\n- High valuation versus GAAP earnings\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Hyperscaler business scales faster than expected while enterprise subscriptions grow, lifting margins.\n- **Base:** Revenue grows 20% to 30% with steady subscription expansion.\n- **Bear:** Hyperscaler orders slip and enterprise demand softens, compressing the multiple.\n## Research summary\nA storage leader repositioning for AI. Growth accelerated sharply in 2026 thanks to hyperscalers; the valuation now assumes that continues.\n## What to watch\n- Q3 fiscal 2027 results\n- Hyperscaler revenue disclosures\n- Gross margin trend\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Everpure posts first $1 billion revenue quarter (Diginomica), 2026: https://diginomica.com/everpure-posts-first-1-billion-revenue-quarter-numbers-are-making-case-rebrand.md\n- [2] Everpure name change and capital return story (Simply Wall St), 2026: https://simplywall.st/stocks/us/tech/nyse-pstg/everpure/news/everpure-name-change-highlights-evolving-data-cloud-and-capi\n- [3] Everpure lands second hyperscaler win (iTWire), 2026: https://itwire.com/business-it-news/storage/everpure-lands-second-hyperscaler-win-as-ai-data-centres-chase-power-and-rack-efficiency\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "P"
+   ],
+   "sectors": [
+    "Data storage"
+   ],
+   "takes": [
+    {
+     "sym": "P",
+     "t": "A storage leader repositioning for AI. Growth accelerated sharply in 2026 thanks to hyperscalers; the valuation now assumes that continues."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "qucy-research-2026-12",
+   "title": "Quantum Cyber N.V. (QUCY): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Tiny company (about $70 million market value) that changed its name and strategy in 2026; public information is thin and inconsistent.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $0.802 on 2026-12-14; 52-week range $0.300 to $4.93\n- Change over 1 year -21%; since Dec 31, 2025 -28%\n- Market value $70 million; enterprise value $65 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $2 million; latest quarter $1 million\n- Margins, last 4 quarters: gross n/a, operating -1351%; net income -$26 million; free cash flow -$17 million\n- Cash and short-term investments $5 million; total debt $0 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nQuantum Cyber N.V. trades on Nasdaq under QUCY. Yahoo describes it as a cybersecurity and quantum computing firm that was formerly Mainz Biomed (a colorectal cancer screening company) and took its new name in April 2026; recent company releases focus on a US autonomous defense and drone buildout [1]. Revenue is minimal. Note: some data sites still show the old diagnostics business profile, and share counts differ between sources [1], so treat all facts here as needing confirmation from SEC filings.\n## Revenue streams\n- Small legacy revenue (Yahoo shows about $2 million TTM)\n- Planned: drones, defense and cyber/quantum products (company statements, not yet material)\n## Industry trends\n- Investor enthusiasm for quantum and drone stocks in 2025-26\n- Many micro-caps pivoted names and strategies to these themes\n## Competitors\nNot clearly defined given the strategy change; drone and defense-tech micro-caps such as Unusual Machines, Red Cat and Ondas.\n## Financial performance (reported facts)\n- Yahoo data: TTM revenue about $2 million; TTM net loss about $26 million; cash about $5 million at the latest quarter\n- Price range over 52 weeks: $0.30 to $4.93 (Yahoo) [1]\n- The company rejected a short-seller report and announced plans for a drone facility targeting 100,000 units (Benzinga summary) [1]\n- Maxim Group downgraded the stock to Hold on Mar 6, 2026 [1]\n## Valuation\n- Price to sales 46.5x; enterprise value to sales 43.5x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** At about $0.80, market value is roughly $70 million against very small revenue and cash of about $5 million (Yahoo, latest quarter). Standard valuation measures do not apply; with cash low relative to losses, further share issuance is very likely (assumption based on burn versus cash).\n## Growth drivers\n- Evidence of real contracts or revenue from the new strategy\n## Risks\n- Very high dilution risk given low cash and ongoing losses\n- Strategy pivot with unproven execution\n- Short-seller allegations\n- Inconsistent public data; Nasdaq minimum-bid-price rule if shares stay below $1\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** A real defense or drone contract materializes and the company funds it without crushing dilution.\n- **Base:** Continued losses and periodic share issuance; the stock trades on news and theme momentum.\n- **Bear:** Cash runs out, heavy dilution or reverse split, possible delisting notice.\n## Research summary\nA speculative micro-cap with limited, conflicting information. Before relying on anything, verify the facts in its SEC filings: cash, share count and actual contracts.\n## What to watch\n- Latest 6-K or 10-Q cash balance and share count\n- Any signed contracts\n- Nasdaq compliance notices\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Quantum Cyber N.V. (QUCY) quote and profile (Yahoo Finance), 2026-12: https://finance.yahoo.com/quote/qucy/\n- [2] QUCY quote and news (Benzinga), 2026-12-03: https://benzinga.com/quote/qucy\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "QUCY"
+   ],
+   "sectors": [
+    "Micro-cap: quantum, cyber and defense"
+   ],
+   "takes": [
+    {
+     "sym": "QUCY",
+     "t": "A speculative micro-cap with limited, conflicting information. Before relying on anything, verify the facts in its SEC filings: cash, share count and actual contracts."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "leu-research-2026-12",
+   "title": "Centrus Energy Corp. (LEU): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "US uranium enrichment company with a $7 billion backlog; shares are down about 68% this year amid uncertainty over government HALEU funding.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $72.39 on 2026-12-14; 52-week range $69.00 to $345.60\n- Change over 1 year -68%; since Dec 31, 2025 -70%\n- Market value $1.48 billion; enterprise value $423 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $454 million; latest quarter $56 million\n- Margins, last 4 quarters: gross 23%, operating -1%; net income $76 million; free cash flow -$296 million\n- Cash and short-term investments $2.24 billion; total debt $1.18 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nCentrus Energy supplies enriched uranium fuel for nuclear power plants. It does this mostly by reselling low-enriched uranium (LEU) bought under long-term contracts, including from Russia's Tenex, which is subject to import limits. It also runs a government contract to produce HALEU (high-assay LEU, needed by many advanced reactors) at its Piketon, Ohio plant. Its long-term plan is to build large-scale American enrichment capacity.\n## Revenue streams\n- LEU segment: selling separative work units (SWU) and uranium to utilities\n- Technical Solutions: engineering and the DOE HALEU operations contract\n## Industry trends\n- Nuclear power revival, including data center deals and new reactor designs\n- US ban on Russian uranium imports with waivers phasing out, which creates supply-security demand for domestic enrichment\n- Advanced reactors need HALEU, which is mostly unavailable outside Russia today\n## Competitors\nUrenco (including its US plant), Orano, Rosatom/Tenex, and planned entrants such as General Matter and Global Laser Enrichment.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 4, 2026): revenue $55.5 million versus $74.9 million a year earlier; GAAP net income $31.6 million helped by a $46.4 million non-cash warrant gain; adjusted loss $9.4 million [1][2]\n- LEU segment revenue down 29% to $31.8 million [3]\n- The proposed FY2027 DOE budget includes no further HALEU cascade funding, and DOE does not plan to exercise more HALEU options, affecting about $0.8 billion of Technical Solutions backlog [2]\n- Total backlog $7.0 billion, extending to 2040 [4]\n## Valuation\n- Price to sales 3.3x; enterprise value to sales 0.9x\n- Price to earnings 19.4x\n**Analyst view (interpretation):** Market value about $1.5 billion, with about $2.2 billion of cash and $1.2 billion of debt, so enterprise value is only about $0.4 billion (Yahoo data). Reported earnings are distorted by warrant gains, so the P/E is not meaningful.\n## Growth drivers\n- Funding and contracts for a large US enrichment build-out\n- Long-term LEU and HALEU contracts with utilities and reactor developers\n- Policy support for domestic fuel supply\n## Risks\n- Loss of DOE HALEU funding [2]\n- Reliance on Russian supply during the transition\n- Huge capital needs to build enrichment capacity\n- Very volatile shares\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Government and private funding arrive for a full-scale centrifuge plant, turning the backlog into a long growth runway.\n- **Base:** The legacy LEU trading business continues while expansion plans move slowly; cash is spent carefully.\n- **Bear:** No HALEU funding, Russian supply disruptions and expensive financing for expansion.\n## Research summary\nA strategic but policy-dependent company. A large cash pile limits downside on the balance sheet, but the growth story depends on government decisions that turned negative in late 2026.\n## What to watch\n- FY2027 DOE budget outcome\n- Enrichment plant financing\n- Russian supply waivers\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Centrus Q3 2026 press release (SEC 8-K), 2026-11-04: https://www.sec.gov/Archives/edgar/data/0001065059/000162828026070229/ex991-10q2026_11x04.htm\n- [2] Centrus Reports Third Quarter 2026 Results (PR Newswire via StockAnalysis), 2026-11-04: https://stockanalysis.com/news/pr/268344-centrus-reports-third-quarter-2026-results/\n- [3] Centrus Q3 profit surges on warrant gain (OilPrice), 2026-11: https://oilprice.com/Company-News/Centrus-Q3-Profit-Surges-on-Warrant-Gain-as-Fuel-Expansion-Advances.amp.html\n- [4] Centrus reports third quarter 2026 results (Finviz), 2026-11-04: https://finviz.com/news/416081/centrus-reports-third-quarter-2026-results\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "LEU"
+   ],
+   "sectors": [
+    "Nuclear fuel"
+   ],
+   "takes": [
+    {
+     "sym": "LEU",
+     "t": "A strategic but policy-dependent company. A large cash pile limits downside on the balance sheet, but the growth story depends on government decisions that turned negative in late 2026."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "zeta-research-2026-12",
+   "title": "Zeta Global Holdings Corp. (ZETA): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "AI marketing platform with 21 straight beat-and-raise quarters; revenue up 46% in Q3 2026, helped by acquisitions.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $34.59 on 2026-12-14; 52-week range $14.36 to $38.80\n- Change over 1 year +98%; since Dec 31, 2025 +70%\n- Market value $8.71 billion; enterprise value $8.62 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $1.73 billion; latest quarter $493 million\n- Margins, last 4 quarters: gross 60%, operating 5%; net income $40 million; free cash flow $236 million\n- Cash and short-term investments $340 million; total debt $244 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nZeta Global runs a data-driven marketing cloud. It combines a large proprietary consumer data set with AI tools, including its Athena agent, so brands can find, target and message customers across email, mobile, display, TV and social channels. It is paid on subscription and usage (per-message and per-campaign) by large enterprises in finance, retail, telecom and other sectors.\n## Revenue streams\n- Direct platform revenue from enterprise brands\n- Integrated platform revenue via other ad and data channels\n- Acquired businesses (for example Marigold) and political campaign spending in election years\n## Industry trends\n- Marketers shifting budgets to first-party data and AI-driven targeting\n- Cookie deprecation and privacy rules raise the value of owned data\n- AI agents automating campaign work\n## Competitors\nSalesforce Marketing Cloud, Adobe Experience Cloud, Oracle, Braze, Klaviyo and The Trade Desk.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 9, 2026): revenue $492.7 million, up 46%; up 30% excluding Marigold and political revenue; GAAP net income $38 million [1][2]\n- Full-year 2026 guidance raised: revenue $1,853 to $1,857 million; adjusted EBITDA about $414 million; free cash flow about $271 million [2]\n- Q4 2026 guidance: revenue $521 to $525 million [2]\n- CFO credited Athena AI adoption, but no Athena revenue figure was given [3]\n## Valuation\n- Price to sales 5.0x; enterprise value to sales 5.0x\n- Price to earnings 219.3x\n- Price to free cash flow 36.9x\n**Analyst view (interpretation):** About 5 times sales and 37 times trailing free cash flow. GAAP earnings are just turning positive, so the P/E (about 219 times) is not yet a useful measure.\n## Growth drivers\n- Athena AI agent adoption\n- Cross-selling into acquired customer bases\n- Margin expansion toward its Rule of 40-plus goals\n## Risks\n- Acquisitions flatter headline growth\n- Data privacy regulation\n- Concentration in large enterprise customers\n- Stock has nearly doubled in a year (+98%)\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Organic growth stays near 30% with expanding free cash flow, and the market values it like premium SaaS.\n- **Base:** Growth moderates toward 20% organic with steady margin gains.\n- **Bear:** A macro ad-spending slowdown or privacy rules hit usage revenue, and the multiple contracts.\n## Research summary\nA consistently executing marketing tech company that has just reached GAAP profitability. The key question is the pace of organic growth once acquisitions and political spending are stripped out.\n## What to watch\n- Organic growth excluding acquisitions\n- Free cash flow conversion\n- Athena metrics if disclosed\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Zeta Global Q3 2026 press release (SEC 8-K), 2026-11-09: https://www.sec.gov/Archives/edgar/data/0001851003/000119312526453558/zeta-ex99_1.htm\n- [2] Zeta Global raises 2026 revenue forecast (PPC Land), 2026-11: https://ppc.land/zeta-global-raises-2026-revenue-forecast-to-1-855bn-after-46-q3-jump/\n- [3] Zeta raises guide; CFO credits Athena (FourWeekMBA), 2026-11: https://fourweekmba.com/ai-zeta-raises-guide-to-1-855b-cfo-credits-athena-ai-adoption/\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "ZETA"
+   ],
+   "sectors": [
+    "Marketing software"
+   ],
+   "takes": [
+    {
+     "sym": "ZETA",
+     "t": "A consistently executing marketing tech company that has just reached GAAP profitability. The key question is the pace of organic growth once acquisitions and political spending are stripped out."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "oscr-research-2026-12",
+   "title": "Oscar Health, Inc. (OSCR): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Tech-focused ACA health insurer having its most profitable year, with a medical loss ratio of 84% in Q3 2026.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $23.63 on 2026-12-14; 52-week range $10.69 to $38.50\n- Change over 1 year +46%; since Dec 31, 2025 +64%\n- Market value $7.34 billion; enterprise value $284 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $17.47 billion; latest quarter $5.14 billion\n- Margins, last 4 quarters: gross n/a, operating n/a; net income $855 million; free cash flow $4.14 billion\n- Cash and short-term investments $7.49 billion; total debt $432 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nOscar Health sells individual health insurance plans, mainly on the Affordable Care Act (ACA) marketplaces, and is expanding into small-business ICHRA plans. It collects premiums (partly paid by government subsidies) and pays members' medical bills. It profits when premiums exceed medical costs and admin costs. Its own technology platform, also offered to others as +Oscar, is meant to keep admin costs low.\n## Revenue streams\n- Premiums from ACA marketplace members (the large majority)\n- Small ICHRA business\n- Technology services\n## Industry trends\n- Enhanced ACA subsidies and their renewal are a major policy swing factor for enrollment\n- Medical cost trends have been elevated across the industry\n- Risk adjustment transfers between insurers can swing results\n## Competitors\nCentene (Ambetter), UnitedHealthcare, Elevance, Molina, Cigna and Blue Cross plans.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 5, 2026): revenue about $5.1 billion versus $3.0 billion a year earlier; medical loss ratio 84.0% versus 88.5%; net income $167.3 million [1][2]\n- Results included a $250 million benefit from updated risk-adjustment estimates [2]\n- 2026 guidance raised: revenue $19.0 to $19.3 billion; MLR 80.5% to 81.5%; earnings from operations $850 to $950 million [2]\n- For 2027: weighted average premium increase of about 14%; management expects further margin expansion [2]\n## Valuation\n- Price to sales 0.4x; enterprise value to sales 0.0x\n- Price to earnings 8.6x\n- Price to free cash flow 1.8x\n**Analyst view (interpretation):** About 9 times trailing earnings and only 0.4 times sales. Insurers hold large cash balances that are needed to pay claims, so the very low enterprise value is not a fair measure here.\n## Growth drivers\n- 2027 premium increases of about 14%\n- Admin cost efficiency from technology\n- ICHRA growth\n## Risks\n- ACA subsidy policy changes could cut enrollment\n- Risk adjustment estimates can reverse\n- Medical cost spikes\n- Earnings sensitivity: a 1-point MLR swing is roughly $190 million on $19 billion revenue (simple calculation)\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Enrollment holds despite policy changes, MLR stays near 81%, and earnings grow in 2027.\n- **Base:** Margins hold roughly flat in 2027 as price increases offset cost trends.\n- **Bear:** Subsidy changes shrink the ACA market and sicker members remain, pushing MLR back toward 88%.\n## Research summary\nOscar is showing real profitability for the first time, but it operates in a policy-sensitive market where a few points of medical cost ratio decide the year.\n## What to watch\n- 2027 ACA open-enrollment numbers\n- Q4 MLR\n- Subsidy legislation\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Oscar Health Q3 2026 press release (SEC 8-K), 2026-11-05: https://www.sec.gov/Archives/edgar/data/0001568651/000156865126000082/oscarhealththirdquarter202.htm\n- [2] Oscar Health boasts strongest year in its history (Fierce Healthcare), 2026-11: https://www.fiercehealthcare.com/payers/oscar-health-boasts-strongest-year-its-history-after-outperforming-q3\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "OSCR"
+   ],
+   "sectors": [
+    "Health insurance"
+   ],
+   "takes": [
+    {
+     "sym": "OSCR",
+     "t": "Oscar is showing real profitability for the first time, but it operates in a policy-sensitive market where a few points of medical cost ratio decide the year."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "mrvl-research-2026-12",
+   "title": "Marvell Technology, Inc. (MRVL): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Data center chip company (custom AI chips, optical and networking) with revenue up 52%, a fiscal 2028 outlook above $22 billion, and a proposed all-stock deal for Lumentum.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $156.02 on 2026-12-14; 52-week range $70.69 to $329.88\n- Change over 1 year +85%; since Dec 31, 2025 +84%\n- Market value $140.20 billion; enterprise value $141.55 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-07-31: $9.45 billion; latest quarter $2.74 billion\n- Margins, last 4 quarters: gross 52%, operating 17%; net income $2.64 billion; free cash flow $1.72 billion\n- Cash and short-term investments $3.93 billion; total debt $5.29 billion (latest balance sheet 2026-07-31)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nMarvell designs semiconductors without its own fabs. It sells electro-optical chips (DSPs that power 800G and 1.6T optical links in AI clusters), custom AI accelerators (XPUs) built with hyperscalers, switching, storage and networking chips. Customers are cloud giants, networking equipment makers and carriers. Data center was 84% of revenue in the latest quarter [2].\n## Revenue streams\n- Data center: optical DSPs, custom XPUs, switching, storage controllers (about 84%)\n- Enterprise networking, carrier, consumer and automotive/industrial (the rest)\n## Industry trends\n- AI clusters need more and faster optical links (800G to 1.6T)\n- Hyperscalers design custom chips to reduce reliance on Nvidia\n- Consolidation in optical components\n## Competitors\nBroadcom (custom ASICs and networking), Nvidia (networking), Credo, Coherent, Astera Labs, and Alchip and MediaTek in custom silicon.\n## Financial performance (reported facts)\n- Q3 fiscal 2027 (reported Dec 1, 2026): revenue $3.155 billion, up 52%; data center revenue $2.65 billion, up 75%; GAAP EPS $0.75; non-GAAP EPS $1.11 [1]\n- Q4 guidance: revenue $3.9 billion plus or minus 5% [1][3]\n- Fiscal 2028 outlook raised to over $22 billion of revenue (more than 80% growth), up from $20 billion at October's investor day [1]\n- Custom revenue expected to more than double in fiscal 2028 and exceed $12 billion in fiscal 2029 (management) [1]\n- Proposed all-stock acquisition of Lumentum at about $115 billion enterprise value, targeted to close by end of 2027 [1]\n## Valuation\n- Price to sales 14.8x; enterprise value to sales 15.0x\n- Price to earnings 53.1x\n- Price to free cash flow 81.4x\n**Analyst view (interpretation):** Yahoo trailing data (through July 2026) show about 53 times earnings and 15 times sales. On the fiscal 2028 revenue outlook of $22 billion, the market value is about 6.4 times forward sales (simple calculation, assumption that the outlook is met). The Lumentum deal would issue a lot of new stock.\n## Growth drivers\n- 1.6T optical ramp\n- Custom XPU programs including a new Tier 1 customer\n- Lumentum combination adding lasers and optical modules\n## Risks\n- Customer concentration (a few hyperscalers)\n- Integration and dilution from a very large all-stock deal\n- Custom silicon programs can be won or lost per generation\n- Shares are about 53% below their 52-week high\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** The fiscal 2028 outlook is beaten, custom silicon triples as planned, and the Lumentum deal creates an optical leader.\n- **Base:** Close to the $22 billion outlook, with the Lumentum deal approved but adding complexity.\n- **Bear:** A hyperscaler shifts programs to Broadcom or in-house teams, and the deal dilutes shareholders while the integration distracts.\n## Research summary\nFundamentals accelerated sharply in late 2026 and guidance rose twice in two months. The proposed Lumentum merger now becomes a major factor alongside AI demand.\n## What to watch\n- Q4 fiscal 2027 against the $3.9 billion guide\n- Lumentum deal terms and votes\n- Custom XPU customer ramps\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Marvell Q3 FY2027: optical demand lifts FY28 outlook past $22B (Futurum), 2026-12: https://futurumgroup.com/insights/marvell-q3-fy-2027-optical-demand-lifts-fy28-outlook-past-22b/\n- [2] Marvell Q3 2027: data center now 84% of revenue (24/7 Wall St.), 2026-12: https://247wallst.com/cards/marvell-technology-q3-2027-earnings-mrvl-01m8ss1pn82m1rfr39r7bnsxjy\n- [3] Marvell guides Q4 revenue to $3.9 billion (LetsDataScience), 2026-12: https://letsdatascience.com/news/marvell-guides-q4-revenue-to-39-billion-after-record-quarter-e3bc7ea4\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "MRVL"
+   ],
+   "sectors": [
+    "AI semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "MRVL",
+     "t": "Fundamentals accelerated sharply in late 2026 and guidance rose twice in two months. The proposed Lumentum merger now becomes a major factor alongside AI demand."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "lmt-research-2026-12",
+   "title": "Lockheed Martin Corporation (LMT): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "World's largest defense contractor with a record $292 billion backlog; F-35 contract funding for later lots is unresolved.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $606.89 on 2026-12-14; 52-week range $462.25 to $692.00\n- Change over 1 year +25%; since Dec 31, 2025 +25%\n- Market value $139.58 billion; enterprise value $154.12 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $79.12 billion; latest quarter $20.71 billion\n- Margins, last 4 quarters: gross 12%, operating 12%; net income $6.51 billion; free cash flow $8.38 billion\n- Cash and short-term investments $5.96 billion; total debt $20.50 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nLockheed Martin designs and builds military aircraft (F-35, F-16, C-130), missiles and fire-control systems (PAC-3, JASSM, GMLRS), helicopters (Sikorsky Black Hawk), space systems (satellites, Orion, missile-warning) and rotary and mission systems. Almost three-quarters of sales go to the US government, with the rest to allies, mostly under long-term contracts.\n## Revenue streams\n- Aeronautics: F-35 and other aircraft (largest segment)\n- Missiles and Fire Control: interceptors, precision strike\n- Rotary and Mission Systems: Sikorsky, radars, naval systems\n- Space: satellites, missile defense, NASA\n## Industry trends\n- Higher defense budgets in the US and Europe\n- Strong demand for missiles and munitions replenishment\n- Pressure on fixed-price contracts and program costs\n## Competitors\nRTX (Raytheon), Northrop Grumman, General Dynamics, Boeing Defense, BAE Systems and L3Harris.\n## Financial performance (reported facts)\n- Q3 2026 (reported Oct 22, 2026): sales $20.7 billion, up 11%; net earnings $1.8 billion or $7.97 per share; record backlog $292.0 billion [1][2]\n- 2026 guidance raised: revenue about $80 to $82 billion; EPS $30.35 to $30.75 [2]\n- F-35 Lot 20 advance contract costs began exceeding authorized funding; negotiations for Lots 20 and later are ongoing, and the company warned results and cash flows could be hurt without more funding [2]\n- 2027 guidance figures were not found in this research\n## Valuation\n- Price to sales 1.8x; enterprise value to sales 1.9x\n- Price to earnings 21.4x\n- Price to free cash flow 16.7x\n**Analyst view (interpretation):** About 21 times trailing earnings and 17 times free cash flow, roughly in line with large defense peers. Lockheed also pays a dividend (not captured in the price-return figures above).\n## Growth drivers\n- Missile production ramps\n- Golden Dome and other missile-defense programs\n- International F-35 and munitions demand\n## Risks\n- F-35 contract funding and fixed-price program losses\n- US budget and continuing-resolution delays\n- Program charges have hit results in past years\n- Political risk around defense spending priorities\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Missile demand and backlog conversion drive mid-to-high single-digit growth while F-35 terms are settled favourably.\n- **Base:** Low-to-mid single-digit growth with stable margins and dividends.\n- **Bear:** F-35 funding gaps and new program charges cut earnings and cash flow.\n## Research summary\nA steady defense giant with record backlog and rising demand for missiles. The near-term swing factor is how F-35 lot funding is resolved.\n## What to watch\n- F-35 Lot 20+ contract settlement\n- 2027 guidance in January\n- Program charges\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Lockheed Martin Reports Third Quarter 2026 Financial Results, 2026-10-22: https://news.lockheedmartin.com/2026-10-22-Lockheed-Martin-Reports-Third-Quarter-2026-Financial-Results\n- [2] Lockheed Martin Q3 2026 revenue, earnings and record backlog (Pulse 2.0), 2026-10: https://pulse2.com/lockheed-martin-q3-2026-revenue-of-20-7-billion-net-earnings-of-1-8-billion-and-record-292-billion-backlog/\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "LMT"
+   ],
+   "sectors": [
+    "Defense"
+   ],
+   "takes": [
+    {
+     "sym": "LMT",
+     "t": "A steady defense giant with record backlog and rising demand for missiles. The near-term swing factor is how F-35 lot funding is resolved."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "sls-research-2026-12",
+   "title": "SELLAS Life Sciences Group, Inc. (SLS): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Small biotech whose leukemia vaccine galinpepimut-S met its Phase 3 survival goal in November 2026; the stock is up about 600% in a year.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $14.48 on 2026-12-14; 52-week range $1.92 to $24.89\n- Change over 1 year +610%; since Dec 31, 2025 +284%\n- Market value $2.95 billion; enterprise value $2.81 billion (market value plus debt minus cash)\n- No meaningful revenue reported yet\n- Net income, last 4 quarters: -$36 million; free cash flow -$27 million\n- Cash and short-term investments $135 million; total debt $1 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nSELLAS Life Sciences develops cancer immunotherapies. Its lead product, galinpepimut-S (GPS), is a peptide vaccine targeting the WT1 protein, tested as maintenance therapy for acute myeloid leukemia (AML) patients in second remission. A second drug, SLS009, is a CDK9 inhibitor. It has no product revenue; value depends on approval and commercialization.\n## Revenue streams\n- No product revenue\n- Future: GPS sales if approved, or licensing deals\n## Industry trends\n- AML maintenance therapy is an unmet need for patients after a second remission\n- The FDA offers accelerated pathways for serious diseases\n## Competitors\nAML maintenance and relapse therapies such as Onureg (oral azacitidine, BMS), venetoclax combinations, FLT3 and menin inhibitors, and stem cell transplant.\n## Financial performance (reported facts)\n- Phase 3 REGAL trial reached its 80th event, triggering final analysis, on Oct 28, 2026 [1]\n- Topline (Nov 17, 2026): median overall survival 24.0 months on GPS versus 14.7 months on best available treatment; hazard ratio 0.59, p=0.035, 126 patients [2]\n- Generally well tolerated [2]\n- Plans to meet the FDA and target a BLA in the first half of 2027 [2]\n- Yahoo data: cash about $135 million; TTM net loss about $36 million\n## Valuation\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** Market value about $3 billion after a roughly 600% one-year rise. Investors are now pricing a high chance of approval and commercial success for GPS.\n## Growth drivers\n- BLA submission and FDA acceptance\n- Partnership or acquisition interest\n- Full data presentation at a medical meeting\n## Risks\n- A small trial (126 patients) with p=0.035 may face FDA scrutiny\n- Commercial launch costs and execution for a small company\n- Likely equity raise to fund launch\n- After a large run-up, any regulatory hiccup could cause a big drop\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** The FDA accepts the BLA with priority review, approval comes in 2027, and a larger partner commercializes GPS.\n- **Base:** The filing proceeds with some regulatory questions; the company raises money to prepare for launch.\n- **Bear:** The FDA requires another trial or questions the data, and the valuation falls back sharply.\n## Research summary\nA positive Phase 3 result transformed this company in 2026. The stock now prices in much of that success, so regulatory steps in 2027 are the key risk events.\n## What to watch\n- FDA meeting outcome\n- BLA submission timing (1H 2027)\n- Financing or partnership\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] SELLAS reaches 80th event in Phase 3 REGAL trial (Finviz), 2026-10-28: https://finviz.com/news/410013/sellas-life-sciences-reaches-80th-event-in-phase-3-regal-trial-of-galinpepimut-s-gps-in-acute-myeloid-leukemia\n- [2] Galinpepimut-S improves overall survival in Phase 3 AML maintenance trial (CancerNetwork), 2026-11-18: https://www.cancernetwork.com/view/galinpepimut-s-improves-overall-survival-in-phase-3-aml-maintenance-trial\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "SLS"
+   ],
+   "sectors": [
+    "Cancer vaccine biotech"
+   ],
+   "takes": [
+    {
+     "sym": "SLS",
+     "t": "A positive Phase 3 result transformed this company in 2026. The stock now prices in much of that success, so regulatory steps in 2027 are the key risk events."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "nvts-research-2026-12",
+   "title": "Navitas Semiconductor Corporation (NVTS): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Gallium nitride and silicon carbide power chip maker pivoting to AI data center power; small revenue, large losses, about $530 million of cash.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $6.96 on 2026-12-14; 52-week range $5.83 to $34.17\n- Change over 1 year -13%; since Dec 31, 2025 -3%\n- Market value $1.82 billion; enterprise value $1.30 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $40 million; latest quarter $14 million\n- Margins, last 4 quarters: gross 39%, operating -273%; net income -$331 million; free cash flow -$76 million\n- Cash and short-term investments $531 million; total debt $7 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nNavitas Semiconductor designs power chips made from gallium nitride (GaN) and silicon carbide (SiC), materials that switch power more efficiently than silicon. It has historically sold into phone and laptop fast chargers, solar and EVs, and is now targeting 800-volt power systems for AI data centers, including work with Nvidia. It does not own fabs; it uses foundries such as GlobalFoundries.\n## Revenue streams\n- AI data center and grid infrastructure (expected above 40% of revenue) [1]\n- Mobile and consumer fast chargers\n- Industrial, solar, EV\n## Industry trends\n- AI racks moving to 800V DC power architecture to cut losses\n- GaN and SiC replacing silicon in high-efficiency power conversion\n- Price pressure in consumer chargers\n## Competitors\nInfineon, Texas Instruments, onsemi, STMicroelectronics, Wolfspeed, Power Integrations and Innoscience.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 3, 2026): revenue $14.0 million versus $10.1 million a year earlier; GAAP gross margin 21.5%; non-GAAP 40.0% [1]\n- GAAP net loss $37.1 million; cash $531.5 million [1]\n- Working with Nvidia on an 800V-to-12V power board and with Microchip on an 800V reference design; closed the Claros acquisition [1]\n- Q4 guidance about $16 million at midpoint (secondary source) [2]\n## Valuation\n- Price to sales 45.1x; enterprise value to sales 32.2x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** About 32 times enterprise value to trailing sales: the market is paying for the AI power opportunity, not current revenue. Cash covers years of losses at the current rate.\n## Growth drivers\n- 800V AI data center design wins turning into volume\n- US-made GaN supply\n- Grid and energy infrastructure products\n## Risks\n- Revenue is tiny relative to valuation\n- Design wins may take years to ramp\n- Big competitors with far more scale\n- Past large losses tied to earnouts and restructuring\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** 800V architecture adoption ramps in 2027-28 and Navitas wins meaningful share, so revenue grows severalfold.\n- **Base:** AI revenue grows but stays modest through 2027; losses narrow slowly.\n- **Bear:** Larger rivals win the 800V sockets, and the company keeps burning cash with little growth.\n## Research summary\nA small company attached to a big AI power theme. Evidence of volume production for AI data centers is what would change its fundamentals.\n## What to watch\n- AI infrastructure revenue share\n- Q4 2026 revenue\n- Nvidia platform timing\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Navitas Q3 2026 press release (SEC 8-K), 2026-11-03: https://www.sec.gov/Archives/edgar/data/0001821769/000162828026069489/exhibit991-navitassemicond.htm\n- [2] Navitas Q3 2026: AI data center pivot takes hold (24/7 Wall St.), 2026-11: https://247wallst.com/cards/navitas-semiconductor-q3-2026-earnings-nvts-01m6hm399mnvq0rwktwa20sb3q\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "NVTS"
+   ],
+   "sectors": [
+    "Power semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "NVTS",
+     "t": "A small company attached to a big AI power theme. Evidence of volume production for AI data centers is what would change its fundamentals."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "alb-research-2026-12",
+   "title": "Albemarle Corporation (ALB): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "World's largest lithium producer; Q3 2026 profit jumped as lithium prices roughly doubled, though the stock is down about 39% over the year.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $80.57 on 2026-12-14; 52-week range $76.34 to $221.00\n- Change over 1 year -39%; since Dec 31, 2025 -43%\n- Market value $9.51 billion; enterprise value $9.54 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $6.15 billion; latest quarter $1.55 billion\n- Margins, last 4 quarters: gross 26%, operating 16%; net income $682 million; free cash flow $1.44 billion\n- Cash and short-term investments $1.85 billion; total debt $1.88 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nAlbemarle mines and refines lithium from brine (Chile and Nevada) and hard rock (Australia), selling lithium carbonate and hydroxide to battery makers for EVs and energy storage. It also has Specialties (bromine, lithium specialties) and a stake in Ketjen (refining catalysts). Profits swing with lithium prices because many contracts are index-linked.\n## Revenue streams\n- Energy Storage: battery-grade lithium (largest)\n- Specialties: bromine and lithium specialties\n- Ketjen: refining catalysts\n## Industry trends\n- Lithium prices crashed in 2023-24, then recovered in 2026 [1]\n- Energy storage demand rising alongside EVs\n- Chinese and African supply additions keep prices volatile\n## Competitors\nSQM, Ganfeng, Tianqi, Pilbara Minerals, Arcadium (Rio Tinto) and Mineral Resources.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 4, 2026): net sales about $1.6 billion, up 19%; energy storage realized price up 94.7% to $20.02/kg LCE; volumes down 18.8% [1][2]\n- Energy Storage adjusted EBITDA $560 million, up 351% [1]\n- Adjusted EPS $2.58 [2]\n- Specialties EBITDA outlook raised; 2026 capex cut to $300 to $350 million; at about $20/kg lithium, net sales $5.7 to $6.0 billion and adjusted EBITDA $2.4 to $2.6 billion [1]\n## Valuation\n- Price to sales 1.6x; enterprise value to sales 1.6x\n- Price to earnings 13.9x\n- Price to free cash flow 6.6x\n**Analyst view (interpretation):** About 14 times trailing earnings and 7 times free cash flow, cheap if lithium prices hold near $20/kg (assumption). The stock trades near the low end of its 52-week range despite better results.\n## Growth drivers\n- Lithium price level\n- Volume growth from existing projects\n- Cost cuts and lower capex\n## Risks\n- Lithium price volatility\n- EV demand slowdowns\n- Chinese supply\n- Higher-cost inventory compressing Q4 margins [1]\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Lithium prices rise toward $30/kg and Albemarle earns far more with low capex.\n- **Base:** Prices around $20/kg; solid cash flow and modest growth.\n- **Bear:** Prices fall back toward $10/kg and earnings collapse again.\n## Research summary\nA pure lithium price lever with a stronger balance sheet after cuts. Results improved sharply in Q3 2026, but the stock depends on a commodity whose path is uncertain.\n## What to watch\n- Lithium carbonate prices\n- Q4 margin compression\n- 2027 volume guidance\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Albemarle Reports Third Quarter 2026 Results (Morningstar / PR Newswire), 2026-11-04: https://www.morningstar.com/news/pr-newswire/20261104ph88312/albemarle-reports-third-quarter-2026-results\n- [2] ALB Q3 earnings beat on higher lithium pricing (Zacks), 2026-11: https://www.zacks.com/stock/news/3024375/alb-q3-earnings-beat-estimates-on-higher-lithium-pricing\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "ALB"
+   ],
+   "sectors": [
+    "Lithium"
+   ],
+   "takes": [
+    {
+     "sym": "ALB",
+     "t": "A pure lithium price lever with a stronger balance sheet after cuts. Results improved sharply in Q3 2026, but the stock depends on a commodity whose path is uncertain."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "lly-research-2026-12",
+   "title": "Eli Lilly and Company (LLY): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 1",
+   "source": "",
+   "summary": "Largest pharma company by value; Q3 2026 revenue rose 39% on Mounjaro and Zepbound and 2026 guidance was raised to $91 to $92 billion.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $1,368.80 on 2026-12-14; 52-week range $850.51 to $1,475.25\n- Change over 1 year +29%; since Dec 31, 2025 +27%\n- Market value $1.22 trillion; enterprise value $1.26 trillion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $86.46 billion; latest quarter $24.40 billion\n- Margins, last 4 quarters: gross 84%, operating 51%; net income $27.58 billion; free cash flow $11.69 billion\n- Cash and short-term investments $4.88 billion; total debt $49.50 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nEli Lilly discovers, makes and sells medicines. Today its growth comes mostly from tirzepatide (Mounjaro for diabetes, Zepbound for obesity), alongside oncology (Verzenio), immunology (Taltz) and neuroscience (Kisunla for Alzheimer's). It sells to wholesalers, pharmacies and governments, and increasingly direct to patients through LillyDirect. Search results also mention a launch of Foundayo, which may be the brand name for its oral obesity pill orforglipron; that link could not be confirmed [1].\n## Revenue streams\n- Mounjaro: $10.7 billion in Q3 2026, up 65% [1]\n- Zepbound: about $5.35 billion in Q3 2026, up 49% [1]\n- Other: Verzenio, Taltz, Jardiance (with Boehringer), Kisunla and others\n## Industry trends\n- Obesity drug market growing very fast, with oral pills arriving\n- Price cuts and government deals in exchange for volume\n- Expanding uses: heart, sleep apnea, kidney, liver\n## Competitors\nNovo Nordisk (Wegovy, Ozempic), plus Amgen, Pfizer, Roche, AstraZeneca and others developing obesity drugs.\n## Financial performance (reported facts)\n- Q3 2026 (reported late Oct 2026): revenue $24.4 billion, up 39%, including about $900 million of one-time benefits [1]\n- Volume up 53%, realized prices down 15% [1]\n- Reported EPS $7.22; non-GAAP EPS $7.48, including $4.57 of acquired IPR&D charges [1]\n- 2026 revenue guidance raised to $91 to $92 billion from $85 to $87 billion; non-GAAP EPS $35 to $36 [1]\n## Valuation\n- Price to sales 14.1x; enterprise value to sales 14.6x\n- Price to earnings 44.2x\n- Price to free cash flow 104.4x\n**Analyst view (interpretation):** About 44 times trailing earnings and 14 times sales, a large premium to pharma peers. At the $35.50 guidance midpoint, the price is about 39 times 2026 non-GAAP EPS (simple calculation). Market value is about $1.2 trillion.\n## Growth drivers\n- Continued tirzepatide volume growth\n- Oral obesity pill launches\n- New uses and international expansion\n## Risks\n- Falling prices per patient (-15% in Q3) [1]\n- Competition from Novo Nordisk and new entrants\n- Political pressure on drug pricing\n- Manufacturing scale-up\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Obesity volumes keep compounding and oral drugs open new markets, with EPS growing more than 30% a year.\n- **Base:** Growth slows from 39% toward 20% as prices fall, still strong for a company this size.\n- **Bear:** Price erosion and competition slow growth sharply, and the premium multiple compresses.\n## Research summary\nThe leader in the fastest-growing drug class, delivering strong results. The valuation already reflects that leadership, so price trends and competition are the variables to monitor.\n## What to watch\n- 2027 guidance\n- Oral obesity pill uptake\n- Net price trend\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Lilly Q3 2026 sales and earnings press release (SEC 8-K), 2026-10: https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm\n- [2] Eli Lilly Q3 2026: tirzepatide fuels a massive guidance raise (24/7 Wall St.), 2026-10: https://247wallst.com/cards/eli-lilly-q3-2026-earnings-lly-01m63nk1x2d2k0eyrf4m78fs52\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "LLY"
+   ],
+   "sectors": [
+    "Pharma: obesity and diabetes"
+   ],
+   "takes": [
+    {
+     "sym": "LLY",
+     "t": "The leader in the fastest-growing drug class, delivering strong results. The valuation already reflects that leadership, so price trends and competition are the variables to monitor."
+    }
+   ],
    "updated": "2026-12-14"
   }
  ]
