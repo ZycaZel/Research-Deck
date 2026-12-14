@@ -1,0 +1,280 @@
+{
+ "tickers": [
+  {
+   "bear": [
+    "Not a pure play on PQC"
+   ],
+   "bull": [
+    "Optical links between data centers need protection against harvest now, decrypt later"
+   ],
+   "conviction": 2,
+   "id": "ADTN",
+   "name": "Adtran",
+   "one": "Quantum-safe optical transport for traffic between data centers.",
+   "sector": "PQC hardware",
+   "stance": "watch",
+   "sym": "ADTN",
+   "target": "",
+   "updated": "2026-12-14",
+   "watch": [
+    "Quantum-safe networking orders"
+   ]
+  },
+  {
+   "bear": [
+    "Hardware support is a 2027 roadmap item"
+   ],
+   "bull": [
+    "Already supports hybrid post-quantum key exchange (Dec 4)"
+   ],
+   "conviction": 2,
+   "id": "ATEN",
+   "name": "A10 Networks",
+   "one": "Supports hybrid PQ key exchange in software now, with hardware support planned for 2027.",
+   "sector": "PQC hardware",
+   "stance": "watch",
+   "sym": "ATEN",
+   "target": "",
+   "updated": "2026-12-14",
+   "watch": [
+    "Hardware PQC launch in 2027"
+   ]
+  },
+  {
+   "bear": [
+    "About 150x forward earnings vs a 110x five-year average",
+    "Trailing sales multiple went from under 20x to about 41.5x",
+    "The proposed $43.9B all-stock Zscaler acquisition adds a lot of shares",
+    "Burry disclosed a short on Dec 8"
+   ],
+   "bull": [
+    "Threat environment is the worst on record and budgets keep rising",
+    "Platform consolidation could make integrated vendors more valuable during the PQC migration"
+   ],
+   "conviction": 3,
+   "id": "CRWD",
+   "name": "CrowdStrike",
+   "one": "A great business at a price that leaves little upside, while dilutive deals erode per-share growth.",
+   "sector": "Cybersecurity software",
+   "stance": "bear",
+   "sym": "CRWD",
+   "target": "",
+   "updated": "2026-12-14",
+   "watch": [
+    "EPS growth vs net income growth after the Zscaler deal",
+    "Multiple compression if growth slows"
+   ]
+  },
+  {
+   "bear": [
+    "Software may absorb most of the change"
+   ],
+   "bull": [
+    "Hybrid key shares are much larger (1,216 vs 32 bytes), adding load at scale"
+   ],
+   "conviction": 2,
+   "id": "FFIV",
+   "name": "F5",
+   "one": "Application delivery appliances that carry heavier PQC handshakes at scale.",
+   "sector": "PQC hardware",
+   "stance": "watch",
+   "sym": "FFIV",
+   "target": "",
+   "updated": "2026-12-14",
+   "watch": [
+    "Commentary on cryptographic throughput and refresh timing"
+   ]
+  },
+  {
+   "bear": [
+    "Valuation may already price in a big PQC cycle"
+   ],
+   "bull": [
+    "The NSA prioritizes quantum-resistant firmware signatures and hardware roots of trust"
+   ],
+   "conviction": 2,
+   "id": "LAES",
+   "name": "SEALSQ",
+   "one": "Secure chips for firmware signing and roots of trust, the parts the NSA says are hard to update after purchase.",
+   "sector": "PQC hardware",
+   "stance": "watch",
+   "sym": "LAES",
+   "target": "",
+   "updated": "2026-12-14",
+   "watch": [
+    "Production orders vs announcements"
+   ]
+  },
+  {
+   "bear": [
+    "Fixed-function chips may be cheaper once the standards settle",
+    "Demand may go to large chipmakers"
+   ],
+   "bull": [
+    "FPGAs can be updated if standards change again (HQC selected March 2025)",
+    "Hardware roots of trust are an NSA priority"
+   ],
+   "conviction": 2,
+   "id": "LSCC",
+   "name": "Lattice Semiconductor",
+   "one": "Reprogrammable FPGAs for device security and roots of trust while the standards are still moving.",
+   "sector": "PQC hardware",
+   "stance": "watch",
+   "sym": "LSCC",
+   "target": "",
+   "updated": "2026-12-14",
+   "watch": [
+    "PQC design wins turning into revenue"
+   ]
+  },
+  {
+   "bear": [
+    "About 176x forward earnings",
+    "About 41x trailing sales"
+   ],
+   "bull": [],
+   "conviction": 2,
+   "id": "NET",
+   "name": "Cloudflare",
+   "one": "Hit an all-time high on the PQC news and is priced for a lot of growth.",
+   "sector": "Cybersecurity software",
+   "stance": "neutral",
+   "sym": "NET",
+   "target": "",
+   "updated": "2026-12-14",
+   "watch": [
+    "Whether the post-NSA move holds"
+   ]
+  },
+  {
+   "bear": [
+    "About 100x forward earnings vs a 59x average",
+    "Trailing sales multiple went from under 10x to about 29x",
+    "CyberArk was mostly paid in stock: adjusted net income +33% but adjusted EPS only +13% (Q1 FY27)",
+    "Burry short"
+   ],
+   "bull": [
+    "Sells firewalls, so it gains from a PQC hardware refresh",
+    "CEO expects an industry-wide hardware refresh cycle over two to three years"
+   ],
+   "conviction": 3,
+   "id": "PANW",
+   "name": "Palo Alto Networks",
+   "one": "Expensive and diluting through stock-funded M&A, though its firewall business also gains from the hardware refresh.",
+   "sector": "Cybersecurity software",
+   "stance": "bear",
+   "sym": "PANW",
+   "target": "",
+   "updated": "2026-12-14",
+   "watch": [
+    "Firewall unit growth vs price-driven growth",
+    "How PQC shows up in hardware bookings"
+   ]
+  },
+  {
+   "bear": [
+    "A design win isn't a production order",
+    "No SACA revenue, volume or margin guidance yet",
+    "Modern CPUs and better software may be enough for many workloads",
+    "Pull-forward demand can be followed by a slump"
+   ],
+   "bull": [
+    "SACA (Silicom Accelerated Crypto Adapter) is commercially available now (Dec 8)",
+    "Offloads conventional, hybrid and PQC crypto from the host CPU",
+    "Can be updated in the field as algorithms change (crypto-agility)",
+    "Already selected by network security and application delivery vendors for next-gen products",
+    "Small company, so a successful production ramp could be meaningful"
+   ],
+   "conviction": 4,
+   "id": "SILC",
+   "name": "Silicom",
+   "one": "A small component supplier whose FPGA crypto card can ship inside other vendors' appliances during the PQC replacement cycle.",
+   "sector": "PQC hardware",
+   "stance": "bull",
+   "sym": "SILC",
+   "target": "",
+   "updated": "2026-12-14",
+   "watch": [
+    "Customers moving from testing into production",
+    "Other vendors adopting the card",
+    "Any SACA revenue disclosure"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "author": "@rk8215 on X",
+   "body": "## The big idea in one minute\n- **Encryption** is the math that keeps data secret. Think of it as the lock on your messages and bank logins.\n- Powerful **quantum computers** may one day be able to pick today’s locks. So experts designed new, stronger locks called **post-quantum cryptography (PQC)**. NIST, the US standards body, approved them in August 2024.\n- In late 2026, the US National Security Agency (NSA), Anthropic and OpenAI all said the same thing: switch to the new locks **sooner**.\n- Switching isn’t always a simple software update. Some equipment has chips that can’t run the new math, so the whole device has to be replaced. **That means more hardware sales.**\n- Meanwhile, the well-known cybersecurity software stocks are already very expensive. So the better opportunity may be in smaller hardware companies.\n\n## What happened (late 2026)\n- **Nov 30:** Reuters reported that security firms were so overloaded by AI-powered hacks that they were turning victims away. The same day, Anthropic published research on the math behind the new PQC standards.\n- **Dec 2:** The NSA told operators of US national security systems, and the companies that supply them, to speed up the move to PQC. Nine big tech companies backed it.\n- **Dec 5:** Anthropic and OpenAI said their unreleased AI models had found weaknesses in some *older* encryption (not the new PQC standards). Both moved their own upgrade plans forward to the first half of 2027.\n- **How the stocks reacted:** big software names jumped. $PANW and $NET hit record highs, and $CRWD rose sharply. Some of those gains have since faded, while small PQC hardware companies kept getting attention.\n\n## Why the big software stocks look expensive\n- **Forward P/E** is how many dollars you pay for each $1 of profit the company is expected to make next year.\n- $CRWD trades at about **150x**, compared with an average of about 110x in past years.\n- $PANW trades at about **100x**, compared with about 59x.\n- $NET trades at about **176x**, compared with about 190x (2022–2025).\n- Most of this year’s gains came from investors paying higher prices for the same profits, not from profits growing. For example, $PANW went from under 10x its yearly sales to about 29x, and $CRWD went from under 20x to about 41.5x.\n- **A simple example:** you buy at 150x. Profit per share grows 25% every year for five years, more than tripling. But if investors later pay only 50x, you earn about **0.3% a year**. A great company can still be a poor investment if you pay too much for it.\n\n## Watch out for new shares (dilution)\n- Both companies are buying other businesses with their own shares instead of cash.\n- When a company issues new shares, each existing share owns a smaller slice of the profit. This is called **dilution**.\n- Palo Alto paid for CyberArk mostly in shares. In its latest quarter, total profit grew 33%, but profit **per share** grew only 13%.\n- CrowdStrike plans to buy Zscaler for $43.9B, paid entirely in shares. That would add a lot of new shares.\n- On Dec 8, the well-known investor **Michael Burry** said he is **short** both stocks, which means he is betting they fall.\n\n## More attacks doesn’t mean more software sales\n- The research firm Gartner expects the world to spend **$247.5B** on security this year (+13.6%), and 11.2% more next year.\n- Many security firms saw attacks rise **30–100%** in October. Palo Alto’s CEO said: “We have never seen a threat environment like this before.”\n- AI makes old attack methods cheaper, faster and more persistent.\n- Budgets will keep growing, but twice the attacks does **not** mean twice the software revenue. The bigger question is **what** companies will spend the money on.\n\n## Why encryption is a different kind of problem\n- Security software helps you **spot and stop** attackers, but it can’t fix weak math. If the lock itself is weak, you have to change the lock.\n- The new PQC standards (ML-KEM for sharing secret keys; ML-DSA and SLH-DSA for digital signatures) run on normal computers. **No quantum computer is needed** for this spending to start.\n- **Harvest now, decrypt later:** hackers steal encrypted data today and wait until they can unlock it in the future. That’s why the switch has to start now.\n- Many devices stay in use for 10 years. If the chip that checks software updates can’t use the new math, the **whole device** may need replacing, even if everything else still works.\n\n## The hardware replacement cycle\n- **Deadlines:** from Jan 1, 2027, new equipment for US national security systems must support CNSA 2.0, the NSA’s set of quantum-safe algorithms. Older equipment that can’t must be phased out by the end of 2030. This applies to those government systems, not to every company, but others often follow.\n- The NSA said to prioritize chips that sign and check firmware, and “hardware roots of trust”, because these “may be difficult or impossible to update after acquisition.”\n- In September, Gartner raised its 2027 growth forecast for **firewall equipment** from 7.8% to **13.4%**. It was the only one of 41 security categories to be raised, and that happened *before* the December news. (Part of the increase also comes from higher memory chip prices.)\n- Palo Alto’s CEO said: “There’s going to be an entire refresh cycle in the hardware industry.” He compared it to Y2K and expects it to take two to three years.\n\n## How early replacement boosts sales (simple math)\n- Imagine 10,000 devices, each replaced every five years. That’s about **2,000** bought per year.\n- Now 1,000 more devices that were due for replacement in 2029–2030 get replaced in 2027 instead. That year, **3,000** are bought, a **50% jump**, even though no more devices are in use.\n- The catch: these are future sales moved earlier, so later years could be weaker.\n- Still, hardware makers pay for design and testing up front, so extra volume can boost profits a lot.\n- **Three sources of demand:** (1) replacing old devices early, which is mostly a matter of timing; (2) adding helper chips (accelerators) to existing systems; (3) putting stronger chips into devices that would be bought anyway. The second and third can last beyond the first wave.\n\n## The new encryption needs more computing power\n- During the switch, many systems use **hybrid** encryption: the old lock and the new lock together. That means more work and bigger messages.\n- For example, an old-style key is **32 bytes**, while a hybrid key is **1,216 bytes**. That’s 38 times bigger, though only for the step that starts a secure connection.\n- A single user won’t notice. But a device handling thousands of new connections every second can slow down. **Accelerator** chips take this work off the main processor, just as SSL/TLS accelerators did when encrypted websites became normal.\n- The catch: today’s processors may be fast enough for many jobs.\n\n## Why reprogrammable chips (FPGAs) matter\n- An **FPGA** is a chip that can be **reprogrammed after it’s made**.\n- PQC standards are still changing: NIST picked another algorithm, HQC, in March 2025. With an FPGA, a manufacturer can update the chip instead of designing a new one or replacing the device.\n- This flexibility is called **crypto-agility**. Ordinary chips can run PQC too, and fixed-purpose chips may be cheaper once the standards settle. But the option to update later is worth paying for now.\n\n## Companies to know\n- $LSCC Lattice Semiconductor and $LAES SEALSQ: security chips and hardware roots of trust inside devices.\n- $SILC Silicom: accelerator cards that do the heavy encryption work.\n- $FFIV F5 and $ATEN A10 Networks: equipment that manages and protects app and network traffic.\n- $ADTN Adtran: quantum-safe fiber-optic networking between data centers.\n- These companies solve **different** problems. Don’t treat them all as the same “quantum stock.”\n- For example, on Dec 4 A10 said it already supports hybrid PQC in software and plans to add hardware support in 2027. Supporting the math is one step. Running it fast at large scale is another.\n\n## Top pick: Silicom ($SILC)\n- Dec 8: Silicom said its **SACA** card (Silicom Accelerated Crypto Adapter) is available to buy now.\n- The card uses an FPGA to take old, hybrid and PQC encryption work off the main processor, and it can be updated later as standards change.\n- Most important: network security and app delivery companies have already **chosen** SACA for their next products. Silicom doesn’t have to sell to every business itself, because its card goes inside other makers’ equipment.\n- **Be careful:** being chosen (a “design win”) is not the same as getting real orders. Silicom hasn’t said how much money SACA will bring in, how many it will ship, or what its margins will be.\n- What to watch: customers moving from testing into production, and more companies using the card. Silicom is small, so success could matter a lot.\n\n## How big could this be?\n- 0.1% of the $247.5B security market is about **$248M**. 0.5% is about **$1.24B**, and 1% is about **$2.48B**.\n- This isn’t a forecast. Some of the money may come from networking or data center budgets, and a chip inside an appliance shouldn’t be counted twice.\n- The point: a **tiny** shift in spending could be **huge** for small suppliers.\n\n## Risks: what would prove this wrong\n- Most of the switch can be done with **software alone**, and today’s processors are good enough. (The NSA itself says PQC can often run on existing hardware.)\n- Software platforms may become **more** valuable. Companies have to find where old encryption is used, manage certificates and track their progress, and those are all software jobs.\n- Higher firewall spending forecasts may not turn into more devices sold.\n- The money may go to **big** chipmakers instead of small specialists.\n- If hardware stocks rise too far, the good news may already be in the price.\n\n## What to watch in 2027\n- Companies replacing equipment earlier than usual.\n- Gartner and others raising their hardware spending forecasts again.\n- Equipment makers talking about how fast their gear can encrypt (“cryptographic throughput”).\n- Small suppliers reporting **real production orders**, not just tests and design wins.\n\n## Bottom line\n- The threat is real and security spending will keep growing. The market is right about that.\n- But the big software stocks are expensive and issuing lots of new shares.\n- The next wave of spending may lean more toward **hardware**: new devices, accelerator chips and secure chips. Even a small shift could make a big difference for small companies like Silicom.\n\n## Words to know\n- **Encryption / cryptography:** math that scrambles data so only the right person can read it.\n- **Quantum computer:** a new kind of computer that could one day break today’s encryption.\n- **PQC (post-quantum cryptography):** new encryption designed to stay safe even against quantum computers.\n- **NIST / NSA / CNSA 2.0:** NIST sets US technology standards. The NSA is the US national security agency. CNSA 2.0 is the NSA’s list of required quantum-safe algorithms.\n- **Forward P/E:** stock price ÷ expected profit per share next year. Higher means more expensive.\n- **Price-to-sales (P/S):** company value ÷ a year’s sales.\n- **Multiple expansion:** a stock rises because investors pay a higher P/E, not because profits grew.\n- **EPS (earnings per share):** profit ÷ number of shares.\n- **Dilution:** new shares mean each existing share owns a smaller piece of the company.\n- **Short selling:** betting that a stock will go down.\n- **Firmware:** the built-in software that runs a device.\n- **Hardware root of trust:** a secure chip that checks that a device and its updates are genuine.\n- **Firewall:** a device that filters network traffic to block attacks.\n- **Accelerator:** a helper chip that does one job, such as encryption, faster than the main processor.\n- **FPGA:** a chip that can be reprogrammed after it’s made.\n- **Crypto-agility:** being able to switch encryption methods easily.\n- **Hybrid encryption:** using old and new encryption together during the switch.\n- **Design win:** a customer picks your part for a future product. It isn’t a sales order yet.\n- **Pull-forward demand:** future purchases happening earlier, which can mean weaker sales later.",
+   "bodyTh": "## สรุปใจความใน 1 นาที\n- **การเข้ารหัส (Encryption)** คือคณิตศาสตร์ที่ใช้เก็บข้อมูลให้เป็นความลับ เปรียบเหมือนกุญแจที่ล็อกข้อความและการล็อกอินธนาคารของเรา\n- ในอนาคต **ควอนตัมคอมพิวเตอร์ (Quantum computer)** ที่ทรงพลังอาจไขกุญแจแบบปัจจุบันได้ ผู้เชี่ยวชาญจึงออกแบบกุญแจแบบใหม่ที่แข็งแรงกว่า เรียกว่า **การเข้ารหัสหลังยุคควอนตัม (PQC)** ซึ่ง NIST หน่วยงานกำหนดมาตรฐานของสหรัฐฯ รับรองแล้วเมื่อสิงหาคม 2024\n- ปลายปี 2026 ทั้งสำนักงานความมั่นคงแห่งชาติสหรัฐฯ (NSA), Anthropic และ OpenAI ต่างพูดตรงกันว่า ให้เปลี่ยนไปใช้กุญแจแบบใหม่ **ให้เร็วขึ้น**\n- การเปลี่ยนไม่ได้ทำได้ด้วยการอัปเดตซอฟต์แวร์เสมอไป อุปกรณ์บางชิ้นมีชิปที่รันคณิตศาสตร์แบบใหม่ไม่ได้ จึงต้องเปลี่ยนทั้งเครื่อง **ซึ่งหมายถึงยอดขายฮาร์ดแวร์ที่เพิ่มขึ้น**\n- ขณะเดียวกัน หุ้นซอฟต์แวร์ความปลอดภัยไซเบอร์ชื่อดังก็แพงมากแล้ว โอกาสที่ดีกว่าจึงอาจอยู่ที่บริษัทฮาร์ดแวร์ขนาดเล็ก\n\n## เกิดอะไรขึ้นบ้าง (ปลายปี 2026)\n- **30 พ.ย.:** Reuters รายงานว่าบริษัทด้านความปลอดภัยงานล้นมือจากการโจมตีที่ใช้ AI จนต้องปฏิเสธเหยื่อที่ถูกแฮก วันเดียวกัน Anthropic เผยแพร่งานวิจัยเรื่องคณิตศาสตร์เบื้องหลังมาตรฐาน PQC\n- **2 ธ.ค.:** NSA แนะนำให้ผู้ดูแลระบบความมั่นคงแห่งชาติของสหรัฐฯ และบริษัทที่ขายอุปกรณ์ให้ เร่งเปลี่ยนไปใช้ PQC โดยมีบริษัทเทคโนโลยีใหญ่ 9 แห่งสนับสนุน\n- **5 ธ.ค.:** Anthropic และ OpenAI เผยว่าโมเดล AI ที่ยังไม่เปิดตัวพบจุดอ่อนในการเข้ารหัส *แบบเก่า* บางระบบ (ไม่ใช่มาตรฐาน PQC ใหม่) ทั้งสองบริษัทเลื่อนแผนอัปเกรดของตัวเองให้เร็วขึ้นเป็นครึ่งแรกของปี 2027\n- **ตลาดหุ้นตอบสนองอย่างไร:** หุ้นซอฟต์แวร์ใหญ่พุ่งขึ้น $PANW และ $NET ทำจุดสูงสุดใหม่ ส่วน $CRWD ขึ้นแรง ต่อมาบางส่วนก็ย่อลง ขณะที่หุ้นฮาร์ดแวร์ PQC ขนาดเล็กยังได้รับความสนใจต่อเนื่อง\n\n## ทำไมหุ้นซอฟต์แวร์ใหญ่ดูแพง\n- **Forward P/E** คือ เราต้องจ่ายเงินกี่ดอลลาร์ เพื่อซื้อกำไร 1 ดอลลาร์ที่คาดว่าบริษัทจะทำได้ในปีหน้า\n- $CRWD: ประมาณ **150 เท่า** เทียบกับค่าเฉลี่ยในอดีตราว 110 เท่า\n- $PANW: ประมาณ **100 เท่า** เทียบกับค่าเฉลี่ยราว 59 เท่า\n- $NET: ประมาณ **176 เท่า** เทียบกับค่าเฉลี่ยราว 190 เท่า (ปี 2022–2025)\n- ผลตอบแทนส่วนใหญ่ปีนี้มาจากนักลงทุนยอมจ่ายแพงขึ้นสำหรับกำไรเท่าเดิม ไม่ใช่จากกำไรที่โตขึ้น เช่น $PANW จากต่ำกว่า 10 เท่าของยอดขายต่อปี เป็นราว 29 เท่า และ $CRWD จากต่ำกว่า 20 เท่า เป็นราว 41.5 เท่า\n- **ตัวอย่างง่าย ๆ:** ซื้อที่ 150 เท่า กำไรต่อหุ้นโต 25% ทุกปีเป็นเวลา 5 ปี (กำไรเพิ่มขึ้นกว่า 3 เท่า) แต่ถ้าวันหนึ่งนักลงทุนยอมจ่ายแค่ 50 เท่า ผลตอบแทนจะเหลือเพียงราว **0.3% ต่อปี** บริษัทที่ดีก็อาจเป็นการลงทุนที่ไม่ดีได้ ถ้าเราซื้อแพงเกินไป\n\n## ระวังการออกหุ้นใหม่ (Dilution)\n- ทั้งสองบริษัทซื้อกิจการอื่นโดยจ่ายเป็นหุ้นของตัวเองแทนเงินสด\n- เมื่อบริษัทออกหุ้นใหม่ หุ้นเดิมแต่ละหุ้นจะได้ส่วนแบ่งกำไรน้อยลง เรียกว่า **การลดสัดส่วน (Dilution)**\n- Palo Alto จ่ายค่าซื้อ CyberArk ส่วนใหญ่เป็นหุ้น ไตรมาสล่าสุดกำไรรวมโต 33% แต่กำไร **ต่อหุ้น** โตเพียง 13%\n- CrowdStrike วางแผนซื้อ Zscaler มูลค่า 43,900 ล้านดอลลาร์ โดยจ่ายเป็นหุ้นทั้งหมด ซึ่งจะเพิ่มจำนวนหุ้นอย่างมาก\n- วันที่ 8 ธ.ค. **Michael Burry** นักลงทุนชื่อดัง เปิดเผยว่าเขา **Short** หุ้นทั้งสองตัว หมายถึงเดิมพันว่าราคาจะลง\n\n## การโจมตีเพิ่ม ไม่ได้แปลว่ายอดขายซอฟต์แวร์จะเพิ่มตาม\n- Gartner บริษัทวิจัย คาดว่าปีนี้ทั่วโลกจะใช้จ่ายด้านความปลอดภัย **247,500 ล้านดอลลาร์** (+13.6%) และปีหน้าเพิ่มอีก 11.2%\n- บริษัทความปลอดภัยหลายแห่งพบการโจมตีเพิ่มขึ้น **30–100%** ในเดือนตุลาคม CEO ของ Palo Alto บอกว่า “เราไม่เคยเห็นสถานการณ์ภัยคุกคามแบบนี้มาก่อน”\n- AI ทำให้วิธีโจมตีแบบเดิมถูกลง เร็วขึ้น และต่อเนื่องมากขึ้น\n- งบประมาณจะเพิ่มขึ้นต่อไป แต่การโจมตีเพิ่ม 2 เท่า **ไม่ได้** แปลว่ารายได้ซอฟต์แวร์จะเพิ่ม 2 เท่า คำถามที่สำคัญกว่าคือ บริษัทจะใช้เงินไปกับ **อะไร**\n\n## ทำไมการเข้ารหัสเป็นปัญหาคนละแบบ\n- ซอฟต์แวร์ความปลอดภัยช่วย **ตรวจจับและหยุด** ผู้โจมตี แต่แก้คณิตศาสตร์ที่อ่อนแอไม่ได้ ถ้าตัวกุญแจอ่อนแอ ก็ต้องเปลี่ยนกุญแจ\n- มาตรฐาน PQC ใหม่ (ML-KEM สำหรับแลกเปลี่ยนกุญแจลับ, ML-DSA และ SLH-DSA สำหรับลายเซ็นดิจิทัล) ทำงานบนคอมพิวเตอร์ทั่วไปได้ **ไม่ต้องรอให้มีควอนตัมคอมพิวเตอร์** การใช้จ่ายนี้ก็เริ่มได้แล้ว\n- **เก็บไว้ก่อน ถอดรหัสทีหลัง (Harvest now, decrypt later):** แฮกเกอร์ขโมยข้อมูลที่เข้ารหัสไว้ตั้งแต่วันนี้ แล้วรอถอดรหัสในอนาคต การเปลี่ยนจึงต้องเริ่มตั้งแต่ตอนนี้\n- อุปกรณ์หลายชิ้นใช้งานนานถึง 10 ปี ถ้าชิปที่ตรวจสอบการอัปเดตซอฟต์แวร์ใช้คณิตศาสตร์แบบใหม่ไม่ได้ อาจต้องเปลี่ยน **ทั้งเครื่อง** แม้ส่วนอื่นจะยังใช้งานได้ดี\n\n## วงจรการเปลี่ยนฮาร์ดแวร์\n- **เส้นตาย:** ตั้งแต่ 1 ม.ค. 2027 อุปกรณ์ใหม่สำหรับระบบความมั่นคงแห่งชาติของสหรัฐฯ ต้องรองรับ CNSA 2.0 (ชุดอัลกอริทึมที่ทนต่อควอนตัมของ NSA) อุปกรณ์เก่าที่ไม่รองรับต้องเลิกใช้ภายในสิ้นปี 2030 กฎนี้ใช้กับระบบของรัฐเหล่านั้น ไม่ใช่ทุกบริษัท แต่ภาคเอกชนมักทำตาม\n- NSA ให้ความสำคัญกับชิปที่เซ็นและตรวจสอบเฟิร์มแวร์ และ “Hardware root of trust” เพราะสิ่งเหล่านี้ “อาจอัปเดตได้ยากหรือทำไม่ได้เลยหลังซื้อมาแล้ว”\n- เดือนกันยายน Gartner ปรับคาดการณ์การเติบโตของ **อุปกรณ์ไฟร์วอลล์** ปี 2027 จาก 7.8% เป็น **13.4%** เป็นหมวดเดียวจาก 41 หมวดที่ถูกปรับขึ้น และเกิดขึ้น *ก่อน* ข่าวเดือนธันวาคม (ส่วนหนึ่งมาจากราคาชิปหน่วยความจำที่สูงขึ้นด้วย)\n- CEO ของ Palo Alto กล่าวว่า “จะเกิดวงจรการเปลี่ยนอุปกรณ์ครั้งใหญ่ทั้งอุตสาหกรรมฮาร์ดแวร์” เขาเปรียบเทียบกับ Y2K และคาดว่าจะใช้เวลา 2–3 ปี\n\n## การเปลี่ยนเครื่องเร็วขึ้นช่วยยอดขายอย่างไร (คณิตศาสตร์ง่าย ๆ)\n- สมมติมีอุปกรณ์ 10,000 เครื่อง เปลี่ยนทุก 5 ปี แปลว่าซื้อใหม่ปีละประมาณ **2,000** เครื่อง\n- ถ้ามีอีก 1,000 เครื่องที่ควรเปลี่ยนในปี 2029–2030 ต้องเปลี่ยนในปี 2027 แทน ปีนั้นจะซื้อ **3,000** เครื่อง **เพิ่มขึ้น 50%** ทั้งที่จำนวนเครื่องที่ใช้งานอยู่ไม่ได้เพิ่ม\n- ข้อควรระวัง: นี่คือยอดขายในอนาคตที่ถูกดึงมาก่อน ปีต่อ ๆ ไปอาจขายได้น้อยลง\n- แต่บริษัทฮาร์ดแวร์ลงทุนออกแบบและทดสอบไว้ล่วงหน้าแล้ว ยอดขายที่เพิ่มขึ้นจึงช่วยเพิ่มกำไรได้มาก\n- **แหล่งความต้องการ 3 แบบ:** (1) เปลี่ยนอุปกรณ์เก่าเร็วขึ้น ซึ่งส่วนใหญ่เป็นเรื่องจังหวะเวลา (2) เพิ่มชิปช่วยประมวลผล (Accelerator) ในระบบเดิม (3) ใส่ชิปที่แรงขึ้นในอุปกรณ์ที่จะซื้ออยู่แล้ว ข้อ 2 และ 3 อาจอยู่ได้นานกว่าคลื่นแรก\n\n## การเข้ารหัสแบบใหม่ใช้พลังประมวลผลมากขึ้น\n- ระหว่างช่วงเปลี่ยนผ่าน หลายระบบใช้การเข้ารหัสแบบ **ไฮบริด** คือใช้กุญแจเก่าและกุญแจใหม่พร้อมกัน ทำให้ต้องประมวลผลมากขึ้นและข้อความใหญ่ขึ้น\n- ตัวอย่าง: กุญแจแบบเก่ามีขนาด **32 ไบต์** ส่วนกุญแจแบบไฮบริดมีขนาด **1,216 ไบต์** ใหญ่ขึ้น 38 เท่า (เฉพาะขั้นตอนเริ่มการเชื่อมต่อที่ปลอดภัย)\n- ผู้ใช้คนเดียวจะไม่รู้สึก แต่อุปกรณ์ที่รับการเชื่อมต่อใหม่หลายพันครั้งต่อวินาทีอาจช้าลง ชิป **Accelerator** ช่วยรับงานนี้ไปจากหน่วยประมวลผลหลัก เหมือนที่เคยเกิดกับ SSL/TLS ตอนที่เว็บไซต์เข้ารหัสกลายเป็นเรื่องปกติ\n- ข้อควรระวัง: หน่วยประมวลผลปัจจุบันอาจเร็วพอสำหรับงานหลายประเภทแล้ว\n\n## ทำไมชิปที่โปรแกรมใหม่ได้ (FPGA) จึงสำคัญ\n- **FPGA** คือชิปที่ **โปรแกรมใหม่ได้หลังผลิตเสร็จ**\n- มาตรฐาน PQC ยังเปลี่ยนแปลงอยู่ NIST เพิ่งเลือกอัลกอริทึม HQC เพิ่มอีกตัวเมื่อมีนาคม 2025 ถ้าใช้ FPGA ผู้ผลิตสามารถอัปเดตชิปได้ โดยไม่ต้องออกแบบชิปใหม่หรือเปลี่ยนอุปกรณ์\n- ความยืดหยุ่นนี้เรียกว่า **Crypto-agility** ชิปทั่วไปก็รัน PQC ได้ และชิปเฉพาะทางอาจถูกกว่าเมื่อมาตรฐานนิ่งแล้ว แต่ทางเลือกที่จะอัปเดตได้ในอนาคตก็คุ้มที่จะจ่ายตั้งแต่ตอนนี้\n\n## บริษัทที่ควรรู้จัก\n- $LSCC Lattice Semiconductor และ $LAES SEALSQ: ชิปความปลอดภัยและ Hardware root of trust ภายในอุปกรณ์\n- $SILC Silicom: การ์ด Accelerator ที่รับงานเข้ารหัสหนัก ๆ\n- $FFIV F5 และ $ATEN A10 Networks: อุปกรณ์จัดการและปกป้องทราฟฟิกของแอปและเครือข่าย\n- $ADTN Adtran: เครือข่ายใยแก้วนำแสงที่ปลอดภัยจากควอนตัม สำหรับเชื่อมดาต้าเซ็นเตอร์\n- แต่ละบริษัทแก้ปัญหา **คนละแบบ** อย่าเหมารวมว่าเป็น “หุ้นควอนตัม” เหมือนกันหมด\n- ตัวอย่าง: วันที่ 4 ธ.ค. A10 ประกาศว่ารองรับ PQC แบบไฮบริดในซอฟต์แวร์แล้ว และวางแผนรองรับในฮาร์ดแวร์ปี 2027 การรองรับคณิตศาสตร์แบบใหม่เป็นขั้นแรก การรันให้เร็วในปริมาณมากเป็นอีกขั้นหนึ่ง\n\n## หุ้นเด่น: Silicom ($SILC)\n- 8 ธ.ค.: Silicom ประกาศว่าการ์ด **SACA** (Silicom Accelerated Crypto Adapter) พร้อมขายแล้ว\n- การ์ดนี้ใช้ FPGA รับงานเข้ารหัสแบบเก่า แบบไฮบริด และ PQC ไปจากหน่วยประมวลผลหลัก และอัปเดตได้ภายหลังเมื่อมาตรฐานเปลี่ยน\n- ที่สำคัญที่สุด: บริษัทด้านความปลอดภัยเครือข่ายและ Application delivery ได้ **เลือก** SACA สำหรับผลิตภัณฑ์รุ่นถัดไปแล้ว Silicom ไม่ต้องขายให้ทุกบริษัทเอง เพราะการ์ดจะอยู่ในอุปกรณ์ของผู้ผลิตรายอื่น\n- **ข้อควรระวัง:** การถูกเลือก (Design win) ยังไม่ใช่คำสั่งซื้อจริง Silicom ยังไม่ได้บอกว่า SACA จะสร้างรายได้เท่าไร จะส่งมอบกี่ชิ้น หรือมีอัตรากำไรเท่าไร\n- สิ่งที่ต้องติดตาม: ลูกค้าเปลี่ยนจากช่วงทดสอบไปสู่การผลิตจริง และมีบริษัทอื่นมาใช้การ์ดเพิ่ม Silicom เป็นบริษัทเล็ก ถ้าสำเร็จจะส่งผลต่อบริษัทมาก\n\n## โอกาสนี้ใหญ่แค่ไหน\n- 0.1% ของตลาดความปลอดภัย 247,500 ล้านดอลลาร์ ประมาณ **248 ล้านดอลลาร์** ถ้า 0.5% ประมาณ **1,240 ล้านดอลลาร์** และ 1% ประมาณ **2,480 ล้านดอลลาร์**\n- นี่ไม่ใช่การคาดการณ์ เงินบางส่วนอาจมาจากงบเครือข่ายหรือดาต้าเซ็นเตอร์ และชิปที่อยู่ในอุปกรณ์ไม่ควรนับซ้ำสองครั้ง\n- ประเด็นคือ การเปลี่ยนแปลงการใช้จ่ายเพียง **เล็กน้อย** อาจมีความหมาย **มาก** สำหรับซัพพลายเออร์รายเล็ก\n\n## ความเสี่ยง: อะไรจะทำให้มุมมองนี้ผิด\n- การเปลี่ยนส่วนใหญ่ทำได้ด้วย **ซอฟต์แวร์อย่างเดียว** และหน่วยประมวลผลปัจจุบันก็ดีพอ (NSA เองบอกว่า PQC มักรันบนฮาร์ดแวร์เดิมได้)\n- แพลตฟอร์มซอฟต์แวร์อาจมีค่า **มากขึ้น** เพราะบริษัทต้องหาว่าใช้การเข้ารหัสแบบเก่าอยู่ที่ไหน จัดการใบรับรอง และติดตามความคืบหน้า ซึ่งล้วนเป็นงานของซอฟต์แวร์\n- คาดการณ์การใช้จ่ายไฟร์วอลล์ที่สูงขึ้น อาจไม่ได้กลายเป็นจำนวนเครื่องที่ขายได้มากขึ้น\n- เงินอาจไหลไปที่บริษัทชิป **ขนาดใหญ่** แทนบริษัทเฉพาะทางขนาดเล็ก\n- ถ้าหุ้นฮาร์ดแวร์ขึ้นไปมากเกินไป ราคาอาจสะท้อนข่าวดีไปหมดแล้ว\n\n## สิ่งที่ต้องติดตามในปี 2027\n- บริษัทต่าง ๆ เปลี่ยนอุปกรณ์เร็วกว่าปกติ\n- Gartner และสำนักวิจัยอื่นปรับเพิ่มคาดการณ์การใช้จ่ายฮาร์ดแวร์อีก\n- ผู้ผลิตอุปกรณ์พูดถึงความเร็วในการเข้ารหัส (Cryptographic throughput)\n- ซัพพลายเออร์รายเล็กรายงาน **คำสั่งซื้อเพื่อผลิตจริง** ไม่ใช่แค่การทดสอบหรือ Design win\n\n## สรุปท้าย\n- ภัยคุกคามมีจริง และการใช้จ่ายด้านความปลอดภัยจะเพิ่มขึ้นต่อไป ตลาดมองถูกในเรื่องนี้\n- แต่หุ้นซอฟต์แวร์ใหญ่ราคาแพง และกำลังออกหุ้นใหม่จำนวนมาก\n- คลื่นการใช้จ่ายรอบถัดไปอาจเอียงไปทาง **ฮาร์ดแวร์** มากขึ้น ทั้งอุปกรณ์ใหม่ ชิป Accelerator และชิปความปลอดภัย การเปลี่ยนแปลงเพียงเล็กน้อยก็อาจสร้างความแตกต่างอย่างมากให้บริษัทเล็กอย่าง Silicom\n\n## คำศัพท์ที่ควรรู้\n- **การเข้ารหัส (Encryption / Cryptography):** คณิตศาสตร์ที่ทำให้ข้อมูลอ่านได้เฉพาะคนที่มีสิทธิ์\n- **ควอนตัมคอมพิวเตอร์ (Quantum computer):** คอมพิวเตอร์รูปแบบใหม่ที่วันหนึ่งอาจถอดรหัสแบบปัจจุบันได้\n- **PQC (Post-quantum cryptography):** การเข้ารหัสแบบใหม่ที่ออกแบบให้ปลอดภัยแม้เจอควอนตัมคอมพิวเตอร์\n- **NIST / NSA / CNSA 2.0:** NIST กำหนดมาตรฐานเทคโนโลยีของสหรัฐฯ, NSA คือหน่วยงานความมั่นคงแห่งชาติของสหรัฐฯ, CNSA 2.0 คือรายการอัลกอริทึมทนควอนตัมที่ NSA กำหนดให้ใช้\n- **Forward P/E:** ราคาหุ้น ÷ กำไรต่อหุ้นที่คาดว่าจะได้ในปีหน้า ยิ่งสูงยิ่งแพง\n- **P/S (Price-to-sales):** มูลค่าบริษัท ÷ ยอดขายต่อปี\n- **Multiple expansion:** หุ้นขึ้นเพราะนักลงทุนยอมจ่าย P/E สูงขึ้น ไม่ใช่เพราะกำไรเพิ่ม\n- **EPS (กำไรต่อหุ้น):** กำไร ÷ จำนวนหุ้น\n- **Dilution (การลดสัดส่วน):** หุ้นใหม่ทำให้หุ้นเดิมแต่ละหุ้นเป็นเจ้าของบริษัทน้อยลง\n- **Short selling:** การเดิมพันว่าราคาหุ้นจะลง\n- **เฟิร์มแวร์ (Firmware):** ซอฟต์แวร์ที่ฝังอยู่ในอุปกรณ์เพื่อควบคุมการทำงาน\n- **Hardware root of trust:** ชิปความปลอดภัยที่ตรวจว่าอุปกรณ์และการอัปเดตเป็นของแท้\n- **ไฟร์วอลล์ (Firewall):** อุปกรณ์กรองทราฟฟิกเครือข่ายเพื่อป้องกันการโจมตี\n- **Accelerator:** ชิปผู้ช่วยที่ทำงานเฉพาะอย่าง เช่นการเข้ารหัส ได้เร็วกว่าหน่วยประมวลผลหลัก\n- **FPGA:** ชิปที่โปรแกรมใหม่ได้หลังผลิตเสร็จ\n- **Crypto-agility:** ความสามารถในการเปลี่ยนวิธีเข้ารหัสได้ง่าย\n- **การเข้ารหัสแบบไฮบริด (Hybrid encryption):** ใช้การเข้ารหัสแบบเก่าและแบบใหม่ร่วมกันในช่วงเปลี่ยนผ่าน\n- **Design win:** ลูกค้าเลือกชิ้นส่วนของเราไปใช้ในผลิตภัณฑ์ในอนาคต แต่ยังไม่ใช่คำสั่งซื้อจริง\n- **Pull-forward demand:** การซื้อในอนาคตที่เกิดขึ้นเร็วกว่ากำหนด อาจทำให้ยอดขายช่วงหลังลดลง",
+   "date": "2026-12-14",
+   "id": "pqc-hardware-cycle",
+   "sectors": [
+    "PQC hardware",
+    "Cybersecurity software"
+   ],
+   "source": "https://x.com/rk8215/status/2131810885698191478",
+   "summary": "Hackers are using AI to attack more often, and the US government is pushing everyone to switch to new “quantum-safe” encryption sooner. Investors rushed into cybersecurity software stocks, which are now very expensive. This note argues the better opportunity may be the hardware companies that make the chips and cards the new encryption needs, especially Silicom (SILC).",
+   "summaryTh": "แฮกเกอร์ใช้ AI โจมตีถี่ขึ้น และรัฐบาลสหรัฐฯ กำลังเร่งให้ทุกฝ่ายเปลี่ยนไปใช้การเข้ารหัสแบบใหม่ที่ “ทนต่อควอนตัมคอมพิวเตอร์” ให้เร็วขึ้น นักลงทุนแห่ซื้อหุ้นซอฟต์แวร์ความปลอดภัยไซเบอร์จนราคาแพงมาก บทความนี้มองว่าโอกาสที่น่าสนใจกว่าอาจอยู่ที่บริษัทฮาร์ดแวร์ที่ผลิตชิปและการ์ดสำหรับการเข้ารหัสแบบใหม่ โดยเฉพาะ Silicom (SILC)",
+   "takes": [
+    {
+     "sym": "SILC",
+     "t": "Top pick. Its new SACA card does the heavy encryption work inside other companies’ security equipment, and it’s on sale now. Some equipment makers have already picked it. We still need to see real orders.",
+     "tTh": "หุ้นเด่นอันดับหนึ่ง การ์ด SACA ช่วยทำงานเข้ารหัสหนัก ๆ ภายในอุปกรณ์ความปลอดภัยของบริษัทอื่น และพร้อมขายแล้ว ผู้ผลิตอุปกรณ์บางรายเลือกใช้แล้ว แต่ยังต้องรอดูคำสั่งซื้อจริง"
+    },
+    {
+     "sym": "CRWD",
+     "t": "Great company, but very expensive: about 150x next year’s profit (it’s usually around 110x). It plans to buy Zscaler with $43.9B of new shares, which shrinks each shareholder’s slice. Michael Burry is betting the stock falls.",
+     "tTh": "บริษัทดี แต่แพงมาก ราว 150 เท่าของกำไรปีหน้า (ปกติราว 110 เท่า) วางแผนซื้อ Zscaler ด้วยหุ้นใหม่มูลค่า 43,900 ล้านดอลลาร์ ทำให้ส่วนแบ่งของผู้ถือหุ้นเดิมเล็กลง Michael Burry เดิมพันว่าราคาจะลง"
+    },
+    {
+     "sym": "PANW",
+     "t": "Very expensive: about 100x next year’s profit (it’s usually around 59x). It paid for CyberArk with shares, so total profit grew 33% but profit per share grew only 13%. On the plus side, it sells firewalls, so it can gain from the hardware upgrade wave.",
+     "tTh": "แพงมาก ราว 100 เท่าของกำไรปีหน้า (ปกติราว 59 เท่า) จ่ายค่าซื้อ CyberArk ด้วยหุ้น กำไรรวมจึงโต 33% แต่กำไรต่อหุ้นโตแค่ 13% ข้อดีคือบริษัทขายไฟร์วอลล์ด้วย จึงได้ประโยชน์จากคลื่นการเปลี่ยนฮาร์ดแวร์"
+    },
+    {
+     "sym": "NET",
+     "t": "Hit a record high on the news. It costs about 176x next year’s profit and 41x a year’s sales, so a lot of growth is already in the price.",
+     "tTh": "ทำจุดสูงสุดใหม่จากข่าวนี้ ราคาราว 176 เท่าของกำไรปีหน้า และ 41 เท่าของยอดขายต่อปี การเติบโตจำนวนมากจึงสะท้อนอยู่ในราคาแล้ว"
+    },
+    {
+     "sym": "LSCC",
+     "t": "Makes FPGAs, chips that can be reprogrammed after they’re made. That’s useful while encryption standards are still changing.",
+     "tTh": "ผลิต FPGA ชิปที่โปรแกรมใหม่ได้หลังผลิตเสร็จ มีประโยชน์ในช่วงที่มาตรฐานการเข้ารหัสยังเปลี่ยนแปลงอยู่"
+    },
+    {
+     "sym": "LAES",
+     "t": "Makes security chips that check a device and its updates are genuine. The NSA says this part is hard to upgrade later.",
+     "tTh": "ผลิตชิปความปลอดภัยที่ตรวจว่าอุปกรณ์และการอัปเดตเป็นของแท้ ซึ่ง NSA บอกว่าเป็นส่วนที่อัปเกรดภายหลังได้ยาก"
+    },
+    {
+     "sym": "FFIV",
+     "t": "Makes equipment that manages app traffic. The new, bigger encryption keys add work for these machines.",
+     "tTh": "ผลิตอุปกรณ์จัดการทราฟฟิกของแอป กุญแจเข้ารหัสแบบใหม่ที่ใหญ่ขึ้นทำให้อุปกรณ์เหล่านี้ทำงานหนักขึ้น"
+    },
+    {
+     "sym": "ATEN",
+     "t": "Already supports the new encryption in software, with hardware support planned for 2027.",
+     "tTh": "รองรับการเข้ารหัสแบบใหม่ในซอฟต์แวร์แล้ว และวางแผนรองรับในฮาร์ดแวร์ปี 2027"
+    },
+    {
+     "sym": "ADTN",
+     "t": "Protects data traveling over fiber-optic links between data centers from future quantum attacks.",
+     "tTh": "ปกป้องข้อมูลที่วิ่งผ่านสายใยแก้วนำแสงระหว่างดาต้าเซ็นเตอร์ จากการโจมตีด้วยควอนตัมคอมพิวเตอร์ในอนาคต"
+    }
+   ],
+   "tickers": [
+    "SILC",
+    "CRWD",
+    "PANW",
+    "NET",
+    "LSCC",
+    "LAES",
+    "FFIV",
+    "ATEN",
+    "ADTN"
+   ],
+   "title": "What happens when software alone is no longer enough?",
+   "updated": "2026-12-14"
+  }
+ ]
+}
