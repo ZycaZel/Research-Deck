@@ -269,7 +269,7 @@ function chips(){
 
 function home(v){
  if(!N.size&&!T.size){
-  v.innerHTML=`<div class="empty"><h2>Your library is empty</h2><ol class="steps"><li>Paste a write-up into a new note and tag the tickers and sectors it covers.</li><li>Add a profile for each ticker: stance, conviction, bull and bear case.</li><li>Type the ticker above and everything about it appears together.</li></ol><div class="act"><button class="pri" data-a="note">Write a note</button><button data-a="tick">Add a ticker</button></div>${remote?'':'<p class="muted">This site is read-only until a database is connected. See the README.</p>'}</div>`;return}
+  v.innerHTML=`<div class="empty"><h2>Your library is empty</h2><ol class="steps"><li>Paste a write-up into a new note and tag the tickers and sectors it covers.</li><li>Add a profile for each ticker: stance, conviction, bull and bear case.</li><li>Type the ticker above and everything about it appears together.</li></ol><div class="act"><button class="pri" data-a="note">Write a note</button><button data-a="tick">Add a ticker</button></div>${remote?'':'<p class="muted">This copy of the site is read-only. Add research in data/library.json; see the README.</p>'}</div>`;return}
  const ns=[...N.values()].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
  const secs=sectors(),syms=allSyms();
  const bySec=new Map();for(const [id,s] of syms){const t=T.get(id);const k=t?.sector?slug(t.sector):'';if(!bySec.has(k))bySec.set(k,[]);bySec.get(k).push([id,s])}
@@ -487,7 +487,7 @@ $('#bNote').onclick=()=>openN();$('#bTick').onclick=()=>openT();
 
 function askPw(){return new Promise(res=>{const d=$('#dL'),f=$('#fL');$('#lPw').value='';let done=false;const fin=v=>{if(done)return;done=true;f.onsubmit=null;d.onclose=null;res(v)};f.onsubmit=e=>{e.preventDefault();pw=$('#lPw').value;try{localStorage.setItem('rd-pw',pw)}catch{}fin(!!pw);d.close()};d.onclose=()=>fin(false);d.showModal()})}
 async function api(body){
- if(!remote){toast('This site is read-only until a database is connected (see the README)');return false}
+ if(!remote){toast('This copy of the site is read-only. Add research in data/library.json (see the README).');return false}
  if(!pw&&!(await askPw()))return false;
  try{const r=await fetch('api/library',{method:'POST',headers:{'content-type':'application/json','x-admin-password':pw},body:JSON.stringify(body)});
   if(r.status===401){pw='';try{localStorage.removeItem('rd-pw')}catch{}toast('Wrong password. Try again.');return false}

@@ -1,0 +1,45 @@
+// Daily price history for one ticker from Yahoo Finance's chart API.
+// Shared by api/prices.js (Vercel) and scripts/fetch-prices.mjs (GitHub Pages build).
+
+export const RANGES = new Set(['1y', '2y', '5y', '10y', 'max']);
+
+export class PriceError extends Error {
+  constructor(message, status) { super(message); this.status = status; }
+}
+
+export async function getPrices(symbol, range = '5y') {
+  const sym = String(symbol || '').toUpperCase().trim();
+  if (!/^[A-Z0-9.^=-]{1,15}$/.test(sym)) throw new PriceError('Bad ticker symbol', 400);
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=${RANGES.has(range) ? range : '5y'}&interval=1d`;
+
+  const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (research-deck)' } });
+  if (!r.ok) throw new PriceError(`Price source answered ${r.status}`, r.status === 404 ? 404 : 502);
+  const json = await r.json();
+  const x = json?.chart?.result?.[0];
+  const q = x?.indicators?.quote?.[0];
+  if (!x?.timestamp || !q) throw new PriceError('No price data for this symbol', 404);
+
+  const off = x.meta?.gmtoffset || 0;
+  const day = (t) => new Date((t + off) * 1000).toISOString().slice(0, 10);
+  const rows = new Map();
+  x.timestamp.forEach((t, i) => {
+    const o = q.open[i], h = q.high[i], l = q.low[i], c = q.close[i];
+    if ([o, h, l, c].some((v) => v == null) || c <= 0) return;
+    rows.set(day(t), [o, Math.max(h, o, c), Math.min(l, o, c), c, q.volume?.[i] || 0]);
+  });
+  const d = [...rows.keys()].sort().slice(-1500);
+  if (d.length < 2) throw new PriceError('Not enough price data', 404);
+
+  const col = (j) => d.map((k) => +rows.get(k)[j].toFixed(4));
+  return {
+    sym,
+    d,
+    o: col(0),
+    h: col(1),
+    l: col(2),
+    c: col(3),
+    v: d.map((k) => Math.round(rows.get(k)[4])),
+    updated: new Date().toISOString().slice(0, 10),
+    source: 'Yahoo Finance',
+  };
+}

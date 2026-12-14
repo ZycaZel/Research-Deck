@@ -1,0 +1,4 @@
+# Extra tickers to keep price charts for, one per line.
+# Tickers in your profiles and notes are included automatically.
+# Example:
+# AAPL

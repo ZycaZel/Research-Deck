@@ -6,7 +6,20 @@ Each ticker page also has a candlestick chart (TradingView Lightweight Charts) w
 
 Signals come from fixed rules applied to past prices. They are a timing aid, not investment advice.
 
-## Deploy on Vercel
+## Free hosting on GitHub Pages (recommended)
+
+1. On GitHub, open this repository's **Settings → Pages**.
+2. Under **Build and deployment → Source**, choose **GitHub Actions**.
+3. Open the **Actions** tab, choose **Deploy to GitHub Pages → Run workflow**. Pushing to `main` runs it as well.
+
+The site is then live at `https://<your-username>.github.io/research-deck/`.
+
+- **Prices** refresh every weekday after the US market closes (22:17 UTC) and on every push. Every ticker in your profiles and notes is included. To chart more tickers, add them to `data/watchlist.txt`.
+- **Research** comes from `data/library.json`. To add or change research, edit that file on GitHub (or ask Claude to) and commit. The site redeploys by itself.
+- **The website is read-only** on GitHub Pages, because Pages can't run the server functions that saving needs. For editing on the site and live prices, deploy on Vercel instead (below). The same repo works for both.
+- GitHub pauses scheduled workflows after 60 days without commits to the repo. If prices stop updating, run the workflow by hand from the Actions tab.
+
+## Deploy on Vercel (free Hobby plan, live prices and editing)
 
 1. On vercel.com choose **Add New → Project** and import this GitHub repository.
 2. Leave the framework preset on **Other**. There is no build step, so leave the build settings empty.
@@ -35,6 +48,9 @@ Edits made on the website are stored in Redis on top of `data/library.json`. Use
 | `data/library.json` | Ticker profiles and research notes that ship with the site |
 | `data/prices/*.json` | Price snapshots, used when live prices can't be loaded |
 | `api/prices.js` | Fetches five years of daily prices for any ticker from Yahoo Finance, cached for 15 minutes |
+| `scripts/yahoo.mjs` | Shared code that fetches daily prices from Yahoo Finance |
+| `scripts/fetch-prices.mjs` | Refreshes `data/prices/` for every ticker in the library and watchlist |
+| `.github/workflows/pages.yml` | Builds and deploys GitHub Pages, refreshes prices every weekday |
 | `api/library.js` | Reads edits from Upstash Redis and saves them after checking `ADMIN_PASSWORD` |
 
 ### Price sources
@@ -53,4 +69,4 @@ For each ticker the chart uses whichever of these is newest:
 
 ## Run locally
 
-Install the Vercel CLI and run `vercel dev`, so that the `api/` functions run too. Opening `index.html` through any static server also works, with snapshot prices and read-only data.
+To refresh the price snapshots: `node scripts/fetch-prices.mjs`. Install the Vercel CLI and run `vercel dev`, so that the `api/` functions run too. Opening `index.html` through any static server also works, with snapshot prices and read-only data.
