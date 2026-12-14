@@ -1,6 +1,32 @@
 {
  "tickers": [
   {
+   "id": "AAOI",
+   "sym": "AAOI",
+   "name": "Applied Optoelectronics, Inc.",
+   "sector": "Optical components for AI",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Optical transceiver maker with revenue up 128% in Q3 2026 and a $1 to $1.5 billion 1.6T deal; supply constraints and heavy capex.",
+   "bull": [
+    "1.6T deal",
+    "Capacity"
+   ],
+   "bear": [
+    "Supply constraints",
+    "Customer concentration",
+    "Cash burn"
+   ],
+   "watch": [
+    "Q4 revenue",
+    "DSP supply"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
    "id": "AAON",
    "sym": "AAON",
    "name": "AAON, Inc.",
@@ -210,6 +236,32 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "AMD",
+   "sym": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "sector": "AI semiconductors",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "CPU and GPU maker whose data center revenue nearly doubled in Q3 2026 with the MI450 launch; guiding to about $17 billion in Q4; stock up about 108% in a year.",
+   "bull": [
+    "MI450 and Helios ramp",
+    "EPYC share gains"
+   ],
+   "bear": [
+    "Execution on the Q4 ramp",
+    "Nvidia competition",
+    "Valuation"
+   ],
+   "watch": [
+    "Q4 revenue",
+    "MI450 shipments"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
    "id": "AMKR",
    "sym": "AMKR",
    "name": "Amkor Technology, Inc.",
@@ -315,6 +367,32 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "APLD",
+   "sym": "APLD",
+   "name": "Applied Digital Corporation",
+   "sector": "AI data center development",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "AI data center builder (Polaris Forge campuses leased to CoreWeave and a hyperscaler) with about $16 billion of contracted leases; heavy debt; stock down about 53% in a year.",
+   "bull": [
+    "New buildings coming online",
+    "Hyperscaler tenant"
+   ],
+   "bear": [
+    "Tenant concentration (CoreWeave)",
+    "Leverage",
+    "Construction"
+   ],
+   "watch": [
+    "Fiscal Q2 results",
+    "New leases"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
    "id": "APP",
    "sym": "APP",
    "name": "AppLovin Corporation",
@@ -394,6 +472,32 @@
     "Audited fiscal 2026 results (December 2026)",
     "New contracts",
     "Cash"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "ASTS",
+   "sym": "ASTS",
+   "name": "AST SpaceMobile, Inc.",
+   "sector": "Satellite communications",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Building a space-based cellular broadband network (BlueBird satellites) that connects directly to normal phones; service launch still pending; stock down about 66% in a year.",
+   "bull": [
+    "Launch cadence",
+    "Service start"
+   ],
+   "bear": [
+    "Launch delays",
+    "Starlink competition",
+    "Capital needs"
+   ],
+   "watch": [
+    "Service launch",
+    "Q1 2027 launches"
    ],
    "buy": 0,
    "stop": 0,
@@ -552,6 +656,31 @@
     "Orders and backlog",
     "Free cash flow",
     "2027 guidance"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "BFLY",
+   "sym": "BFLY",
+   "name": "Butterfly Network, Inc.",
+   "sector": "Medical devices",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Handheld ultrasound maker with revenue up 52% in Q3 2026 and record gross margin; still loss-making but near adjusted breakeven.",
+   "bull": [
+    "Embedded licensing",
+    "New devices"
+   ],
+   "bear": [
+    "Competition",
+    "Licensing lumpiness"
+   ],
+   "watch": [
+    "Q4 revenue",
+    "Licensing deals"
    ],
    "buy": 0,
    "stop": 0,
@@ -1089,6 +1218,34 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "GOOGL",
+   "sym": "GOOGL",
+   "name": "Alphabet Inc.",
+   "sector": "Big tech and AI",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Google's parent: Q3 2026 revenue up 25% and Google Cloud up 103%, but heavy capex turned free cash flow negative; shares down about 12% in a year.",
+   "bull": [
+    "Cloud growth",
+    "Gemini AI adoption",
+    "Waymo"
+   ],
+   "bear": [
+    "AI disruption to search",
+    "Capex",
+    "Antitrust remedies"
+   ],
+   "watch": [
+    "Search growth",
+    "Cloud growth",
+    "2027 capex"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
    "id": "HOOD",
    "sym": "HOOD",
    "name": "Robinhood Markets, Inc.",
@@ -1111,6 +1268,55 @@
     "Event contract volumes",
     "Crypto revenue",
     "Net deposits"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "HTZ",
+   "sym": "HTZ",
+   "name": "Hertz Global Holdings, Inc.",
+   "sector": "Car rental (distressed)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Car rental company under financial strain: Q3 2026 EBITDA improved, but it slashed its outlook and faces large debt maturities in 2028-29; stock around $1, down about 79% in a year.",
+   "bull": [
+    "Cost cuts",
+    "Fleet economics"
+   ],
+   "bear": [
+    "Debt maturities and possible restructuring",
+    "Equity could be wiped out",
+    "Nasdaq $1 minimum price rule"
+   ],
+   "watch": [
+    "Refinancing",
+    "Liquidity"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "HYLN",
+   "sym": "HYLN",
+   "name": "Hyliion Holdings Corp.",
+   "sector": "Power generation technology",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Developer of the KARNO linear generator funded mostly by Navy R&D work; about $7.5 million of quarterly revenue and about $121 million of cash.",
+   "bull": [
+    "Commercial KARNO orders"
+   ],
+   "bear": [
+    "Technology commercialization",
+    "Non-binding demand"
+   ],
+   "watch": [
+    "Commercial orders"
    ],
    "buy": 0,
    "stop": 0,
@@ -1170,6 +1376,31 @@
     "Q4 Anktiva sales",
     "BCG-naive sBLA filing",
     "Debt and financing"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "INDI",
+   "sym": "INDI",
+   "name": "indie Semiconductor, Inc.",
+   "sector": "Automotive semiconductors",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Auto chip company (driver assistance, radar, in-cabin) growing about 31% but losing money with about $444 million of debt; shares down about 63% in a year.",
+   "bull": [
+    "Radar ramp",
+    "Design-win conversions"
+   ],
+   "bear": [
+    "Debt",
+    "Auto cycles",
+    "Losses"
+   ],
+   "watch": [
+    "Q2 2027 profitability target"
    ],
    "buy": 0,
    "stop": 0,
@@ -1279,6 +1510,31 @@
     "ARR in early 2027",
     "Financing",
     "Capex"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "KEEL",
+   "sym": "KEEL",
+   "name": "Keel Infrastructure Corp.",
+   "sector": "AI data center development",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "AI and HPC infrastructure company in North America with falling revenue and big losses; public information is thin and its corporate history unclear.",
+   "bull": [
+    "Signing AI tenants"
+   ],
+   "bear": [
+    "Unclear disclosures",
+    "Losses",
+    "Debt"
+   ],
+   "watch": [
+    "Lease announcements",
+    "Filings"
    ],
    "buy": 0,
    "stop": 0,
@@ -1715,6 +1971,59 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "MSFT",
+   "sym": "MSFT",
+   "name": "Microsoft Corporation",
+   "sector": "Big tech and AI",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Software and cloud giant: Azure grew 48% in fiscal Q1 2027 while capital spending roughly doubled; shares down about 8% in a year.",
+   "bull": [
+    "Azure AI demand",
+    "Copilot monetization",
+    "Huge contracted backlog"
+   ],
+   "bear": [
+    "Capex returns",
+    "OpenAI relationship changes",
+    "Antitrust"
+   ],
+   "watch": [
+    "Azure growth",
+    "Capex",
+    "Copilot adoption"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "MU",
+   "sym": "MU",
+   "name": "Micron Technology, Inc.",
+   "sector": "Memory chips",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Memory chip maker in a historic boom: trailing revenue about $133 billion, guiding to $61.5 billion for one quarter, with most of 2027 HBM supply already sold.",
+   "bull": [
+    "HBM demand",
+    "Pricing"
+   ],
+   "bear": [
+    "Memory cycle downturn",
+    "Capacity additions by rivals"
+   ],
+   "watch": [
+    "December results",
+    "2027 pricing"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
    "id": "MXL",
    "sym": "MXL",
    "name": "MaxLinear, Inc.",
@@ -1840,6 +2149,31 @@
     "AI and cloud orders",
     "2027 outlook",
     "Margins"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "NOW",
+   "sym": "NOW",
+   "name": "ServiceNow, Inc.",
+   "sector": "Enterprise software",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Workflow software leader whose stock is down about 49% in a year after an October 2026 report sparked worries about AI disruption and slowing growth.",
+   "bull": [
+    "AI agent products (Now Assist)",
+    "Large deals"
+   ],
+   "bear": [
+    "AI disruption to seat-based software",
+    "Growth deceleration"
+   ],
+   "watch": [
+    "cRPO growth",
+    "AI product adoption"
    ],
    "buy": 0,
    "stop": 0,
@@ -2180,6 +2514,78 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "PLTR",
+   "sym": "PLTR",
+   "name": "Palantir Technologies Inc.",
+   "sector": "AI software",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "AI data platform company growing 96%: US commercial revenue now exceeds US government revenue; one of the most expensive large stocks at about 60 times sales.",
+   "bull": [
+    "AIP adoption",
+    "Government contracts"
+   ],
+   "bear": [
+    "Valuation",
+    "Growth deceleration"
+   ],
+   "watch": [
+    "Q4 growth",
+    "Bookings"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "POET",
+   "sym": "POET",
+   "name": "POET Technologies Inc.",
+   "sector": "Optical components for AI",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Optical interposer and light engine developer with about $1 million of quarterly revenue but about $774 million of cash.",
+   "bull": [
+    "Order ramp in 2027"
+   ],
+   "bear": [
+    "Tiny revenue",
+    "Execution"
+   ],
+   "watch": [
+    "Shipments"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "POWI",
+   "sym": "POWI",
+   "name": "Power Integrations, Inc.",
+   "sector": "Power semiconductors",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "High-voltage power conversion chip maker (chargers, appliances, industrial) moving into 800V AI data center power; modest growth.",
+   "bull": [
+    "Data center power",
+    "GaN products"
+   ],
+   "bear": [
+    "Consumer weakness",
+    "Competition"
+   ],
+   "watch": [
+    "Data center design wins"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
    "id": "PRME",
    "sym": "PRME",
    "name": "Prime Medicine, Inc.",
@@ -2256,6 +2662,112 @@
     "Latest 6-K or 10-Q cash balance and share count",
     "Any signed contracts",
     "Nasdaq compliance notices"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "RBRK",
+   "sym": "RBRK",
+   "name": "Rubrik, Inc.",
+   "sector": "Cybersecurity software",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Data security and backup software company with subscription ARR of $1.78 billion, up 32%; guidance raised.",
+   "bull": [
+    "Cloud ARR growth",
+    "AI agent security products"
+   ],
+   "bear": [
+    "Competition",
+    "Stock compensation and dilution",
+    "Slowing net-new ARR growth (25%) [3]"
+   ],
+   "watch": [
+    "Net new ARR",
+    "Free cash flow"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "RKLB",
+   "sym": "RKLB",
+   "name": "Rocket Lab Corporation",
+   "sector": "Space launch and systems",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Small-launch and spacecraft company with record revenue ($268 million, +73%) and a $3.57 billion backlog; Neutron rocket's first flight slipped to 2027.",
+   "bull": [
+    "Neutron first launch",
+    "Space systems growth",
+    "Iridium deal"
+   ],
+   "bear": [
+    "Neutron delays",
+    "Dilution from share sales",
+    "Valuation"
+   ],
+   "watch": [
+    "Neutron schedule",
+    "Iridium closing"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "SATL",
+   "sym": "SATL",
+   "name": "Satellogic Inc.",
+   "sector": "Satellite data",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Small Earth-imaging satellite company: revenue up 342% to $16 million in Q3 2026 with positive adjusted EBITDA.",
+   "bull": [
+    "Sovereign satellite sales",
+    "Merlin program"
+   ],
+   "bear": [
+    "Lumpy contracts",
+    "Small scale"
+   ],
+   "watch": [
+    "Satellite sale closing",
+    "Merlin"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "SCCO",
+   "sym": "SCCO",
+   "name": "Southern Copper Corporation",
+   "sector": "Copper mining",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "One of the world's largest copper miners (Mexico and Peru, controlled by Grupo Mexico); record Q3 2026 profit on high copper prices, though output dipped.",
+   "bull": [
+    "Copper price",
+    "Peru projects (Tia Maria)",
+    "Long reserve life"
+   ],
+   "bear": [
+    "Copper price swings",
+    "Peru social and political risk",
+    "Controlling shareholder"
+   ],
+   "watch": [
+    "Copper price",
+    "2027 guidance",
+    "Project progress"
    ],
    "buy": 0,
    "stop": 0,
@@ -2484,6 +2996,54 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "TRT",
+   "sym": "TRT",
+   "name": "Trio-Tech International",
+   "sector": "Micro-cap: semiconductor testing",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Small Singapore-based chip testing and burn-in services company; revenue up 29% on AI testing demand, small profit; market value about $46 million.",
+   "bull": [
+    "AI burn-in demand"
+   ],
+   "bear": [
+    "Small size",
+    "Margins"
+   ],
+   "watch": [
+    "Testing volumes"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "UAMY",
+   "sym": "UAMY",
+   "name": "United States Antimony Corporation",
+   "sector": "Critical minerals",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Small US antimony and zeolite producer selling to the Defense Logistics Agency; Q3 2026 revenue $10.1 million, guidance withdrawn; stock down about 60% in a year.",
+   "bull": [
+    "DLA contracts",
+    "Supply security"
+   ],
+   "bear": [
+    "Supply of raw ore",
+    "Guidance credibility"
+   ],
+   "watch": [
+    "Monthly volumes",
+    "DLA orders"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
    "id": "UMAC",
    "sym": "UMAC",
    "name": "Unusual Machines, Inc.",
@@ -2701,6 +3261,31 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "WULF",
+   "sym": "WULF",
+   "name": "TeraWulf Inc.",
+   "sector": "AI data center development",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Former bitcoin miner now mostly an AI data center landlord (Fluidstack/Google, Core42, and a 20-year Anthropic lease); revenue $76 million in Q3 2026, heavy debt.",
+   "bull": [
+    "Lease commencements",
+    "Google-backed financing"
+   ],
+   "bear": [
+    "Construction risk",
+    "Leverage"
+   ],
+   "watch": [
+    "Construction progress",
+    "Lease starts"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
    "id": "WYFI",
    "sym": "WYFI",
    "name": "WhiteFiber, Inc.",
@@ -2720,6 +3305,33 @@
    "watch": [
     "Q4 revenue",
     "NC-2 and NC-3 timing"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "XE",
+   "sym": "XE",
+   "name": "X-Energy, Inc.",
+   "sector": "Nuclear power",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Advanced nuclear reactor developer (Xe-100) that listed in 2026; about $1.8 billion of liquidity, revenue mostly government grants, widening losses.",
+   "bull": [
+    "Customer orders",
+    "Regulatory approvals",
+    "Fuel facility"
+   ],
+   "bear": [
+    "Long timelines (2030s)",
+    "Cost overruns",
+    "Dependence on government funding"
+   ],
+   "watch": [
+    "Dow investment decision (2027)",
+    "New customer agreements"
    ],
    "buy": 0,
    "stop": 0,
@@ -4938,6 +5550,534 @@
     {
      "sym": "VPG",
      "t": "A niche sensor company with a speculative humanoid option."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "msft-research-2026-12",
+   "title": "Microsoft Corporation (MSFT): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Software and cloud giant: Azure grew 48% in fiscal Q1 2027 while capital spending roughly doubled; shares down about 8% in a year.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $436.27 on 2026-12-14; 52-week range $349.20 to $559.15\n- Change over 1 year -8%; since Dec 31, 2025 -10%\n- Market value $3.24 trillion; enterprise value $3.23 trillion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $346.44 billion; latest quarter $92.28 billion\n- Margins, last 4 quarters: gross 68%, operating 47%; net income $142.63 billion; free cash flow $59.96 billion\n- Cash and short-term investments $64.29 billion; total debt $57.20 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nMicrosoft sells cloud infrastructure (Azure), productivity software (Microsoft 365, Copilot), Windows, LinkedIn, gaming (Xbox, Activision) and devices. Most revenue is recurring subscriptions and cloud consumption from businesses. It is also a major partner of OpenAI.\n## Revenue streams\n- Agents and Infra segment: Azure, Microsoft 365, Copilot ($76.8 billion in fiscal Q1 2027, up 25%) [1]\n- Devices and Consumer: Windows, Xbox, Surface ($15.5 billion, down 3%) [1]\n## Industry trends\n- Enterprise AI adoption through Copilot and Azure\n- Record data center capital spending\n- Capacity constraints from third-party suppliers\n## Competitors\nAmazon Web Services, Google Cloud, Oracle, Salesforce and Apple.\n## Financial performance (reported facts)\n- Fiscal Q1 2027 (quarter to Sep 30, 2026): revenue $92.3 billion, up 19%; Azure revenue $33.2 billion, up 48% (first time disclosed in dollars) [1]\n- Microsoft Cloud revenue $63.9 billion, up 30%; commercial remaining performance obligation $677 billion, up 73% [1]\n- Capex about $39.4 billion (sources differ on definition); expected above $50 billion next quarter [2][3]\n- Q2 revenue guidance $96 to $97.1 billion [1]\n## Valuation\n- Price to sales 9.3x; enterprise value to sales 9.3x\n- Price to earnings 22.7x\n- Price to free cash flow 54.0x\n**Analyst view (interpretation):** About 23 times trailing earnings and 9 times sales: a premium, but lower than its recent history after the stock fell.\n## Growth drivers\n- Azure AI demand\n- Copilot monetization\n- Huge contracted backlog\n## Risks\n- Capex returns\n- OpenAI relationship changes\n- Antitrust\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Azure growth stays above 40% and capex pays off.\n- **Base:** High-teens growth with steady margins.\n- **Bear:** AI spending outruns demand.\n## Research summary\nThe most diversified AI platform company, growing faster than its size suggests, with rising capital intensity.\n## What to watch\n- Azure growth\n- Capex\n- Copilot adoption\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Microsoft revenue jumps as Azure and AI demand fuel growth (Redmond Magazine), 2026-10-30: https://redmondmag.com/articles/2026/10/30/microsoft-revenue-jumps-as-azure-and-ai-demand--fuel-growth.aspx\n- [2] Azure grew 48% as capex doubled (24/7 Wall St.), 2026-10: https://247wallst.com/cards/microsoft-q1-2027-earnings-msft-01m6223bcjxyqzvby9cw8yzzqb\n- [3] Microsoft Q1 revenue $92.3B, Azure up 48% (AI Weekly), 2026-10: https://aiweekly.co/alerts/microsoft-q1-revenue-hits-923b-azure-up-48-as-capex-jumps-to-394b-with-175b\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "MSFT"
+   ],
+   "sectors": [
+    "Big tech and AI"
+   ],
+   "takes": [
+    {
+     "sym": "MSFT",
+     "t": "The most diversified AI platform company, growing faster than its size suggests, with rising capital intensity."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "scco-research-2026-12",
+   "title": "Southern Copper Corporation (SCCO): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "One of the world's largest copper miners (Mexico and Peru, controlled by Grupo Mexico); record Q3 2026 profit on high copper prices, though output dipped.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $138.71 on 2026-12-14; 52-week range $130.30 to $218.59\n- Change over 1 year +0%; since Dec 31, 2025 +1%\n- Market value $116.96 billion; enterprise value $118.25 billion (market value plus debt minus cash)\n- Latest reported quarter revenue (to 2026-06-30): $4.29 billion; this data source lacks a full 4-quarter history, so see the reported results below\n- Cash and short-term investments $7.33 billion; total debt $8.62 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nSouthern Copper mines and smelts copper in Mexico and Peru, with by-products molybdenum, silver and zinc. It sells copper concentrate, cathodes and rod globally. Profits move with metal prices because costs are relatively fixed. It is majority-owned by Grupo Mexico.\n## Revenue streams\n- Copper (the large majority)\n- Molybdenum, silver and zinc by-products\n## Industry trends\n- Copper demand from electrification, grids and AI data centers\n- Limited new mine supply\n- Political and permitting risk in Peru\n## Competitors\nFreeport-McMoRan, BHP, Codelco, Glencore and Anglo American.\n## Financial performance (reported facts)\n- Q3 2026 (reported Oct 20, 2026): net sales about $4.7 billion, up 39%; net income about $1.8 billion, up 63%; adjusted EBITDA margin 65% [1][2]\n- Mined copper 232,396 tonnes, down 1.1% from Q2 [3]\n- 2026 production expected about 918,000 tons; 2027 guidance with full-year results [4]\n## Valuation\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** Annualizing Q3 net income of about $1.8 billion gives roughly 16 times earnings at today's price (simple calculation, an assumption that Q3 repeats); copper miners usually trade at lower multiples, reflecting its reserves and margins.\n## Growth drivers\n- Copper price\n- Peru projects (Tia Maria)\n- Long reserve life\n## Risks\n- Copper price swings\n- Peru social and political risk\n- Controlling shareholder\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Copper stays high and new projects add volume.\n- **Base:** Strong earnings tracking copper.\n- **Bear:** A copper price drop cuts profits sharply.\n## Research summary\nA high-margin, high-quality copper producer whose earnings follow the copper price.\n## What to watch\n- Copper price\n- 2027 guidance\n- Project progress\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Southern Copper Q3 2026 press release (SEC 8-K), 2026-10-20: https://www.sec.gov/Archives/edgar/data/0001001838/000110465926117588/scco-ex99d1.htm\n- [2] Southern Copper 3Q26 net income jumps 63% (Capital.com), 2026-10: https://capital.com/en-ae/news/southern-copper-3q26-net-income-jumps-63-year-over-year\n- [3] Southern Copper Q3 output (SMM), 2026-10: https://news.metal.com/newscontent/104173689-southern-copper-2026-q3-output-falls-11-qoq-to-232396-tonnes\n- [4] Southern Copper Q3 2026 (AllInvestView), 2026-10: https://www.allinvestview.com/earnings/SCCO/q3-2026/\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "SCCO"
+   ],
+   "sectors": [
+    "Copper mining"
+   ],
+   "takes": [
+    {
+     "sym": "SCCO",
+     "t": "A high-margin, high-quality copper producer whose earnings follow the copper price."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "rbrk-research-2026-12",
+   "title": "Rubrik, Inc. (RBRK): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Data security and backup software company with subscription ARR of $1.78 billion, up 32%; guidance raised.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $105.94 on 2026-12-14; 52-week range $42.25 to $139.92\n- Change over 1 year +33%; since Dec 31, 2025 +39%\n- Market value $21.95 billion; enterprise value $21.35 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-07-31: $1.48 billion; latest quarter $407 million\n- Margins, last 4 quarters: gross 84%, operating -19%; net income -$254 million; free cash flow $286 million\n- Cash and short-term investments $1.75 billion; total debt $1.15 billion (latest balance sheet 2026-07-31)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nRubrik sells software that backs up, secures and recovers enterprise data across cloud and on-premises systems, helping companies recover from ransomware. It is moving to cloud subscriptions and adding AI agent security features.\n## Revenue streams\n- Subscription software (cloud and term)\n- Maintenance and hardware (declining)\n## Industry trends\n- Ransomware drives demand for cyber recovery\n- AI agents create new data security needs\n## Competitors\nCohesity (with Veritas), Commvault, Veeam, Druva and cloud providers.\n## Financial performance (reported facts)\n- Q3 fiscal 2027 (reported Nov 30, 2026): revenue $461.5 million, up 32%; subscription ARR $1.78 billion, up 32%; cloud ARR $1.59 billion, up 36% [1][2]\n- Free cash flow $96.3 million [1]\n- Full-year subscription ARR guidance raised to $1.90 to $1.904 billion [1]\n## Valuation\n- Price to sales 14.8x; enterprise value to sales 14.4x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n- Price to free cash flow 76.7x\n**Analyst view (interpretation):** About 15 times sales; GAAP losses from stock compensation, but positive free cash flow.\n## Growth drivers\n- Cloud ARR growth\n- AI agent security products\n## Risks\n- Competition\n- Stock compensation and dilution\n- Slowing net-new ARR growth (25%) [3]\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** ARR growth stays above 30% with rising cash flow.\n- **Base:** Mid-20s growth.\n- **Bear:** Competition slows growth.\n## Research summary\nA fast-growing cyber resilience leader at a premium valuation.\n## What to watch\n- Net new ARR\n- Free cash flow\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Rubrik Q3 fiscal 2027 results (Finviz), 2026-11-30: https://finviz.com/news/428092/rubrik-reports-third-quarter-fiscal-year-2027-financial-results\n- [2] Rubrik's revenues roar ahead (Blocks & Files), 2026-12-01: https://www.blocksandfiles.com/data-protection/2026/12/01/rubriks-revenues-roar-ahead-as-agentic-cyber-resilience-becomes-a-thing/5313591\n- [3] Rubrik raises FY27 guidance as net-new ARR growth slows (Panabee), 2026-12: https://www.panabee.com/news/rubrik-earnings-q3-2027\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "RBRK"
+   ],
+   "sectors": [
+    "Cybersecurity software"
+   ],
+   "takes": [
+    {
+     "sym": "RBRK",
+     "t": "A fast-growing cyber resilience leader at a premium valuation."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "rklb-research-2026-12",
+   "title": "Rocket Lab Corporation (RKLB): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Small-launch and spacecraft company with record revenue ($268 million, +73%) and a $3.57 billion backlog; Neutron rocket's first flight slipped to 2027.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $55.75 on 2026-12-14; 52-week range $42.12 to $151.00\n- Change over 1 year +1%; since Dec 31, 2025 -20%\n- Market value $37.92 billion; enterprise value $33.43 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $882 million; latest quarter $268 million\n- Margins, last 4 quarters: gross 36%, operating -28%; net income -$227 million; free cash flow -$326 million\n- Cash and short-term investments $4.61 billion; total debt $120 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nRocket Lab launches small satellites with Electron, builds satellites and components (solar panels, reaction wheels, buses) and is developing the larger, reusable Neutron rocket. It is buying Iridium Communications. Customers are NASA, the US military, and commercial constellations.\n## Revenue streams\n- Space Systems: satellites and components (larger share)\n- Launch Services: Electron and HASTE\n## Industry trends\n- Defense space spending\n- Demand for launch alternatives to SpaceX\n## Competitors\nSpaceX, Firefly, Relativity, Blue Origin and component makers.\n## Financial performance (reported facts)\n- Q3 2026: revenue about $267.8 million, up 73%; backlog about $3.57 billion; launch backlog 117 missions [1][2]\n- Neutron backlog 16 missions after over $515 million of new contracts; first launch now 2027 or later after a tank issue [2]\n- Q4 revenue guidance $270 to $290 million [2]\n- Pending Iridium acquisition funded partly through about $2.4 billion of share sales (reported) [3]\n## Valuation\n- Price to sales 43.0x; enterprise value to sales 37.9x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** About 43 times sales: priced for Neutron success and the Iridium combination.\n## Growth drivers\n- Neutron first launch\n- Space systems growth\n- Iridium deal\n## Risks\n- Neutron delays\n- Dilution from share sales\n- Valuation\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Neutron flies in 2027 and wins large constellation contracts.\n- **Base:** Steady growth; Neutron takes longer.\n- **Bear:** Neutron problems and dilution weigh on the stock.\n## Research summary\nA leading SpaceX alternative at a very high valuation.\n## What to watch\n- Neutron schedule\n- Iridium closing\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Rocket Lab record Q3 revenue and backlog (Pulse 2.0), 2026-11: https://pulse2.com/rocket-lab-record-q3-revenue-reaches-268-million-and-backlog-grows-to-3-57-billion/\n- [2] Rocket Lab shares fall after Q3 earnings miss (Finviz), 2026-11: https://finviz.com/news/419807/rocket-lab-shares-fall-over-5-after-q3-earnings-miss-despite-73-revenue-growth-and-record-backlog\n- [3] Rocket Lab Q3 2026 call summary (Business Insider Japan), 2026-11: https://www.businessinsider.jp/article/2611-earnings-rocket-lab-usa-inc-q3-2026-earnings-call-summary/\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "RKLB"
+   ],
+   "sectors": [
+    "Space launch and systems"
+   ],
+   "takes": [
+    {
+     "sym": "RKLB",
+     "t": "A leading SpaceX alternative at a very high valuation."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "googl-research-2026-12",
+   "title": "Alphabet Inc. (GOOGL): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Google's parent: Q3 2026 revenue up 25% and Google Cloud up 103%, but heavy capex turned free cash flow negative; shares down about 12% in a year.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $271.97 on 2026-12-14; 52-week range $262.07 to $408.61\n- Change over 1 year -12%; since Dec 31, 2025 -13%\n- Market value $3.34 trillion; enterprise value $3.22 trillion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $471.10 billion; latest quarter $127.58 billion\n- Margins, last 4 quarters: gross 61%, operating 33%; net income $235.69 billion; free cash flow $19.75 billion\n- Cash and short-term investments $265.10 billion; total debt $141.92 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nAlphabet earns most revenue from Google Search and YouTube advertising, plus Google Cloud (infrastructure, AI models such as Gemini, Workspace), subscriptions and devices, and Other Bets such as Waymo.\n## Revenue streams\n- Google Search and other ads (about $63 billion in Q3) [1]\n- YouTube ads (about $11.2 billion) [1]\n- Google Cloud ($30.7 billion, up 103%) [2]\n- Subscriptions, platforms and devices\n## Industry trends\n- AI search competition\n- Cloud AI demand\n- Massive capex\n## Competitors\nMicrosoft, Amazon, Meta, OpenAI and Apple.\n## Financial performance (reported facts)\n- Q3 2026 (reported Oct 28, 2026): revenue $127.6 billion, up 25%; Cloud revenue $30.7 billion with a 36% operating margin; Cloud backlog $561 billion [2]\n- Capex $51.4 billion; free cash flow -$9.1 billion; 2026 capex guidance $195 to $205 billion, rising significantly in 2027 [3]\n- Search and YouTube ads missed some expectations; shares fell after hours [1][4]\n## Valuation\n- Price to sales 7.1x; enterprise value to sales 6.8x\n- Price to earnings 14.2x\n- Price to free cash flow 169.3x\n**Analyst view (interpretation):** About 14 times trailing earnings (Yahoo data): the cheapest of the mega-caps on earnings, reflecting search disruption fears and capex.\n## Growth drivers\n- Cloud growth\n- Gemini AI adoption\n- Waymo\n## Risks\n- AI disruption to search\n- Capex\n- Antitrust remedies\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Cloud keeps doubling and search holds up.\n- **Base:** Steady growth with lower free cash flow.\n- **Bear:** Search share falls to AI chatbots.\n## Research summary\nA cheap-looking AI leader where cloud is booming but cash flow is strained by capex.\n## What to watch\n- Search growth\n- Cloud growth\n- 2027 capex\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Alphabet Q3 2026: Cloud jumps 103% but search and ads miss (InvestingLive), 2026-10-28: https://investinglive.com/stocks/alphabet-q3-google-cloud-revenue-jumps-103-but-search-and-ad-sales-miss-forecasts/\n- [2] Alphabet posts $127.6B Q3 with Google Cloud up 103% (AI Weekly), 2026-10: https://aiweekly.co/alerts/alphabet-posts-1276b-q3-with-google-cloud-up-103-to-307b-as-2027-capex-set-to\n- [3] Alphabet's Q3 2026: free cash flow negative (Neoteo), 2026-10: https://www.neoteo.com/en/alphabets-q3-2026-results-search-and-cloud-grow-free-cash-flow-is-negative\n- [4] Google misses revenue expectations (NY1 / AP), 2026-10-28: https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/28/google-misses-revenue-expectations-alphabet-stock-sinks-in-early-after-hours-trading\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "GOOGL"
+   ],
+   "sectors": [
+    "Big tech and AI"
+   ],
+   "takes": [
+    {
+     "sym": "GOOGL",
+     "t": "A cheap-looking AI leader where cloud is booming but cash flow is strained by capex."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "satl-research-2026-12",
+   "title": "Satellogic Inc. (SATL): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Small Earth-imaging satellite company: revenue up 342% to $16 million in Q3 2026 with positive adjusted EBITDA.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $2.31 on 2026-12-14; 52-week range $1.80 to $12.00\n- Change over 1 year +22%; since Dec 31, 2025 +23%\n- Market value $355 million; enterprise value $341 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $44 million; latest quarter $16 million\n- Margins, last 4 quarters: gross 79%, operating -35%; net income -$80 million; free cash flow -$49 million\n- Cash and short-term investments $107 million; total debt $92 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nSatellogic builds and operates low-cost Earth observation satellites and sells imagery and analytics (Data & Analytics) and satellites to governments (Space Systems).\n## Revenue streams\n- Space Systems ($9.5 million in Q3 2026) [1]\n- Data and Analytics ($6.6 million) [1]\n## Industry trends\n- Sovereign governments buying their own satellites\n- Defense imagery demand\n## Competitors\nPlanet Labs, BlackSky, Maxar (Vantor) and Airbus.\n## Financial performance (reported facts)\n- Q3 2026: revenue about $16.0 million, up 342%; adjusted EBITDA +$1.2 million; cash $106.5 million [1]\n- Merlin.01 launched Oct 1; Merlin revenue expected in 2H 2027 [1]\n- Post-quarter deal to sell three in-orbit satellites for about $37 million [1]\n## Valuation\n- Price to sales 8.0x; enterprise value to sales 7.7x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** About 8 times sales; still loss-making on GAAP basis.\n## Growth drivers\n- Sovereign satellite sales\n- Merlin program\n## Risks\n- Lumpy contracts\n- Small scale\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Sovereign deals scale.\n- **Base:** Lumpy growth.\n- **Bear:** Contract gaps.\n## Research summary\nA small space company that recently reached positive adjusted EBITDA.\n## What to watch\n- Satellite sale closing\n- Merlin\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Satellogic Q3 2026 results (Finviz), 2026-11-10: https://finviz.com/news/420504/satellogic-reports-third-quarter-2026-financial-results\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "SATL"
+   ],
+   "sectors": [
+    "Satellite data"
+   ],
+   "takes": [
+    {
+     "sym": "SATL",
+     "t": "A small space company that recently reached positive adjusted EBITDA."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "poet-research-2026-12",
+   "title": "POET Technologies Inc. (POET): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Optical interposer and light engine developer with about $1 million of quarterly revenue but about $774 million of cash.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $3.83 on 2026-12-14; 52-week range $3.20 to $20.81\n- Change over 1 year -35%; since Dec 31, 2025 -39%\n- Market value $668 million; enterprise value -$98 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $2 million; latest quarter $1 million\n- Margins, last 4 quarters: gross n/a, operating -2163%; net income -$74 million; free cash flow -$61 million\n- Cash and short-term investments $774 million; total debt $8 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nPOET Technologies develops an optical interposer platform that integrates lasers and photonic chips to make compact optical engines and light sources for AI data center transceivers. It sells engines to module makers and works with laser manufacturers.\n## Revenue streams\n- Optical engines and light sources (about $1.03 million in Q3 2026) [1]\n## Industry trends\n- Co-packaged optics and 1.6T transceivers\n## Competitors\nCoherent, Lumentum, Intel silicon photonics, Broadcom and TSMC packaging.\n## Financial performance (reported facts)\n- Q3 2026: revenue about $1.03 million, up 244%; net loss $7.6 million; cash $774.3 million [1]\n- Four customers with orders above $1 million each; expects to ship current backlog including 30,000 engines by Q2 2027 [2]\n- 1.6T engines to ramp in 2027 [2]\n## Valuation\n- Price to sales 273.8x; enterprise value to sales -40.1x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** Market value about $670 million is below its cash: the market values the technology at less than zero.\n## Growth drivers\n- Order ramp in 2027\n## Risks\n- Tiny revenue\n- Execution\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Orders scale with 1.6T.\n- **Base:** Slow ramp funded by cash.\n- **Bear:** Adoption fails.\n## Research summary\nCash-rich but early.\n## What to watch\n- Shipments\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] POET reports record Q3 2026 revenue (Morningstar / GlobeNewswire), 2026-11: https://www.morningstar.com/news/globe-newswire/9878071/poet-technologies-reports-record-q3-2026-revenue-of-103m-up-244\n- [2] POET Q3 2026 earnings summary (Quartr), 2026-11: https://quartr.com/events/poet-technologies-inc-ptk-q3-2026_F61MygEZ\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "POET"
+   ],
+   "sectors": [
+    "Optical components for AI"
+   ],
+   "takes": [
+    {
+     "sym": "POET",
+     "t": "Cash-rich but early."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "powi-research-2026-12",
+   "title": "Power Integrations, Inc. (POWI): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "High-voltage power conversion chip maker (chargers, appliances, industrial) moving into 800V AI data center power; modest growth.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $40.54 on 2026-12-14; 52-week range $35.22 to $91.18\n- Change over 1 year +12%; since Dec 31, 2025 +14%\n- Market value $2.27 billion; enterprise value $1.98 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $456 million; latest quarter $125 million\n- Margins, last 4 quarters: gross 54%, operating 10%; net income $45 million; free cash flow $91 million\n- Cash and short-term investments $288 million; total debt n/a (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nPower Integrations designs chips for AC-DC power conversion used in chargers, appliances, industrial equipment and cars, including gallium nitride (GaN) switches. It is developing products for 800V data center power systems.\n## Revenue streams\n- Consumer (chargers, appliances)\n- Industrial\n- Computers and communications\n- Automotive\n## Industry trends\n- GaN adoption\n- 800V data center architecture\n- Appliance demand weakness\n## Competitors\nInfineon, onsemi, STMicroelectronics, Navitas and Texas Instruments.\n## Financial performance (reported facts)\n- Q3 2026: revenue $125.5 million, up 6%; non-GAAP gross margin 55.2% [1]\n- Four 800V data center design-ins entering production in 2027; 1,250V GaN sampling in 2027 [2]\n- Q4 guidance $118 to $126 million, below consensus at midpoint [2]\n## Valuation\n- Price to sales 5.0x; enterprise value to sales 4.3x\n- Price to earnings 50.6x\n- Price to free cash flow 24.8x\n**Analyst view (interpretation):** About 51 times trailing earnings with no debt.\n## Growth drivers\n- Data center power\n- GaN products\n## Risks\n- Consumer weakness\n- Competition\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Data center products ramp from 2027.\n- **Base:** Single-digit growth.\n- **Bear:** Consumer markets stay weak.\n## Research summary\nA quality but slow-growing analog company with a data center option.\n## What to watch\n- Data center design wins\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Power Integrations Q3 financial results (Morningstar / Business Wire), 2026-11-04: https://www.morningstar.com/news/business-wire/20261104621043/power-integrations-reports-third-quarter-financial-results\n- [2] PowerInt Q3 2026 earnings call transcript (Nasdaq), 2026-11: https://nasdaq.com/articles/powerint-powi-q3-2026-earnings-call-transcript\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "POWI"
+   ],
+   "sectors": [
+    "Power semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "POWI",
+     "t": "A quality but slow-growing analog company with a data center option."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "xe-research-2026-12",
+   "title": "X-Energy, Inc. (XE): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Advanced nuclear reactor developer (Xe-100) that listed in 2026; about $1.8 billion of liquidity, revenue mostly government grants, widening losses.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $8.78 on 2026-12-14; 52-week range $6.91 to $37.10\n- Change over 1 year -70% (listed 2026-04-24)\n- Market value $2.61 billion; enterprise value $1.08 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $175 million; latest quarter $52 million\n- Margins, last 4 quarters: gross -78%, operating -221%; net income -$427 million; free cash flow -$489 million\n- Cash and short-term investments $1.56 billion; total debt $27 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nX-energy designs the Xe-100 small modular high-temperature gas reactor and makes TRISO-X fuel. Revenue today comes mainly from the US Department of Energy's Advanced Reactor Demonstration Program. Future revenue would come from selling reactors, fuel and services to utilities and industrial users (Dow, AEP with Amazon funding).\n## Revenue streams\n- DOE grants and cost-share revenue ($66.3 million in Q3 2026) [1]\n- Future: reactor and fuel sales\n## Industry trends\n- Nuclear revival for AI data centers and industry\n- Regulatory approvals speeding up\n## Competitors\nNuScale, TerraPower, Kairos Power, Oklo, GE Hitachi (BWRX-300) and Westinghouse.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 12, 2026): revenue and grant income about $66.3 million versus $30.4 million a year earlier; loss about $0.14 per share [1]\n- Liquidity about $1.8 billion, no debt, including about $1.1 billion of IPO proceeds [1]\n- NRC construction permit for Dow's Long Mott project; first plant expected early 2030s [1]\n- Agreement with AEP for a proposed 960 MW plant with Amazon funding [1]\n## Valuation\n- Price to sales 14.9x; enterprise value to sales 6.2x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** Market value about $2.6 billion versus about $1.6 billion of cash (Yahoo data): the market assigns about $1 billion to a pre-commercial reactor business.\n## Growth drivers\n- Customer orders\n- Regulatory approvals\n- Fuel facility\n## Risks\n- Long timelines (2030s)\n- Cost overruns\n- Dependence on government funding\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Several firm plant orders and on-schedule construction.\n- **Base:** Slow progress funded by cash.\n- **Bear:** Delays and cost overruns.\n## Research summary\nA long-dated nuclear bet with a strong balance sheet.\n## What to watch\n- Dow investment decision (2027)\n- New customer agreements\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] X-Energy reports Q3 2026 results (Finviz), 2026-11-12: https://finviz.com/news/421403/x-energy-reports-third-quarter-2026-results\n- [2] X-Energy Q3 2026: revenue beats but loss widens (24/7 Wall St.), 2026-11: https://247wallst.com/cards/x-energy-q3-2026-earnings-xe-01m77qqvmdn4fzxkrc4vh95f31\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "XE"
+   ],
+   "sectors": [
+    "Nuclear power"
+   ],
+   "takes": [
+    {
+     "sym": "XE",
+     "t": "A long-dated nuclear bet with a strong balance sheet."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "amd-research-2026-12",
+   "title": "Advanced Micro Devices, Inc. (AMD): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "CPU and GPU maker whose data center revenue nearly doubled in Q3 2026 with the MI450 launch; guiding to about $17 billion in Q4; stock up about 108% in a year.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $430.72 on 2026-12-14; 52-week range $188.22 to $658.52\n- Change over 1 year +108%; since Dec 31, 2025 +101%\n- Market value $706.38 billion; enterprise value $699.52 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $45.44 billion; latest quarter $13.38 billion\n- Margins, last 4 quarters: gross 54%, operating 18%; net income $7.62 billion; free cash flow $7.06 billion\n- Cash and short-term investments $15.78 billion; total debt $8.92 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nAMD designs CPUs (EPYC for servers, Ryzen for PCs), data center AI GPUs (Instinct MI450, Helios racks), FPGAs (Xilinx) and gaming and embedded chips, manufactured mainly by TSMC.\n## Revenue streams\n- Data Center: EPYC CPUs and Instinct GPUs (about $8.5 billion in Q3, up 97%) [1]\n- Client and gaming\n- Embedded\n## Industry trends\n- AI accelerator demand beyond Nvidia\n- Server CPU share gains\n- Rack-scale systems\n## Competitors\nNvidia, Intel, custom ASICs (Broadcom, Marvell) and Arm-based server CPUs.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 3, 2026): revenue $13.4 billion, up 45%; non-GAAP EPS $2.09 versus $1.94 expected [1][2]\n- Q4 guidance about $17 billion plus or minus 3% (about 66% growth) [1]\n- Anthropic, Meta, Microsoft, OpenAI and Oracle running workloads on Helios MI450 racks [1]\n- Inventory up 35% sequentially [1]\n## Valuation\n- Price to sales 15.6x; enterprise value to sales 15.4x\n- Price to earnings 92.7x\n- Price to free cash flow 100.1x\n**Analyst view (interpretation):** About 93 times trailing GAAP earnings and 16 times sales: the valuation assumes a steep AI revenue ramp.\n## Growth drivers\n- MI450 and Helios ramp\n- EPYC share gains\n## Risks\n- Execution on the Q4 ramp\n- Nvidia competition\n- Valuation\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** MI450 makes AMD a strong second AI supplier.\n- **Base:** Strong growth near guidance.\n- **Bear:** Ramp delays.\n## Research summary\nAMD has become a credible AI GPU competitor in 2026; delivering the Q4 ramp is the test.\n## What to watch\n- Q4 revenue\n- MI450 shipments\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] AMD Q3 shines as data center revenue nearly doubles (Constellation Research), 2026-11: https://www.constellationr.com/insights/news/amd-q3-shines-data-center-revenue-nearly-doubles\n- [2] AMD Q3 2026 (Pulse 2.0), 2026-11: https://pulse2.com/amd-q3-2026/\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "AMD"
+   ],
+   "sectors": [
+    "AI semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "AMD",
+     "t": "AMD has become a credible AI GPU competitor in 2026; delivering the Q4 ramp is the test."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "keel-research-2026-12",
+   "title": "Keel Infrastructure Corp. (KEEL): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "AI and HPC infrastructure company in North America with falling revenue and big losses; public information is thin and its corporate history unclear.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $1.24 on 2026-12-14; 52-week range $1.22 to $7.37\n- Change over 1 year -51%; since Dec 31, 2025 -47%\n- Market value $763 million; enterprise value $981 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $145 million; latest quarter $28 million\n- Margins, last 4 quarters: gross -99%, operating -208%; net income -$338 million; free cash flow -$430 million\n- Cash and short-term investments $816 million; total debt $1.03 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nYahoo describes Keel Infrastructure as operating digital and energy infrastructure focused on high-performance computing and AI workloads in Canada and the US [1]. Its revenue appears to come from legacy digital infrastructure (likely including crypto mining) while it builds AI capacity. Its former name could not be confirmed in this research; check its SEC filings.\n## Revenue streams\n- Legacy digital infrastructure (declining)\n- Planned: AI and HPC hosting\n## Industry trends\n- Miners and hosting firms converting to AI\n## Competitors\nIREN, Cipher, TeraWulf, Applied Digital and Core Scientific.\n## Financial performance (reported facts)\n- Yahoo data: TTM revenue about $145 million; TTM net loss about $338 million; cash about $816 million; debt about $1.03 billion\n- Fox Business: about -54% one-year change as of Oct 16, 2026; 13 analyst ratings averaging Buy [2]\n- Sources disagree on founding date and history [1][2]\n## Valuation\n- Price to sales 5.2x; enterprise value to sales 6.8x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** Market value about $760 million, below its cash, with significant debt.\n## Growth drivers\n- Signing AI tenants\n## Risks\n- Unclear disclosures\n- Losses\n- Debt\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** AI leases signed.\n- **Base:** Slow transition.\n- **Bear:** Cash burns down.\n## Research summary\nInsufficient public detail to form a solid view; read the filings first.\n## What to watch\n- Lease announcements\n- Filings\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] KEEL quote and profile (Yahoo Finance), 2026-12: https://finance.yahoo.com/quote/keel/\n- [2] Keel Infrastructure quote (Fox Business), 2026-10-16: https://www.foxbusiness.com/quote?stockTicker=KEEL\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "KEEL"
+   ],
+   "sectors": [
+    "AI data center development"
+   ],
+   "takes": [
+    {
+     "sym": "KEEL",
+     "t": "Insufficient public detail to form a solid view; read the filings first."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "now-research-2026-12",
+   "title": "ServiceNow, Inc. (NOW): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Workflow software leader whose stock is down about 49% in a year after an October 2026 report sparked worries about AI disruption and slowing growth.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $77.79 on 2026-12-14; 52-week range $75.48 to $161.93\n- Change over 1 year -49%; since Dec 31, 2025 -49%\n- Market value $80.74 billion; enterprise value $84.55 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $15.43 billion; latest quarter $4.11 billion\n- Margins, last 4 quarters: gross 73%, operating 10%; net income $1.45 billion; free cash flow $4.75 billion\n- Cash and short-term investments $4.61 billion; total debt $8.41 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nServiceNow sells cloud software for IT service management, HR, customer service and other enterprise workflows, plus AI agents on its Now Platform, on subscription. Note: the share price reflects a 5-for-1 stock split in late 2025 (assumption based on the price range; check your broker).\n## Revenue streams\n- Subscription revenue (about 97%)\n- Professional services\n## Industry trends\n- AI agents could change seat-based software pricing\n- Enterprise IT budget scrutiny\n## Competitors\nSalesforce, Microsoft, Atlassian, Workday and AI-native startups.\n## Financial performance (reported facts)\n- Q3 2026: revenue about $4.1 billion, up 20.5%; subscription revenue up 21%; RPO $29.7 billion, up 22%; non-GAAP EPS $1.00 versus $1.02 expected [1][2]\n- Q4 cRPO growth guided to 18.5%, below estimates [2]\n- Shares fell about 17% to 27% around the report [1][3]\n## Valuation\n- Price to sales 5.2x; enterprise value to sales 5.5x\n- Price to earnings 55.9x\n- Price to free cash flow 17.0x\n**Analyst view (interpretation):** About 56 times trailing GAAP earnings but 5 times sales and 17 times free cash flow: much cheaper than its history.\n## Growth drivers\n- AI agent products (Now Assist)\n- Large deals\n## Risks\n- AI disruption to seat-based software\n- Growth deceleration\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** AI products re-accelerate growth.\n- **Base:** High-teens growth at a lower multiple.\n- **Bear:** AI pricing pressure.\n## Research summary\nA high-quality software company caught in the AI disruption debate.\n## What to watch\n- cRPO growth\n- AI product adoption\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] NOW stock declines after earnings miss and AI concerns (Stocktwits), 2026-10-28: https://stocktwits.com/news-articles/markets/equity/now-stock-declines-double-digits-after-hours-on-earnings-miss-and-ai-concerns/cZUQ2ikR9GA\n- [2] ServiceNow shares sink as Q4 cRPO guide lands below Street (AI Weekly), 2026-10: https://aiweekly.co/alerts/servicenow-shares-sink-15-after-hours-as-q4-crpo-guide-lands-below-street\n- [3] ServiceNow shares fall 27% even as it raises outlook (EconoTimes), 2026-10: https://econotimes.com/ServiceNow-Shares-Fall-27-Even-as-It-Raises-Its-2026-Outlook-1766150\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "NOW"
+   ],
+   "sectors": [
+    "Enterprise software"
+   ],
+   "takes": [
+    {
+     "sym": "NOW",
+     "t": "A high-quality software company caught in the AI disruption debate."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "indi-research-2026-12",
+   "title": "indie Semiconductor, Inc. (INDI): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Auto chip company (driver assistance, radar, in-cabin) growing about 31% but losing money with about $444 million of debt; shares down about 63% in a year.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $1.53 on 2026-12-14; 52-week range $1.34 to $5.49\n- Change over 1 year -63%; since Dec 31, 2025 -57%\n- Market value $367 million; enterprise value $677 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $248 million; latest quarter $70 million\n- Margins, last 4 quarters: gross 36%, operating -59%; net income -$150 million; free cash flow -$97 million\n- Cash and short-term investments $134 million; total debt $444 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nindie Semiconductor designs chips for automotive driver-assistance (radar, vision processors, lidar components), in-cabin user experience and electrification, sold to auto suppliers (Tier 1s).\n## Revenue streams\n- ADAS: radar, vision\n- User experience and connectivity\n- Electrification\n## Industry trends\n- More chips per car for ADAS\n- Auto market softness in China\n## Competitors\nMobileye, NXP, Texas Instruments, Infineon and Ambarella.\n## Financial performance (reported facts)\n- Q3 2026: revenue about $70.2 million, up 31%; non-GAAP loss $0.05 per share; cash $144.3 million [1]\n- Q4 guidance $73 to $81 million; targets non-GAAP profitability in Q2 2027 [1]\n- Radar chipset in high-volume production [1]\n## Valuation\n- Price to sales 1.5x; enterprise value to sales 2.7x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** About 1.5 times sales with debt above market value.\n## Growth drivers\n- Radar ramp\n- Design-win conversions\n## Risks\n- Debt\n- Auto cycles\n- Losses\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Profitability by mid-2027.\n- **Base:** Slow path to breakeven.\n- **Bear:** Debt pressure.\n## Research summary\nGrowing but financially stretched.\n## What to watch\n- Q2 2027 profitability target\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] indie Semiconductor Q3 2026 earnings call transcript (Nasdaq), 2026-11: https://nasdaq.com/articles/indie-semiconductor-indi-q3-2026-earnings-call-transcript\n- [2] indie misses on EPS as growth accelerates (Finviz), 2026-11: https://finviz.com/news/418120/indie-semiconductor-misses-on-eps-as-growth-accelerates-but-a-collapsing-stock-shows-investors-want-proof-not-promises\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "INDI"
+   ],
+   "sectors": [
+    "Automotive semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "INDI",
+     "t": "Growing but financially stretched."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "mu-research-2026-12",
+   "title": "Micron Technology, Inc. (MU): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Memory chip maker in a historic boom: trailing revenue about $133 billion, guiding to $61.5 billion for one quarter, with most of 2027 HBM supply already sold.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $784.17 on 2026-12-14; 52-week range $221.69 to $1,255.00\n- Change over 1 year +230%; since Dec 31, 2025 +175%\n- Market value $886.90 billion; enterprise value $848.65 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-08-31: $133.19 billion; latest quarter $54.23 billion\n- Margins, last 4 quarters: gross 81%, operating 75%; net income $84.97 billion; free cash flow $58.96 billion\n- Cash and short-term investments $43.43 billion; total debt $5.18 billion (latest balance sheet 2026-08-31)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nMicron makes DRAM (including high-bandwidth memory, HBM, for AI GPUs) and NAND flash, selling to data centers, PCs, phones and cars. Profits swing dramatically with memory prices.\n## Revenue streams\n- DRAM including HBM (most)\n- NAND flash and SSDs\n## Industry trends\n- AI drives a memory shortage\n- HBM pricing raised for 2027\n- Memory is historically cyclical\n## Competitors\nSamsung, SK hynix, Kioxia and SanDisk.\n## Financial performance (reported facts)\n- Fiscal Q4 2026 (reported Sep 30, 2026): record results; Q1 fiscal 2027 guidance revenue $61.5 billion plus or minus $1.5 billion, gross margin about 86% [1]\n- Secured agreements covering most of calendar 2027 HBM supply and raised HBM prices [1]\n- Fiscal Q1 2027 results due mid-December 2026 (not yet available at time of research)\n## Valuation\n- Price to sales 6.7x; enterprise value to sales 6.4x\n- Price to earnings 10.4x\n- Price to free cash flow 15.0x\n**Analyst view (interpretation):** About 10 times trailing earnings: low because the market expects the cycle to peak.\n## Growth drivers\n- HBM demand\n- Pricing\n## Risks\n- Memory cycle downturn\n- Capacity additions by rivals\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Shortage lasts through 2027.\n- **Base:** Peak earnings in 2027.\n- **Bear:** Prices fall as supply catches up.\n## Research summary\nPeak-cycle earnings at a low multiple; timing the cycle is everything.\n## What to watch\n- December results\n- 2027 pricing\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Micron guides $61.5 billion Q1 revenue (Crypto Briefing), 2026-09-30: https://cryptobriefing.com/micron-guides-61-5-billion-q1-revenue/\n- [2] Micron record fiscal Q4 and FY2026 results (Seeking Alpha / press release), 2026-09-30: https://seekingalpha.com/pr/20670174\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "MU"
+   ],
+   "sectors": [
+    "Memory chips"
+   ],
+   "takes": [
+    {
+     "sym": "MU",
+     "t": "Peak-cycle earnings at a low multiple; timing the cycle is everything."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "asts-research-2026-12",
+   "title": "AST SpaceMobile, Inc. (ASTS): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Building a space-based cellular broadband network (BlueBird satellites) that connects directly to normal phones; service launch still pending; stock down about 66% in a year.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $23.23 on 2026-12-14; 52-week range $22.50 to $133.86\n- Change over 1 year -66%; since Dec 31, 2025 -68%\n- Market value $6.98 billion; enterprise value $8.30 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $143 million; latest quarter $42 million\n- Margins, last 4 quarters: gross 37%, operating -393%; net income -$628 million; free cash flow -$1.89 billion\n- Cash and short-term investments $2.80 billion; total debt $4.12 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nAST SpaceMobile builds large satellites to provide broadband directly to unmodified smartphones, partnering with carriers (AT&T, Verizon, Vodafone, Rakuten). It plans to share revenue with carriers once service starts and sells government services.\n## Revenue streams\n- Gateway sales and government contracts today ($42.3 million in Q3 2026) [1]\n- Future: revenue sharing with mobile carriers\n## Industry trends\n- Direct-to-device satellite race\n- Spectrum access deals\n## Competitors\nSpaceX Starlink (with T-Mobile), Apple/Globalstar and Lynk.\n## Financial performance (reported facts)\n- Q3 2026: revenue $42.3 million; net loss $132.4 million; cash and restricted cash $3.23 billion [1]\n- Intermittent US service targeted by end of 2026; about 45 BlueBirds in orbit by mid-2027 [1][2]\n- Production of six satellites per month from December 2026 [2]\n## Valuation\n- Price to sales 48.9x; enterprise value to sales 58.1x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** About $7 billion market value with $4 billion of debt and minimal revenue: valued entirely on future service.\n## Growth drivers\n- Launch cadence\n- Service start\n## Risks\n- Launch delays\n- Starlink competition\n- Capital needs\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Service launches and carriers scale it.\n- **Base:** Delays but eventual service.\n- **Bear:** Competition wins.\n## Research summary\nA big, capital-hungry bet on direct-to-phone satellites.\n## What to watch\n- Service launch\n- Q1 2027 launches\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] AST SpaceMobile Q3 2026 press release (SEC 8-K), 2026-11-09: https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm\n- [2] AST SpaceMobile wants 45 satellites by mid-2027 (24/7 Wall St.), 2026-11-10: https://247wallst.com/investing/2026/11/10/ast-spacemobile-wants-45-satellites-in-orbit-by-mid-2027-after-revenue-nearly-tripled/\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "ASTS"
+   ],
+   "sectors": [
+    "Satellite communications"
+   ],
+   "takes": [
+    {
+     "sym": "ASTS",
+     "t": "A big, capital-hungry bet on direct-to-phone satellites."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "wulf-research-2026-12",
+   "title": "TeraWulf Inc. (WULF): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Former bitcoin miner now mostly an AI data center landlord (Fluidstack/Google, Core42, and a 20-year Anthropic lease); revenue $76 million in Q3 2026, heavy debt.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $9.15 on 2026-12-14; 52-week range $9.04 to $29.84\n- Change over 1 year -27%; since Dec 31, 2025 -20%\n- Market value $4.59 billion; enterprise value $8.24 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $191 million; latest quarter $76 million\n- Margins, last 4 quarters: gross 69%, operating -230%; net income -$784 million; free cash flow -$3.11 billion\n- Cash and short-term investments $1.60 billion; total debt $5.26 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nTeraWulf develops and operates data centers at its Lake Mariner (New York) site and new campuses, leasing capacity to AI tenants with Google credit backstops, while running down bitcoin mining.\n## Revenue streams\n- HPC lease revenue ($63.0 million in Q3 2026, about 83%) [1]\n- Bitcoin mining ($13.2 million) [1]\n## Industry trends\n- Hyperscaler-backed leases for neoclouds\n- AI labs signing long leases directly\n## Competitors\nCipher, IREN, Applied Digital and Core Scientific.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 6, 2026): revenue $76.2 million; HPC lease revenue $63.0 million; adjusted EBITDA -$12.8 million [1][2]\n- 20-year lease with Anthropic for about 401 MW (about $19 billion of contracted revenue) with a Google credit backstop for project financing [1]\n- Cash including restricted $2.36 billion; reported net income driven by non-cash gains [1]\n## Valuation\n- Price to sales 24.0x; enterprise value to sales 43.2x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** Market value about $4.6 billion versus about $5.3 billion of debt; valued on contracted leases.\n## Growth drivers\n- Lease commencements\n- Google-backed financing\n## Risks\n- Construction risk\n- Leverage\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Leases start on time.\n- **Base:** Delays but contracts hold.\n- **Bear:** Financing costs rise.\n## Research summary\nA landlord with high-quality tenants and a lot of debt.\n## What to watch\n- Construction progress\n- Lease starts\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] TeraWulf Q3 2026 press release (SEC 8-K), 2026-11-06: https://www.sec.gov/Archives/edgar/data/0001083301/000162828026071306/a_wulfearningsreleaseq32026.htm\n- [2] TeraWulf books $63 million Q3 HPC lease revenue (Blockspace), 2026-11: https://blockspace.media/insight/terawulf-third-quarter-earnings-2026/\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "WULF"
+   ],
+   "sectors": [
+    "AI data center development"
+   ],
+   "takes": [
+    {
+     "sym": "WULF",
+     "t": "A landlord with high-quality tenants and a lot of debt."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "trt-research-2026-12",
+   "title": "Trio-Tech International (TRT): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Small Singapore-based chip testing and burn-in services company; revenue up 29% on AI testing demand, small profit; market value about $46 million.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $4.39 on 2026-12-14; 52-week range $3.82 to $21.38\n- Change over 1 year -14%; since Dec 31, 2025 -34%\n- Market value $46 million; enterprise value $29 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $67 million; latest quarter $20 million\n- Margins, last 4 quarters: gross 18%, operating 2%; net income $1 million; free cash flow -$3 million\n- Cash and short-term investments $23 million; total debt $6 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nTrio-Tech provides semiconductor testing services, makes burn-in and test equipment, distributes components and has an industrial electronics segment, mainly in Southeast Asia and China.\n## Revenue streams\n- Testing services\n- Manufacturing (burn-in boards and equipment)\n- Distribution\n- Industrial electronics\n## Industry trends\n- AI chip testing demand\n- Component shortages\n## Competitors\nRegional test houses and equipment makers (Aehr, KES).\n## Financial performance (reported facts)\n- Q1 fiscal 2027 (quarter to Sep 30, 2026): revenue $19.9 million, up 29%; operating income $1.3 million; EPS $0.07 [1]\n- Component shortages may persist through fiscal Q2 [1]\n## Valuation\n- Price to sales 0.7x; enterprise value to sales 0.4x\n- Price to earnings 62.3x\n**Analyst view (interpretation):** About 0.7 times sales; small and illiquid.\n## Growth drivers\n- AI burn-in demand\n## Risks\n- Small size\n- Margins\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** AI testing growth continues.\n- **Base:** Modest growth.\n- **Bear:** Demand fades.\n## Research summary\nA tiny AI-testing beneficiary.\n## What to watch\n- Testing volumes\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Trio-Tech Q1 fiscal 2027 results (Finviz), 2026-11-12: https://finviz.com/news/421735/trio-tech-reports-33-sequential-and-29-year-over-year-revenue-growth-for-first-quarter-of-fiscal-2027\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "TRT"
+   ],
+   "sectors": [
+    "Micro-cap: semiconductor testing"
+   ],
+   "takes": [
+    {
+     "sym": "TRT",
+     "t": "A tiny AI-testing beneficiary."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "pltr-research-2026-12",
+   "title": "Palantir Technologies Inc. (PLTR): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "AI data platform company growing 96%: US commercial revenue now exceeds US government revenue; one of the most expensive large stocks at about 60 times sales.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $180.82 on 2026-12-14; 52-week range $106.37 to $212.94\n- Change over 1 year -1%; since Dec 31, 2025 +2%\n- Market value $435.62 billion; enterprise value $425.29 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $7.29 billion; latest quarter $2.31 billion\n- Margins, last 4 quarters: gross 85%, operating 46%; net income $3.67 billion; free cash flow $4.05 billion\n- Cash and short-term investments $10.56 billion; total debt $225 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nPalantir sells data integration and AI platforms (Foundry, Gotham, AIP) to governments (defense, intelligence) and commercial enterprises, on multi-year subscriptions and contracts.\n## Revenue streams\n- US commercial ($984 million in Q3 2026, up 148%) [1]\n- US government\n- International commercial and government\n## Industry trends\n- Enterprise AI deployments\n- Defense software spending\n## Competitors\nDatabricks, Snowflake, C3.ai, Microsoft and Accenture.\n## Financial performance (reported facts)\n- Q3 2026: revenue $2.313 billion, up 96%; adjusted EPS $0.44 [1][2]\n- 2026 revenue guidance raised to $8.53 billion; Q4 guidance $2.649 to $2.653 billion (slower sequential growth) [1]\n- Bookings fell sequentially; shares slipped about 3% after hours [2]\n## Valuation\n- Price to sales 59.8x; enterprise value to sales 58.4x\n- Price to earnings 118.7x\n- Price to free cash flow 107.5x\n**Analyst view (interpretation):** About 60 times sales and 119 times trailing earnings: priced for sustained very high growth.\n## Growth drivers\n- AIP adoption\n- Government contracts\n## Risks\n- Valuation\n- Growth deceleration\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Growth stays near 70% to 90%.\n- **Base:** Growth slows but stays high.\n- **Bear:** Any slowdown compresses the multiple sharply.\n## Research summary\nExceptional growth at an exceptional valuation.\n## What to watch\n- Q4 growth\n- Bookings\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Palantir Q3 FY2026: US commercial overtakes US government (Futurum), 2026-11: https://futurumgroup.com/insights/palantir-q3-fy-2026-earnings-us-commercial-revenue-overtakes-us-government/\n- [2] Palantir Q3 2026 earnings call highlights (GuruFocus), 2026-11: https://www.gurufocus.com/news/9164063\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "PLTR"
+   ],
+   "sectors": [
+    "AI software"
+   ],
+   "takes": [
+    {
+     "sym": "PLTR",
+     "t": "Exceptional growth at an exceptional valuation."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "hyln-research-2026-12",
+   "title": "Hyliion Holdings Corp. (HYLN): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Developer of the KARNO linear generator funded mostly by Navy R&D work; about $7.5 million of quarterly revenue and about $121 million of cash.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $1.94 on 2026-12-14; 52-week range $1.64 to $8.49\n- Change over 1 year +5%; since Dec 31, 2025 +5%\n- Market value $346 million; enterprise value $300 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $16 million; latest quarter $7 million\n- Margins, last 4 quarters: gross 8%, operating -358%; net income -$50 million; free cash flow -$46 million\n- Cash and short-term investments $55 million; total debt $9 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nHyliion is developing the KARNO generator, a fuel-flexible linear generator for distributed power (including data centers) and military vessels. Today it earns R&D service revenue from the US Navy.\n## Revenue streams\n- R&D services for the military ($7.5 million in Q3 2026) [1]\n## Industry trends\n- On-site power demand\n- Military power needs\n## Competitors\nBloom Energy, Mainspring, Cummins and Caterpillar generators.\n## Financial performance (reported facts)\n- Q3 2026: revenue about $7.5 million; 2026 guidance raised to about $18 million [1]\n- Cash and investments $121.4 million [1]\n- About 750 non-binding KARNO letters of intent, not grown since Q1; Navy 800 kW delivery shifted to early 2027 [2]\n## Valuation\n- Price to sales 21.7x; enterprise value to sales 18.8x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** Market value about $346 million with no commercial product sales yet.\n## Growth drivers\n- Commercial KARNO orders\n## Risks\n- Technology commercialization\n- Non-binding demand\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Commercial units prove out.\n- **Base:** Military-funded development.\n- **Bear:** Commercial demand fails.\n## Research summary\nAn early-stage generator technology funded by defense work.\n## What to watch\n- Commercial orders\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Hyliion Q3 2026 press release (SEC 8-K), 2026-11-10: https://www.sec.gov/Archives/edgar/data/0001759631/000162828026072808/exhibit991093026.htm\n- [2] Hyliion beats and raises on Navy work (Finviz), 2026-11: https://finviz.com/news/421170/hyliion-beats-and-raises-again-on-navy-work-but-hardware-slips-and-a-dropped-financing-keep-the-karno-story-on-a-short-leash\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "HYLN"
+   ],
+   "sectors": [
+    "Power generation technology"
+   ],
+   "takes": [
+    {
+     "sym": "HYLN",
+     "t": "An early-stage generator technology funded by defense work."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "htz-research-2026-12",
+   "title": "Hertz Global Holdings, Inc. (HTZ): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Car rental company under financial strain: Q3 2026 EBITDA improved, but it slashed its outlook and faces large debt maturities in 2028-29; stock around $1, down about 79% in a year.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $1.07 on 2026-12-14; 52-week range $0.890 to $8.18\n- Change over 1 year -79%; since Dec 31, 2025 -79%\n- Market value $382 million; enterprise value $20.02 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $9.04 billion; latest quarter $2.62 billion\n- Margins, last 4 quarters: gross 14%, operating 3%; net income -$347 million; free cash flow -$10.15 billion\n- Cash and short-term investments $531 million; total debt $20.17 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nHertz rents cars (Hertz, Dollar, Thrifty) at airports and neighborhoods worldwide and sells used vehicles. Profits depend on rental pricing, utilization and used-car values versus fleet costs. Its fleet is financed with large asset-backed debt.\n## Revenue streams\n- Car rentals (Americas and international)\n- Vehicle sales\n## Industry trends\n- Used-car prices affect fleet depreciation\n- Travel demand\n## Competitors\nEnterprise, Avis Budget and Sixt.\n## Financial performance (reported facts)\n- Q3 2026: revenue about $2.6 billion, up about 6%; adjusted corporate EBITDA $233 million, best in three years [1]\n- Cut Q4 and full-year outlook sharply; replaced the $1 billion 2027 EBITDA target with $500 to $800 million; stock fell about 21% that day [2]\n- Total debt about $18.3 billion; $2.7 billion secured debt due 2028 and about $2.5 billion due 2029 [2][3]\n## Valuation\n- Price to sales 0.0x; enterprise value to sales 2.2x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** Market value about $380 million against roughly $18 to $20 billion of debt: the equity is a small, highly leveraged sliver. A credit analyst flagged minimal unsecured recovery in a restructuring scenario [3].\n## Growth drivers\n- Cost cuts\n- Fleet economics\n## Risks\n- Debt maturities and possible restructuring\n- Equity could be wiped out\n- Nasdaq $1 minimum price rule\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Earnings recover and debt is refinanced.\n- **Base:** A difficult refinancing with dilution.\n- **Bear:** Restructuring wipes out equity.\n## Research summary\nDistressed equity; outcomes range very widely.\n## What to watch\n- Refinancing\n- Liquidity\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Hertz announces Q3 2026 results (Finviz), 2026-11-05: https://finviz.com/news/416966/hertz-announces-q3-2026-results-strongest-quarterly-revenue-and-ebitda-performance-in-three-years\n- [2] Hertz posts best EBITDA in three years, then slashes outlook (Finviz), 2026-11: https://finviz.com/news/417439/hertz-posts-its-best-ebitda-in-three-years-then-slashes-the-outlook-that-mattered-more\n- [3] Hertz misses 3Q26 guidance, liquidity tightens (Debtwire / ION Analytics), 2026-11: https://ionanalytics.com/insights/debtwire/hertz-misses-3q26-guidance-and-cuts-outlook-as-liquidity-tightens-ahead-of-2028-maturity-wall-3q26-credit-report/\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "HTZ"
+   ],
+   "sectors": [
+    "Car rental (distressed)"
+   ],
+   "takes": [
+    {
+     "sym": "HTZ",
+     "t": "Distressed equity; outcomes range very widely."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "apld-research-2026-12",
+   "title": "Applied Digital Corporation (APLD): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "AI data center builder (Polaris Forge campuses leased to CoreWeave and a hyperscaler) with about $16 billion of contracted leases; heavy debt; stock down about 53% in a year.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $10.79 on 2026-12-14; 52-week range $10.41 to $50.72\n- Change over 1 year -53%; since Dec 31, 2025 -56%\n- Market value $3.20 billion; enterprise value $6.74 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-08-31: $854 million; latest quarter $342 million\n- Margins, last 4 quarters: gross 20%, operating -29%; net income -$463 million; free cash flow -$4.46 billion\n- Cash and short-term investments $2.95 billion; total debt $6.48 billion (latest balance sheet 2026-08-31)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nApplied Digital builds and operates purpose-built AI data center campuses in North Dakota and elsewhere, leasing capacity long-term to CoreWeave and an investment-grade hyperscaler, plus legacy crypto hosting.\n## Revenue streams\n- Data center leases (HPC)\n- Legacy data center hosting\n## Industry trends\n- Long-term AI data center leases\n- Cheap power in the northern plains\n## Competitors\nCipher, TeraWulf, IREN, Core Scientific and Crusoe.\n## Financial performance (reported facts)\n- Q1 fiscal 2027 (to Aug 31, 2026): Polaris Forge 1 reached 250 MW operational on Oct 1; leases cover about 1.41 GW across five campuses [1]\n- About $16 billion of contracted lease revenue; CoreWeave 400 MW at Polaris Forge 1 (about $11 billion) [1][2]\n- Fiscal Q2 2027 results expected early January 2027\n## Valuation\n- Price to sales 3.8x; enterprise value to sales 7.9x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** Market value about $3.2 billion against about $6.5 billion of debt.\n## Growth drivers\n- New buildings coming online\n- Hyperscaler tenant\n## Risks\n- Tenant concentration (CoreWeave)\n- Leverage\n- Construction\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Campuses fill on schedule.\n- **Base:** Steady ramp.\n- **Bear:** Tenant or financing stress.\n## Research summary\nA leveraged AI landlord with large contracts.\n## What to watch\n- Fiscal Q2 results\n- New leases\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Applied Digital fiscal Q1 2027 results (Morningstar / GlobeNewswire), 2026-10: https://www.morningstar.com/news/globe-newswire/9841712/applied-digital-reports-fiscal-first-quarter-2027-results\n- [2] Applied Digital fiscal Q2 2026 results (Nasdaq), 2026-01-07: https://www.nasdaq.com/press-release/applied-digital-reports-fiscal-second-quarter-2026-results-2026-01-07\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "APLD"
+   ],
+   "sectors": [
+    "AI data center development"
+   ],
+   "takes": [
+    {
+     "sym": "APLD",
+     "t": "A leveraged AI landlord with large contracts."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "uamy-research-2026-12",
+   "title": "United States Antimony Corporation (UAMY): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Small US antimony and zeolite producer selling to the Defense Logistics Agency; Q3 2026 revenue $10.1 million, guidance withdrawn; stock down about 60% in a year.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $1.98 on 2026-12-14; 52-week range $1.96 to $12.64\n- Change over 1 year -60%; since Dec 31, 2025 -61%\n- Market value $296 million; enterprise value $261 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $38 million; latest quarter $10 million\n- Margins, last 4 quarters: gross 23%, operating n/a; net income -$21 million; free cash flow -$68 million\n- Cash and short-term investments $35 million; total debt $0 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nUnited States Antimony processes antimony (used in flame retardants, munitions and batteries) and zeolite at facilities in Montana, Idaho and Mexico, selling to industrial customers and the US Defense Logistics Agency.\n## Revenue streams\n- Antimony products\n- Zeolite\n## Industry trends\n- China export restrictions on antimony\n- US stockpiling\n## Competitors\nPerpetua Resources and Chinese suppliers.\n## Financial performance (reported facts)\n- Q3 2026: revenue $10.1 million, up 16% but below the $16.4 million estimate; net loss $9.5 million [1]\n- Withdrew $60 to $75 million 2026 revenue guidance; projects 1.68 to 1.81 million pounds of antimony sales [1]\n- Liquidity about $90 million [1]\n## Valuation\n- Price to sales 7.8x; enterprise value to sales 6.9x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** About 8 times sales with losses.\n## Growth drivers\n- DLA contracts\n- Supply security\n## Risks\n- Supply of raw ore\n- Guidance credibility\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Defense demand ramps.\n- **Base:** Lumpy growth.\n- **Bear:** Supply shortfalls.\n## Research summary\nA small strategic-mineral company that withdrew its guidance.\n## What to watch\n- Monthly volumes\n- DLA orders\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] United States Antimony Q3 2026 results (Finviz), 2026-11-12: https://finviz.com/news/422075/united-states-antimony-corporation-reports-third-quarter-and-nine-months-ended-september-30-2026-financial-and-operating-results\n- [2] US Antimony Q3 revenue rises 16% (Panabee), 2026-11: https://www.panabee.com/news/united-states-antimony-earnings-q3-2026\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "UAMY"
+   ],
+   "sectors": [
+    "Critical minerals"
+   ],
+   "takes": [
+    {
+     "sym": "UAMY",
+     "t": "A small strategic-mineral company that withdrew its guidance."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "aaoi-research-2026-12",
+   "title": "Applied Optoelectronics, Inc. (AAOI): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Optical transceiver maker with revenue up 128% in Q3 2026 and a $1 to $1.5 billion 1.6T deal; supply constraints and heavy capex.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $35.20 on 2026-12-14; 52-week range $26.80 to $233.67\n- Change over 1 year +18%; since Dec 31, 2025 +1%\n- Market value $3.16 billion; enterprise value $2.91 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $747 million; latest quarter $269 million\n- Margins, last 4 quarters: gross 29%, operating -6%; net income -$33 million; free cash flow -$884 million\n- Cash and short-term investments $605 million; total debt $350 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nApplied Optoelectronics designs and makes optical transceivers (400G, 800G, 1.6T) for data centers, plus cable TV (CATV) equipment. It makes its own lasers in Texas, Taiwan and China.\n## Revenue streams\n- Datacenter transceivers\n- CATV amplifiers and equipment\n- Telecom\n## Industry trends\n- 1.6T transition\n- US manufacturing preferences\n## Competitors\nInnoLight, Eoptolink, Coherent, Lumentum and Fabrinet.\n## Financial performance (reported facts)\n- Q3 2026 (reported Nov 5, 2026): revenue $269.9 million, up 128%; non-GAAP EPS $0.17 [1]\n- Q4 guidance revenue $385 to $420 million [1]\n- Multiyear 1.6T deal with a Tier 1 hyperscaler expected to bring $1 to $1.5 billion; DSP supply is the bottleneck [2]\n- Year-end capacity target cut to more than 500,000 units per month [2]\n## Valuation\n- Price to sales 4.2x; enterprise value to sales 3.9x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** About 4 times sales; free cash flow deeply negative from capacity build.\n## Growth drivers\n- 1.6T deal\n- Capacity\n## Risks\n- Supply constraints\n- Customer concentration\n- Cash burn\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Capacity ramps and the hyperscaler deal delivers.\n- **Base:** Strong but bumpy growth.\n- **Bear:** Execution issues.\n## Research summary\nRapid growth tied to a few hyperscalers, with execution risk.\n## What to watch\n- Q4 revenue\n- DSP supply\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Applied Optoelectronics Q3 2026 results (Finviz), 2026-11-05: https://finviz.com/news/417752/applied-optoelectronics-reports-third-quarter-2026-results\n- [2] AAOI Q3 earnings call highlights 1.6T shift and capacity delays (Zacks), 2026-11: https://zacks.com/stock/news/3025579/aaoi-q3-earnings-call-highlights-1-6t-shift-and-capacity-delays\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "AAOI"
+   ],
+   "sectors": [
+    "Optical components for AI"
+   ],
+   "takes": [
+    {
+     "sym": "AAOI",
+     "t": "Rapid growth tied to a few hyperscalers, with execution risk."
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "bfly-research-2026-12",
+   "title": "Butterfly Network, Inc. (BFLY): beginner research report",
+   "date": "2026-12-14",
+   "author": "Claude, equity research round 5",
+   "source": "",
+   "summary": "Handheld ultrasound maker with revenue up 52% in Q3 2026 and record gross margin; still loss-making but near adjusted breakeven.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $5.61 on 2026-12-14; 52-week range $2.82 to $10.21\n- Change over 1 year +74%; since Dec 31, 2025 +48%\n- Market value $1.50 billion; enterprise value $1.39 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $123 million; latest quarter $33 million\n- Margins, last 4 quarters: gross 70%, operating -47%; net income -$54 million; free cash flow -$28 million\n- Cash and short-term investments $122 million; total debt $18 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nButterfly Network makes ultrasound-on-a-chip handheld devices (Butterfly iQ) and software, selling to hospitals, clinicians and in emerging markets, and licenses its chip for embedding in other devices.\n## Revenue streams\n- Devices\n- Software subscriptions\n- Embedded licensing ($11.1 million in Q3 2026) [1]\n## Industry trends\n- Point-of-care ultrasound adoption\n- AI-guided imaging\n## Competitors\nGE HealthCare (Vscan), Philips (Lumify), Exo and Clarius.\n## Financial performance (reported facts)\n- Q3 2026: revenue $32.6 million, up 52%; GAAP gross margin 73%; adjusted EBITDA loss $1.2 million; cash $122.3 million [1]\n- 2026 revenue guidance raised to $123 to $126 million (reported) [2]\n- Q4 guidance $31 to $34 million [1]\n## Valuation\n- Price to sales 12.2x; enterprise value to sales 11.3x\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** About 12 times sales.\n## Growth drivers\n- Embedded licensing\n- New devices\n## Risks\n- Competition\n- Licensing lumpiness\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Licensing and devices drive profitability.\n- **Base:** Steady growth.\n- **Bear:** Growth stalls.\n## Research summary\nAn improving med-tech company nearing breakeven.\n## What to watch\n- Q4 revenue\n- Licensing deals\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Butterfly Network Q3 2026 press release (SEC 8-K), 2026-10-29: https://www.sec.gov/Archives/edgar/data/0001804176/000180417626000038/bfly-20261029xexx991.htm\n- [2] Butterfly Network revenue jumps 52% (Quiver Quant), 2026-10: https://www.quiverquant.com/news/Butterfly+Network+Revenue+Jumps+52%25+to+%2432.6+Million+in+Third+Quarter\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "BFLY"
+   ],
+   "sectors": [
+    "Medical devices"
+   ],
+   "takes": [
+    {
+     "sym": "BFLY",
+     "t": "An improving med-tech company nearing breakeven."
     }
    ],
    "updated": "2026-12-14"
