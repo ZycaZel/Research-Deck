@@ -2267,7 +2267,7 @@
     "Export controls and geopolitics"
    ],
    "watch": [
-    "Permanent CEO decision",
+    "Findings of the board investigation (Huang reinstated as CEO Nov 23)",
     "Q4 fiscal 2027 versus the $130 billion guide",
     "Gross margin trend"
    ],
@@ -4080,7 +4080,7 @@
    "author": "Claude, equity research round 2",
    "source": "",
    "summary": "Dominant AI chip maker with revenue up 103% to $115.8 billion in Q3 fiscal 2027, now led by an interim CEO after Jensen Huang's exit.",
-   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $127.98 on 2026-12-14; 52-week range $123.88 to $243.37\n- Change over 1 year -27%; since Dec 31, 2025 -31%\n- Market value $3.09 trillion; enterprise value $3.07 trillion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-07-31: $302.97 billion; latest quarter $96.22 billion\n- Margins, last 4 quarters: gross 75%, operating 65%; net income $192.88 billion; free cash flow $127.01 billion\n- Cash and short-term investments $62.47 billion; total debt $38.35 billion (latest balance sheet 2026-07-31)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nNvidia designs GPUs and full AI computing systems (chips, networking, software such as CUDA) used to train and run AI models, plus chips for gaming, professional visualization and cars. It sells to cloud providers, AI labs, enterprises and PC makers and outsources manufacturing to TSMC. Data center sales are about 93% of revenue [1].\n## Revenue streams\n- Data Center: GPUs, systems (for example Vera Rubin NVL72) and networking: $107.6 billion in Q3 FY27 [1]\n- Gaming\n- Professional visualization\n- Automotive and robotics\n## Industry trends\n- AI infrastructure spending by hyperscalers and AI labs at record levels\n- Custom chips (Google TPU, Amazon Trainium, Broadcom and Marvell ASICs) compete for share\n- Export controls limit sales to China\n## Competitors\nAMD, Broadcom and Marvell (custom chips), Google TPU, Amazon Trainium, Intel and startups such as Cerebras.\n## Financial performance (reported facts)\n- Q3 fiscal 2027 (reported Nov 17, 2026): revenue $115.8 billion, up 103%; data center $107.6 billion, up 110%; GAAP gross margin 74.8% [1]\n- Hyperscale customers $60.1 billion; AI cloud, industrial and enterprise $47.5 billion [1]\n- Q4 guidance: revenue about $130 billion plus or minus 3%, gross margin 71% to 72%, assuming no China data center compute revenue [1]\n- Returned $28.1 billion to shareholders in the quarter [1]\n- First report since Jensen Huang's exit; Colette Kress is interim CEO [1]\n## Valuation\n- Price to sales 10.2x; enterprise value to sales 10.1x\n- Price to earnings 16.0x\n- Price to free cash flow 24.3x\n**Analyst view (interpretation):** About 16 times trailing earnings and 10 times sales on Yahoo data through July 2026, lower than most fast growers because earnings rose faster than the price. The stock is down about 27% over the past year and near its 52-week low despite record results, so the market is pricing in concern about durability and leadership.\n## Growth drivers\n- Vera Rubin product cycle\n- Enterprise and sovereign AI demand growing faster than hyperscale\n- Software and networking attach\n## Risks\n- Leadership transition after the founder CEO's departure\n- Customer concentration and custom-chip competition\n- Gross margin guided lower for Q4\n- Export controls and geopolitics\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Rubin ramps strongly, a permanent CEO keeps the strategy intact, and growth stays high through 2027.\n- **Base:** Growth slows from triple digits but stays strong; margins settle in the low 70s.\n- **Bear:** An AI capex digestion phase plus leadership uncertainty compress both growth and the multiple.\n## Research summary\nOperationally the strongest company in AI hardware, with record results, yet the stock fell this year. Leadership succession and how long AI spending lasts are the main questions.\n## What to watch\n- Permanent CEO decision\n- Q4 fiscal 2027 versus the $130 billion guide\n- Gross margin trend\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 (Finviz), 2026-11-17: https://finviz.com/news/424319/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\n- [2] Nvidia Q3 revenue $115.8B, guides Q4 to $130B (AI Weekly), 2026-11: https://aiweekly.co/alerts/nvidia-q3-revenue-hits-1158b-up-103-data-center-1076b-guides-q4-to-130b\n- [3] Nvidia posts $115.8 billion quarter (Crypto Briefing), 2026-11: https://cryptobriefing.com/nvidia-q3-revenue-115-billion-guidance\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "body": "**Update (Dec 15, 2026):** an SEC filing dated Nov 23, 2026 says the board reinstated Jensen Huang as CEO, thanking Colette Kress for serving as interim CEO (she remains CFO). The board's independent investigation continues. Source: https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm\n\nEducational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $127.98 on 2026-12-14; 52-week range $123.88 to $243.37\n- Change over 1 year -27%; since Dec 31, 2025 -31%\n- Market value $3.09 trillion; enterprise value $3.07 trillion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-07-31: $302.97 billion; latest quarter $96.22 billion\n- Margins, last 4 quarters: gross 75%, operating 65%; net income $192.88 billion; free cash flow $127.01 billion\n- Cash and short-term investments $62.47 billion; total debt $38.35 billion (latest balance sheet 2026-07-31)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nNvidia designs GPUs and full AI computing systems (chips, networking, software such as CUDA) used to train and run AI models, plus chips for gaming, professional visualization and cars. It sells to cloud providers, AI labs, enterprises and PC makers and outsources manufacturing to TSMC. Data center sales are about 93% of revenue [1].\n## Revenue streams\n- Data Center: GPUs, systems (for example Vera Rubin NVL72) and networking: $107.6 billion in Q3 FY27 [1]\n- Gaming\n- Professional visualization\n- Automotive and robotics\n## Industry trends\n- AI infrastructure spending by hyperscalers and AI labs at record levels\n- Custom chips (Google TPU, Amazon Trainium, Broadcom and Marvell ASICs) compete for share\n- Export controls limit sales to China\n## Competitors\nAMD, Broadcom and Marvell (custom chips), Google TPU, Amazon Trainium, Intel and startups such as Cerebras.\n## Financial performance (reported facts)\n- Q3 fiscal 2027 (reported Nov 17, 2026): revenue $115.8 billion, up 103%; data center $107.6 billion, up 110%; GAAP gross margin 74.8% [1]\n- Hyperscale customers $60.1 billion; AI cloud, industrial and enterprise $47.5 billion [1]\n- Q4 guidance: revenue about $130 billion plus or minus 3%, gross margin 71% to 72%, assuming no China data center compute revenue [1]\n- Returned $28.1 billion to shareholders in the quarter [1]\n- First report since Jensen Huang's exit; Colette Kress is interim CEO [1]\n## Valuation\n- Price to sales 10.2x; enterprise value to sales 10.1x\n- Price to earnings 16.0x\n- Price to free cash flow 24.3x\n**Analyst view (interpretation):** About 16 times trailing earnings and 10 times sales on Yahoo data through July 2026, lower than most fast growers because earnings rose faster than the price. The stock is down about 27% over the past year and near its 52-week low despite record results, so the market is pricing in concern about durability and leadership.\n## Growth drivers\n- Vera Rubin product cycle\n- Enterprise and sovereign AI demand growing faster than hyperscale\n- Software and networking attach\n## Risks\n- Leadership transition after the founder CEO's departure\n- Customer concentration and custom-chip competition\n- Gross margin guided lower for Q4\n- Export controls and geopolitics\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Rubin ramps strongly, a permanent CEO keeps the strategy intact, and growth stays high through 2027.\n- **Base:** Growth slows from triple digits but stays strong; margins settle in the low 70s.\n- **Bear:** An AI capex digestion phase plus leadership uncertainty compress both growth and the multiple.\n## Research summary\nOperationally the strongest company in AI hardware, with record results, yet the stock fell this year. Leadership succession and how long AI spending lasts are the main questions.\n## What to watch\n- Permanent CEO decision\n- Q4 fiscal 2027 versus the $130 billion guide\n- Gross margin trend\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 (Finviz), 2026-11-17: https://finviz.com/news/424319/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\n- [2] Nvidia Q3 revenue $115.8B, guides Q4 to $130B (AI Weekly), 2026-11: https://aiweekly.co/alerts/nvidia-q3-revenue-hits-1158b-up-103-data-center-1076b-guides-q4-to-130b\n- [3] Nvidia posts $115.8 billion quarter (Crypto Briefing), 2026-11: https://cryptobriefing.com/nvidia-q3-revenue-115-billion-guidance\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
    "tickers": [
     "NVDA"
    ],
@@ -4093,7 +4093,7 @@
      "t": "Operationally the strongest company in AI hardware, with record results, yet the stock fell this year. Leadership succession and how long AI spending lasts are the main questions."
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "id": "nuai-research-2026-12",
@@ -6720,7 +6720,7 @@
    "author": "Claude, earnings call review",
    "source": "",
    "summary": "Revenue $115.8 billion, up 103% year over year; Q4 guidance $130 billion plus or minus 3% [1][2]",
-   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 fiscal 2027 (quarter to late Oct 2026), call Nov 17, 2026\n- Guidance direction: Q4 guide given\n## 5 biggest takeaways\n- 1. Revenue $115.8 billion, up 103% year over year; Q4 guidance $130 billion plus or minus 3% [1][2]\n- 2. Jensen Huang resigned as CEO amid an ongoing investigation; Colette Kress led the call as interim CEO, and the board said it will not reappoint him [1]\n- 3. The new Rubin platform generated nearly $20 billion in its first quarter of shipments [1]\n- 4. Q4 gross margin guided to 71% to 72%, which management called \"our bottom\", with 72% to 73% expected for fiscal 2028 [1]\n- 5. Nvidia shipped $2.4 billion of Hopper chips to China in Q3 but has stopped; the Q4 outlook assumes no China data center compute revenue [1]\n## Revenue\nRevenue $115.8 billion versus $96.2 billion in Q2 (+20% quarter over quarter) and +103% year over year; data center revenue about $107.6 billion [1][2].\n## Margins\nGross margin about 74.8% to 74.9% in Q3. The Q4 guide of 71% to 72% is about 3 points lower as Rubin ramps (new products start at lower margins) [1].\n## Guidance\nQ4 fiscal 2027 revenue $130 billion plus or minus 3%; gross margin 71% to 72%; fiscal 2028 gross margin 72% to 73% [1].\n## Management tone (interpretation)\nSteady and operational (interpretation): management stuck to numbers and declined to take questions about Huang's resignation or the investigation [1].\n## Analyst concerns\nNamed analysts included C.J. Muse (Cantor Fitzgerald), Stacy Rasgon (Bernstein), Ben Reitzes (Melius), Joshua Buchalter (TD Cowen) and Jim Schneider (Goldman Sachs) [1]. Coverage points to gross margin direction, China and supply for Rubin as the main topics; a full question-by-question record was not reviewed.\n## Positive surprises\n- Rubin started at about $20 billion in one quarter\n- Revenue guide implies about 12% more sequential growth\n- Management called the margin dip a floor\n## Negative surprises\n- CEO resignation and an ongoing investigation\n- Gross margin stepping down about 3 points\n- China data center revenue now assumed to be zero\n## What investors should watch next\n- Findings of the investigation and the permanent CEO choice\n- Q4 gross margin versus 71% to 72%\n- Rubin supply ramp\n- Any China export licence changes\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter) | $115.8B | $96.2B | +20% | Shows demand is still rising quarter after quarter |\n| Gross margin (Q4 guide vs Q3) | 71-72% | about 74.9% | about -3 pts | New-product ramp costs; management says this is the low point |\n| China Hopper data center sales | $0 assumed in Q4 | $2.4B in Q3 | -$2.4B | Removes a revenue source from the outlook |\n| Q4 revenue guide (vs Q3 actual) | $130B | $115.8B | +12% | The next quarter's bar |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Nvidia Q3 fiscal 2027 earnings call transcript (Fortune/Quartr), 2026-11-17: https://fortune.com/company/nvidia/earnings/q3-2027/\n- [2] Nvidia Q3 FY2027: $115.8 billion revenue, $130 billion Q4 outlook (Guru3D), 2026-11: https://www.guru3d.com/story/nvidia-q3-fy2027-usd-1158-billion-revenue-data-center-usd-1076-billion-usd-130-billion-q4/\n- [3] NVDA 3Q27 earnings transcript (Nvidia IR), 2026-11-17: https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf",
+   "body": "**Update (Dec 15, 2026):** an SEC filing dated Nov 23, 2026 says the board reinstated Jensen Huang as CEO, thanking Colette Kress for serving as interim CEO (she remains CFO). The board's independent investigation continues. Source: https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm\n\nEducational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 fiscal 2027 (quarter to late Oct 2026), call Nov 17, 2026\n- Guidance direction: Q4 guide given\n## 5 biggest takeaways\n- 1. Revenue $115.8 billion, up 103% year over year; Q4 guidance $130 billion plus or minus 3% [1][2]\n- 2. Jensen Huang resigned as CEO amid an ongoing investigation; Colette Kress led the call as interim CEO, and the board said it will not reappoint him [1]\n- 3. The new Rubin platform generated nearly $20 billion in its first quarter of shipments [1]\n- 4. Q4 gross margin guided to 71% to 72%, which management called \"our bottom\", with 72% to 73% expected for fiscal 2028 [1]\n- 5. Nvidia shipped $2.4 billion of Hopper chips to China in Q3 but has stopped; the Q4 outlook assumes no China data center compute revenue [1]\n## Revenue\nRevenue $115.8 billion versus $96.2 billion in Q2 (+20% quarter over quarter) and +103% year over year; data center revenue about $107.6 billion [1][2].\n## Margins\nGross margin about 74.8% to 74.9% in Q3. The Q4 guide of 71% to 72% is about 3 points lower as Rubin ramps (new products start at lower margins) [1].\n## Guidance\nQ4 fiscal 2027 revenue $130 billion plus or minus 3%; gross margin 71% to 72%; fiscal 2028 gross margin 72% to 73% [1].\n## Management tone (interpretation)\nSteady and operational (interpretation): management stuck to numbers and declined to take questions about Huang's resignation or the investigation [1].\n## Analyst concerns\nNamed analysts included C.J. Muse (Cantor Fitzgerald), Stacy Rasgon (Bernstein), Ben Reitzes (Melius), Joshua Buchalter (TD Cowen) and Jim Schneider (Goldman Sachs) [1]. Coverage points to gross margin direction, China and supply for Rubin as the main topics; a full question-by-question record was not reviewed.\n## Positive surprises\n- Rubin started at about $20 billion in one quarter\n- Revenue guide implies about 12% more sequential growth\n- Management called the margin dip a floor\n## Negative surprises\n- CEO resignation and an ongoing investigation\n- Gross margin stepping down about 3 points\n- China data center revenue now assumed to be zero\n## What investors should watch next\n- Findings of the investigation and the permanent CEO choice\n- Q4 gross margin versus 71% to 72%\n- Rubin supply ramp\n- Any China export licence changes\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter) | $115.8B | $96.2B | +20% | Shows demand is still rising quarter after quarter |\n| Gross margin (Q4 guide vs Q3) | 71-72% | about 74.9% | about -3 pts | New-product ramp costs; management says this is the low point |\n| China Hopper data center sales | $0 assumed in Q4 | $2.4B in Q3 | -$2.4B | Removes a revenue source from the outlook |\n| Q4 revenue guide (vs Q3 actual) | $130B | $115.8B | +12% | The next quarter's bar |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Nvidia Q3 fiscal 2027 earnings call transcript (Fortune/Quartr), 2026-11-17: https://fortune.com/company/nvidia/earnings/q3-2027/\n- [2] Nvidia Q3 FY2027: $115.8 billion revenue, $130 billion Q4 outlook (Guru3D), 2026-11: https://www.guru3d.com/story/nvidia-q3-fy2027-usd-1158-billion-revenue-data-center-usd-1076-billion-usd-130-billion-q4/\n- [3] NVDA 3Q27 earnings transcript (Nvidia IR), 2026-11-17: https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf",
    "tickers": [
     "NVDA"
    ],
@@ -6733,7 +6733,7 @@
      "t": "Latest call: Revenue $115.8 billion, up 103% year over year; Q4 guidance $130 billion plus or minus 3% [1][2]"
     }
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "id": "nuai-earnings-call-latest",
@@ -20021,6 +20021,534 @@
     {
      "sym": "LLY",
      "t": "Next: Feb 4, 2027 (est.): Results: Q4 2026 and 2027 guidance"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "lscc-catalysts",
+   "title": "Lattice Semiconductor Corporation (LSCC): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Feb 10, 2027 (est.): Results: Q4 2026 and 2027 outlook.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Feb 10, 2027 (est.): Results: Q4 2026 and 2027 outlook\n- **3–6 months:** May 5, 2027 (est.): Q1 2027 results\n- **6–12 months:** Aug 4, 2027 (est.): Q2 2027 results; Nov 2, 2027 (est.): Q3 2027 results\n- **Ongoing:** During 2027: AMI pilots converting to production orders\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Feb 10, 2027 (est.) | Next 3 months | Earnings | Results: Q4 2026 and 2027 outlook | High | Revenue at the top of the $325–345M guide and strong 2027 commentary. | Data center orders or supply limit growth. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| May 5, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Aug 4, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 2, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Product launch | AMI pilots converting to production orders | Medium | Faster growth from the acquisition. | Slow conversion. | Medium: company plan | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "LSCC"
+   ],
+   "sectors": [
+    "AI semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "LSCC",
+     "t": "Next: Feb 10, 2027 (est.): Results: Q4 2026 and 2027 outlook"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "shaz-catalysts",
+   "title": "SharonAI Holdings Inc. (SHAZ): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "6 catalysts over the next 12 months. Next 3 months: Jan 2027: GPU deployments finish commissioning (Dec 2026 to Jan 2027) and billing starts.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Jan 2027: GPU deployments finish commissioning (Dec 2026 to Jan 2027) and billing starts\n- **3–6 months:** Mar 25, 2027 (est.): Q4 2026 results with reported annualized revenue; May 20, 2027 (est.): Q1 2027 results\n- **6–12 months:** Aug 19, 2027 (est.): Q2 2027 results; Nov 18, 2027 (est.): Q3 2027 results\n- **Ongoing:** During 2027: New debt or equity to fund GPU purchases\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Jan 2027 | Next 3 months | Operations | GPU deployments finish commissioning (Dec 2026 to Jan 2027) and billing starts | High | Annualized revenue reaches the $400–450M target. | Delays or customer cancellations. | Medium: company target | Company commentary (our earnings-call note) |\n| Mar 25, 2027 (est.) | 3–6 months | Earnings | Q4 2026 results with reported annualized revenue | High | Revenue run rate confirms the target. | Shortfall versus the target. | Medium: date estimated | Estimated from the company's usual reporting pattern |\n| May 20, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Revenue run rate keeps rising. | Billing delays or customer losses. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Aug 19, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Revenue run rate keeps rising. | Billing delays or customer losses. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 18, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Revenue run rate keeps rising. | Billing delays or customer losses. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Financing | New debt or equity to fund GPU purchases | Medium | Cheaper financing. | Dilution or expensive debt. | Medium: build-out needs capital | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "SHAZ"
+   ],
+   "sectors": [
+    "AI cloud (neocloud)"
+   ],
+   "takes": [
+    {
+     "sym": "SHAZ",
+     "t": "Next: Jan 2027: GPU deployments finish commissioning (Dec 2026 to Jan 2027) and billing starts"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "aaon-catalysts",
+   "title": "AAON, Inc. (AAON): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Q1 2027: Remediating the material weakness in financial controls (after the 2026 restatement); Feb 26, 2027 (est.): Results: Q4 2026 and 2027 guidance.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Q1 2027: Remediating the material weakness in financial controls (after the 2026 restatement); Feb 26, 2027 (est.): Results: Q4 2026 and 2027 guidance\n- **3–6 months:** May 7, 2027 (est.): Q1 2027 results\n- **6–12 months:** Aug 6, 2027 (est.): Q2 2027 results; Nov 8, 2027 (est.): Q3 2027 results\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Q1 2027 | Next 3 months | Regulatory | Remediating the material weakness in financial controls (after the 2026 restatement) | Medium | Weakness fixed; confidence returns. | More control problems or another restatement. | Medium: management working on it | Company commentary (our earnings-call note) |\n| Feb 26, 2027 (est.) | Next 3 months | Earnings | Results: Q4 2026 and 2027 guidance | High | BASX bookings and margins recover; first AAON vs BASX segment reporting. | Margins stay low; weak HVAC demand. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| May 7, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Aug 6, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 8, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "AAON"
+   ],
+   "sectors": [
+    "AI data center infrastructure"
+   ],
+   "takes": [
+    {
+     "sym": "AAON",
+     "t": "Next: Q1 2027: Remediating the material weakness in financial controls (after the 2026 restatement)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "blze-catalysts",
+   "title": "Backblaze, Inc. (BLZE): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Q1 2027: First meaningful revenue from large AI storage contracts (expected in Q1 2027); Feb 24, 2027 (est.): Results: Q4 2026 and 2027 guidance.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Q1 2027: First meaningful revenue from large AI storage contracts (expected in Q1 2027); Feb 24, 2027 (est.): Results: Q4 2026 and 2027 guidance\n- **3–6 months:** May 6, 2027 (est.): Q1 2027 results\n- **6–12 months:** Aug 5, 2027 (est.): Q2 2027 results; Nov 4, 2027 (est.): Q3 2027 results\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Q1 2027 | Next 3 months | Major contract | First meaningful revenue from large AI storage contracts (expected in Q1 2027) | High | Proves the AI storage story. | Delays or smaller-than-expected deals. | Medium: company guidance | Company commentary (our earnings-call note) |\n| Feb 24, 2027 (est.) | Next 3 months | Earnings | Results: Q4 2026 and 2027 guidance | High | B2 growth near 60% and first revenue from large AI deals. | AI deals slip. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| May 6, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Aug 5, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 4, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "BLZE"
+   ],
+   "sectors": [
+    "Cloud storage"
+   ],
+   "takes": [
+    {
+     "sym": "BLZE",
+     "t": "Next: Q1 2027: First meaningful revenue from large AI storage contracts (expected in Q1 2027)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "nvda-catalysts",
+   "title": "NVIDIA Corporation (NVDA): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "9 catalysts over the next 12 months. Next 3 months: Feb 24, 2027 (est.): Q4 fiscal 2027 results; Mar 15, 2027: Nvidia GTC 2027 (about Mar 15–18): Rubin Ultra and next roadmap.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Just happened:** Nov 23, 2026: Board reinstated Jensen Huang as CEO (SEC 8-K, Nov 23), after his Nov 12 resignation and Colette Kress's interim role\n- **Next 3 months:** Feb 24, 2027 (est.): Q4 fiscal 2027 results; Mar 15, 2027: Nvidia GTC 2027 (about Mar 15–18): Rubin Ultra and next roadmap\n- **3–6 months:** May 26, 2027 (est.): Q1 fiscal 2028 results\n- **6–12 months:** Aug 25, 2027 (est.): Q2 fiscal 2028 results; Nov 17, 2027 (est.): Q3 fiscal 2028 results\n- **Ongoing:** During 2027: Findings of the board's independent investigation; During 2027: China export licence decisions for data center chips; During 2027: Large share buybacks ($28B returned in the latest quarter)\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Nov 23, 2026 | Just happened | Management | Board reinstated Jensen Huang as CEO (SEC 8-K, Nov 23), after his Nov 12 resignation and Colette Kress's interim role | High | Leadership stability restored. | Governance questions persist. | High: SEC filing | Nvidia 8-K (Nov 23, 2026) https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm |\n| Feb 24, 2027 (est.) | Next 3 months | Earnings | Q4 fiscal 2027 results | High | Revenue at or above the $130B guide; gross margin back toward 72–73%. | Gross margin stays near 71% or China export limits tighten. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Mar 15, 2027 | Next 3 months | Conference | Nvidia GTC 2027 (about Mar 15–18): Rubin Ultra and next roadmap | High | Strong roadmap and customer commitments. | Pricing or delay concerns. | Medium: dates from a secondary listing | AI infrastructure events calendar https://www.vdura.com/ai-infrastructure-events-calendar/2027/ |\n| May 26, 2027 (est.) | 3–6 months | Earnings | Q1 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Aug 25, 2027 (est.) | 6–12 months | Earnings | Q2 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 17, 2027 (est.) | 6–12 months | Earnings | Q3 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Legal / governance | Findings of the board's independent investigation | High | Investigation closes with no further action. | Findings lead to new leadership changes or penalties. | Low: no timeline; the board says it will proceed to conclusion | Nvidia 8-K (Nov 23, 2026) https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm |\n| During 2027 | Ongoing | Regulatory | China export licence decisions for data center chips | Medium | Licences reopen China sales (not in guidance). | Tighter controls. | Low: political | Company guidance assumes no China data center revenue |\n| During 2027 | Ongoing | Buyback | Large share buybacks ($28B returned in the latest quarter) | Low | Supports per-share value. | None. | High: ongoing | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "NVDA"
+   ],
+   "sectors": [
+    "AI semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "NVDA",
+     "t": "Next: Feb 24, 2027 (est.): Q4 fiscal 2027 results"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "nuai-catalysts",
+   "title": "New Era Energy & Digital, Inc. (NUAI): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "4 catalysts over the next 12 months. Next 3 months: no dated events.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **3–6 months:** Mar 31, 2027: Annual report (10-K) and control fixes\n- **6–12 months:** Sep 2027: Power available (target Q3 2027) and ready for service (target Q4 2027)\n- **Ongoing:** During 2027: Tenant letter of intent converts into a binding lease; During 2027: Construction financing\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Mar 31, 2027 | 3–6 months | Earnings | Annual report (10-K) and control fixes | Medium | Clean filing. | Going-concern or control issues. | Medium: filing deadline | SEC filing calendar |\n| Sep 2027 | 6–12 months | Operations | Power available (target Q3 2027) and ready for service (target Q4 2027) | Medium | On schedule. | Delays. | Low: company milestone targets | Company commentary (our earnings-call note) |\n| During 2027 | Ongoing | Major contract | Tenant letter of intent converts into a binding lease | High | A signed lease with a creditworthy tenant re-rates the stock. | Tenant walks away. | Low: no timeline | Company commentary (our earnings-call note) |\n| During 2027 | Ongoing | Financing | Construction financing | High | Financing on good terms. | Heavy dilution. | Low: depends on lease | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "NUAI"
+   ],
+   "sectors": [
+    "AI data center development"
+   ],
+   "takes": [
+    {
+     "sym": "NUAI",
+     "t": "Next: see calendar"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "arqq-catalysts",
+   "title": "Arqit Quantum Inc. (ARQQ): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "3 catalysts over the next 12 months. Next 3 months: Dec 17, 2026: Full fiscal 2026 results call (Dec 17): audited numbers, cash burn and contract pipeline.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Dec 17, 2026: Full fiscal 2026 results call (Dec 17): audited numbers, cash burn and contract pipeline\n- **3–6 months:** May 2027: Half-year results (to Mar 31, 2027)\n- **Ongoing:** During 2027: Government and telecom post-quantum encryption contracts\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Dec 17, 2026 | Next 3 months | Earnings | Full fiscal 2026 results call (Dec 17): audited numbers, cash burn and contract pipeline | High | New contracts and a longer cash runway. | Higher burn; more dilution. | High: date scheduled by the company | Company commentary (our earnings-call note) |\n| May 2027 | 3–6 months | Earnings | Half-year results (to Mar 31, 2027) | Medium | Revenue growth. | Little revenue. | Medium: usual timing | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Major contract | Government and telecom post-quantum encryption contracts | Medium | Repeatable contracts. | No new deals. | Low: no timeline | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "ARQQ"
+   ],
+   "sectors": [
+    "Quantum-safe encryption"
+   ],
+   "takes": [
+    {
+     "sym": "ARQQ",
+     "t": "Next: Dec 17, 2026: Full fiscal 2026 results call (Dec 17): audited numbers, cash burn and contract pipeline"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "silc-catalysts",
+   "title": "Silicom Ltd. (SILC): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Feb 5, 2027 (est.): Results: Q4 2026 and 2027 outlook.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Feb 5, 2027 (est.): Results: Q4 2026 and 2027 outlook\n- **3–6 months:** May 6, 2027 (est.): Q1 2027 results\n- **6–12 months:** Aug 5, 2027 (est.): Q2 2027 results; Nov 4, 2027 (est.): Q3 2027 results\n- **Ongoing:** During 2027: Design wins entering production (including SACA-standard systems)\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Feb 5, 2027 (est.) | Next 3 months | Earnings | Results: Q4 2026 and 2027 outlook | High | Revenue at or above the $27–28M guide and a positive 2027 outlook. | Growth slows after the recovery. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| May 6, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Aug 5, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 4, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Major contract | Design wins entering production (including SACA-standard systems) | Medium | Production orders. | Slow ramps. | Medium: company commentary | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "SILC"
+   ],
+   "sectors": [
+    "Networking hardware"
+   ],
+   "takes": [
+    {
+     "sym": "SILC",
+     "t": "Next: Feb 5, 2027 (est.): Results: Q4 2026 and 2027 outlook"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "abcl-catalysts",
+   "title": "AbCellera Biologics Inc. (ABCL): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "7 catalysts over the next 12 months. Next 3 months: Q1 2027: More ABCL635 data (12-week and open-label extension) for menopausal hot flashes; Feb 24, 2027 (est.): Q4 2026 results.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Q1 2027: More ABCL635 data (12-week and open-label extension) for menopausal hot flashes; Feb 24, 2027 (est.): Q4 2026 results\n- **3–6 months:** May 5, 2027 (est.): Q1 2027 results\n- **6–12 months:** Aug 4, 2027 (est.): Q2 2027 results; Nov 3, 2027 (est.): Q3 2027 results\n- **Ongoing:** During 2027: ABCL635 Phase 3 start and trials in hot flashes caused by cancer treatments; During 2027: Partnering deal for ABCL635\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Q1 2027 | Next 3 months | Clinical | More ABCL635 data (12-week and open-label extension) for menopausal hot flashes | High | Durable results support Phase 3. | Weaker durability or safety signals. | Medium: company guides to early 2027 | Company commentary (our earnings-call note) |\n| Feb 24, 2027 (est.) | Next 3 months | Earnings | Q4 2026 results | High | Cash runway update (about $890M of liquidity). | Higher spending. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| May 5, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Aug 4, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 3, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Clinical | ABCL635 Phase 3 start and trials in hot flashes caused by cancer treatments | High | On-time start; FDA agreement on dose. | Delays or FDA asks for more work. | Medium: company plan for 2027 | Company commentary (our earnings-call note) |\n| During 2027 | Ongoing | Major contract | Partnering deal for ABCL635 | Medium | Upfront payment and validation. | No deal; self-funding needed. | Low: no timeline | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "ABCL"
+   ],
+   "sectors": [
+    "Biotech"
+   ],
+   "takes": [
+    {
+     "sym": "ABCL",
+     "t": "Next: Q1 2027: More ABCL635 data (12-week and open-label extension) for menopausal hot flashes"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "snow-catalysts",
+   "title": "Snowflake Inc. (SNOW): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Feb 25, 2027 (est.): Results: Q4 fiscal 2027 and fiscal 2028 guidance.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Feb 25, 2027 (est.): Results: Q4 fiscal 2027 and fiscal 2028 guidance\n- **3–6 months:** May 20, 2027 (est.): Q1 fiscal 2028 results; Jun 2027: Snowflake Summit (usually June): AI product announcements\n- **6–12 months:** Aug 26, 2027 (est.): Q2 fiscal 2028 results; Dec 1, 2027 (est.): Q3 fiscal 2028 results\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Feb 25, 2027 (est.) | Next 3 months | Earnings | Results: Q4 fiscal 2027 and fiscal 2028 guidance | High | Product revenue beats and fiscal 2028 guidance near 30% growth. | Gross margin slips below 73.5% or guidance disappoints. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| May 20, 2027 (est.) | 3–6 months | Earnings | Q1 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Jun 2027 | 3–6 months | Conference | Snowflake Summit (usually June): AI product announcements | Medium | New AI products and partnerships. | Databricks steals attention. | Medium: usual June timing | Usual timing |\n| Aug 26, 2027 (est.) | 6–12 months | Earnings | Q2 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Dec 1, 2027 (est.) | 6–12 months | Earnings | Q3 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "SNOW"
+   ],
+   "sectors": [
+    "Cloud software"
+   ],
+   "takes": [
+    {
+     "sym": "SNOW",
+     "t": "Next: Feb 25, 2027 (est.): Results: Q4 fiscal 2027 and fiscal 2028 guidance"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "arm-catalysts",
+   "title": "Arm Holdings plc (ARM): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Feb 4, 2027 (est.): Q3 fiscal 2027 results; Mar 2027: First AGI CPU deliveries (fiscal Q4 2027, January to March).",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Feb 4, 2027 (est.): Q3 fiscal 2027 results; Mar 2027: First AGI CPU deliveries (fiscal Q4 2027, January to March)\n- **3–6 months:** May 12, 2027 (est.): Results: Q4 fiscal 2027 and fiscal 2028 guidance\n- **6–12 months:** Jul 29, 2027 (est.): Q1 fiscal 2028 results; Nov 4, 2027 (est.): Q2 fiscal 2028 results\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Feb 4, 2027 (est.) | Next 3 months | Earnings | Q3 fiscal 2027 results | High | Revenue at or above the $1.54B guide; royalties keep growing. | Royalty growth slows; customer pushback on Arm making its own chips. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Mar 2027 | Next 3 months | Product launch | First AGI CPU deliveries (fiscal Q4 2027, January to March) | High | Strong early demand for Arm-built chips. | Customers object or orders are small. | Medium: company plan | Company commentary (our earnings-call note) |\n| May 12, 2027 (est.) | 3–6 months | Earnings | Results: Q4 fiscal 2027 and fiscal 2028 guidance | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Jul 29, 2027 (est.) | 6–12 months | Earnings | Q1 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 4, 2027 (est.) | 6–12 months | Earnings | Q2 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "ARM"
+   ],
+   "sectors": [
+    "AI semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "ARM",
+     "t": "Next: Feb 4, 2027 (est.): Q3 fiscal 2027 results"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "crdo-catalysts",
+   "title": "Credo Technology Group Holding Ltd (CRDO): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "6 catalysts over the next 12 months. Next 3 months: Mar 3, 2027 (est.): Q3 fiscal 2027 results; Mar 7, 2027: OFC 2027 (about Mar 7–11): 1.6T cables and ZeroFlap optics.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Mar 3, 2027 (est.): Q3 fiscal 2027 results; Mar 7, 2027: OFC 2027 (about Mar 7–11): 1.6T cables and ZeroFlap optics\n- **3–6 months:** Jun 2, 2027 (est.): Results: Q4 fiscal 2027 and fiscal 2028 outlook\n- **6–12 months:** Sep 1, 2027 (est.): Q1 fiscal 2028 results; Second half 2027: Move to 1.6T active electrical cables (late fiscal 2027); Dec 1, 2027 (est.): Q2 fiscal 2028 results\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Mar 3, 2027 (est.) | Next 3 months | Earnings | Q3 fiscal 2027 results | High | Revenue at or above the $645–655M guide with gross margin near 66%. | Margin falls faster as optics grow; customer concentration. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Mar 7, 2027 | Next 3 months | Conference | OFC 2027 (about Mar 7–11): 1.6T cables and ZeroFlap optics | Medium | New customers. | MaxLinear and Astera Labs gain attention. | Medium: dates from a secondary listing | AI infrastructure events calendar https://www.vdura.com/ai-infrastructure-events-calendar/2027/ |\n| Jun 2, 2027 (est.) | 3–6 months | Earnings | Results: Q4 fiscal 2027 and fiscal 2028 outlook | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Sep 1, 2027 (est.) | 6–12 months | Earnings | Q1 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Second half 2027 | 6–12 months | Product launch | Move to 1.6T active electrical cables (late fiscal 2027) | High | Keeps its roughly 90% share. | Rivals win 1.6T programs. | Medium: industry timing | Company commentary (our earnings-call note) |\n| Dec 1, 2027 (est.) | 6–12 months | Earnings | Q2 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "CRDO"
+   ],
+   "sectors": [
+    "AI networking chips"
+   ],
+   "takes": [
+    {
+     "sym": "CRDO",
+     "t": "Next: Mar 3, 2027 (est.): Q3 fiscal 2027 results"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "hood-catalysts",
+   "title": "Robinhood Markets, Inc. (HOOD): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "7 catalysts over the next 12 months. Next 3 months: Jan 2027: Fed rate decisions (lower rates reduce interest income on customer cash); Feb 10, 2027 (est.): Q4 2026 results.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Jan 2027: Fed rate decisions (lower rates reduce interest income on customer cash); Feb 10, 2027 (est.): Q4 2026 results\n- **3–6 months:** Apr 28, 2027 (est.): Q1 2027 results\n- **6–12 months:** Jul 29, 2027 (est.): Q2 2027 results; Oct 27, 2027 (est.): Q3 2027 results\n- **Ongoing:** During 2027: Monthly trading and deposit metrics (mid-month); During 2027: Rules for event contracts (prediction markets) and payment for order flow\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Jan 2027 | Next 3 months | Macro | Fed rate decisions (lower rates reduce interest income on customer cash) | Medium | Higher trading activity. | Lower net interest revenue. | High: Fed schedule | Federal Reserve |\n| Feb 10, 2027 (est.) | Next 3 months | Earnings | Q4 2026 results | High | New products offset weaker crypto trading. | Crypto slump deepens; lower interest income. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Apr 28, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Jul 29, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Oct 27, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Operations | Monthly trading and deposit metrics (mid-month) | Medium | Rising volumes and deposits. | Falling activity. | High: published monthly | Company commentary (our earnings-call note) |\n| During 2027 | Ongoing | Regulatory | Rules for event contracts (prediction markets) and payment for order flow | High | Clear rules let prediction markets grow. | Restrictions on a fast-growing product. | Low: regulatory timing uncertain | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "HOOD"
+   ],
+   "sectors": [
+    "Fintech brokerage"
+   ],
+   "takes": [
+    {
+     "sym": "HOOD",
+     "t": "Next: Jan 2027: Fed rate decisions (lower rates reduce interest income on customer cash)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "nuvb-catalysts",
+   "title": "Nuvation Bio Inc. (NUVB): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Mar 3, 2027 (est.): Q4 2026 results.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Mar 3, 2027 (est.): Q4 2026 results\n- **3–6 months:** May 11, 2027 (est.): Q1 2027 results; Jun 2027: ASCO (late May to early June): updated data\n- **6–12 months:** Aug 10, 2027 (est.): Q2 2027 results; Nov 9, 2027 (est.): Q3 2027 results\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Mar 3, 2027 (est.) | Next 3 months | Earnings | Q4 2026 results | High | Strong new patient starts for its lung cancer drug. | Slower launch; higher discounts. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| May 11, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Jun 2027 | 3–6 months | Conference | ASCO (late May to early June): updated data | Medium | Strong long-term data. | Competitor data. | Medium: usual timing | Usual timing |\n| Aug 10, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 9, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "NUVB"
+   ],
+   "sectors": [
+    "Oncology biotech"
+   ],
+   "takes": [
+    {
+     "sym": "NUVB",
+     "t": "Next: Mar 3, 2027 (est.): Q4 2026 results"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "mog-a-catalysts",
+   "title": "Moog Inc. (MOG-A): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "6 catalysts over the next 12 months. Next 3 months: Jan 29, 2027 (est.): Q1 fiscal 2027 results.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Jan 29, 2027 (est.): Q1 fiscal 2027 results\n- **3–6 months:** Apr 23, 2027 (est.): Q2 fiscal 2027 results\n- **6–12 months:** Jul 23, 2027 (est.): Q3 fiscal 2027 results; Nov 19, 2027 (est.): Results: Q4 fiscal 2027 and fiscal 2028 guidance\n- **Ongoing:** During 2027: Seven-year missile agreements entering backlog; missile capacity build; During 2027: Quarterly dividend\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Jan 29, 2027 (est.) | Next 3 months | Earnings | Q1 fiscal 2027 results | High | Margins on track for the 14.2% guide; data center pumps keep growing. | Defense timing delays; margin slips. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Apr 23, 2027 (est.) | 3–6 months | Earnings | Q2 fiscal 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Jul 23, 2027 (est.) | 6–12 months | Earnings | Q3 fiscal 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 19, 2027 (est.) | 6–12 months | Earnings | Results: Q4 fiscal 2027 and fiscal 2028 guidance | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Major contract | Seven-year missile agreements entering backlog; missile capacity build | Medium | Large multi-year awards. | Budget delays. | Medium: company commentary | Company commentary (our earnings-call note) |\n| During 2027 | Ongoing | Dividend | Quarterly dividend | Low | Steady. | None. | High: regular dividend | Company history |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "MOG-A"
+   ],
+   "sectors": [
+    "Aerospace and defense"
+   ],
+   "takes": [
+    {
+     "sym": "MOG-A",
+     "t": "Next: Jan 29, 2027 (est.): Q1 fiscal 2027 results"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "velo-catalysts",
+   "title": "Velo3D, Inc. (VELO): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: no dated events.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **3–6 months:** Mar 24, 2027 (est.): Q4 2026 results; May 12, 2027 (est.): Q1 2027 results\n- **6–12 months:** Aug 11, 2027 (est.): Q2 2027 results; Nov 10, 2027 (est.): Q3 2027 results\n- **Ongoing:** During 2027: New funding (EBITDA-positive target moved to 2028)\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Mar 24, 2027 (est.) | 3–6 months | Earnings | Q4 2026 results | High | Gross margin improves; bookings grow. | Cash runway shortens. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| May 12, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Aug 11, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 10, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Financing | New funding (EBITDA-positive target moved to 2028) | Medium | Strategic investor. | Dilution. | Medium: cash about $76M | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "VELO"
+   ],
+   "sectors": [
+    "3D printing"
+   ],
+   "takes": [
+    {
+     "sym": "VELO",
+     "t": "Next: see calendar"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "nbis-catalysts",
+   "title": "Nebius Group N.V. (NBIS): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Feb 18, 2027 (est.): Results: Q4 2026 with February ARR and first 2027 guidance.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Feb 18, 2027 (est.): Results: Q4 2026 with February ARR and first 2027 guidance\n- **3–6 months:** May 13, 2027 (est.): Q1 2027 results\n- **6–12 months:** Aug 12, 2027 (est.): Q2 2027 results; Nov 11, 2027 (est.): Q3 2027 results\n- **Ongoing:** During 2027: Financing for $40–45B of 2027 capex\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Feb 18, 2027 (est.) | Next 3 months | Earnings | Results: Q4 2026 with February ARR and first 2027 guidance | High | ARR above $7B and credible 2027 guidance. | ARR short of target; higher capex needs. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| May 13, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Aug 12, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 11, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Financing | Financing for $40–45B of 2027 capex | High | Low-cost debt and prepayments. | Expensive debt or heavy dilution. | High: capex plan announced | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "NBIS"
+   ],
+   "sectors": [
+    "AI cloud (neocloud)"
+   ],
+   "takes": [
+    {
+     "sym": "NBIS",
+     "t": "Next: Feb 18, 2027 (est.): Results: Q4 2026 with February ARR and first 2027 guidance"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "avpt-catalysts",
+   "title": "AvePoint, Inc. (AVPT): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "4 catalysts over the next 12 months. Next 3 months: Feb 26, 2027 (est.): Results: Q4 2026 and 2027 guidance.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Feb 26, 2027 (est.): Results: Q4 2026 and 2027 guidance\n- **3–6 months:** May 7, 2027 (est.): Q1 2027 results\n- **6–12 months:** Aug 6, 2027 (est.): Q2 2027 results; Nov 5, 2027 (est.): Q3 2027 results\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Feb 26, 2027 (est.) | Next 3 months | Earnings | Results: Q4 2026 and 2027 guidance | High | ARR at or above $524.8–528.8M and higher margins. | Slower ARR growth. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| May 7, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Aug 6, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Nov 5, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "AVPT"
+   ],
+   "sectors": [
+    "Cloud software"
+   ],
+   "takes": [
+    {
+     "sym": "AVPT",
+     "t": "Next: Feb 26, 2027 (est.): Results: Q4 2026 and 2027 guidance"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "frmi-catalysts",
+   "title": "Fermi Inc. (FRMI): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Dec 31, 2026: Ground-lease requirement to sign a 200 MW tenant by Dec 31, 2026.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Dec 31, 2026: Ground-lease requirement to sign a 200 MW tenant by Dec 31, 2026\n- **3–6 months:** Mar 25, 2027 (est.): Q4 2026 results\n- **6–12 months:** Jul 2027: Initial power (target late Q2 or early Q3 2027)\n- **Ongoing:** During 2027: Definitive lease with an investment-grade hyperscaler (more tenants targeted over time); During 2027: Financing for $2–3B of capex\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Dec 31, 2026 | Next 3 months | Major contract | Ground-lease requirement to sign a 200 MW tenant by Dec 31, 2026 | High | A definitive hyperscaler lease is signed. | Requirement missed; questions about the site. | Medium: requirement reported; status not confirmed | Company commentary (our earnings-call note) |\n| Mar 25, 2027 (est.) | 3–6 months | Earnings | Q4 2026 results | Medium | Lease progress. | Higher losses. | Medium: date estimated | Estimated from the company's usual reporting pattern |\n| Jul 2027 | 6–12 months | Operations | Initial power (target late Q2 or early Q3 2027) | Medium | On schedule. | Delay. | Low: company target | Company commentary (our earnings-call note) |\n| During 2027 | Ongoing | Major contract | Definitive lease with an investment-grade hyperscaler (more tenants targeted over time) | High | Lease signed; stock re-rates. | No lease. | Low: repeated setbacks | Company commentary (our earnings-call note) |\n| During 2027 | Ongoing | Financing | Financing for $2–3B of capex | High | Project financing. | Dilution. | Medium: needed for the build | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "FRMI"
+   ],
+   "sectors": [
+    "AI data center development"
+   ],
+   "takes": [
+    {
+     "sym": "FRMI",
+     "t": "Next: Dec 31, 2026: Ground-lease requirement to sign a 200 MW tenant by Dec 31, 2026"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "bb-catalysts",
+   "title": "BlackBerry Limited (BB): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Dec 17, 2026: Q3 fiscal 2027 results (Dec 17); Jan 6, 2027: CES 2027 (Jan 6–9): QNX auto and physical AI design wins.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Dec 17, 2026: Q3 fiscal 2027 results (Dec 17); Jan 6, 2027: CES 2027 (Jan 6–9): QNX auto and physical AI design wins\n- **3–6 months:** Apr 1, 2027 (est.): Results: Q4 fiscal 2027 and fiscal 2028 guidance\n- **6–12 months:** Jun 24, 2027 (est.): Q1 fiscal 2028 results; Sep 23, 2027 (est.): Q2 fiscal 2028 results\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Dec 17, 2026 | Next 3 months | Earnings | Q3 fiscal 2027 results (Dec 17) | High | QNX growth and royalty backlog. | Cybersecurity revenue falls further. | High: date set by the company | Company commentary (our earnings-call note) |\n| Jan 6, 2027 | Next 3 months | Conference | CES 2027 (Jan 6–9): QNX auto and physical AI design wins | Medium | New automaker wins. | None. | High: CES dates confirmed | CES https://ces.tech/schedule |\n| Apr 1, 2027 (est.) | 3–6 months | Earnings | Results: Q4 fiscal 2027 and fiscal 2028 guidance | High | QNX growth near the $315–325M plan. | QNX slows with auto production. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Jun 24, 2027 (est.) | 6–12 months | Earnings | Q1 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Sep 23, 2027 (est.) | 6–12 months | Earnings | Q2 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "BB"
+   ],
+   "sectors": [
+    "Software: auto and security"
+   ],
+   "takes": [
+    {
+     "sym": "BB",
+     "t": "Next: Dec 17, 2026: Q3 fiscal 2027 results (Dec 17)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "dram-catalysts",
+   "title": "Roundhill Memory ETF (DRAM): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "4 catalysts over the next 12 months. Next 3 months: Dec 17, 2026: Micron fiscal Q1 2027 results (Dec 17), the fund's key holding; Jan 28, 2027 (est.): Samsung and SK hynix Q4 results (late January).",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Dec 17, 2026: Micron fiscal Q1 2027 results (Dec 17), the fund's key holding; Jan 28, 2027 (est.): Samsung and SK hynix Q4 results (late January)\n- **3–6 months:** Mar 24, 2027 (est.): Micron fiscal Q2 2027 results (late March)\n- **Ongoing:** During 2027: Monthly DRAM and HBM contract prices\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Dec 17, 2026 | Next 3 months | Earnings | Micron fiscal Q1 2027 results (Dec 17), the fund's key holding | High | Higher memory prices and HBM demand. | Signs the memory cycle is peaking. | High: date reported by S&P Global | S&P Global (Dec 8, 2026) https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning |\n| Jan 28, 2027 (est.) | Next 3 months | Earnings | Samsung and SK hynix Q4 results (late January) | High | Strong pricing. | Weaker pricing. | Medium: usual timing | Estimated from the company's usual reporting pattern |\n| Mar 24, 2027 (est.) | 3–6 months | Earnings | Micron fiscal Q2 2027 results (late March) | High | Same as above. | Same as above. | Medium: usual timing | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Macro | Monthly DRAM and HBM contract prices | High | Prices keep rising. | Prices roll over. | Medium: market data | Our research notes |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "DRAM"
+   ],
+   "sectors": [
+    "ETF: memory chips"
+   ],
+   "takes": [
+    {
+     "sym": "DRAM",
+     "t": "Next: Dec 17, 2026: Micron fiscal Q1 2027 results (Dec 17), the fund's key holding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "lrcx-catalysts",
+   "title": "Lam Research Corporation (LRCX): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Jan 27, 2027 (est.): December quarter (fiscal Q2 2027) results.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Jan 27, 2027 (est.): December quarter (fiscal Q2 2027) results\n- **3–6 months:** Apr 21, 2027 (est.): March quarter results\n- **6–12 months:** Jul 28, 2027 (est.): Results: June quarter and fiscal 2028 outlook; Oct 20, 2027 (est.): September quarter results\n- **Ongoing:** During 2027: US export rules on chip equipment to China\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Jan 27, 2027 (est.) | Next 3 months | Earnings | December quarter (fiscal Q2 2027) results | High | Revenue at or above the $8.6B guide and a strong 2027 spending outlook. | Memory makers cut spending; China restrictions. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Apr 21, 2027 (est.) | 3–6 months | Earnings | March quarter results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Jul 28, 2027 (est.) | 6–12 months | Earnings | Results: June quarter and fiscal 2028 outlook | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Oct 20, 2027 (est.) | 6–12 months | Earnings | September quarter results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Regulatory | US export rules on chip equipment to China | High | No new limits. | Tighter rules cut China sales. | Low: political | Our research notes |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "LRCX"
+   ],
+   "sectors": [
+    "Semiconductor equipment"
+   ],
+   "takes": [
+    {
+     "sym": "LRCX",
+     "t": "Next: Jan 27, 2027 (est.): December quarter (fiscal Q2 2027) results"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "peng-catalysts",
+   "title": "Penguin Solutions, Inc. (PENG): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Jan 6, 2027 (est.): Q1 fiscal 2027 results.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Jan 6, 2027 (est.): Q1 fiscal 2027 results\n- **3–6 months:** Apr 1, 2027 (est.): Q2 fiscal 2027 results\n- **6–12 months:** Jul 7, 2027 (est.): Q3 fiscal 2027 results; Oct 5, 2027 (est.): Results: Q4 fiscal 2027 and fiscal 2028 guidance\n- **Ongoing:** During 2027: Large AI infrastructure deals and memory customers\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Jan 6, 2027 (est.) | Next 3 months | Earnings | Q1 fiscal 2027 results | High | Progress toward about 40% growth and $4.45 EPS. | Memory price swings or lumpy deals. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Apr 1, 2027 (est.) | 3–6 months | Earnings | Q2 fiscal 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Jul 7, 2027 (est.) | 6–12 months | Earnings | Q3 fiscal 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Oct 5, 2027 (est.) | 6–12 months | Earnings | Results: Q4 fiscal 2027 and fiscal 2028 guidance | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Major contract | Large AI infrastructure deals and memory customers | Medium | New large customers. | Deal delays. | Low: timing varies | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "PENG"
+   ],
+   "sectors": [
+    "AI infrastructure services"
+   ],
+   "takes": [
+    {
+     "sym": "PENG",
+     "t": "Next: Jan 6, 2027 (est.): Q1 fiscal 2027 results"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "aehr-catalysts",
+   "title": "Aehr Test Systems, Inc. (AEHR): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "5 catalysts over the next 12 months. Next 3 months: Jan 7, 2027 (est.): Q2 fiscal 2027 results.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Jan 7, 2027 (est.): Q2 fiscal 2027 results\n- **3–6 months:** Apr 7, 2027 (est.): Q3 fiscal 2027 results\n- **6–12 months:** Jul 14, 2027 (est.): Results: Q4 fiscal 2027 and fiscal 2028 outlook; Oct 6, 2027 (est.): Q1 fiscal 2028 results\n- **Ongoing:** During 2027: Production orders from the hyperscaler and a second AI customer\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Jan 7, 2027 (est.) | Next 3 months | Earnings | Q2 fiscal 2027 results | High | Revenue on the path to $150M; a second AI processor customer. | Lumpy orders; slower silicon carbide demand. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Apr 7, 2027 (est.) | 3–6 months | Earnings | Q3 fiscal 2027 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Jul 14, 2027 (est.) | 6–12 months | Earnings | Results: Q4 fiscal 2027 and fiscal 2028 outlook | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| Oct 6, 2027 (est.) | 6–12 months | Earnings | Q1 fiscal 2028 results | Medium | Growth or margins ahead of guidance. | A miss or cut to guidance. | Medium: date estimated, not yet confirmed | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Major contract | Production orders from the hyperscaler and a second AI customer | High | Large follow-on orders. | Orders slip. | Low: timing varies | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "AEHR"
+   ],
+   "sectors": [
+    "Semiconductor equipment"
+   ],
+   "takes": [
+    {
+     "sym": "AEHR",
+     "t": "Next: Jan 7, 2027 (est.): Q2 fiscal 2027 results"
     }
    ],
    "updated": "2026-12-15"
