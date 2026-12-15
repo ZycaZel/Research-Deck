@@ -45,7 +45,24 @@ nav button:hover{border-color:#fff;background:rgba(255,255,255,.1)}
 #sug button.on,#sug button:hover{background:var(--soft)}
 #sug b{font-weight:600;min-width:4.5em}
 #sug small{color:var(--mute);font-size:13px;margin-left:auto}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips{margin-top:18px}
+.chips .crow,.chips .cgrid{display:flex;flex-wrap:wrap;gap:8px}
+.chips .clab{font:600 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;opacity:.8;margin:0 0 8px}
+.chips details{margin-top:14px}
+.chips summary{cursor:pointer;list-style:none;font:600 14px Inter,sans-serif;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.14);min-height:36px}
+.chips summary::-webkit-details-marker{display:none}
+.chips summary::after{content:'';width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
+.chips details[open] summary::after{transform:translateY(2px) rotate(-135deg)}
+.chips .cgrid{margin-top:12px}
+.chips .stance{display:none}
+@media(max-width:700px){
+ .chips .stance{display:block}
+ .chips .crow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+ .chips .crow::-webkit-scrollbar{display:none}
+ .chips .crow a{flex:none}
+ .chips .cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:6px}
+ .chips .cgrid a{justify-content:center;font-size:13px;padding:6px 4px;min-height:34px}
+}
 .chips a{font:600 14px Inter,sans-serif;text-decoration:none;padding:8px 12px;border-radius:99px;border:1px solid rgba(255,255,255,.4);min-height:36px;display:inline-flex;align-items:center;gap:6px}
 .chips a:hover{background:rgba(255,255,255,.14)}
 .dot{width:8px;height:8px;border-radius:50%;background:currentColor;display:inline-block}
@@ -266,9 +283,15 @@ const takeOf=(n,id)=>{const x=(n.takes||[]).find(x=>tid(x.sym)===id);return x?(l
 const trow=(id,sym,st,txt)=>`<a class="trow" href="#${esc(id)}"><b>${esc(sym)}</b><span class="l">${esc(txt)}</span>${pill(st)}</a>`;
 const nrow=(n,id)=>{const tk=id?takeOf(n,id):'';return `<div class="nrow"><time>${esc(fdate(n.date))}</time><div><h3><a href="#n-${esc(n.id)}">${esc(n.title)}</a></h3>${tk?`<p class="take">${esc(tk)}</p>`:`<p${th(n)&&n.summaryTh?' lang="th"':''}>${esc(th(n)&&n.summaryTh||n.summary)}</p>`}<div class="tags">${(n.tickers||[]).map(s=>`<a href="#${esc(tid(s))}">${esc(SYM(s))}</a>`).join('')}${(n.sectors||[]).map(s=>`<a class="s" href="#s-${esc(slug(s))}">${esc(s)}</a>`).join('')}</div></div></div>`};
 
+let chipsOpen=null;
 function chips(){
  const m=allSyms();
- $('#chips').innerHTML=[...m].sort((a,b)=>a[1].localeCompare(b[1])).map(([id,s])=>{const st=T.get(id)?.stance;return `<a href="#${esc(id)}" title="${esc(T.get(id)?.name||'')}">${st?'<i class="dot" style="opacity:.8"></i>':''}${esc(s)}</a>`}).join('');
+ const all=[...m].sort((a,b)=>a[1].localeCompare(b[1]));
+ const chip=([id,s])=>{const st=T.get(id)?.stance;return `<a href="#${esc(id)}" title="${esc(T.get(id)?.name||'')}">${st?'<i class="dot" style="opacity:.8"></i>':''}${esc(s)}</a>`};
+ const fav=all.filter(([id])=>T.get(id)?.stance);
+ if(chipsOpen===null)chipsOpen=!matchMedia('(max-width:700px)').matches;
+ $('#chips').innerHTML=(fav.length?`<div class="stance"><p class="clab">Your stances</p><div class="crow">${fav.map(chip).join('')}</div></div>`:'')+`<details id="chipAll"${chipsOpen?' open':''}><summary>All tickers (${all.length})</summary><div class="cgrid">${all.map(chip).join('')}</div></details>`;
+ $('#chipAll').addEventListener('toggle',e=>{chipsOpen=e.target.open});
  $('#secList').innerHTML=[...sectors().values()].map(s=>`<option value="${esc(s)}">`).join('');
 }
 
