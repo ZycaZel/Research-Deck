@@ -36,18 +36,19 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
 .big5{padding-left:22px;margin:10px 0 24px}.big5 li{margin:8px 0;max-width:75ch;font-size:17px}
 .stock td{vertical-align:top}a{overflow-wrap:anywhere}
 
+table.stack td:first-child a{white-space:nowrap}
 table.comp{font-size:13.5px}table.comp td,table.comp th{white-space:nowrap}table.comp td:first-child{white-space:normal;min-width:11em}
 tr.me td{background:#eef0ff;font-weight:600}tr.med td{border-top:2px solid var(--ink,#111);font-weight:600}
 @media(max-width:600px){table.comp td,table.comp th{white-space:normal}tr.me td,tr.med td{background:none}tr.me{background:#eef0ff;border-radius:8px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
-<body id="top"><header><div class="wrap"><p style="margin:0 0 6px"><a href="./" style="color:inherit">← Reports</a></p><h1>Valuation versus peers</h1><p>Each stock compared with four sector competitors on market cap, revenue growth, margins, P/E, run-rate P/E, EV/revenue, EV/EBITDA and price/free cash flow, with a cheap, fair or expensive verdict. 24 portfolio holdings. Prices as of Dec 15, 2026. Analytical judgments, not recommendations to buy or sell.</p></div></header>
+<body id="top"><header><div class="wrap"><p style="margin:0 0 6px"><a href="./" style="color:inherit">← Reports</a></p><h1>Valuation versus peers</h1><p>Each stock compared with four sector competitors on market cap, revenue growth, margins, P/E, run-rate P/E, EV/revenue, EV/EBITDA and price/free cash flow, with a cheap, fair or expensive verdict. 24 portfolio holdings and 24 watchlist stocks. Prices as of Dec 15, 2026. Analytical judgments, not recommendations to buy or sell.</p></div></header>
 <main class="wrap">
 <h2 style="margin-top:28px">Portfolio: 5 biggest valuation takeaways</h2><ol class="big5"><li><b>Your portfolio leans expensive.</b> 8 of 24 holdings look expensive versus their peers (Modine, Ouster, Corning, Forgent, Everpure, Zeta, Navitas and Eli Lilly), 6 look fair (Vertiv, Amentum, AppLovin, Marvell, Lockheed Martin, Albemarle) and 4 look cheap (Vistra, Fluence, Centrus, Oscar). The other 6 are pre-profit and can&#x27;t be valued on multiples.</li><li><b>Premiums backed by growth and margins:</b> Eli Lilly (44x P/E vs a 26x peer median, but growing about 39% with 51% operating margins), AppLovin (19x sales, but 78% operating margins and a P/E close to peers) and Vertiv (in line with Eaton and Schneider on EV/EBITDA while growing about 61%).</li><li><b>Premiums with less support:</b> Corning (about double fiber peers on EV/EBITDA with slower growth), Forgent (49x P/E with lower margins than Eaton and Hubbell), Everpure and Zeta (GAAP multiples inflated by stock compensation) and Navitas (about 30x sales after revenue halved in 2025).</li><li><b>Discounts with a reason:</b> Vistra (8x EV/EBITDA vs 16x peers; Texas power-price risk), Oscar (12x P/E; ACA subsidy risk), Fluence (0.3x sales; losing money) and Centrus (lumpy earnings, DOE funding uncertainty). Cheap only stays cheap-for-a-good-reason if the risk doesn&#x27;t materialize.</li><li><b>What moves the multiples:</b> for the AI infrastructure group (Vertiv, Corning, Forgent, Modine, Marvell) it is the pace of AI data center spending; for Lilly it is obesity-drug pricing; for Vistra it is long-term power contracts; for the biotech and quantum names it is clinical or technical milestones.</li></ol>
 <div class="kpis"><div><b>4 cheap · 6 fair</b><span>Versus their peer groups</span></div><div><b>8 expensive</b><span>Premium not fully explained by growth or margins</span></div><div><b>6 not meaningful</b><span>Pre-profit or pre-revenue: valued on pipelines and technology</span></div></div>
 <h2>How the comparison works</h2><p>Each company is compared with four listed competitors (foreign peers converted to US dollars). <b>Cheap / fair / expensive</b> weighs the gap to the peer median on EV/EBITDA, P/E, price/free cash flow and EV/revenue against differences in growth and margins: a premium backed by much faster growth or better margins can still be fair. <b>Forward P/E:</b> analyst consensus estimates weren't available from the data source, so every table shows a <b>run-rate P/E</b> (latest quarter's profit × 4) as the forward-looking measure, plus a consensus forward P/E where a dated source was found. GAAP figures are used throughout; companies with large stock compensation or one-off charges look more expensive on GAAP than on the adjusted numbers they promote, and the text says so where it matters.</p>
 <h2>Portfolio overview</h2><div class="scroll tbl"><table class="stack"><thead><tr><th>Ticker</th><th>Company</th><th>Verdict</th><th>Peers</th><th>EV/EBITDA vs peers</th><th>P/E vs peers</th><th>Growth vs peers</th></tr></thead><tbody><tr><td><a href="#MOD"><b>MOD</b></a></td><td>Modexus Solutions, Inc.</td><td><b>▲ Expensive</b></td><td>VRT, TT, JCI, NVT</td><td>29.7x vs 19.4x</td><td>103.7x vs 27.9x</td><td>35% vs 31%</td></tr><tr><td><a href="#OUST"><b>OUST</b></a></td><td>Ouster, Inc.</td><td><b>▲ Expensive</b></td><td>HSAI, AEVA, INVZ, MBLY</td><td>n/m</td><td>n/m</td><td>50% vs 16%</td></tr><tr><td><a href="#VST"><b>VST</b></a></td><td>Vistra Corp.</td><td><b>▼ Cheap</b></td><td>CEG, NRG, TLN, NEE</td><td>7.9x vs 15.7x</td><td>17.0x vs 17.6x</td><td>25% vs 34%</td></tr><tr><td><a href="#INFQ"><b>INFQ</b></a></td><td>Infleqtion, Inc.</td><td><b>– Not meaningful</b></td><td>IONQ, RGTI, QBTS, QUBT</td><td>n/m</td><td>n/m</td><td>25% vs 179%</td></tr><tr><td><a href="#IAM"><b>IAM</b></a></td><td>Iambic Therapeutics, Inc.</td><td><b>– Not meaningful</b></td><td>RXRX, ABSI, SDGR, ABCL</td><td>n/m</td><td>n/m</td><td>689% vs 19%</td></tr><tr><td><a href="#FLNC"><b>FLNC</b></a></td><td>Fluence Energy, Inc.</td><td><b>▼ Cheap</b></td><td>TSLA, 300274.SZ, WRT1V.HE, EOSE</td><td>n/m</td><td>n/m</td><td>8% vs 11%</td></tr><tr><td><a href="#PRME"><b>PRME</b></a></td><td>Prime Medicine, Inc.</td><td><b>– Not meaningful</b></td><td>BEAM, NTLA, CRSP, EDIT</td><td>n/m</td><td>n/m</td><td>244% vs -72%</td></tr><tr><td><a href="#VRT"><b>VRT</b></a></td><td>Vertiv Holdings Co</td><td><b>■ Fair</b></td><td>ETN, SU.PA, ABBN.SW, TT</td><td>21.1x vs 19.7x</td><td>31.3x vs 29.7x</td><td>61% vs 16%</td></tr><tr><td><a href="#GLW"><b>GLW</b></a></td><td>Corning Incorporated</td><td><b>▲ Expensive</b></td><td>PRY.MI, 5803.T, 5802.T, APH</td><td>21.1x vs 11.7x</td><td>40.2x vs 19.4x</td><td>18% vs 38%</td></tr><tr><td><a href="#FPS"><b>FPS</b></a></td><td>Forgent Power Solutions, Inc.</td><td><b>▲ Expensive</b></td><td>ETN, POWL, HUBB, VRT</td><td>21.6x vs 18.8x</td><td>48.5x vs 28.0x</td><td>69% vs 26%</td></tr><tr><td><a href="#AMTM"><b>AMTM</b></a></td><td>Amentum Holdings, Inc.</td><td><b>■ Fair</b></td><td>LDOS, BAH, KBR, SAIC</td><td>10.0x vs 10.9x</td><td>29.8x vs 14.2x</td><td>-2% vs 4%</td></tr><tr><td><a href="#APP"><b>APP</b></a></td><td>AppLovin Corporation</td><td><b>■ Fair</b></td><td>GOOGL, META, U, TTD</td><td>23.7x vs 13.2x</td><td>28.5x vs 21.0x</td><td>55% vs 25%</td></tr><tr><td><a href="#NAUT"><b>NAUT</b></a></td><td>Nautilus Biotechnology, Inc.</td><td><b>– Not meaningful</b></td><td>QSI, SEER, TMO, BRKR</td><td>n/m</td><td>n/m</td><td>n/m</td></tr><tr><td><a href="#P"><b>P</b></a></td><td>Everpure, Inc.</td><td><b>▲ Expensive</b></td><td>NTAP, DELL, HPE, IBM</td><td>91.0x vs 13.5x</td><td>141.1x vs 21.7x</td><td>38% vs 32%</td></tr><tr><td><a href="#QUCY"><b>QUCY</b></a></td><td>Quantum Cyber N.V.</td><td><b>– Not meaningful</b></td><td>UMAC, RCAT, ONDS, AVAV</td><td>n/m</td><td>n/m</td><td>-40% vs 287%</td></tr><tr><td><a href="#LEU"><b>LEU</b></a></td><td>Centrus Energy Corp.</td><td><b>▼ Cheap</b></td><td>CCJ, BWXT, UEC, LTBR</td><td>5.0x vs 39.2x</td><td>19.2x vs 65.9x</td><td>-26% vs 1%</td></tr><tr><td><a href="#ZETA"><b>ZETA</b></a></td><td>Zeta Global Holdings Corp.</td><td><b>▲ Expensive</b></td><td>CRM, ADBE, BRZE, TTD</td><td>47.3x vs 9.1x</td><td>210.9x vs 14.0x</td><td>46% vs 12%</td></tr><tr><td><a href="#OSCR"><b>OSCR</b></a></td><td>Oscar Health, Inc.</td><td><b>▼ Cheap</b></td><td>CNC, UNH, ELV, MOH</td><td>n/m</td><td>12.2x vs 19.2x</td><td>72% vs 0%</td></tr><tr><td><a href="#MRVL"><b>MRVL</b></a></td><td>Marvell Technology, Inc.</td><td><b>■ Fair</b></td><td>AVGO, CRDO, ALAB, AMD</td><td>28.3x vs 46.2x</td><td>50.2x vs 56.6x</td><td>37% vs 100%</td></tr><tr><td><a href="#LMT"><b>LMT</b></a></td><td>Lockheed Martin Corporation</td><td><b>■ Fair</b></td><td>RTX, NOC, GD, LHX</td><td>14.1x vs 15.6x</td><td>21.6x vs 23.1x</td><td>11% vs 9%</td></tr><tr><td><a href="#SLS"><b>SLS</b></a></td><td>SELLAS Life Sciences Group, Inc.</td><td><b>– Not meaningful</b></td><td>SNDX, KURA, BMY, ABBV</td><td>n/m</td><td>n/m</td><td>n/m</td></tr><tr><td><a href="#NVTS"><b>NVTS</b></a></td><td>Navitas Semiconductor Corporation</td><td><b>▲ Expensive</b></td><td>IFX.DE, ON, POWI, WOLF</td><td>n/m</td><td>n/m</td><td>38% vs 8%</td></tr><tr><td><a href="#ALB"><b>ALB</b></a></td><td>Albemarle Corporation</td><td><b>■ Fair</b></td><td>SQM, PLS.AX, 1772.HK, MIN.AX</td><td>5.6x vs 5.1x</td><td>17.9x vs 7.6x</td><td>19% vs 48%</td></tr><tr><td><a href="#LLY"><b>LLY</b></a></td><td>Eli Lilly and Company</td><td><b>▲ Expensive</b></td><td>NVO, AMGN, AZN, PFE</td><td>27.1x vs 15.1x</td><td>44.1x vs 26.4x</td><td>39% vs 6%</td></tr></tbody></table></div>
-<nav class="scroll" aria-label="Stocks"><a href="#MOD">MOD</a><a href="#OUST">OUST</a><a href="#VST">VST</a><a href="#INFQ">INFQ</a><a href="#IAM">IAM</a><a href="#FLNC">FLNC</a><a href="#PRME">PRME</a><a href="#VRT">VRT</a><a href="#GLW">GLW</a><a href="#FPS">FPS</a><a href="#AMTM">AMTM</a><a href="#APP">APP</a><a href="#NAUT">NAUT</a><a href="#P">P</a><a href="#QUCY">QUCY</a><a href="#LEU">LEU</a><a href="#ZETA">ZETA</a><a href="#OSCR">OSCR</a><a href="#MRVL">MRVL</a><a href="#LMT">LMT</a><a href="#SLS">SLS</a><a href="#NVTS">NVTS</a><a href="#ALB">ALB</a><a href="#LLY">LLY</a></nav>
+<nav class="scroll" aria-label="Stocks"><a href="#MOD">MOD</a><a href="#OUST">OUST</a><a href="#VST">VST</a><a href="#INFQ">INFQ</a><a href="#IAM">IAM</a><a href="#FLNC">FLNC</a><a href="#PRME">PRME</a><a href="#VRT">VRT</a><a href="#GLW">GLW</a><a href="#FPS">FPS</a><a href="#AMTM">AMTM</a><a href="#APP">APP</a><a href="#NAUT">NAUT</a><a href="#P">P</a><a href="#QUCY">QUCY</a><a href="#LEU">LEU</a><a href="#ZETA">ZETA</a><a href="#OSCR">OSCR</a><a href="#MRVL">MRVL</a><a href="#LMT">LMT</a><a href="#SLS">SLS</a><a href="#NVTS">NVTS</a><a href="#ALB">ALB</a><a href="#LLY">LLY</a><a href="#LSCC">LSCC</a><a href="#SHAZ">SHAZ</a><a href="#AAON">AAON</a><a href="#BLZE">BLZE</a><a href="#NVDA">NVDA</a><a href="#NUAI">NUAI</a><a href="#ARQQ">ARQQ</a><a href="#SILC">SILC</a><a href="#ABCL">ABCL</a><a href="#SNOW">SNOW</a><a href="#ARM">ARM</a><a href="#CRDO">CRDO</a><a href="#HOOD">HOOD</a><a href="#NUVB">NUVB</a><a href="#MOG-A">MOG-A</a><a href="#VELO">VELO</a><a href="#NBIS">NBIS</a><a href="#AVPT">AVPT</a><a href="#FRMI">FRMI</a><a href="#BB">BB</a><a href="#DRAM">DRAM</a><a href="#LRCX">LRCX</a><a href="#PENG">PENG</a><a href="#AEHR">AEHR</a></nav>
 <section class="stock" id="MOD"><h2>Modexus Solutions, Inc. <span class="sym">MOD</span></h2><p class="theme">AI data center infrastructure</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
 <h3>Verdict versus peers</h3>
 <ul>
@@ -230,7 +231,7 @@ tr.me td{background:#eef0ff;font-weight:600}tr.med td{border-top:2px solid var(-
 <li>Consensus forward P/E: 39.6x (GuruFocus, Aug 21, 2026)</li>
 </ul>
 <h3>Comparison table</h3>
-<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Vertiv Co (VRT)</b></td><td>$65.7B</td><td>61%</td><td>38%</td><td>20%</td><td>31.3x</td><td>21.5x</td><td>5.0x</td><td>21.1x</td><td>21.1x</td></tr><tr><td>Eaton plc (ETN)</td><td>$123.3B</td><td>28%</td><td>35%</td><td>17%</td><td>31.6x</td><td>28.6x</td><td>4.5x</td><td>20.7x</td><td>32.5x</td></tr><tr><td>Schneider Electric S.E. (SU.PA)</td><td>$137.2B</td><td>5%</td><td>42%</td><td>17%</td><td>30.7x</td><td>n/m</td><td>3.6x</td><td>16.5x</td><td>27.9x</td></tr><tr><td>ABB Ltd (ABBN.SW)</td><td>$143.3B</td><td>14%</td><td>40%</td><td>18%</td><td>28.6x</td><td>30.3x</td><td>3.9x</td><td>19.7x</td><td>29.2x</td></tr><tr><td>Trane Technologies plc (TT)</td><td>$86.8B</td><td>18%</td><td>35%</td><td>18%</td><td>27.6x</td><td>20.7x</td><td>3.9x</td><td>19.7x</td><td>22.8x</td></tr><tr class="med"><td>Peer median</td><td>$130.3B</td><td>16%</td><td>38%</td><td>18%</td><td>29.7x</td><td>28.6x</td><td>3.9x</td><td>19.7x</td><td>28.5x</td></tr></tbody></table></div>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Vertiv Co (VRT)</b></td><td>$65.7B</td><td>61%</td><td>38%</td><td>20%</td><td>31.3x</td><td>21.5x</td><td>5.0x</td><td>21.1x</td><td>21.1x</td></tr><tr><td>Eaton plc (ETN)</td><td>$123.3B</td><td>28%</td><td>35%</td><td>17%</td><td>31.6x</td><td>28.6x</td><td>4.5x</td><td>20.7x</td><td>32.5x</td></tr><tr><td>Schneider Electric S.E. (SU.PA)</td><td>$137.3B</td><td>5%</td><td>42%</td><td>17%</td><td>30.7x</td><td>n/m</td><td>3.6x</td><td>16.5x</td><td>27.9x</td></tr><tr><td>ABB Ltd (ABBN.SW)</td><td>$143.4B</td><td>14%</td><td>40%</td><td>18%</td><td>28.6x</td><td>30.4x</td><td>3.9x</td><td>19.7x</td><td>29.2x</td></tr><tr><td>Trane Technologies plc (TT)</td><td>$86.8B</td><td>18%</td><td>35%</td><td>18%</td><td>27.6x</td><td>20.7x</td><td>3.9x</td><td>19.7x</td><td>22.8x</td></tr><tr class="med"><td>Peer median</td><td>$130.3B</td><td>16%</td><td>38%</td><td>18%</td><td>29.7x</td><td>28.6x</td><td>3.9x</td><td>19.7x</td><td>28.5x</td></tr></tbody></table></div>
 <h3>What has to be true to justify the price</h3>
 <ul>
 <li>AI data center spending keeps growing through 2027-2028</li>
@@ -257,7 +258,7 @@ tr.me td{background:#eef0ff;font-weight:600}tr.med td{border-top:2px solid var(-
 </ul>
 <p>Corning trades at about 21x EV/EBITDA and 40x P/E, roughly double the fiber and cable peer median (12x and 19x: Prysmian, Fujikura, Sumitomo Electric, Amphenol), with slower growth (18% vs 38%) and similar margins. Investors are paying for its AI fiber contracts and materials franchise.</p>
 <h3>Comparison table</h3>
-<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Corning Incorporated (GLW)</b></td><td>$86.4B</td><td>18%</td><td>36%</td><td>16%</td><td>40.2x</td><td>31.7x</td><td>5.2x</td><td>21.1x</td><td>35.1x</td></tr><tr><td>Prysmian S.p.A. (PRY.MI)</td><td>$33.3B</td><td>15%</td><td>37%</td><td>8%</td><td>25.3x</td><td>17.9x</td><td>1.5x</td><td>13.7x</td><td>18.4x</td></tr><tr><td>Fujikura Ltd. (5803.T)</td><td>$22.7B</td><td>60%</td><td>33%</td><td>22%</td><td>13.5x</td><td>9.2x</td><td>2.4x</td><td>9.8x</td><td>39.0x</td></tr><tr><td>Sumitomo Electric Industries, Ltd. (5802.T)</td><td>$27.3B</td><td>17%</td><td>21%</td><td>9%</td><td>10.2x</td><td>11.8x</td><td>0.9x</td><td>7.0x</td><td>21.7x</td></tr><tr><td>Amphenol (APH)†</td><td>$122.1B</td><td>65%</td><td>37%</td><td>26%</td><td>28.6x</td><td>15.0x</td><td>5.8x</td><td>19.5x</td><td>27.9x</td></tr><tr class="med"><td>Peer median</td><td>$30.3B</td><td>38%</td><td>35%</td><td>16%</td><td>19.4x</td><td>13.4x</td><td>1.9x</td><td>11.7x</td><td>24.8x</td></tr></tbody></table></div>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Corning Incorporated (GLW)</b></td><td>$86.4B</td><td>18%</td><td>36%</td><td>16%</td><td>40.2x</td><td>31.7x</td><td>5.2x</td><td>21.1x</td><td>35.1x</td></tr><tr><td>Prysmian S.p.A. (PRY.MI)</td><td>$33.4B</td><td>15%</td><td>37%</td><td>8%</td><td>25.3x</td><td>17.9x</td><td>1.5x</td><td>13.7x</td><td>18.4x</td></tr><tr><td>Fujikura Ltd. (5803.T)</td><td>$22.7B</td><td>60%</td><td>33%</td><td>22%</td><td>13.5x</td><td>9.2x</td><td>2.4x</td><td>9.8x</td><td>39.0x</td></tr><tr><td>Sumitomo Electric Industries, Ltd. (5802.T)</td><td>$27.3B</td><td>17%</td><td>21%</td><td>9%</td><td>10.2x</td><td>11.8x</td><td>0.9x</td><td>7.0x</td><td>21.7x</td></tr><tr><td>Amphenol (APH)†</td><td>$122.1B</td><td>65%</td><td>37%</td><td>26%</td><td>28.6x</td><td>15.0x</td><td>5.8x</td><td>19.5x</td><td>27.9x</td></tr><tr class="med"><td>Peer median</td><td>$30.3B</td><td>38%</td><td>35%</td><td>16%</td><td>19.4x</td><td>13.4x</td><td>1.9x</td><td>11.7x</td><td>24.8x</td></tr></tbody></table></div>
 <h3>What has to be true to justify the price</h3>
 <ul>
 <li>Hyperscaler fiber contracts (Meta, Amazon and two others) drive multi-year growth</li>
@@ -411,7 +412,7 @@ tr.me td{background:#eef0ff;font-weight:600}tr.med td{border-top:2px solid var(-
 </ul>
 <p>On trailing numbers Centrus looks cheap (P/E 19x, EV/EBITDA about 5x) versus Cameco and BWX Technologies (66x and 39x medians), but its profit is lumpy (boosted by a one-time warrant gain) and revenue fell. The market values its HALEU and enrichment expansion option, which current earnings don&#x27;t capture.</p>
 <h3>Comparison table</h3>
-<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Centrus Energy Corp. (LEU)</b></td><td>$1.5B</td><td>-26%</td><td>23%</td><td>-1%</td><td>19.2x</td><td>11.6x</td><td>0.9x</td><td>5.0x</td><td>n/m</td></tr><tr><td>Cameco (CCJ)</td><td>$27.7B</td><td>1%</td><td>25%</td><td>14%</td><td>100.5x</td><td>233.9x</td><td>11.5x</td><td>50.8x</td><td>111.4x</td></tr><tr><td>BWX Technologies (BWXT)</td><td>$11.7B</td><td>10%</td><td>23%</td><td>10%</td><td>31.3x</td><td>28.8x</td><td>3.7x</td><td>27.6x</td><td>31.5x</td></tr><tr><td>Uranium Energy Corp. (UEC)</td><td>$2.7B</td><td>-44%</td><td>45%</td><td>-358%</td><td>n/m</td><td>n/m</td><td>58.1x</td><td>n/m</td><td>n/m</td></tr><tr><td>Lightbridge (LTBR)</td><td>$127M</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td></tr><tr class="med"><td>Peer median</td><td>$7.2B</td><td>1%</td><td>25%</td><td>10%</td><td>65.9x</td><td>131.3x</td><td>11.5x</td><td>39.2x</td><td>71.4x</td></tr></tbody></table></div>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Centrus Energy Corp. (LEU)</b></td><td>$1.5B</td><td>-26%</td><td>23%</td><td>-1%</td><td>19.2x</td><td>11.6x</td><td>0.9x</td><td>5.0x</td><td>n/m</td></tr><tr><td>Cameco (CCJ)</td><td>$27.7B</td><td>1%</td><td>25%</td><td>14%</td><td>100.4x</td><td>233.8x</td><td>11.5x</td><td>50.8x</td><td>111.4x</td></tr><tr><td>BWX Technologies (BWXT)</td><td>$11.7B</td><td>10%</td><td>23%</td><td>10%</td><td>31.3x</td><td>28.8x</td><td>3.7x</td><td>27.6x</td><td>31.5x</td></tr><tr><td>Uranium Energy Corp. (UEC)</td><td>$2.7B</td><td>-44%</td><td>45%</td><td>-358%</td><td>n/m</td><td>n/m</td><td>58.1x</td><td>n/m</td><td>n/m</td></tr><tr><td>Lightbridge (LTBR)</td><td>$127M</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td></tr><tr class="med"><td>Peer median</td><td>$7.2B</td><td>1%</td><td>25%</td><td>10%</td><td>65.9x</td><td>131.3x</td><td>11.5x</td><td>39.2x</td><td>71.4x</td></tr></tbody></table></div>
 <h3>What has to be true to justify the price</h3>
 <ul>
 <li>DOE funds HALEU and US enrichment expansion</li>
@@ -549,7 +550,7 @@ tr.me td{background:#eef0ff;font-weight:600}tr.med td{border-top:2px solid var(-
 </ul>
 <p>EV/revenue of about 30x is roughly eight times Infineon, onsemi and Power Integrations (about 4x). Revenue roughly halved in 2025 (from $83M to $46M) and is only now recovering (+38% year on year in the September quarter, from a low base), while operating losses are larger than revenue. The price reflects hopes for AI data center power chips, not current results.</p>
 <h3>Comparison table</h3>
-<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Navitas Semiconductor (NVTS)</b></td><td>$1.7B</td><td>38%</td><td>39%</td><td>-273%</td><td>n/m</td><td>n/m</td><td>30.2x</td><td>n/m</td><td>n/m</td></tr><tr><td>Infineon Technologies AG (IFX.DE)</td><td>$62.6B</td><td>13%</td><td>39%</td><td>15%</td><td>48.9x</td><td>34.5x</td><td>4.1x</td><td>15.2x</td><td>45.8x</td></tr><tr><td>ON Semiconductor (ON)</td><td>$23.7B</td><td>11%</td><td>39%</td><td>19%</td><td>34.5x</td><td>18.9x</td><td>3.7x</td><td>12.0x</td><td>14.7x</td></tr><tr><td>Power Integrations (POWI)</td><td>$2.3B</td><td>6%</td><td>54%</td><td>10%</td><td>50.4x</td><td>30.8x</td><td>4.3x</td><td>27.9x</td><td>24.7x</td></tr><tr><td>Wolfspeed (WOLF)†</td><td>$376M</td><td>-21%</td><td>-30%</td><td>-73%</td><td>n/m</td><td>n/m</td><td>1.9x</td><td>12.3x</td><td>n/m</td></tr><tr class="med"><td>Peer median</td><td>$13.0B</td><td>8%</td><td>39%</td><td>12%</td><td>48.9x</td><td>30.8x</td><td>3.9x</td><td>13.8x</td><td>24.7x</td></tr></tbody></table></div>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Navitas Semiconductor (NVTS)</b></td><td>$1.7B</td><td>38%</td><td>39%</td><td>-273%</td><td>n/m</td><td>n/m</td><td>30.2x</td><td>n/m</td><td>n/m</td></tr><tr><td>Infineon Technologies AG (IFX.DE)</td><td>$62.7B</td><td>13%</td><td>39%</td><td>15%</td><td>48.9x</td><td>34.5x</td><td>4.1x</td><td>15.2x</td><td>45.8x</td></tr><tr><td>ON Semiconductor (ON)</td><td>$23.7B</td><td>11%</td><td>39%</td><td>19%</td><td>34.5x</td><td>18.9x</td><td>3.7x</td><td>12.0x</td><td>14.7x</td></tr><tr><td>Power Integrations (POWI)</td><td>$2.3B</td><td>6%</td><td>54%</td><td>10%</td><td>50.4x</td><td>30.8x</td><td>4.3x</td><td>27.9x</td><td>24.7x</td></tr><tr><td>Wolfspeed (WOLF)†</td><td>$376M</td><td>-21%</td><td>-30%</td><td>-73%</td><td>n/m</td><td>n/m</td><td>1.9x</td><td>12.3x</td><td>n/m</td></tr><tr class="med"><td>Peer median</td><td>$13.0B</td><td>8%</td><td>39%</td><td>12%</td><td>48.9x</td><td>30.8x</td><td>3.9x</td><td>13.8x</td><td>24.7x</td></tr></tbody></table></div>
 <h3>What has to be true to justify the price</h3>
 <ul>
 <li>800V data center GaN and SiC products ramp meaningfully in 2027-2028</li>
@@ -622,5 +623,611 @@ tr.me td{background:#eef0ff;font-weight:600}tr.med td{border-top:2px solid var(-
 <ul>
 <li>[1] Forward P/E: GuruFocus, Aug 21, 2026: <a href="https://www.gurufocus.com/term/forward-pe-ratio/LLY" target="_blank" rel="noopener">https://www.gurufocus.com/term/forward-pe-ratio/LLY</a></li>
 </ul><p class="top"><a href="#top">Back to top</a></p></section>
-
+<section id="watch" style="border-top:2px solid var(--ink);margin-top:40px;padding-top:30px"><h2>Watchlist</h2><ol class="big5"><li><b>Watchlist 1–24: 5 cheap, 6 fair, 6 expensive, 7 not meaningful.</b> Cheap: Nvidia, Credo, Moog, Lam Research, Penguin Solutions. Expensive: Lattice, Snowflake, Arm, Robinhood, BlackBerry, Aehr.</li><li><b>Nvidia is the standout gap:</b> about 15x trailing earnings (about 9x on analyst forward estimates) against a 50x peer median, with faster growth and much higher margins. The market is pricing a peak in AI chip demand.</li><li><b>Arm and Lattice are the richest:</b> Arm at about 29x sales and Lattice at 28x, against about 10x and 9x for their peers. Both prices assume years of AI-driven growth.</li><li><b>Cheap often has a reason:</b> Credo depends heavily on one customer; Lam is more exposed to memory spending; Moog has lower margins than its peers; memory makers in the DRAM ETF trade at 4–10x earnings because the market expects the cycle to turn.</li><li><b>Seven are bets, not valuations:</b> SharonAI, New Era Energy &amp; Digital, Arqit, AbCellera, Velo3D, Fermi and the DRAM ETF can&#x27;t be judged on multiples; their value depends on contracts, tenants, trial results or the memory cycle.</li></ol><div class="scroll tbl"><table class="stack"><thead><tr><th>Ticker</th><th>Company</th><th>Verdict</th><th>Peers</th><th>EV/EBITDA vs peers</th><th>P/E vs peers</th><th>Growth vs peers</th></tr></thead><tbody><tr><td><a href="#LSCC"><b>LSCC</b></a></td><td>Lattice Semiconductor Corporation</td><td><b>▲ Expensive</b></td><td>AMD, MCHP, NXPI, ADI</td><td>136.8x vs 21.5x</td><td>488.4x vs 40.4x</td><td>118% vs 41%</td></tr><tr><td><a href="#SHAZ"><b>SHAZ</b></a></td><td>SharonAI Holdings Inc.</td><td><b>– Not meaningful</b></td><td>NBIS, CRWV, IREN, APLD</td><td>n/m</td><td>n/m</td><td>1861% vs 245%</td></tr><tr><td><a href="#AAON"><b>AAON</b></a></td><td>AAON, Inc.</td><td><b>■ Fair</b></td><td>TT, CARR, LII, VRT</td><td>19.3x vs 20.4x</td><td>33.2x vs 27.6x</td><td>84% vs 15%</td></tr><tr><td><a href="#BLZE"><b>BLZE</b></a></td><td>Backblaze, Inc.</td><td><b>■ Fair</b></td><td>DBX, BOX, NET, DOCN</td><td>48.1x vs 35.0x</td><td>n/m</td><td>26% vs 24%</td></tr><tr><td><a href="#NVDA"><b>NVDA</b></a></td><td>NVIDIA Corporation</td><td><b>▼ Cheap</b></td><td>AMD, AVGO, INTC, MRVL</td><td>14.7x vs 46.2x</td><td>15.5x vs 50.2x</td><td>106% vs 41%</td></tr><tr><td><a href="#NUAI"><b>NUAI</b></a></td><td>New Era Energy &amp; Digital, Inc.</td><td><b>– Not meaningful</b></td><td>APLD, WULF, CIFR, IREN</td><td>n/m</td><td>n/m</td><td>-7% vs 23%</td></tr><tr><td><a href="#ARQQ"><b>ARQQ</b></a></td><td>Arqit Quantum Inc.</td><td><b>– Not meaningful</b></td><td>LAES, BTQ, CHKP, FTNT</td><td>n/m</td><td>n/m</td><td>81% vs 10%</td></tr><tr><td><a href="#SILC"><b>SILC</b></a></td><td>Silicom Ltd.</td><td><b>■ Fair</b></td><td>EXTR, ADTN, CLFD, NTGR</td><td>n/m</td><td>n/m</td><td>71% vs 5%</td></tr><tr><td><a href="#ABCL"><b>ABCL</b></a></td><td>AbCellera Biologics Inc.</td><td><b>– Not meaningful</b></td><td>ABSI, TWST, ADPT, SDGR</td><td>n/m</td><td>n/m</td><td>19% vs 4%</td></tr><tr><td><a href="#SNOW"><b>SNOW</b></a></td><td>Snowflake Inc.</td><td><b>▲ Expensive</b></td><td>MDB, DDOG, PLTR, ESTC</td><td>n/m</td><td>n/m</td><td>35% vs 33%</td></tr><tr><td><a href="#ARM"><b>ARM</b></a></td><td>Arm Holdings plc</td><td><b>▲ Expensive</b></td><td>CDNS, SNPS, QCOM, RMBS</td><td>130.7x vs 28.1x</td><td>173.6x vs 46.5x</td><td>27% vs 22%</td></tr><tr><td><a href="#CRDO"><b>CRDO</b></a></td><td>Credo Technology Group Holding Ltd</td><td><b>▼ Cheap</b></td><td>MRVL, ALAB, AVGO, COHR</td><td>27.0x vs 32.0x</td><td>29.2x vs 50.9x</td><td>115% vs 68%</td></tr><tr><td><a href="#HOOD"><b>HOOD</b></a></td><td>Robinhood Markets, Inc.</td><td><b>▲ Expensive</b></td><td>SCHW, IBKR, COIN, SOFI</td><td>27.6x vs 20.9x</td><td>30.4x vs 21.9x</td><td>8% vs 16%</td></tr><tr><td><a href="#NUVB"><b>NUVB</b></a></td><td>Nuvation Bio Inc.</td><td><b>■ Fair</b></td><td>IOVA, EXEL, IDYA, JAZZ</td><td>n/m</td><td>n/m</td><td>243% vs 10%</td></tr><tr><td><a href="#MOG-A"><b>MOG-A</b></a></td><td>Moog Inc.</td><td><b>▼ Cheap</b></td><td>CW, HEI, TDG, WWD</td><td>17.8x vs 24.1x</td><td>26.4x vs 35.1x</td><td>20% vs 20%</td></tr><tr><td><a href="#VELO"><b>VELO</b></a></td><td>Velo3D, Inc.</td><td><b>– Not meaningful</b></td><td>DDD, SSYS, PRLB, XMTR</td><td>n/m</td><td>n/m</td><td>52% vs 11%</td></tr><tr><td><a href="#NBIS"><b>NBIS</b></a></td><td>Nebius Group N.V.</td><td><b>■ Fair</b></td><td>CRWV, IREN, ORCL, APLD</td><td>20.8x vs 16.2x</td><td>198.6x vs 15.9x</td><td>571% vs 99%</td></tr><tr><td><a href="#AVPT"><b>AVPT</b></a></td><td>AvePoint, Inc.</td><td><b>■ Fair</b></td><td>VRNS, RBRK, BOX, CVLT</td><td>59.2x vs 45.2x</td><td>48.2x vs 71.5x</td><td>19% vs 15%</td></tr><tr><td><a href="#FRMI"><b>FRMI</b></a></td><td>Fermi Inc.</td><td><b>– Not meaningful</b></td><td>APLD, IREN, OKLO, TLN</td><td>n/m</td><td>n/m</td><td>n/m</td></tr><tr><td><a href="#BB"><b>BB</b></a></td><td>BlackBerry Limited</td><td><b>▲ Expensive</b></td><td>OTEX, TENB, RPD, CRWD</td><td>60.0x vs 41.7x</td><td>77.8x vs 219.5x</td><td>26% vs 3%</td></tr><tr><td><a href="#DRAM"><b>DRAM</b></a></td><td>Roundhill Memory ETF</td><td><b>– Not meaningful</b></td><td>MU, 000660.KS, 005930.KS, SNDK</td><td>n/m</td><td>n/m</td><td>n/m</td></tr><tr><td><a href="#LRCX"><b>LRCX</b></a></td><td>Lam Research Corporation</td><td><b>▼ Cheap</b></td><td>AMAT, KLAC, ASML, 8035.T</td><td>21.2x vs 25.1x</td><td>25.8x vs 29.5x</td><td>54% vs 39%</td></tr><tr><td><a href="#PENG"><b>PENG</b></a></td><td>Penguin Solutions, Inc.</td><td><b>▼ Cheap</b></td><td>SMCI, DELL, HPE, CLS</td><td>9.4x vs 11.2x</td><td>12.0x vs 18.6x</td><td>68% vs 70%</td></tr><tr><td><a href="#AEHR"><b>AEHR</b></a></td><td>Aehr Test Systems, Inc.</td><td><b>▲ Expensive</b></td><td>COHU, FORM, TER, ONTO</td><td>29.8x vs 24.4x</td><td>n/m</td><td>201% vs 63%</td></tr></tbody></table></div></section><section class="stock" id="LSCC"><h2>Lattice Semiconductor Corporation <span class="sym">LSCC</span></h2><p class="theme">AI semiconductors · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Expensive</b> versus the peer group</li>
+</ul>
+<p>Lattice trades at about 28x sales and 137x EV/EBITDA, versus about 9x and 22x for AMD, Microchip, NXP and Analog Devices. Revenue growth is far faster (118% vs 41%), but GAAP profit is tiny because of costs from the AMI acquisition, so the P/E is close to 500x. Even on the latest quarter annualized, EV is about 20x revenue: the price assumes AI server wins keep coming for years.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Lattice Semiconductor (LSCC)</b></td><td>$21.8B</td><td>118%</td><td>69%</td><td>13%</td><td>488.4x</td><td>487.4x</td><td>28.0x</td><td>136.8x</td><td>109.3x</td></tr><tr><td>Advanced Micro Devices (AMD)</td><td>$669.9B</td><td>45%</td><td>54%</td><td>18%</td><td>87.9x</td><td>69.0x</td><td>14.6x</td><td>59.8x</td><td>94.9x</td></tr><tr><td>Microchip Technology Incorporated (MCHP)</td><td>$30.8B</td><td>42%</td><td>63%</td><td>22%</td><td>42.4x</td><td>20.6x</td><td>6.4x</td><td>19.3x</td><td>21.2x</td></tr><tr><td>NXP Semiconductors N.V. (NXPI)</td><td>$60.6B</td><td>19%</td><td>57%</td><td>29%</td><td>18.8x</td><td>17.1x</td><td>4.9x</td><td>14.4x</td><td>18.2x</td></tr><tr><td>Analog Devices (ADI)</td><td>$158.4B</td><td>40%</td><td>66%</td><td>36%</td><td>38.3x</td><td>29.5x</td><td>11.9x</td><td>23.8x</td><td>32.1x</td></tr><tr class="med"><td>Peer median</td><td>$109.5B</td><td>41%</td><td>60%</td><td>25%</td><td>40.4x</td><td>25.1x</td><td>9.2x</td><td>21.5x</td><td>26.6x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>AI server and data center demand for its small FPGAs keeps revenue growing fast through 2027-2028</li>
+<li>The AMI acquisition adds growth without lasting margin damage</li>
+<li>Operating margin climbs back toward its historical 30%+ as revenue scales</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Revenue beats the 2027 growth target</li>
+<li>Margins rebound quickly as acquisition costs roll off</li>
+<li>New AI server design wins at major hyperscalers</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Any slowdown in AI server builds</li>
+<li>Larger FPGA rivals (AMD, Altera) compete harder in small FPGAs</li>
+<li>Debt (about $925M) and integration costs weigh on earnings</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="SHAZ"><h2>SharonAI Holdings Inc. <span class="sym">SHAZ</span></h2><p class="theme">AI cloud (neocloud) · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Not meaningful</b> versus the peer group</li>
+</ul>
+<p>SharonAI had only about $10M of revenue last quarter, so trailing multiples (52x sales) say little. The balance sheet matters more: more than $1.3B of cash against about $1.1B of debt and a market value near $0.9B. If its target of $400–450M of annualized revenue by January is met, the market value would be about 2x that run rate, well below the neocloud peers (Nebius, CoreWeave, IREN, Applied Digital).</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>SharonAI (SHAZ)</b></td><td>$870M</td><td>1861%</td><td>80%</td><td>-441%</td><td>n/m</td><td>n/m</td><td>52.2x</td><td>n/m</td><td>n/m</td></tr><tr><td>Nebius Group N.V. (NBIS)†</td><td>$24.7B</td><td>571%</td><td>76%</td><td>-23%</td><td>198.6x</td><td>n/m</td><td>15.2x</td><td>20.8x</td><td>n/m</td></tr><tr><td>CoreWeave (CRWV)</td><td>$21.9B</td><td>168%</td><td>9%</td><td>-1%</td><td>n/m</td><td>n/m</td><td>8.5x</td><td>16.2x</td><td>n/m</td></tr><tr><td>IREN Limited (IREN)†</td><td>$4.7B</td><td>-5%</td><td>63%</td><td>-74%</td><td>n/m</td><td>n/m</td><td>16.4x</td><td>28.1x</td><td>n/m</td></tr><tr><td>Applied Digital (APLD)</td><td>$3.1B</td><td>322%</td><td>20%</td><td>-29%</td><td>n/m</td><td>n/m</td><td>7.7x</td><td>n/m</td><td>n/m</td></tr><tr class="med"><td>Peer median</td><td>$13.3B</td><td>245%</td><td>42%</td><td>-26%</td><td>198.6x</td><td>n/m</td><td>11.9x</td><td>20.8x</td><td>n/m</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Contracted GPU capacity starts billing on schedule in early 2027</li>
+<li>Cash is spent on capacity that earns a return above its borrowing cost</li>
+<li>Customers renew rather than move to bigger neoclouds</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Billing starts on time and revenue jumps toward the target run rate</li>
+<li>New multi-year contracts with named customers</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Delays in data center or GPU delivery</li>
+<li>More share or debt issuance</li>
+<li>A drop in GPU rental prices as supply grows</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="AAON"><h2>AAON, Inc. <span class="sym">AAON</span></h2><p class="theme">AI data center infrastructure · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Fair</b> versus the peer group</li>
+</ul>
+<p>AAON trades close to Trane, Carrier, Lennox and Vertiv on EV/EBITDA (19x vs 20x) and sales (3.2x vs 3.2x), with a higher P/E (33x vs 28x). Revenue growth is far faster (84% vs 15%) thanks to its BasX data center cooling business, but margins are lower (12% vs 19% operating) and free cash flow is negative while it expands plants. The 2026 restatement is a reason to discount reported numbers.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>AAON (AAON)</b></td><td>$6.8B</td><td>84%</td><td>26%</td><td>12%</td><td>33.2x</td><td>24.6x</td><td>3.2x</td><td>19.3x</td><td>n/m</td></tr><tr><td>Trane Technologies plc (TT)</td><td>$86.8B</td><td>18%</td><td>35%</td><td>18%</td><td>27.6x</td><td>20.7x</td><td>3.9x</td><td>19.7x</td><td>22.8x</td></tr><tr><td>Carrier Global (CARR)†</td><td>$41.3B</td><td>12%</td><td>25%</td><td>8%</td><td>n/m</td><td>n/m</td><td>2.3x</td><td>184.0x</td><td>17.4x</td></tr><tr><td>Lennox International (LII)</td><td>$12.2B</td><td>10%</td><td>33%</td><td>20%</td><td>15.8x</td><td>13.7x</td><td>2.6x</td><td>11.7x</td><td>14.5x</td></tr><tr><td>Vertiv Co (VRT)</td><td>$65.7B</td><td>61%</td><td>38%</td><td>20%</td><td>31.3x</td><td>21.5x</td><td>5.0x</td><td>21.1x</td><td>21.1x</td></tr><tr class="med"><td>Peer median</td><td>$53.5B</td><td>15%</td><td>34%</td><td>19%</td><td>27.6x</td><td>20.7x</td><td>3.2x</td><td>20.4x</td><td>19.2x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Data center cooling orders keep growing</li>
+<li>New plants (such as Memphis) fill up and margins recover toward 20%</li>
+<li>No further accounting problems after the restatement</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Margins recover as utilization rises</li>
+<li>Positive free cash flow returns</li>
+<li>Large new hyperscaler cooling contracts</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Further restatement or control issues</li>
+<li>Residential and commercial HVAC weakness</li>
+<li>Data center order delays</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="BLZE"><h2>Backblaze, Inc. <span class="sym">BLZE</span></h2><p class="theme">Cloud storage · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Fair</b> versus the peer group</li>
+</ul>
+<p>Backblaze trades at about half the peer median on sales (3.7x vs 7.1x for Dropbox, Box, Cloudflare and DigitalOcean) with similar growth (26% vs 24%). But it still loses money on a GAAP basis (operating margin -9% vs +11% for peers), and its EV/EBITDA (48x) is above the median because EBITDA is small. The discount reflects its size and thin profits rather than a mispricing.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Backblaze (BLZE)</b></td><td>$564M</td><td>26%</td><td>63%</td><td>-9%</td><td>n/m</td><td>n/m</td><td>3.7x</td><td>48.1x</td><td>31.5x</td></tr><tr><td>Dropbox (DBX)</td><td>$8.1B</td><td>0%</td><td>80%</td><td>26%</td><td>18.5x</td><td>17.3x</td><td>4.3x</td><td>13.2x</td><td>8.8x</td></tr><tr><td>Box (BOX)</td><td>$6.2B</td><td>9%</td><td>80%</td><td>9%</td><td>61.9x</td><td>118.5x</td><td>5.1x</td><td>41.0x</td><td>17.8x</td></tr><tr><td>Cloudflare (NET)†</td><td>$111.6B</td><td>39%</td><td>72%</td><td>-8%</td><td>n/m</td><td>n/m</td><td>40.7x</td><td>&gt;999x</td><td>346.6x</td></tr><tr><td>DigitalOcean (DOCN)</td><td>$8.9B</td><td>40%</td><td>55%</td><td>12%</td><td>260.0x</td><td>n/m</td><td>9.2x</td><td>28.9x</td><td>195.8x</td></tr><tr class="med"><td>Peer median</td><td>$8.5B</td><td>24%</td><td>76%</td><td>11%</td><td>61.9x</td><td>67.9x</td><td>7.1x</td><td>35.0x</td><td>106.8x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>AI data storage demand lifts growth into the 25–30% range</li>
+<li>Operating margin turns positive in 2027</li>
+<li>Large AI customer contracts renew and expand</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>First full year of GAAP profit</li>
+<li>Large AI contracts announced or expanded</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Loss of a large AI customer</li>
+<li>Price competition from hyperscalers (AWS S3, Azure, Google Cloud)</li>
+<li>Need to raise capital</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="NVDA"><h2>NVIDIA Corporation <span class="sym">NVDA</span></h2><p class="theme">AI semiconductors · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Cheap</b> versus the peer group</li>
+</ul>
+<p>Nvidia trades at about 15x trailing earnings and 15x EV/EBITDA, against 50x and 46x for AMD, Broadcom, Intel and Marvell, while growing faster (106% vs 41%) with far higher margins (65% vs 17% operating). On analyst estimates it trades at about 9x forward earnings [1]. The market is pricing a peak in AI chip demand, not today&#x27;s results.</p>
+<ul>
+<li>Consensus forward P/E: about 9x (TIKR, Dec 7–10, 2026)</li>
+</ul>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>NVIDIA (NVDA)</b></td><td>$2.99T</td><td>106%</td><td>75%</td><td>65%</td><td>15.5x</td><td>12.5x</td><td>9.8x</td><td>14.7x</td><td>23.5x</td></tr><tr><td>Advanced Micro Devices (AMD)</td><td>$669.9B</td><td>45%</td><td>54%</td><td>18%</td><td>87.9x</td><td>69.0x</td><td>14.6x</td><td>59.8x</td><td>94.9x</td></tr><tr><td>Broadcom (AVGO)</td><td>$1.66T</td><td>86%</td><td>69%</td><td>49%</td><td>43.4x</td><td>31.7x</td><td>19.0x</td><td>32.6x</td><td>42.2x</td></tr><tr><td>Intel (INTC)†</td><td>$275.4B</td><td>21%</td><td>40%</td><td>10%</td><td>n/m</td><td>20.7x</td><td>4.5x</td><td>80.9x</td><td>73.1x</td></tr><tr><td>Marvell Technology (MRVL)†</td><td>$132.5B</td><td>37%</td><td>52%</td><td>17%</td><td>50.2x</td><td>107.6x</td><td>14.2x</td><td>28.3x</td><td>76.9x</td></tr><tr class="med"><td>Peer median</td><td>$472.7B</td><td>41%</td><td>53%</td><td>17%</td><td>50.2x</td><td>50.4x</td><td>14.4x</td><td>46.2x</td><td>75.0x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>AI data center spending stays near current levels for several more years</li>
+<li>Nvidia keeps most of its share against custom chips (Broadcom, Google TPU) and AMD</li>
+<li>Margins stay above 60%</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Evidence that 2027-2028 orders are holding up</li>
+<li>New product cycles (Rubin) ramp smoothly</li>
+<li>Clarity on leadership succession</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Hyperscalers cut AI capex</li>
+<li>Custom chips take share</li>
+<li>Export restrictions or supply-chain disruption</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p>
+<h3>Sources</h3>
+<ul>
+<li>[1] Forward P/E: TIKR, Dec 7–10, 2026: <a href="https://www.tikr.com/blog/nvidia-at-130-is-still-wildly-overpriced-per-george-noble-its-forward-p-e-disagrees-whos-right" target="_blank" rel="noopener">https://www.tikr.com/blog/nvidia-at-130-is-still-wildly-overpriced-per-george-noble-its-forward-p-e-disagrees-whos-right</a></li>
+</ul><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="NUAI"><h2>New Era Energy &amp; Digital, Inc. <span class="sym">NUAI</span></h2><p class="theme">AI data center development · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Not meaningful</b> versus the peer group</li>
+</ul>
+<p>New Era Energy &amp; Digital has almost no revenue (about $0.1M last quarter), so its 460x sales multiple is meaningless. Its value rests on its power contract and land for a data center campus. Peers that already run data centers (Applied Digital, TeraWulf, Cipher, IREN) trade at 8–50x sales.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>New Era Energy &amp; Digital (NUAI)</b></td><td>$511M</td><td>-7%</td><td>n/m</td><td>-5333%</td><td>n/m</td><td>n/m</td><td>460.8x</td><td>n/m</td><td>n/m</td></tr><tr><td>Applied Digital (APLD)</td><td>$3.1B</td><td>322%</td><td>20%</td><td>-29%</td><td>n/m</td><td>n/m</td><td>7.7x</td><td>n/m</td><td>n/m</td></tr><tr><td>TeraWulf (WULF)†</td><td>$4.4B</td><td>51%</td><td>69%</td><td>-230%</td><td>n/m</td><td>1.5x</td><td>42.0x</td><td>75.5x</td><td>n/m</td></tr><tr><td>Cipher Digital (CIFR)†</td><td>$2.7B</td><td>-63%</td><td>-53%</td><td>-299%</td><td>n/m</td><td>21.0x</td><td>52.2x</td><td>8.9x</td><td>n/m</td></tr><tr><td>IREN Limited (IREN)†</td><td>$4.7B</td><td>-5%</td><td>63%</td><td>-74%</td><td>n/m</td><td>n/m</td><td>16.4x</td><td>28.1x</td><td>n/m</td></tr><tr class="med"><td>Peer median</td><td>$3.7B</td><td>23%</td><td>42%</td><td>-152%</td><td>n/m</td><td>11.3x</td><td>29.2x</td><td>28.1x</td><td>n/m</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>A tenant signs a long-term lease</li>
+<li>Financing is secured without heavy dilution</li>
+<li>Power arrives on schedule</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>A signed lease with a creditworthy tenant</li>
+<li>Project financing announced</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>No tenant within the next year</li>
+<li>Large share issuance</li>
+<li>Power or permitting delays</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="ARQQ"><h2>Arqit Quantum Inc. <span class="sym">ARQQ</span></h2><p class="theme">Quantum-safe encryption · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Not meaningful</b> versus the peer group</li>
+</ul>
+<p>Arqit reports very little revenue, so multiples are not meaningful (EV of more than 400x sales). Its market value is about $250M. Other small post-quantum security firms (SEALSQ, BTQ) are also mostly valued on expectations, while profitable security companies (Check Point, Fortinet) trade at 6–15x sales.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Arqit Quantum (ARQQ)</b></td><td>$254M</td><td>81%</td><td>n/m</td><td>-6636%</td><td>n/m</td><td>n/m</td><td>428.6x</td><td>n/m</td><td>n/m</td></tr><tr><td>SEALSQ Corp (LAES)†</td><td>$517M</td><td>66%</td><td>47%</td><td>-218%</td><td>n/m</td><td>n/m</td><td>2.3x</td><td>n/m</td><td>n/m</td></tr><tr><td>BTQ Technologies Corp. (BTQ)</td><td>$204M</td><td>-53%</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td></tr><tr><td>Check Point Software Technologies Ltd. (CHKP)†</td><td>$17.6B</td><td>-1%</td><td>86%</td><td>28%</td><td>20.1x</td><td>23.7x</td><td>6.3x</td><td>13.5x</td><td>15.5x</td></tr><tr><td>Fortinet (FTNT)</td><td>$123.7B</td><td>20%</td><td>80%</td><td>33%</td><td>54.2x</td><td>48.7x</td><td>15.1x</td><td>43.3x</td><td>36.0x</td></tr><tr class="med"><td>Peer median</td><td>$9.1B</td><td>10%</td><td>80%</td><td>28%</td><td>37.1x</td><td>36.2x</td><td>6.3x</td><td>28.4x</td><td>25.8x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Post-quantum encryption contracts become repeatable</li>
+<li>Revenue reaches tens of millions within a few years</li>
+<li>Cash lasts until then</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Large government or telecom contracts</li>
+<li>Regulatory deadlines for quantum-safe encryption</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>More dilution</li>
+<li>Large security vendors offer post-quantum features in existing products</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="SILC"><h2>Silicom Ltd. <span class="sym">SILC</span></h2><p class="theme">Networking hardware · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Fair</b> versus the peer group</li>
+</ul>
+<p>Silicom trades at about 2.6x sales against about 1.1x for Extreme Networks, ADTRAN, Clearfield and Netgear, but its revenue is growing much faster (71% vs 5%) as it recovers. It is still slightly loss-making, so earnings-based multiples are not available. The premium looks reasonable if growth continues.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Silicom Ltd. (SILC)</b></td><td>$249M</td><td>71%</td><td>30%</td><td>-10%</td><td>n/m</td><td>n/m</td><td>2.6x</td><td>n/m</td><td>n/m</td></tr><tr><td>Extreme Networks (EXTR)</td><td>$3.7B</td><td>10%</td><td>62%</td><td>6%</td><td>70.4x</td><td>57.8x</td><td>2.8x</td><td>36.2x</td><td>23.9x</td></tr><tr><td>ADTRAN (ADTN)</td><td>$457M</td><td>1%</td><td>39%</td><td>0%</td><td>n/m</td><td>n/m</td><td>0.6x</td><td>6.5x</td><td>n/m</td></tr><tr><td>Clearfield (CLFD)</td><td>$342M</td><td>124%</td><td>32%</td><td>-2%</td><td>191.7x</td><td>n/m</td><td>1.6x</td><td>62.2x</td><td>37.9x</td></tr><tr><td>NETGEAR (NTGR)</td><td>$537M</td><td>-9%</td><td>40%</td><td>-4%</td><td>n/m</td><td>n/m</td><td>0.5x</td><td>n/m</td><td>n/m</td></tr><tr class="med"><td>Peer median</td><td>$497M</td><td>5%</td><td>39%</td><td>-1%</td><td>131.0x</td><td>57.8x</td><td>1.1x</td><td>36.2x</td><td>30.9x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Recovery continues and the company returns to profit in 2027</li>
+<li>Design wins in networking and security appliances convert to volume</li>
+<li>Gross margin improves toward 30%+</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Return to GAAP profit</li>
+<li>New large customer design wins</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Growth stalls once the recovery is complete</li>
+<li>Loss of a large customer</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="ABCL"><h2>AbCellera Biologics Inc. <span class="sym">ABCL</span></h2><p class="theme">Biotech · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Not meaningful</b> versus the peer group</li>
+</ul>
+<p>AbCellera has small partnership revenue and large losses, so EV/sales (43x) mostly reflects its pipeline and cash. Peers (Absci, Twist, Adaptive, Schrödinger) are also loss-making. Value rests largely on its lead drug after strong Phase 2 data.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>AbCellera Biologics (ABCL)</b></td><td>$3.5B</td><td>19%</td><td>n/m</td><td>-276%</td><td>n/m</td><td>n/m</td><td>42.7x</td><td>n/m</td><td>n/m</td></tr><tr><td>Absci (ABSI)</td><td>$1.8B</td><td>-20%</td><td>n/m</td><td>-9155%</td><td>n/m</td><td>n/m</td><td>&gt;999x</td><td>n/m</td><td>n/m</td></tr><tr><td>Twist Bioscience (TWST)</td><td>$6.7B</td><td>28%</td><td>52%</td><td>-29%</td><td>n/m</td><td>n/m</td><td>13.5x</td><td>n/m</td><td>n/m</td></tr><tr><td>Adaptive Biotechnologies (ADPT)</td><td>$4.8B</td><td>-11%</td><td>74%</td><td>-16%</td><td>n/m</td><td>420.2x</td><td>16.6x</td><td>n/m</td><td>n/m</td></tr><tr><td>Schrödinger (SDGR)</td><td>$1.7B</td><td>19%</td><td>59%</td><td>-50%</td><td>n/m</td><td>n/m</td><td>5.3x</td><td>n/m</td><td>n/m</td></tr><tr class="med"><td>Peer median</td><td>$3.3B</td><td>4%</td><td>59%</td><td>-39%</td><td>n/m</td><td>420.2x</td><td>15.0x</td><td>n/m</td><td>n/m</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>The lead drug succeeds in Phase 3</li>
+<li>A partnership brings non-dilutive cash</li>
+<li>Cash covers spending for several years</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Phase 3 start with a strong design, or a partnering deal</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Safety issues or disappointing Phase 3 results</li>
+<li>Cash burn rises faster than expected</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="SNOW"><h2>Snowflake Inc. <span class="sym">SNOW</span></h2><p class="theme">Cloud software · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Expensive</b> versus the peer group</li>
+</ul>
+<p>Snowflake trades at about 18x sales and 82x free cash flow, against 10x and 44x for MongoDB, Datadog, Palantir and Elastic, with similar growth (35% vs 33%). Its GAAP operating margin is -23%, mainly from stock compensation, so no P/E is available. The premium reflects its position in AI data workloads.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Snowflake (SNOW)</b></td><td>$98.0B</td><td>35%</td><td>67%</td><td>-23%</td><td>n/m</td><td>n/m</td><td>18.1x</td><td>n/m</td><td>82.1x</td></tr><tr><td>MongoDB (MDB)†</td><td>$20.8B</td><td>30%</td><td>73%</td><td>-1%</td><td>352.4x</td><td>126.7x</td><td>6.6x</td><td>161.1x</td><td>31.5x</td></tr><tr><td>Datadog (DDOG)†</td><td>$63.5B</td><td>35%</td><td>80%</td><td>2%</td><td>242.5x</td><td>134.3x</td><td>13.9x</td><td>156.8x</td><td>57.3x</td></tr><tr><td>Palantir Technologies (PLTR)</td><td>$423.7B</td><td>96%</td><td>85%</td><td>46%</td><td>115.5x</td><td>93.9x</td><td>56.7x</td><td>123.2x</td><td>104.5x</td></tr><tr><td>Elastic N.V. (ESTC)†</td><td>$8.1B</td><td>17%</td><td>76%</td><td>0%</td><td>19.0x</td><td>&gt;999x</td><td>3.9x</td><td>158.4x</td><td>22.1x</td></tr><tr class="med"><td>Peer median</td><td>$42.1B</td><td>33%</td><td>78%</td><td>1%</td><td>179.0x</td><td>130.5x</td><td>10.3x</td><td>157.6x</td><td>44.4x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Growth stays above 30% as AI workloads move onto its platform</li>
+<li>Stock compensation falls as a share of revenue</li>
+<li>It holds share against Databricks</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Product revenue growth re-accelerates again</li>
+<li>Improving GAAP margins</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Databricks and hyperscaler competition</li>
+<li>Customers optimizing spend</li>
+<li>Slower AI adoption</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="ARM"><h2>Arm Holdings plc <span class="sym">ARM</span></h2><p class="theme">AI semiconductors · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Expensive</b> versus the peer group</li>
+</ul>
+<p>Arm trades at about 29x sales and 174x trailing earnings, against about 10x and 47x for Cadence, Synopsys, Qualcomm and Rambus, while growing only somewhat faster (27% vs 22%). On analyst estimates the forward P/E is still about 87x [1]. The price assumes royalty rates rise sharply as AI chips adopt its newer designs.</p>
+<ul>
+<li>Consensus forward P/E: about 87x (24/7 Wall St., Oct 2026)</li>
+</ul>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Arm plc (ARM)</b></td><td>$162.5B</td><td>27%</td><td>97%</td><td>17%</td><td>173.6x</td><td>312.6x</td><td>29.2x</td><td>130.7x</td><td>138.3x</td></tr><tr><td>Cadence Design Systems (CDNS)</td><td>$83.9B</td><td>22%</td><td>86%</td><td>30%</td><td>60.8x</td><td>72.4x</td><td>13.9x</td><td>38.7x</td><td>47.8x</td></tr><tr><td>Synopsys (SNPS)</td><td>$86.9B</td><td>42%</td><td>72%</td><td>11%</td><td>80.7x</td><td>39.8x</td><td>10.0x</td><td>33.0x</td><td>31.6x</td></tr><tr><td>QUALCOMM Incorporated (QCOM)</td><td>$158.4B</td><td>-8%</td><td>53%</td><td>20%</td><td>11.6x</td><td>31.7x</td><td>3.8x</td><td>16.1x</td><td>18.3x</td></tr><tr><td>Rambus (RMBS)</td><td>$8.6B</td><td>22%</td><td>79%</td><td>37%</td><td>32.3x</td><td>28.8x</td><td>9.8x</td><td>23.2x</td><td>27.4x</td></tr><tr class="med"><td>Peer median</td><td>$85.4B</td><td>22%</td><td>76%</td><td>25%</td><td>46.5x</td><td>35.7x</td><td>9.9x</td><td>28.1x</td><td>29.5x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Royalty revenue grows 25%+ a year for many years</li>
+<li>Higher royalty rates in data centers and phones</li>
+<li>Its own chip plans don&#x27;t alienate customers</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Rising royalty rates, data center wins</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Slower phone and PC markets</li>
+<li>RISC-V competition</li>
+<li>Customer conflict over Arm making its own chips</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p>
+<h3>Sources</h3>
+<ul>
+<li>[1] Forward P/E: 24/7 Wall St., Oct 2026: <a href="https://247wallst.com/investing/2026/10/26/bulls-insist-arms-trio-of-multipliers-justify-its-sky-high-valuation/" target="_blank" rel="noopener">https://247wallst.com/investing/2026/10/26/bulls-insist-arms-trio-of-multipliers-justify-its-sky-high-valuation/</a></li>
+</ul><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="CRDO"><h2>Credo Technology Group Holding Ltd <span class="sym">CRDO</span></h2><p class="theme">AI networking chips · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Cheap</b> versus the peer group</li>
+</ul>
+<p>Credo trades at about 29x earnings and 27x EV/EBITDA, below Marvell, Astera Labs, Broadcom and Coherent (51x and 32x), while growing faster (115% vs 68%) with higher margins (32% vs 21% operating). The discount mostly reflects heavy dependence on one large customer.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Credo Technology Group Holding Ltd (CRDO)</b></td><td>$15.7B</td><td>115%</td><td>67%</td><td>32%</td><td>29.2x</td><td>30.4x</td><td>9.4x</td><td>27.0x</td><td>35.9x</td></tr><tr><td>Marvell Technology (MRVL)†</td><td>$132.5B</td><td>37%</td><td>52%</td><td>17%</td><td>50.2x</td><td>107.6x</td><td>14.2x</td><td>28.3x</td><td>76.9x</td></tr><tr><td>Astera Labs (ALAB)</td><td>$32.2B</td><td>154%</td><td>74%</td><td>26%</td><td>69.8x</td><td>44.0x</td><td>19.8x</td><td>74.7x</td><td>93.5x</td></tr><tr><td>Broadcom (AVGO)</td><td>$1.66T</td><td>86%</td><td>69%</td><td>49%</td><td>43.4x</td><td>31.7x</td><td>19.0x</td><td>32.6x</td><td>42.2x</td></tr><tr><td>Coherent Corp. (COHR)</td><td>$49.7B</td><td>50%</td><td>38%</td><td>14%</td><td>51.6x</td><td>32.3x</td><td>6.6x</td><td>31.4x</td><td>n/m</td></tr><tr class="med"><td>Peer median</td><td>$91.1B</td><td>68%</td><td>60%</td><td>21%</td><td>50.9x</td><td>38.1x</td><td>16.6x</td><td>32.0x</td><td>76.9x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Demand for its active electrical cables keeps growing with AI clusters</li>
+<li>Customer concentration declines</li>
+<li>Margins stay above 30%</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>More customers adopt its cables</li>
+<li>Growth continues at a high rate</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Loss or slowdown of its largest customer</li>
+<li>Competition from Broadcom and Marvell</li>
+<li>Shift to optical links</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="HOOD"><h2>Robinhood Markets, Inc. <span class="sym">HOOD</span></h2><p class="theme">Fintech brokerage · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Expensive</b> versus the peer group</li>
+</ul>
+<p>Robinhood trades at about 30x trailing earnings and 32x on the latest quarter annualized, against 22x and 15x for Schwab, Interactive Brokers, Coinbase and SoFi, while revenue growth has slowed to 8% (vs 16%). EV/sales and price/free cash flow are not comparable for brokers because client cash and margin lending distort them. Its 50% operating margin is high, but the premium assumes growth picks up again.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Robinhood Markets (HOOD)</b></td><td>$60.4B</td><td>8%</td><td>90%</td><td>50%</td><td>30.4x</td><td>32.2x</td><td>14.5x</td><td>27.6x</td><td>20.3x</td></tr><tr><td>The Charles Schwab (SCHW)</td><td>$157.1B</td><td>17%</td><td>n/m</td><td>n/m</td><td>15.3x</td><td>14.0x</td><td>7.3x</td><td>n/m</td><td>13.4x</td></tr><tr><td>Interactive Brokers Group (IBKR)</td><td>$35.3B</td><td>15%</td><td>93%</td><td>89%</td><td>30.0x</td><td>28.1x</td><td>2.6x</td><td>2.9x</td><td>2.9x</td></tr><tr><td>Coinbase Global (COIN)</td><td>$25.1B</td><td>-34%</td><td>75%</td><td>6%</td><td>n/m</td><td>8.7x</td><td>4.2x</td><td>38.9x</td><td>6.5x</td></tr><tr><td>SoFi Technologies (SOFI)</td><td>$16.1B</td><td>44%</td><td>n/m</td><td>n/m</td><td>21.9x</td><td>16.7x</td><td>4.3x</td><td>n/m</td><td>n/m</td></tr><tr class="med"><td>Peer median</td><td>$30.2B</td><td>16%</td><td>84%</td><td>47%</td><td>21.9x</td><td>15.4x</td><td>4.2x</td><td>20.9x</td><td>6.5x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>New products (banking, retirement, prediction markets) restore growth</li>
+<li>Crypto trading recovers</li>
+<li>Margins stay near 50%</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Crypto volumes recover</li>
+<li>Strong asset growth and net deposits</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Prolonged crypto slump</li>
+<li>Regulatory changes affecting payment for order flow or prediction markets</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="NUVB"><h2>Nuvation Bio Inc. <span class="sym">NUVB</span></h2><p class="theme">Oncology biotech · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Fair</b> versus the peer group</li>
+</ul>
+<p>Nuvation Bio trades at about 7.7x sales, a little above Iovance, Exelixis, IDEAYA and Jazz (5.6x), but its revenue is growing far faster (243%) as its lung cancer drug launches. It is still loss-making, so earnings multiples are not available. The price assumes the launch keeps growing.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Nuvation Bio (NUVB)</b></td><td>$1.9B</td><td>243%</td><td>86%</td><td>-61%</td><td>n/m</td><td>n/m</td><td>7.7x</td><td>n/m</td><td>n/m</td></tr><tr><td>Iovance Biotherapeutics (IOVA)</td><td>$2.9B</td><td>79%</td><td>52%</td><td>-60%</td><td>n/m</td><td>n/m</td><td>6.7x</td><td>n/m</td><td>n/m</td></tr><tr><td>Exelixis (EXEL)</td><td>$16.3B</td><td>9%</td><td>70%</td><td>29%</td><td>18.4x</td><td>18.7x</td><td>4.5x</td><td>15.1x</td><td>14.2x</td></tr><tr><td>IDEAYA Biosciences (IDYA)</td><td>$2.6B</td><td>-95%</td><td>n/m</td><td>-1267%</td><td>n/m</td><td>n/m</td><td>49.1x</td><td>n/m</td><td>n/m</td></tr><tr><td>Jazz Pharmaceuticals plc (JAZZ)</td><td>$15.5B</td><td>10%</td><td>89%</td><td>24%</td><td>75.2x</td><td>n/m</td><td>3.9x</td><td>9.9x</td><td>11.0x</td></tr><tr class="med"><td>Peer median</td><td>$9.2B</td><td>10%</td><td>70%</td><td>-18%</td><td>46.8x</td><td>18.7x</td><td>5.6x</td><td>12.5x</td><td>12.6x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Patient starts keep rising each quarter</li>
+<li>Losses narrow toward break-even by 2028</li>
+<li>Cash covers the launch without heavy dilution</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Faster patient starts</li>
+<li>Label expansion</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Slower launch</li>
+<li>Competition from other ROS1 drugs</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="MOG-A"><h2>Moog Inc. <span class="sym">MOG-A</span></h2><p class="theme">Aerospace and defense · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Cheap</b> versus the peer group</li>
+</ul>
+<p>Moog trades at about 18x EV/EBITDA and 26x earnings, below Curtiss-Wright, HEICO, TransDigm and Woodward (24x and 35x) with the same growth (20%). Part of the discount is deserved: its operating margin is 12% against 22% for peers. Its price/free cash flow (36x) is closer to peers.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Moog (MOG-A)</b></td><td>$11.1B</td><td>20%</td><td>28%</td><td>12%</td><td>26.4x</td><td>25.8x</td><td>2.7x</td><td>17.8x</td><td>36.1x</td></tr><tr><td>Curtiss-Wright (CW)</td><td>$17.6B</td><td>10%</td><td>38%</td><td>19%</td><td>31.7x</td><td>31.7x</td><td>4.9x</td><td>22.3x</td><td>29.9x</td></tr><tr><td>HEICO (HEI)</td><td>$51.0B</td><td>23%</td><td>40%</td><td>24%</td><td>60.2x</td><td>54.2x</td><td>10.3x</td><td>36.5x</td><td>49.5x</td></tr><tr><td>TransDigm Group Incorporated (TDG)</td><td>$68.6B</td><td>23%</td><td>59%</td><td>46%</td><td>33.5x</td><td>29.2x</td><td>9.6x</td><td>19.0x</td><td>35.9x</td></tr><tr><td>Woodward (WWD)</td><td>$21.3B</td><td>17%</td><td>30%</td><td>17%</td><td>36.7x</td><td>32.1x</td><td>5.1x</td><td>26.0x</td><td>65.1x</td></tr><tr class="med"><td>Peer median</td><td>$36.1B</td><td>20%</td><td>39%</td><td>22%</td><td>35.1x</td><td>31.9x</td><td>7.3x</td><td>24.1x</td><td>42.7x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Margin improvement plan lifts operating margin toward 15%</li>
+<li>Defense and commercial aerospace demand stays strong</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Margin gains</li>
+<li>Large defense program wins</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Defense budget cuts or program delays</li>
+<li>Supply-chain cost pressure</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="VELO"><h2>Velo3D, Inc. <span class="sym">VELO</span></h2><p class="theme">3D printing · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Not meaningful</b> versus the peer group</li>
+</ul>
+<p>Velo3D is a small turnaround (about $90M market value) with large losses, so earnings multiples are not available. It trades near peers on sales (1.6x vs 1.7x for 3D Systems, Stratasys, Proto Labs and Xometry). Value depends on whether the turnaround succeeds.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Velo3D (VELO)</b></td><td>$88M</td><td>52%</td><td>8%</td><td>-88%</td><td>n/m</td><td>n/m</td><td>1.6x</td><td>n/m</td><td>n/m</td></tr><tr><td>3D Systems (DDD)†</td><td>$203M</td><td>9%</td><td>34%</td><td>-25%</td><td>6.8x</td><td>n/m</td><td>0.6x</td><td>4.7x</td><td>n/m</td></tr><tr><td>Stratasys Ltd. (SSYS)</td><td>$440M</td><td>4%</td><td>41%</td><td>-13%</td><td>n/m</td><td>n/m</td><td>0.5x</td><td>n/m</td><td>n/m</td></tr><tr><td>Proto Labs (PRLB)</td><td>$1.7B</td><td>14%</td><td>45%</td><td>8%</td><td>49.4x</td><td>36.8x</td><td>2.7x</td><td>19.9x</td><td>35.6x</td></tr><tr><td>Xometry (XMTR)†</td><td>$6.0B</td><td>40%</td><td>39%</td><td>-2%</td><td>n/m</td><td>771.8x</td><td>6.6x</td><td>502.0x</td><td>n/m</td></tr><tr class="med"><td>Peer median</td><td>$1.1B</td><td>11%</td><td>40%</td><td>-8%</td><td>28.1x</td><td>404.3x</td><td>1.7x</td><td>19.9x</td><td>35.6x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Defense and space orders keep growing</li>
+<li>Margins improve toward break-even</li>
+<li>Financing without large dilution</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Large defense contracts</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Cash needs and dilution</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="NBIS"><h2>Nebius Group N.V. <span class="sym">NBIS</span></h2><p class="theme">AI cloud (neocloud) · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Fair</b> versus the peer group</li>
+</ul>
+<p>Nebius trades at about 15x trailing sales, almost double neocloud peers (CoreWeave, IREN, Oracle, Applied Digital: 8x), but revenue grew 571% a year. On the latest quarter annualized, EV is about 8.5x revenue, close to IREN (12.5x) and above CoreWeave (5.7x). The price assumes it reaches break-even around late 2027 and executes on capacity.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Nebius Group N.V. (NBIS)</b></td><td>$24.7B</td><td>571%</td><td>76%</td><td>-23%</td><td>198.6x</td><td>n/m</td><td>15.2x</td><td>20.8x</td><td>n/m</td></tr><tr><td>CoreWeave (CRWV)</td><td>$21.9B</td><td>168%</td><td>9%</td><td>-1%</td><td>n/m</td><td>n/m</td><td>8.5x</td><td>16.2x</td><td>n/m</td></tr><tr><td>IREN Limited (IREN)†</td><td>$4.7B</td><td>-5%</td><td>63%</td><td>-74%</td><td>n/m</td><td>n/m</td><td>16.4x</td><td>28.1x</td><td>n/m</td></tr><tr><td>Oracle (ORCL)</td><td>$298.2B</td><td>30%</td><td>64%</td><td>34%</td><td>15.9x</td><td>15.9x</td><td>5.8x</td><td>11.8x</td><td>n/m</td></tr><tr><td>Applied Digital (APLD)</td><td>$3.1B</td><td>322%</td><td>20%</td><td>-29%</td><td>n/m</td><td>n/m</td><td>7.7x</td><td>n/m</td><td>n/m</td></tr><tr class="med"><td>Peer median</td><td>$13.3B</td><td>99%</td><td>42%</td><td>-15%</td><td>15.9x</td><td>15.9x</td><td>8.1x</td><td>16.2x</td><td>n/m</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Capacity comes online on schedule</li>
+<li>Break-even around late 2027</li>
+<li>Debt and prepayments fund the build-out without heavy dilution</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>New multi-year contracts with large customers</li>
+<li>Faster path to profit</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>GPU rental price drops</li>
+<li>Construction delays</li>
+<li>Debt costs rise</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="AVPT"><h2>AvePoint, Inc. <span class="sym">AVPT</span></h2><p class="theme">Cloud software · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Fair</b> versus the peer group</li>
+</ul>
+<p>AvePoint trades in line with Varonis, Rubrik, Box and Commvault on sales (6.8x vs 6.7x) and free cash flow (39x vs 38x), with slightly faster growth (19% vs 15%) and better margins. Its P/E (48x) is below the peer median (71x).</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>AvePoint (AVPT)</b></td><td>$3.7B</td><td>19%</td><td>73%</td><td>10%</td><td>48.2x</td><td>51.4x</td><td>6.8x</td><td>59.2x</td><td>39.0x</td></tr><tr><td>Varonis Systems (VRNS)</td><td>$5.7B</td><td>17%</td><td>76%</td><td>-23%</td><td>n/m</td><td>n/m</td><td>7.8x</td><td>n/m</td><td>49.8x</td></tr><tr><td>Rubrik (RBRK)</td><td>$20.6B</td><td>37%</td><td>84%</td><td>-19%</td><td>n/m</td><td>n/m</td><td>13.5x</td><td>n/m</td><td>72.1x</td></tr><tr><td>Box (BOX)</td><td>$6.2B</td><td>9%</td><td>80%</td><td>9%</td><td>61.9x</td><td>118.5x</td><td>5.1x</td><td>41.0x</td><td>17.8x</td></tr><tr><td>Commvault Systems (CVLT)</td><td>$6.7B</td><td>13%</td><td>85%</td><td>10%</td><td>81.0x</td><td>57.5x</td><td>5.6x</td><td>49.4x</td><td>26.2x</td></tr><tr class="med"><td>Peer median</td><td>$6.5B</td><td>15%</td><td>82%</td><td>-5%</td><td>71.5x</td><td>88.0x</td><td>6.7x</td><td>45.2x</td><td>38.0x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Microsoft 365 and AI data governance demand keeps growth near 20%</li>
+<li>Margins keep improving</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>AI governance products accelerate growth</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Microsoft builds competing features</li>
+<li>Slower growth</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="FRMI"><h2>Fermi Inc. <span class="sym">FRMI</span></h2><p class="theme">AI data center development · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Not meaningful</b> versus the peer group</li>
+</ul>
+<p>Fermi has no revenue and heavy spending, so multiples are not meaningful. Its market value (about $1.3B) is a bet on signing tenants for its power and data center campus. Peers with running operations (Applied Digital, IREN, Talen) have revenue; Oklo is the closest pre-revenue comparison.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Fermi (FRMI)</b></td><td>$1.3B</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td></tr><tr><td>Applied Digital (APLD)</td><td>$3.1B</td><td>322%</td><td>20%</td><td>-29%</td><td>n/m</td><td>n/m</td><td>7.7x</td><td>n/m</td><td>n/m</td></tr><tr><td>IREN Limited (IREN)†</td><td>$4.7B</td><td>-5%</td><td>63%</td><td>-74%</td><td>n/m</td><td>n/m</td><td>16.4x</td><td>28.1x</td><td>n/m</td></tr><tr><td>Oklo (OKLO)</td><td>$3.6B</td><td>n/m</td><td>n/m</td><td>-8596%</td><td>n/m</td><td>n/m</td><td>356.7x</td><td>n/m</td><td>n/m</td></tr><tr><td>Talen Energy (TLN)</td><td>$17.4B</td><td>96%</td><td>43%</td><td>15%</td><td>n/m</td><td>31.5x</td><td>5.9x</td><td>23.3x</td><td>62.0x</td></tr><tr class="med"><td>Peer median</td><td>$4.1B</td><td>96%</td><td>43%</td><td>-51%</td><td>n/m</td><td>31.5x</td><td>12.1x</td><td>25.7x</td><td>62.0x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Signs a creditworthy tenant</li>
+<li>Financing without heavy dilution</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>A signed lease</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>More tenant setbacks</li>
+<li>Dilution</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="BB"><h2>BlackBerry Limited <span class="sym">BB</span></h2><p class="theme">Software: auto and security · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Expensive</b> versus the peer group</li>
+</ul>
+<p>BlackBerry trades at about 10x sales and 73x free cash flow, against 3.7x and 15x for OpenText, Tenable, Rapid7 and CrowdStrike (median). Its GAAP P/E (78x) looks lower than peers only because CrowdStrike and Tenable have tiny GAAP profits. Revenue growth (26%) is partly helped by comparisons with a weaker prior year.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>BlackBerry Limited (BB)</b></td><td>$6.3B</td><td>26%</td><td>78%</td><td>14%</td><td>77.8x</td><td>46.1x</td><td>9.9x</td><td>60.0x</td><td>72.8x</td></tr><tr><td>Open Text (OTEX)</td><td>$4.9B</td><td>-4%</td><td>74%</td><td>23%</td><td>7.5x</td><td>7.9x</td><td>1.9x</td><td>5.5x</td><td>5.8x</td></tr><tr><td>Tenable (TENB)</td><td>$5.5B</td><td>9%</td><td>78%</td><td>5%</td><td>346.9x</td><td>121.1x</td><td>5.5x</td><td>61.7x</td><td>20.5x</td></tr><tr><td>Rapid7 (RPD)</td><td>$1.3B</td><td>-3%</td><td>69%</td><td>3%</td><td>92.0x</td><td>90.7x</td><td>1.8x</td><td>21.6x</td><td>10.3x</td></tr><tr><td>CrowdStrike (CRWD)†</td><td>$232.8B</td><td>26%</td><td>75%</td><td>-2%</td><td>&gt;999x</td><td>&gt;999x</td><td>42.4x</td><td>540.0x</td><td>152.9x</td></tr><tr class="med"><td>Peer median</td><td>$5.2B</td><td>3%</td><td>75%</td><td>4%</td><td>219.5x</td><td>105.9x</td><td>3.7x</td><td>41.7x</td><td>15.4x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>QNX embedded software keeps growing 15%+ in vehicles and robots</li>
+<li>Margins keep improving after cost cuts</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Strong QNX design wins</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Auto industry slowdown</li>
+<li>Cybersecurity revenue keeps shrinking</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="DRAM"><h2>Roundhill Memory ETF <span class="sym">DRAM</span></h2><p class="theme">ETF: memory chips · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Not meaningful</b> versus the peer group</li>
+</ul>
+<p>Roundhill Memory ETF is a fund, so it has no earnings of its own. Its value follows memory makers such as Micron, SK hynix, Samsung and Sandisk, which trade at only 4–10x earnings. That looks cheap but is typical near the peak of the memory cycle: earnings are at record highs (revenue up 130–380%) and the market expects them to fall.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Roundhill Memory ETF (DRAM)</b></td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td><td>n/m</td></tr><tr><td>Micron Technology (MU)</td><td>$836.5B</td><td>379%</td><td>81%</td><td>75%</td><td>9.8x</td><td>5.5x</td><td>6.0x</td><td>7.3x</td><td>14.2x</td></tr><tr><td>SK hynix (000660.KS)</td><td>$561.2B</td><td>328%</td><td>82%</td><td>75%</td><td>4.2x</td><td>5.1x</td><td>2.6x</td><td>3.3x</td><td>6.6x</td></tr><tr><td>Samsung Electronics Co., Ltd. (005930.KS)</td><td>$783.6B</td><td>127%</td><td>64%</td><td>46%</td><td>5.3x</td><td>3.7x</td><td>1.6x</td><td>2.8x</td><td>5.6x</td></tr><tr><td>Sandisk (SNDK)†</td><td>$97.7B</td><td>378%</td><td>80%</td><td>73%</td><td>5.0x</td><td>3.0x</td><td>3.2x</td><td>4.4x</td><td>5.6x</td></tr><tr class="med"><td>Peer median</td><td>$672.4B</td><td>353%</td><td>80%</td><td>74%</td><td>5.1x</td><td>4.4x</td><td>2.9x</td><td>3.8x</td><td>6.1x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>Memory prices stay high longer than in past cycles because of AI demand</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>AI demand keeps memory prices high</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Memory price declines as new capacity comes online</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="LRCX"><h2>Lam Research Corporation <span class="sym">LRCX</span></h2><p class="theme">Semiconductor equipment · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Cheap</b> versus the peer group</li>
+</ul>
+<p>Lam Research trades 10–20% below Applied Materials, KLA, ASML and Tokyo Electron on earnings (26x vs 30x), EV/EBITDA (21x vs 25x) and free cash flow (33x vs 43x), while growing faster (54% vs 39%) with similar margins. The discount likely reflects its higher exposure to memory spending, which is more cyclical.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Lam Research (LRCX)</b></td><td>$218.4B</td><td>54%</td><td>51%</td><td>37%</td><td>25.8x</td><td>19.8x</td><td>8.2x</td><td>21.2x</td><td>33.4x</td></tr><tr><td>Applied Materials (AMAT)</td><td>$235.9B</td><td>25%</td><td>49%</td><td>31%</td><td>25.5x</td><td>23.2x</td><td>7.6x</td><td>23.1x</td><td>42.0x</td></tr><tr><td>KLA (KLAC)</td><td>$176.3B</td><td>29%</td><td>61%</td><td>43%</td><td>33.5x</td><td>28.5x</td><td>12.2x</td><td>27.0x</td><td>43.7x</td></tr><tr><td>ASML Holding N.V. (ASML)</td><td>$490.1B</td><td>55%</td><td>54%</td><td>39%</td><td>33.9x</td><td>23.0x</td><td>11.3x</td><td>27.4x</td><td>21.7x</td></tr><tr><td>Tokyo Electron Limited (8035.T)</td><td>$109.4B</td><td>48%</td><td>46%</td><td>28%</td><td>24.9x</td><td>20.8x</td><td>5.8x</td><td>18.8x</td><td>55.1x</td></tr><tr class="med"><td>Peer median</td><td>$206.1B</td><td>39%</td><td>52%</td><td>35%</td><td>29.5x</td><td>23.1x</td><td>9.4x</td><td>25.1x</td><td>42.8x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>A large 2027 chip equipment spending cycle arrives</li>
+<li>Memory makers keep investing</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Strong 2027 spending forecasts</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Memory capex cuts</li>
+<li>Export restrictions on China</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="PENG"><h2>Penguin Solutions, Inc. <span class="sym">PENG</span></h2><p class="theme">AI infrastructure services · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Cheap</b> versus the peer group</li>
+</ul>
+<p>Penguin Solutions trades at about 12x earnings and 9x EV/EBITDA, below Super Micro, Dell, HPE and Celestica (19x and 11x), with similar growth (68% vs 70%) and margins. The discount reflects its smaller size and more cyclical memory business.</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Penguin Solutions (PENG)</b></td><td>$1.8B</td><td>68%</td><td>28%</td><td>9%</td><td>12.0x</td><td>5.6x</td><td>1.2x</td><td>9.4x</td><td>n/m</td></tr><tr><td>Super Micro Computer (SMCI)</td><td>$14.0B</td><td>298%</td><td>12%</td><td>9%</td><td>3.9x</td><td>2.2x</td><td>0.3x</td><td>3.3x</td><td>n/m</td></tr><tr><td>Dell Technologies (DELL)</td><td>$191.1B</td><td>58%</td><td>20%</td><td>10%</td><td>16.8x</td><td>11.6x</td><td>1.4x</td><td>12.2x</td><td>22.3x</td></tr><tr><td>Hewlett Packard Enterprise Company (HPE)</td><td>$55.1B</td><td>34%</td><td>37%</td><td>8%</td><td>20.6x</td><td>9.1x</td><td>1.6x</td><td>10.2x</td><td>13.2x</td></tr><tr><td>Celestica (CLS)</td><td>$25.4B</td><td>83%</td><td>11%</td><td>8%</td><td>20.4x</td><td>16.0x</td><td>1.2x</td><td>13.1x</td><td>46.5x</td></tr><tr class="med"><td>Peer median</td><td>$40.2B</td><td>70%</td><td>16%</td><td>8%</td><td>18.6x</td><td>10.3x</td><td>1.3x</td><td>11.2x</td><td>22.3x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>AI infrastructure services keep growing</li>
+<li>Memory business stays profitable</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>New large AI customers</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Memory downturn</li>
+<li>Customer concentration</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="AEHR"><h2>Aehr Test Systems, Inc. <span class="sym">AEHR</span></h2><p class="theme">Semiconductor equipment · watchlist</p><p>Valuation comparison with sector competitors. It is not a recommendation to buy or sell.</p>
+<h3>Verdict versus peers</h3>
+<ul>
+<li><b>Expensive</b> versus the peer group</li>
+</ul>
+<p>Aehr trades at about 26x sales against about 6x for Cohu, FormFactor, Teradyne and Onto, with growth of 201% from a very small base. It lost money over the last four quarters; on the latest quarter annualized its P/E (49x) is also above peers (30x).</p>
+<h3>Comparison table</h3>
+<div class="scroll tbl"><table class="stack comp"><thead><tr><th>Company</th><th>Market cap</th><th>Revenue growth</th><th>Gross margin</th><th>Operating margin</th><th>P/E</th><th>Run-rate P/E</th><th>EV/Revenue</th><th>EV/EBITDA</th><th>Price/FCF</th></tr></thead><tbody><tr class="me"><td><b>Aehr Test Systems (AEHR)</b></td><td>$1.4B</td><td>201%</td><td>35%</td><td>-28%</td><td>n/m</td><td>49.2x</td><td>26.4x</td><td>29.8x</td><td>n/m</td></tr><tr><td>Cohu (COHU)</td><td>$1.8B</td><td>37%</td><td>44%</td><td>-2%</td><td>n/m</td><td>37.6x</td><td>2.9x</td><td>51.8x</td><td>32.6x</td></tr><tr><td>FormFactor (FORM)</td><td>$5.7B</td><td>38%</td><td>47%</td><td>20%</td><td>33.0x</td><td>19.4x</td><td>5.5x</td><td>22.7x</td><td>31.6x</td></tr><tr><td>Teradyne (TER)</td><td>$34.4B</td><td>104%</td><td>59%</td><td>31%</td><td>29.9x</td><td>23.0x</td><td>7.7x</td><td>22.6x</td><td>43.0x</td></tr><tr><td>Onto Innovation (ONTO)</td><td>$8.1B</td><td>88%</td><td>52%</td><td>17%</td><td>53.8x</td><td>43.4x</td><td>6.4x</td><td>26.1x</td><td>32.8x</td></tr><tr class="med"><td>Peer median</td><td>$6.9B</td><td>63%</td><td>49%</td><td>19%</td><td>33.0x</td><td>30.3x</td><td>5.9x</td><td>24.4x</td><td>32.7x</td></tr></tbody></table></div>
+<h3>What has to be true to justify the price</h3>
+<ul>
+<li>AI chip testing orders grow quickly</li>
+<li>Customer base broadens beyond a few buyers</li>
+</ul>
+<h3>What could make the multiple expand</h3>
+<ul>
+<li>Large new AI customer orders</li>
+</ul>
+<h3>What could make the multiple contract</h3>
+<ul>
+<li>Lumpy orders</li>
+<li>Loss of a key customer</li>
+</ul>
+<h3>How to read this</h3>
+<p>Market cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter&#x27;s profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance&#x27;s own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.</p><p class="top"><a href="#top">Back to top</a></p></section>
 <footer><p><b>Method and limits.</b> Prices and fundamentals: Yahoo Finance, retrieved Dec 15, 2026 (last four reported quarters, GAAP). Peer data for foreign companies use their own reporting currency converted at Yahoo exchange rates. Where a share count or EBITDA looked inconsistent with Yahoo's own valuation ratios (usually foreign listings), the market value or EV/EBITDA was taken from Yahoo's ratio adjusted to the current price (marked †). Consensus forward P/E figures come from the dated third-party sources listed and may be months old. Verdicts are analytical judgments, not recommendations to buy or sell. Educational research only.</p></footer></main></body></html>
