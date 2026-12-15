@@ -232,6 +232,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 <datalist id="secList"></datalist>
 <div id="toast" role="status"></div>
 
+<script>window.onerror=function(m){var v=document.getElementById('view');if(v&&/Opening your library|Still loading/.test(v.textContent))v.innerHTML='<p class="muted">This browser could not run the site ('+String(m).replace(/</g,'&lt;')+'). Updating the phone\'s software, or opening the link in Safari or Chrome, should fix it.</p>'};</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script src="lib/lightweight-charts.js"></script>
 <script>
@@ -259,7 +260,7 @@ const notesFor=id=>[...N.values()].filter(n=>(n.tickers||[]).some(s=>tid(s)===id
 const sectors=()=>{const m=new Map();for(const t of T.values())if(t.sector)m.set(slug(t.sector),t.sector);for(const n of N.values())for(const s of n.sectors||[])if(!m.has(slug(s)))m.set(slug(s),s);return m};
 const allSyms=()=>{const m=new Map();for(const n of N.values())for(const s of n.tickers||[])m.set(tid(s),SYM(s));for(const t of T.values())m.set(t.id,t.sym);return m};
 let lang='en';try{lang=localStorage.getItem('rd-lang')==='th'?'th':'en'}catch{}
-const hasTh=n=>!!(n.summaryTh||n.bodyTh);
+const hasTh=n=>!!(n.summaryTh||n.bodyTh||n.thb);
 const th=n=>lang==='th'&&hasTh(n);
 const takeOf=(n,id)=>{const x=(n.takes||[]).find(x=>tid(x.sym)===id);return x?(lang==='th'&&x.tTh)||x.t||'':''};
 const trow=(id,sym,st,txt)=>`<a class="trow" href="#${esc(id)}"><b>${esc(sym)}</b><span class="l">${esc(txt)}</span>${pill(st)}</a>`;
@@ -416,6 +417,7 @@ function sectorView(v,k){
 function noteView(v,id){
  const n=N.get(id);
  if(!n){v.innerHTML=`<div class="empty"><h2>Note not found</h2><p><a href="#">Back to the library</a></p></div>`;return}
+ if(n.lazy&&!n.loading){n.loading=true;fetch('data/notes/'+encodeURIComponent(id)+'.json').then(r=>r.ok?r.json():Promise.reject()).then(b=>{n.body=b.body;n.bodyTh=b.bodyTh;n.lazy=false}).catch(()=>{n.lazy=false;n.body='The full note could not load. Check your connection and reload the page.'}).finally(()=>{n.loading=false;if(decodeURIComponent(location.hash.slice(1))==='n-'+id)render()})}
  const src=safeUrl(n.source);
  v.innerHTML=`<article class="note"><p class="crumb"><a href="#">Library</a> / Note</p><h1>${esc(n.title)}</h1>
  <div class="meta"><span>${esc(fdate(n.date))}</span>${n.author?`<span>${esc(n.author)}</span>`:''}${src?`<a href="${esc(src)}" target="_blank" rel="noopener">Source</a>`:''}</div>
@@ -424,7 +426,7 @@ function noteView(v,id){
  <div${th(n)?' lang="th"':''}>
  ${(th(n)?n.summaryTh:n.summary)?`<p class="lead" style="margin-top:20px">${esc(th(n)?n.summaryTh:n.summary)}</p>`:''}
  ${(n.takes||[]).length?`<h2>${th(n)?'สรุปรายหุ้น':'Takeaway by ticker'}</h2><div class="takes">${n.takes.map(x=>{const i=tid(x.sym);return trow(i,SYM(x.sym),T.get(i)?.stance,th(n)&&x.tTh||x.t)}).join('')}</div>`:''}
- <div class="md">${md((th(n)?n.bodyTh:n.body)||'')}</div></div>
+ <div class="md">${n.lazy?'<p class="muted">Loading the full note…</p>':md((th(n)?n.bodyTh:n.body)||'')}</div></div>
  <div class="act"><button class="pri" data-a="note" data-id="${esc(n.id)}">Edit note</button></div></article>`;
 }
 
@@ -533,7 +535,8 @@ $('#fB').addEventListener('submit',async e=>{
 /* data */
 async function start(){
  let lib=null,rem=null;
- try{const r=await fetch('data/library.json');if(r.ok)lib=await r.json()}catch{}
+ try{const r=await fetch('data/index.json');if(r.ok)lib=await r.json()}catch{}
+ if(!lib){try{const r=await fetch('data/library.json');if(r.ok)lib=await r.json()}catch{}}
  try{const r=await fetch('api/library');if(r.ok){rem=await r.json();remote=!!rem?.configured}}catch{}
  const merge=(base,over)=>{const m=new Map();for(const x of base||[])if(x?.id)m.set(x.id,x);for(const [id,x] of Object.entries(over||{})){if(x?.deleted)m.delete(id);else m.set(id,{...x,id})}return m};
  const tk=merge((lib?.tickers||[]).filter(t=>t?.sym).map(t=>({...t,id:tid(t.sym)})),rem?.tickers);
@@ -541,6 +544,7 @@ async function start(){
  N=merge(lib?.notes,rem?.notes);
  got.t=got.n=true;failed=!lib&&!rem;render();
 }
+setTimeout(()=>{if(!got.n){const v=$('#view');if(v)v.innerHTML='<p class="muted">Still loading… The connection looks slow. <a href="" onclick="location.reload();return false">Reload</a></p>'}},12000);
 start();
 }
 </script>

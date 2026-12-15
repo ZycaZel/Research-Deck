@@ -6,6 +6,7 @@ set -euo pipefail
 rm -rf _site
 mkdir -p _site
 cp -r index.html lib data reports _site/
+node scripts/split-library.mjs _site/data
 if [ "${SKIP_PRICES:-}" != "1" ]; then
   node scripts/fetch-prices.mjs _site/data/prices || echo "Price refresh failed; keeping saved prices."
 fi
