@@ -70,3 +70,20 @@ For each ticker the chart uses whichever of these is newest:
 ## Run locally
 
 To refresh the price snapshots: `node scripts/fetch-prices.mjs`. Install the Vercel CLI and run `vercel dev`, so that the `api/` functions run too. Opening `index.html` through any static server also works, with snapshot prices and read-only data.
+
+## Cloudflare Pages
+
+The same static site deploys to Cloudflare Pages straight from this repository.
+
+1. In the Cloudflare dashboard: **Workers & Pages → Create → Pages → Connect to Git**, and pick this repository.
+2. Build settings: framework preset **None**, build command `bash scripts/build-site.sh`, build output directory `_site`.
+3. Environment variable: `NODE_VERSION` = `22`.
+4. Deploy. Every push to `main` redeploys automatically.
+
+Optional daily price refresh: in the Cloudflare project, open **Settings → Builds → Deploy hooks**, create a hook for `main`, and save its URL as a GitHub repository secret named `CF_DEPLOY_HOOK`. The weekday schedule in `.github/workflows/pages.yml` then triggers a Cloudflare rebuild after the US close.
+
+The `api/` folder holds Vercel serverless functions; Cloudflare Pages ignores it, and the site falls back to the saved data in `data/`.
+
+## Reports
+
+`reports/` holds public versions of the earnings call review, forensic red-flag review and competitive moat analysis. They contain no position sizes, values or profit and loss.

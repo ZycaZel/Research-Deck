@@ -25,12 +25,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Assemble the site
+      - name: Assemble the site and refresh prices
+        run: bash scripts/build-site.sh
+      - name: Trigger Cloudflare Pages rebuild (optional)
+        if: github.event_name == 'schedule'
+        env:
+          CF_DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
         run: |
-          mkdir -p _site
-          cp -r index.html lib data _site/
-      - name: Refresh prices from Yahoo Finance
-        run: node scripts/fetch-prices.mjs _site/data/prices
+          if [ -n "$CF_DEPLOY_HOOK" ]; then curl -fsS -X POST "$CF_DEPLOY_HOOK" > /dev/null; else echo "No CF_DEPLOY_HOOK secret; skipping."; fi
         continue-on-error: true
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
