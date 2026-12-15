@@ -2061,14 +2061,15 @@
    "sym": "NAUT",
    "name": "Nautilus Biotechnology, Inc.",
    "sector": "Life science tools",
-   "stance": "",
+   "stance": "bull",
    "conviction": 0,
    "target": "",
    "one": "Pre-revenue proteomics platform developer; its Voyager platform launch has slipped to 2027.",
    "bull": [
     "Successful Voyager launch with early-access customers",
     "Tau and AKT1 proteoform assays (planned by mid-2027)",
-    "Partnerships with pharma"
+    "Partnerships with pharma",
+    "AI protein design shifts value to choosing targets, which needs proteoform-level measurement"
    ],
    "bear": [
     "Launch delays have already happened",
@@ -2083,7 +2084,7 @@
    ],
    "buy": 0,
    "stop": 0,
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "id": "NBIS",
@@ -16729,6 +16730,31 @@
      "sym": "MOG-A",
      "t": "Data center cooling pumps nearly 4× to about $100M in FY26, guided to about 3% of sales in FY27; small but lifting Industrial margins",
      "tTh": "ปั๊มระบายความร้อนดาต้าเซ็นเตอร์โตเกือบ 4 เท่าเป็นประมาณ 100 ล้านดอลลาร์ในปีงบ 2026 คาดว่าเป็นประมาณ 3% ของยอดขายในปีงบ 2027 ยังเล็กแต่ช่วยยกอัตรากำไรกลุ่ม Industrial"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "naut-proteoform-thesis",
+   "title": "Why Nautilus could matter more as AI designs proteins: the proteoform thesis",
+   "date": "2026-12-15",
+   "author": "Shared thesis, rewritten by Claude",
+   "source": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+   "summary": "OpenAI (Nov 2026) and Anthropic (Aug 2026) showed general AI models can design proteins that bind drug targets in lab tests. If designing gets cheap, the hard part becomes choosing the right target and protein form in the right patients, which needs single-molecule measurement of proteoforms: what Nautilus' Voyager is built for. Bull thesis with the risks.",
+   "summaryTh": "OpenAI (พ.ย. 2026) และ Anthropic (ส.ค. 2026) แสดงว่าโมเดล AI ทั่วไปออกแบบโปรตีนที่จับเป้าหมายยาในการทดสอบในแล็บได้ ถ้าการออกแบบถูกลง ส่วนที่ยากจะกลายเป็นการเลือกเป้าหมายและรูปแบบโปรตีนที่ถูกต้องในผู้ป่วยที่ใช่ ซึ่งต้องวัดโปรตีโอฟอร์มทีละโมเลกุล คือสิ่งที่ Voyager ของ Nautilus ถูกสร้างมาเพื่อทำ มุมมองเชิงบวกพร้อมความเสี่ยง",
+   "body": "## The idea in one minute\n- Not long ago, nobody expected to design a protein for a given job by working it out step by step. Now general AI models are doing it.\n- In **November 2026**, OpenAI reported that a GPT-6.2 model helped design small proteins that **bound real drug targets in lab tests** (35 of 322 designs bound, across five targets such as PD-L1 and VEGF-A) [1]. In **August 2026**, Anthropic showed Claude could do similar work: lab partners found binders for 14 of 15 targets [2].\n- **Protein design is becoming something general AI models can do.** When that step gets cheap, the hard questions move upstream: **which target, in which patients, and which form of the protein?**\n- Answering those needs **real biological measurement**. Inside a diseased cell, one protein can exist in many different forms (called **proteoforms**), but most tools only measure the **average**.\n- That last problem is exactly what **Nautilus** is built to solve.\n\n## Why \"forms of a protein\" matter (plain English)\n- One gene can produce many versions of a protein: slightly different lengths, or with small chemical tags attached that switch it on or off. These versions are **proteoforms**.\n- Two patients can have the same total amount of a protein but very different mixes of its forms, and only some forms may drive the disease.\n- Most of today's tools report one number per protein, like measuring the average height of a crowd. Nautilus' Voyager platform aims to look at **single protein molecules** one by one, so it can count each form.\n- Nautilus has said its first assays will measure forms of **tau** (linked to Alzheimer's) and **AKT1** (linked to cancer), planned by mid-2027.\n\n## The thesis\n- If AI makes designing drugs cheap, the scarce and valuable input becomes **knowing exactly what to aim at**. A tool that shows which protein forms drive a disease in which patients sits at the start of the whole pipeline.\n- Every company designing proteins with AI (frontier labs, AI biotechs, big pharma) would then want that kind of data.\n- **The author's view:** if Nautilus can deliver this, the stock could be worth **at least 10 times** today's price. That would mean a market value of roughly $3 billion against about $0.3 billion now. This is a personal view, not a forecast.\n\n## What has to go right\n- **Voyager has to launch and work.** Preorders are now planned for early 2027 and instrument shipments for mid-2027, after earlier aiming for late 2026 (see our earnings-call note).\n- **Customers have to adopt it.** Labs must trust single-molecule proteoform data enough to change how they pick targets.\n- **Cash has to last.** Nautilus has no revenue yet, burns about $55 million a year and had about $114 million of cash and investments at the end of September, so it will probably need to raise money.\n\n## The other side (things that could prove this wrong)\n- **Delays have already happened.** The launch has slipped once; another slip would hurt confidence and cash.\n- **Competition.** Mass-spectrometry makers (Thermo Fisher, Bruker), Olink and SomaLogic, Seer and Quantum-Si all measure proteins. Top-down mass spectrometry can also read some proteoforms.\n- **The AI shift helps measurement in general, not only Nautilus.** Buyers may prefer established tools or build their own.\n- **Our other NAUT research is cautious:** moat 2.2 / 5 (weak, shrinking) and forensic red flag score 5 / 10 (elevated), mainly because of cash burn and the delayed launch. Valuation multiples are \"not meaningful\" because there is no revenue.\n- **AI protein design is still early.** OpenAI's results are an unreviewed preprint, and binding in a lab is only a first step toward a drug [1].\n\n## Sources\n- [1] OpenAI, \"GPT-6 models demonstrate intrinsic protein design capabilities\" (Nov 2026); R&D World coverage. https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/\n- [2] Anthropic, \"Claude accelerates protein design\" (Aug 2026). https://www.anthropic.com/research/Claude-accelerates-protein-design\n- Thesis shared in Thai and rewritten in plain language by Claude. Company facts from our other NAUT notes (Nautilus Q3 2026 results). Not investment advice.",
+   "bodyTh": "## แนวคิดใน 1 นาที\n- เมื่อก่อนคงไม่มีใครคิดว่าจะออกแบบโปรตีนให้ทำหน้าที่ที่ต้องการได้ด้วยการค่อย ๆ คิดทีละขั้น แต่ตอนนี้โมเดล AI ทั่วไปทำได้แล้ว\n- ใน **พฤศจิกายน 2026** OpenAI รายงานว่าโมเดล GPT-6.2 ช่วยออกแบบโปรตีนขนาดเล็กที่ **จับกับเป้าหมายยาจริงในการทดสอบในห้องแล็บ** (322 แบบ จับได้ 35 แบบ ครอบคลุม 5 เป้าหมาย เช่น PD-L1 และ VEGF-A) [1] ส่วนใน **สิงหาคม 2026** Anthropic แสดงให้เห็นว่า Claude ทำงานแบบเดียวกันได้ โดยแล็บพันธมิตรพบโปรตีนที่จับเป้าหมายได้ 14 จาก 15 เป้าหมาย [2]\n- **การออกแบบโปรตีนกำลังกลายเป็นงานที่โมเดล AI ทั่วไปทำได้** เมื่อขั้นนี้ถูกลง คำถามที่ยากจึงขยับไปอยู่ต้นทาง คือ **ควรเลือกเป้าหมายใด ในผู้ป่วยรายใด และเป็นโปรตีนรูปแบบใด**\n- การตอบคำถามเหล่านี้ต้องอาศัย **การวัดข้อมูลทางชีววิทยาจริง** เพราะในเซลล์ที่เป็นโรค โปรตีนชนิดเดียวมีได้หลายรูปแบบ (เรียกว่า **โปรตีโอฟอร์ม**) แต่เครื่องมือส่วนใหญ่วัดได้แค่ **ค่าเฉลี่ย**\n- โจทย์สุดท้ายนี้คือสิ่งที่ **Nautilus** ถูกสร้างขึ้นมาเพื่อตอบ\n\n## ทำไม \"รูปแบบของโปรตีน\" จึงสำคัญ (ภาษาง่าย ๆ)\n- ยีนหนึ่งตัวสร้างโปรตีนได้หลายเวอร์ชัน เช่น ความยาวต่างกันเล็กน้อย หรือมีป้ายเคมีเล็ก ๆ ติดอยู่ซึ่งเปิดหรือปิดการทำงาน เวอร์ชันเหล่านี้คือ **โปรตีโอฟอร์ม**\n- ผู้ป่วยสองคนอาจมีโปรตีนชนิดหนึ่งในปริมาณรวมเท่ากัน แต่สัดส่วนของแต่ละรูปแบบต่างกันมาก และอาจมีเพียงบางรูปแบบที่ก่อโรค\n- เครื่องมือส่วนใหญ่ในปัจจุบันรายงานตัวเลขเดียวต่อโปรตีนหนึ่งชนิด เหมือนวัดความสูงเฉลี่ยของคนทั้งฝูง แพลตฟอร์ม Voyager ของ Nautilus ตั้งเป้าดู **โมเลกุลโปรตีนทีละโมเลกุล** จึงนับแต่ละรูปแบบได้\n- Nautilus ระบุว่าชุดทดสอบแรกจะวัดรูปแบบของ **tau** (เกี่ยวกับอัลไซเมอร์) และ **AKT1** (เกี่ยวกับมะเร็ง) โดยวางแผนไว้ภายในกลางปี 2027\n\n## แนวคิดการลงทุน\n- ถ้า AI ทำให้การออกแบบยาถูกลง สิ่งที่หายากและมีค่าจะกลายเป็น **การรู้ว่าควรเล็งไปที่อะไรอย่างแม่นยำ** เครื่องมือที่บอกได้ว่ารูปแบบโปรตีนใดก่อโรคในผู้ป่วยกลุ่มใด จะอยู่ที่จุดเริ่มต้นของกระบวนการทั้งหมด\n- ทุกบริษัทที่ออกแบบโปรตีนด้วย AI (บริษัท AI ชั้นนำ บริษัท AI ไบโอเทค และบริษัทยาใหญ่) ก็จะต้องการข้อมูลแบบนี้\n- **มุมมองของผู้เขียน:** ถ้า Nautilus ทำสิ่งนี้ได้จริง หุ้นอาจมีมูลค่า **อย่างน้อย 10 เท่า** ของราคาปัจจุบัน หรือมูลค่าตลาดราว 3,000 ล้านดอลลาร์ เทียบกับประมาณ 300 ล้านดอลลาร์ในตอนนี้ นี่เป็นความเห็นส่วนตัว ไม่ใช่การพยากรณ์\n\n## สิ่งที่ต้องเป็นไปตามแผน\n- **Voyager ต้องเปิดตัวและใช้งานได้จริง** ตอนนี้วางแผนรับสั่งจองต้นปี 2027 และส่งเครื่องกลางปี 2027 หลังจากเคยตั้งเป้าไว้ปลายปี 2026 (ดูโน้ตการประชุมผลประกอบการของเรา)\n- **ลูกค้าต้องยอมใช้** ห้องแล็บต้องเชื่อข้อมูลโปรตีโอฟอร์มแบบโมเลกุลเดี่ยวมากพอที่จะเปลี่ยนวิธีเลือกเป้าหมาย\n- **เงินสดต้องพอ** Nautilus ยังไม่มีรายได้ ใช้เงินประมาณ 55 ล้านดอลลาร์ต่อปี และมีเงินสดและเงินลงทุนประมาณ 114 ล้านดอลลาร์ ณ สิ้นเดือนกันยายน จึงน่าจะต้องระดมทุนเพิ่ม\n\n## อีกด้านหนึ่ง (สิ่งที่อาจทำให้มุมมองนี้ผิด)\n- **เคยเลื่อนมาแล้ว** การเปิดตัวเลื่อนไปหนึ่งครั้ง ถ้าเลื่อนอีกจะกระทบความเชื่อมั่นและเงินสด\n- **การแข่งขัน** ผู้ผลิตแมสสเปกโตรมิเตอร์ (Thermo Fisher, Bruker), Olink และ SomaLogic, Seer และ Quantum-Si ล้วนวัดโปรตีน แมสสเปกโตรเมทรีแบบ top-down ก็อ่านโปรตีโอฟอร์มได้บางส่วน\n- **กระแส AI ช่วยเครื่องมือวัดโดยรวม ไม่ใช่แค่ Nautilus** ผู้ซื้ออาจเลือกเครื่องมือที่มีอยู่แล้วหรือสร้างเอง\n- **งานวิจัย NAUT อื่นของเรายังระมัดระวัง:** moat 2.2 / 5 (อ่อนและกำลังหดตัว) และคะแนนสัญญาณเตือนทางบัญชี 5 / 10 (สูงขึ้น) ส่วนใหญ่เพราะการใช้เงินสดและการเปิดตัวที่ล่าช้า อัตราส่วนมูลค่า \"ใช้ไม่ได้\" เพราะยังไม่มีรายได้\n- **การออกแบบโปรตีนด้วย AI ยังอยู่ในระยะแรก** ผลของ OpenAI เป็นงานวิจัยที่ยังไม่ผ่านการตรวจสอบ และการจับเป้าหมายในแล็บเป็นเพียงขั้นแรกของการเป็นยา [1]\n\n## แหล่งข้อมูล\n- [1] OpenAI, \"GPT-6 models demonstrate intrinsic protein design capabilities\" (พ.ย. 2026) และข่าวจาก R&D World https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/\n- [2] Anthropic, \"Claude accelerates protein design\" (ส.ค. 2026) https://www.anthropic.com/research/Claude-accelerates-protein-design\n- แนวคิดที่แชร์เป็นภาษาไทย เรียบเรียงใหม่ด้วยภาษาง่าย ๆ โดย Claude ข้อมูลบริษัทจากโน้ต NAUT อื่นของเรา (ผลประกอบการไตรมาส 3 ปี 2026 ของ Nautilus) ไม่ใช่คำแนะนำการลงทุน",
+   "tickers": [
+    "NAUT"
+   ],
+   "sectors": [
+    "Life science tools"
+   ],
+   "takes": [
+    {
+     "sym": "NAUT",
+     "t": "Bull thesis: as AI makes protein design cheap, measuring which protein forms drive disease becomes the scarce step, which Voyager targets",
+     "tTh": "มุมมองเชิงบวก: เมื่อ AI ทำให้การออกแบบโปรตีนถูกลง การวัดว่ารูปแบบโปรตีนใดก่อโรคจะเป็นขั้นที่หายาก ซึ่ง Voyager มุ่งทำ"
     }
    ],
    "updated": "2026-12-15"
