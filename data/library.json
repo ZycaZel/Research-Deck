@@ -1137,7 +1137,7 @@
    "sym": "FPS",
    "name": "Forgent Power Solutions, Inc.",
    "sector": "Electrical equipment",
-   "stance": "",
+   "stance": "bull",
    "conviction": 0,
    "target": "",
    "one": "Recently listed maker of switchgear and power distribution gear growing about 90% a year with a $3 billion backlog.",
@@ -1155,11 +1155,12 @@
    "watch": [
     "Quarterly backlog and book-to-bill",
     "Margin trend",
-    "Lock-up or secondary share sales"
+    "Lock-up or secondary share sales",
+    "Whether the stock stabilizes after breaking the $28–30 support; margins and cash conversion"
    ],
    "buy": 0,
    "stop": 0,
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "id": "FRMI",
@@ -16865,6 +16866,31 @@
      "sym": "PENG",
      "t": "BofA Buy, $100 target: memory becoming a bigger AI bottleneck than compute; stock now about $35.50",
      "tTh": "BofA แนะนำซื้อ เป้า 100 ดอลลาร์: หน่วยความจำกำลังเป็นคอขวดของ AI มากกว่ากำลังประมวลผล ราคาหุ้นตอนนี้ประมาณ 35.50 ดอลลาร์"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "fps-ai-power-thesis",
+   "title": "Forgent: a pure play on power for AI data centers (Oct 2026, updated Dec 15)",
+   "date": "2026-10-21",
+   "author": "Own research (Oct 21, 2026), rewritten and updated by Claude",
+   "source": "",
+   "summary": "Research from Oct 21, 2026: Forgent makes only electrical gear for the AI build-out. FY2026 revenue $1.42B (+89%), $3B backlog (+256%), Q4 book-to-bill 3.3×, FY2027 guide about +76% with over 90% already in backlog; support watched at $28–30. Dec 15 update: guidance raised and cash flow improved, but margins dipped and the stock is about $21, below that support.",
+   "summaryTh": "งานวิจัยวันที่ 21 ต.ค. 2026: Forgent ทำแต่อุปกรณ์ไฟฟ้าสำหรับการสร้างโครงสร้าง AI รายได้ปีงบ 2026 1,420 ล้านดอลลาร์ (+89%) backlog 3,000 ล้านดอลลาร์ (+256%) book-to-bill ไตรมาส 4 อยู่ที่ 3.3 เท่า เป้าปีงบ 2027 โตประมาณ 76% และมี backlog รองรับแล้วกว่า 90% จับตาแนวรับ 28–30 ดอลลาร์ อัปเดต 15 ธ.ค.: ปรับเป้าขึ้นและกระแสเงินสดดีขึ้น แต่มาร์จิ้นลดลง และหุ้นอยู่ประมาณ 21 ดอลลาร์ ต่ำกว่าแนวรับนั้น",
+   "body": "## The idea (from research written on Oct 21, 2026)\n- **A pure play on power for AI.** Forgent Power Solutions (FPS) only makes electrical infrastructure: **transformers, switchgear, power distribution units (PDUs), modular power skids and complete power systems**.\n- **Why it matters:** data centers are its main growth driver, and **electricity is one of the biggest bottlenecks** in building AI infrastructure. A finished data center can't be switched on without this equipment.\n\n## The numbers (fiscal 2026)\n| Item | Figure | Growth |\n|---|---|---|\n| Revenue, FY2026 | $1.42 billion | +89% |\n| Revenue, Q4 | $462 million | +94% |\n| Powertrain Solutions (modular systems), full year | | +259% |\n| Backlog at year end | $3 billion | +256% |\n| Q4 orders | $1.503 billion | +375% |\n| Book-to-bill, Q4 | 3.3× | |\n| GAAP net income, FY2026 | $106 million | +508% |\n| Adjusted net income | $207.6 million | +136% |\n| Adjusted EBITDA | $323 million | +91%; Q4 margin 24.4% |\n| Operating cash flow | $109 million | capex $116 million |\n\n**FY2027 guidance at the time:** revenue $2.4–2.6 billion (about +76% at the midpoint), adjusted EBITDA $575–625 million, adjusted EPS $1.26–1.40, with **more than 90%** of guided revenue already covered by backlog.\n\n**Plain English:** book-to-bill of 3.3× means that for every $1 of products shipped, more than $3 of new orders came in. A big backlog makes future revenue easier to predict while new factories come online.\n\n## What the author liked and watched\n- **Liked:** capacity expansion lands at a time when the market is badly short of electrical equipment, and modular \"all-in-one\" power systems are growing fastest.\n- **Watch:** **cash conversion.** Operating cash flow ($109 million) didn't cover capex ($116 million).\n- **Chart view:** the stock peaked near $66 and pulled back to about $28–32. The author saw **$28–30 as support** to watch (RSI had dropped to about 35). At about $30–31, the forward valuation looked much more attractive relative to growth. Plan: wait for support to hold and for buying to confirm a real reversal.\n- **The author's view:** bullish.\n\n## Update: what happened next (Dec 15, 2026)\n- **Q1 fiscal 2027 (reported Nov 12):** revenue about **$479 million (+69%)**, adjusted EPS $0.24 vs about $0.20 expected. Guidance was **raised**: revenue midpoint about $2.55 billion and adjusted EPS $1.30–1.44. Backlog fully covers the new revenue guide.\n- **Cash improved:** operating cash flow was **$136 million** in the quarter, helped by customer deposits, which addresses the cash-conversion worry for now.\n- **But margins dipped:** gross margin 33.1% (from 36.1%) and operating margin 16.5% (from 19.9%), and the shares fell about 4% after the report.\n- **The support zone did not hold.** The stock closed at about **$21.20** on Dec 14, well below the $28–30 zone. By the author's own rule (support must hold and buying must confirm), the reversal signal has not appeared yet.\n- **Valuation now:** at about $21 and the midpoint of the raised EPS guide (about $1.37), the forward P/E is about **15–16×**, versus about 23× at $30.50 in October. Cheaper, but the price trend is still down.\n\n## Risks to keep in mind\n- **Governance:** controlled company with dual-class shares, and a $483 million tax receivable agreement that pays legacy owners.\n- **Short public track record** after its 2026 listing.\n- **Shortages can ease.** If electrical equipment becomes easier to get, pricing and margins could soften.\n- **Customer concentration** in data centers.\n- **Our other FPS research:** valuation looked **expensive** versus Eaton, Powell, Hubbell and Vertiv on trailing earnings (49× vs 28×, at a higher price); moat 3.0 / 5 (narrow, stable); forensic red flags 5 / 10 (elevated, mainly insider activity).\n\n## Sources\n- Forgent fiscal 2026 results and Q1 fiscal 2027 results (Nov 12, 2026), as summarized in our FPS earnings-call note.\n- Price data: Yahoo Finance (Dec 14, 2026 close).\n- Original research written on Oct 21, 2026 in Thai; rewritten in plain language by Claude with a Dec 15 update. Not investment advice.",
+   "bodyTh": "## แนวคิด (จากงานวิจัยที่เขียนเมื่อ 21 ต.ค. 2026)\n- **ธุรกิจไฟฟ้าสำหรับ AI แบบเต็มตัว** Forgent Power Solutions (FPS) ทำแต่โครงสร้างพื้นฐานด้านไฟฟ้า ได้แก่ **หม้อแปลงไฟฟ้า สวิตช์เกียร์ ตู้จ่ายไฟ (PDU) ชุดจ่ายไฟแบบโมดูลาร์ และระบบจ่ายไฟแบบครบวงจร**\n- **ทำไมสำคัญ:** ดาต้าเซ็นเตอร์คือตัวขับการเติบโตหลัก และ **ไฟฟ้าเป็นคอขวดใหญ่ที่สุดเรื่องหนึ่ง** ของการสร้างโครงสร้าง AI สร้างดาต้าเซ็นเตอร์เสร็จก็จริง แต่ถ้าไม่มีอุปกรณ์ไฟฟ้าก็เปิดใช้งานไม่ได้\n\n## ตัวเลข (ปีงบ 2026)\n| รายการ | ตัวเลข | การเติบโต |\n|---|---|---|\n| รายได้ ปีงบ 2026 | 1,420 ล้านดอลลาร์ | +89% |\n| รายได้ ไตรมาส 4 | 462 ล้านดอลลาร์ | +94% |\n| Powertrain Solutions (ระบบโมดูลาร์) ทั้งปี | | +259% |\n| งานในมือ (backlog) สิ้นปี | 3,000 ล้านดอลลาร์ | +256% |\n| ยอดสั่งซื้อ ไตรมาส 4 | 1,503 ล้านดอลลาร์ | +375% |\n| Book-to-bill ไตรมาส 4 | 3.3 เท่า | |\n| กำไรสุทธิ GAAP ปีงบ 2026 | 106 ล้านดอลลาร์ | +508% |\n| กำไรสุทธิแบบปรับปรุง | 207.6 ล้านดอลลาร์ | +136% |\n| Adjusted EBITDA | 323 ล้านดอลลาร์ | +91% มาร์จิ้นไตรมาส 4 อยู่ที่ 24.4% |\n| กระแสเงินสดจากการดำเนินงาน | 109 ล้านดอลลาร์ | ลงทุน (capex) 116 ล้านดอลลาร์ |\n\n**เป้าปีงบ 2027 ตอนนั้น:** รายได้ 2,400–2,600 ล้านดอลลาร์ (ค่ากลางโตประมาณ 76%) adjusted EBITDA 575–625 ล้านดอลลาร์ adjusted EPS 1.26–1.40 ดอลลาร์ และรายได้ที่คาดไว้มี backlog รองรับแล้ว **มากกว่า 90%**\n\n**ภาษาง่าย ๆ:** book-to-bill 3.3 เท่า หมายความว่าส่งของได้ 1 ดอลลาร์ แต่ได้ออเดอร์ใหม่เข้ามามากกว่า 3 ดอลลาร์ งานในมือที่มากทำให้มองเห็นรายได้ในอนาคตได้ชัดขึ้น ระหว่างที่โรงงานใหม่ทยอยเปิด\n\n## สิ่งที่ผู้เขียนชอบและจับตา\n- **ชอบ:** บริษัทขยายกำลังผลิตได้ตรงกับช่วงที่ตลาดขาดแคลนอุปกรณ์ไฟฟ้าหนัก และระบบไฟฟ้าแบบโมดูลาร์ครบวงจรโตเร็วที่สุด\n- **จับตา:** **การแปลงกำไรเป็นเงินสด** กระแสเงินสดจากการดำเนินงาน (109 ล้านดอลลาร์) ยังไม่พอครอบคลุม capex (116 ล้านดอลลาร์)\n- **มุมมองกราฟ:** หุ้นเคยขึ้นไปแถว 66 ดอลลาร์ แล้วย่อลงมาราว 28–32 ดอลลาร์ ผู้เขียนมอง **โซน 28–30 เป็นแนวรับ** ที่ต้องจับตา (RSI เคยลงไปแถว 35) ที่ราคาประมาณ 30–31 ดอลลาร์ valuation ล่วงหน้าดูน่าสนใจขึ้นมากเมื่อเทียบกับการเติบโต แผนคือรอให้แนวรับยืนได้ และเห็นแรงซื้อยืนยันว่ากลับตัวจริง\n- **มุมมองของผู้เขียน:** มองบวก\n\n## อัปเดต: เกิดอะไรขึ้นต่อ (15 ธ.ค. 2026)\n- **ไตรมาส 1 ปีงบ 2027 (รายงาน 12 พ.ย.):** รายได้ประมาณ **479 ล้านดอลลาร์ (+69%)** adjusted EPS 0.24 ดอลลาร์ เทียบกับที่คาดราว 0.20 ดอลลาร์ บริษัท **ปรับเป้าขึ้น** ค่ากลางรายได้ประมาณ 2,550 ล้านดอลลาร์ และ adjusted EPS 1.30–1.44 ดอลลาร์ backlog ครอบคลุมเป้ารายได้ใหม่ทั้งหมด\n- **เงินสดดีขึ้น:** กระแสเงินสดจากการดำเนินงานในไตรมาสนั้นอยู่ที่ **136 ล้านดอลลาร์** ได้แรงหนุนจากเงินมัดจำของลูกค้า ช่วยคลายความกังวลเรื่องการแปลงกำไรเป็นเงินสดในตอนนี้\n- **แต่มาร์จิ้นลดลง:** อัตรากำไรขั้นต้น 33.1% (จาก 36.1%) และอัตรากำไรจากการดำเนินงาน 16.5% (จาก 19.9%) หุ้นลดลงประมาณ 4% หลังรายงาน\n- **แนวรับไม่ยืน** หุ้นปิดที่ประมาณ **21.20 ดอลลาร์** ในวันที่ 14 ธ.ค. ต่ำกว่าโซน 28–30 ไปมาก ตามกติกาของผู้เขียนเอง (แนวรับต้องยืนได้และต้องเห็นแรงซื้อยืนยัน) สัญญาณกลับตัวยังไม่เกิด\n- **Valuation ตอนนี้:** ที่ราคาประมาณ 21 ดอลลาร์ และค่ากลางเป้า EPS ที่ปรับขึ้น (ประมาณ 1.37 ดอลลาร์) forward P/E อยู่ที่ประมาณ **15–16 เท่า** เทียบกับประมาณ 23 เท่าที่ราคา 30.50 ดอลลาร์ในเดือนตุลาคม ถูกลง แต่แนวโน้มราคายังเป็นขาลง\n\n## ความเสี่ยงที่ควรระวัง\n- **ธรรมาภิบาล:** เป็นบริษัทที่มีผู้ควบคุม มีหุ้นสองประเภท และมีข้อตกลงรับประโยชน์ทางภาษี (TRA) 483 ล้านดอลลาร์ที่ต้องจ่ายให้เจ้าของเดิม\n- **ประวัติในตลาดสั้น** หลังเข้าจดทะเบียนในปี 2026\n- **การขาดแคลนอาจคลี่คลาย** ถ้าอุปกรณ์ไฟฟ้าหาง่ายขึ้น ราคาและมาร์จิ้นอาจอ่อนลง\n- **พึ่งพาลูกค้ากลุ่มดาต้าเซ็นเตอร์มาก**\n- **งานวิจัย FPS อื่นของเรา:** มูลค่าดู **แพง** เมื่อเทียบกับ Eaton, Powell, Hubbell และ Vertiv จากกำไรย้อนหลัง (49 เท่า เทียบกับ 28 เท่า ที่ราคาสูงกว่านี้) moat 3.0 / 5 (แคบ คงที่) และสัญญาณเตือนทางบัญชี 5 / 10 (สูงขึ้น ส่วนใหญ่เรื่องการซื้อขายของคนใน)\n\n## แหล่งข้อมูล\n- ผลประกอบการปีงบ 2026 และไตรมาส 1 ปีงบ 2027 ของ Forgent (12 พ.ย. 2026) ตามสรุปในโน้ตการประชุมผลประกอบการ FPS ของเรา\n- ข้อมูลราคา: Yahoo Finance (ราคาปิด 14 ธ.ค. 2026)\n- งานวิจัยต้นฉบับเขียนเป็นภาษาไทยเมื่อ 21 ต.ค. 2026 เรียบเรียงใหม่ด้วยภาษาง่าย ๆ โดย Claude พร้อมอัปเดต 15 ธ.ค. ไม่ใช่คำแนะนำการลงทุน",
+   "tickers": [
+    "FPS"
+   ],
+   "sectors": [
+    "Electrical equipment"
+   ],
+   "takes": [
+    {
+     "sym": "FPS",
+     "t": "Pure AI power play with a $3B backlog and raised FY2027 guide; stock about $21, below the $28–30 support watched in October",
+     "tTh": "ธุรกิจไฟฟ้าสำหรับ AI เต็มตัว backlog 3,000 ล้านดอลลาร์ และปรับเป้าปีงบ 2027 ขึ้น หุ้นอยู่ประมาณ 21 ดอลลาร์ ต่ำกว่าแนวรับ 28–30 ที่จับตาไว้ในเดือนตุลาคม"
     }
    ],
    "updated": "2026-12-15"
