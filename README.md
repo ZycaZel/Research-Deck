@@ -80,10 +80,10 @@ The same static site deploys to Cloudflare Pages straight from this repository.
 3. Environment variable: `NODE_VERSION` = `22`.
 4. Deploy. Every push to `main` redeploys automatically.
 
-Optional daily price refresh: in the Cloudflare project, open **Settings → Builds → Deploy hooks**, create a hook for `main`, and save its URL as a GitHub repository secret named `CF_DEPLOY_HOOK`. The weekday schedule in `.github/workflows/pages.yml` then triggers a Cloudflare rebuild after the US close.
+Daily prices: on weekdays at 22:17 UTC (after the US close), `.github/workflows/pages.yml` refreshes `data/prices` and commits the change. That commit redeploys GitHub Pages and triggers the Cloudflare build, so both sites get fresh prices with no extra secrets. You can also run it by hand from the Actions tab (**Deploy to GitHub Pages → Run workflow**).
 
 The `api/` folder holds Vercel serverless functions; Cloudflare Pages ignores it, and the site falls back to the saved data in `data/`.
 
 ## Reports
 
-`reports/` holds public versions of the earnings call review, forensic red-flag review and competitive moat analysis. They contain no position sizes, values or profit and loss.
+`reports/` holds public versions of the stock research report, earnings call review, forensic red-flag review and competitive moat analysis. They contain no position sizes, values or profit and loss.

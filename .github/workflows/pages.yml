@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # lets the scheduled run save refreshed prices to the repo
   pages: write
   id-token: write
 
@@ -25,15 +25,25 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Assemble the site and refresh prices
-        run: bash scripts/build-site.sh
-      - name: Trigger Cloudflare Pages rebuild (optional)
-        if: github.event_name == 'schedule'
-        env:
-          CF_DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+      - name: Refresh prices and save them to the repo
+        # The saved commit also triggers the Cloudflare build, so both sites get fresh prices.
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
-          if [ -n "$CF_DEPLOY_HOOK" ]; then curl -fsS -X POST "$CF_DEPLOY_HOOK" > /dev/null; else echo "No CF_DEPLOY_HOOK secret; skipping."; fi
-        continue-on-error: true
+          node scripts/fetch-prices.mjs data/prices || echo "Price refresh failed; keeping saved prices."
+          if [ -n "$(git status --porcelain data/prices)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/prices
+            git commit -m "Update prices $(date -u +%Y-%m-%d)"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          else
+            echo "Prices unchanged."
+          fi
+      - name: Assemble the site
+        env:
+          SKIP_PRICES: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && '1' || '' }}
+        run: bash scripts/build-site.sh
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
