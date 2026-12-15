@@ -22136,6 +22136,534 @@
     }
    ],
    "updated": "2026-12-15"
+  },
+  {
+   "id": "mod-leadership",
+   "title": "Modexus Solutions, Inc. (MOD): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.1/5 across twelve areas. Acts like long-term owners: Partly. Management has executed a real turnaround and pivot to data centers, but owns little stock and recently missed margin and EPS targets.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Management has executed a real turnaround and pivot to data centers, but owns little stock and recently missed margin and EPS targets.\n- **Average score: 3.1 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Neil Brinker (since 2020); CFO Mick Lucareli.\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Led the 80/20 simplification and the shift into data center cooling; margins and orders rose sharply. |\n| CFO credibility | 3 / 5 | Long-tenured CFO; credible, but recent margin guidance proved too optimistic. |\n| Guidance accuracy | 2 / 5 | Latest quarter missed EPS ($1.35 vs $1.55) and data center margin (15.4% vs a 19–20% target). |\n| Transparency | 3 / 5 | Explains cost pressures, but plans for the Performance Technologies separation are still vague. |\n| Capital allocation | 3 / 5 | Heavy capex for chiller lines is sensible for demand, but free cash flow turned negative in the first half. |\n| Acquisitions | 4 / 5 | Small bolt-on cooling acquisitions fit the strategy. |\n| Buybacks | 3 / 5 | Modest buybacks (about $67M over four quarters). |\n| Dilution | 4 / 5 | Little dilution; stock pay about 1% of revenue. |\n| Insider ownership | 2 / 5 | Executives own a small stake. |\n| Compensation | 3 / 5 | Standard industrial pay mix; no red flags found. |\n| Board quality | 3 / 5 | Conventional board; no notable issues found. |\n| Communication style | 3 / 5 | Confident on demand, defensive on margins. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (4), Acquisitions (4), Dilution (4)\n- **Weakest:** Guidance accuracy (2), Insider ownership (2), CFO credibility (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call and forensic notes; company filings.",
+   "tickers": [
+    "MOD"
+   ],
+   "sectors": [
+    "AI data center infrastructure"
+   ],
+   "takes": [
+    {
+     "sym": "MOD",
+     "t": "Leadership 3.1/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "oust-leadership",
+   "title": "Ouster, Inc. (OUST): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 2.8/5 across twelve areas. Acts like long-term owners: Partly. Founder-led and focused on long-term technology, but heavy stock pay, dilution and steady executive selling weigh on the owner case.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Founder-led and focused on long-term technology, but heavy stock pay, dilution and steady executive selling weigh on the owner case.\n- **Average score: 2.8 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Angus Pacala (co-founder).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 3 / 5 | Survived the lidar shake-out and merged with Velodyne; still unprofitable. |\n| CFO credibility | 3 / 5 | No major credibility issues found. |\n| Guidance accuracy | 4 / 5 | Recent revenue beat guidance. |\n| Transparency | 3 / 5 | Clear on growth, less so on the path to profit. |\n| Capital allocation | 3 / 5 | Cash burn controlled; large cash balance kept. |\n| Acquisitions | 3 / 5 | Velodyne merger removed a rival but added complexity. |\n| Buybacks | 1 / 5 | No buybacks. |\n| Dilution | 2 / 5 | Shares up about 22% in a year; stock pay about 17% of revenue. |\n| Insider ownership | 3 / 5 | Founders hold meaningful stakes but sell regularly (mostly pre-planned). |\n| Compensation | 2 / 5 | Stock-heavy pay is large relative to revenue. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 3 / 5 | Upbeat on growth, careful on margins. |\n## Strongest and weakest areas\n- **Strongest:** Guidance accuracy (4), CEO track record (3), CFO credibility (3)\n- **Weakest:** Buybacks (1), Dilution (2), Compensation (2)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our forensic and earnings-call notes.",
+   "tickers": [
+    "OUST"
+   ],
+   "sectors": [
+    "Lidar and physical AI sensors"
+   ],
+   "takes": [
+    {
+     "sym": "OUST",
+     "t": "Leadership 2.8/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "vst-leadership",
+   "title": "Vistra Corp. (VST): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.8/5 across twelve areas. Acts like long-term owners: Yes. Large buybacks at reasonable prices, a well-timed nuclear acquisition and steady cash generation look like owner behavior, though leverage is high.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Yes.** Large buybacks at reasonable prices, a well-timed nuclear acquisition and steady cash generation look like owner behavior, though leverage is high.\n- **Average score: 3.8 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Jim Burke (since 2022).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Turned Vistra into a leading power producer with nuclear assets; record EBITDA. |\n| CFO credibility | 4 / 5 | Consistent targets and debt plans. |\n| Guidance accuracy | 4 / 5 | Delivers on EBITDA guidance; 2027 guide above 2026. |\n| Transparency | 4 / 5 | Clear guidance and capital plans. |\n| Capital allocation | 4 / 5 | Balances buybacks, dividends and debt reduction; signed long-term data center contracts. |\n| Acquisitions | 4 / 5 | The Energy Harbor nuclear purchase added valuable assets. |\n| Buybacks | 5 / 5 | About $1.2B of buybacks over four quarters; share count down sharply since 2021. |\n| Dilution | 5 / 5 | Minimal dilution. |\n| Insider ownership | 2 / 5 | Executives own a small percentage. |\n| Compensation | 3 / 5 | Typical utility-style pay. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 4 / 5 | Measured and numbers-driven. |\n## Strongest and weakest areas\n- **Strongest:** Buybacks (5), Dilution (5), CEO track record (4)\n- **Weakest:** Insider ownership (2), Compensation (3), Board quality (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call notes; company filings.",
+   "tickers": [
+    "VST"
+   ],
+   "sectors": [
+    "Power generation and AI electricity demand"
+   ],
+   "takes": [
+    {
+     "sym": "VST",
+     "t": "Leadership 3.8/5; owner mindset: Yes"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "infq-leadership",
+   "title": "Infleqtion, Inc. (INFQ): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 2.2/5 across twelve areas. Acts like long-term owners: No. Very large insider selling soon after listing, stock pay near 81% of revenue and a back-end-loaded target suggest management is not acting like long-term owners yet.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: No.** Very large insider selling soon after listing, stock pay near 81% of revenue and a back-end-loaded target suggest management is not acting like long-term owners yet.\n- **Average score: 2.2 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Matthew Kinsella (since April 2024; formerly at Maverick Capital).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 3 / 5 | Took the company public via a SPAC and won government work; revenue is still small. |\n| CFO credibility | 2 / 5 | Held a full-year target that needs a steep Q4 ramp. |\n| Guidance accuracy | 2 / 5 | Revenue miss and a sequential decline. |\n| Transparency | 3 / 5 | Clear on technology milestones; less on financial path. |\n| Capital allocation | 3 / 5 | Large cash pile from the listing; burn still high. |\n| Acquisitions | 3 / 5 | No major deals found. |\n| Buybacks | 1 / 5 | None. |\n| Dilution | 1 / 5 | Stock pay about 81% of revenue. |\n| Insider ownership | 2 / 5 | About $381M of insider sales in May 2026 alone, including the CEO. |\n| Compensation | 1 / 5 | Stock pay is extreme relative to revenue. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 3 / 5 | Technology-confident, financially defensive. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (3), Transparency (3), Capital allocation (3)\n- **Weakest:** Buybacks (1), Dilution (1), Compensation (1)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our forensic note; Stocktwits and Business Wire.",
+   "tickers": [
+    "INFQ"
+   ],
+   "sectors": [
+    "Quantum computing"
+   ],
+   "takes": [
+    {
+     "sym": "INFQ",
+     "t": "Leadership 2.2/5; owner mindset: No"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "iam-leadership",
+   "title": "Iambic Therapeutics, Inc. (IAM): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.1/5 across twelve areas. Acts like long-term owners: Partly. Scientist founders and venture backers still hold large stakes, but the public track record is only a few months long.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Scientist founders and venture backers still hold large stakes, but the public track record is only a few months long.\n- **Average score: 3.1 / 5.** Confidence in this assessment: Low.\n- **People:** Co-founder-led team (CEO Tom Miller).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Took IAM1363 from start to clinic in about two years and signed AbbVie, Takeda and other partners. |\n| CFO credibility | 3 / 5 | Too early to judge as a public company. |\n| Guidance accuracy | 3 / 5 | No financial guidance yet; milestones on track so far. |\n| Transparency | 3 / 5 | Press releases only; no call transcript yet. |\n| Capital allocation | 4 / 5 | Raised about $455M pro forma, partly from partners rather than share sales. |\n| Acquisitions | 3 / 5 | None. |\n| Buybacks | 1 / 5 | None (clinical-stage). |\n| Dilution | 3 / 5 | IPO dilution; more raises likely later. |\n| Insider ownership | 4 / 5 | Founders and early investors hold large stakes (lock-up ends about April 2027). |\n| Compensation | 3 / 5 | Not yet assessed (first proxy pending). |\n| Board quality | 3 / 5 | Venture-heavy board, typical after an IPO. |\n| Communication style | 3 / 5 | Upbeat on partnerships. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (4), Capital allocation (4), Insider ownership (4)\n- **Weakest:** Buybacks (1), CFO credibility (3), Guidance accuracy (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our IAM notes; Renaissance Capital.",
+   "tickers": [
+    "IAM"
+   ],
+   "sectors": [
+    "AI drug discovery biotech"
+   ],
+   "takes": [
+    {
+     "sym": "IAM",
+     "t": "Leadership 3.1/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "flnc-leadership",
+   "title": "Fluence Energy, Inc. (FLNC): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 2.1/5 across twelve areas. Acts like long-term owners: No. Repeated misses, penalties, class actions and the sudden exit of the CEO and CFO show weak stewardship; interim leaders come from the two largest owners.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: No.** Repeated misses, penalties, class actions and the sudden exit of the CEO and CFO show weak stewardship; interim leaders come from the two largest owners.\n- **Average score: 2.1 / 5.** Confidence in this assessment: High.\n- **People:** Interim CEO Axel Meier (board member, ex-Siemens); interim CFO Ricardo Roizen (seconded from AES). Former CEO Julian Nebreda and CFO Ahmed Pasha left Oct 30, 2026.\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 1 / 5 | Former CEO left after delivery problems and about $90M of penalties; interim leadership now. |\n| CFO credibility | 1 / 5 | CFO left at the same time; interim CFO seconded from AES. |\n| Guidance accuracy | 1 / 5 | Repeated misses; no guidance given now. |\n| Transparency | 2 / 5 | Class actions allege misleading statements about demand and backlog. |\n| Capital allocation | 2 / 5 | Negative operating cash flow; liquidity watched. |\n| Acquisitions | 3 / 5 | No major deals. |\n| Buybacks | 1 / 5 | None. |\n| Dilution | 4 / 5 | Little dilution so far. |\n| Insider ownership | 3 / 5 | AES and Siemens own large stakes; management owns little. |\n| Compensation | 2 / 5 | Severance for departing executives during litigation. |\n| Board quality | 2 / 5 | Dominated by the two big owners; added an operations oversight committee. |\n| Communication style | 3 / 5 | Contrite and reset-focused. |\n## Strongest and weakest areas\n- **Strongest:** Dilution (4), Acquisitions (3), Insider ownership (3)\n- **Weakest:** CEO track record (1), CFO credibility (1), Guidance accuracy (1)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Energy-Storage.News; CFO Dive; our forensic note.",
+   "tickers": [
+    "FLNC"
+   ],
+   "sectors": [
+    "Energy storage"
+   ],
+   "takes": [
+    {
+     "sym": "FLNC",
+     "t": "Leadership 2.1/5; owner mindset: No"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "prme-leadership",
+   "title": "Prime Medicine, Inc. (PRME): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 2.4/5 across twelve areas. Acts like long-term owners: Partly. Management is focused on its science, but funds it through repeated low-price share sales that dilute owners heavily.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Management is focused on its science, but funds it through repeated low-price share sales that dilute owners heavily.\n- **Average score: 2.4 / 5.** Confidence in this assessment: Low.\n- **People:** Management team after a 2025 leadership change.\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 3 / 5 | Restructured to focus on lead programs; first in-body dosing achieved. |\n| CFO credibility | 3 / 5 | No issues found. |\n| Guidance accuracy | 3 / 5 | Milestones broadly on time. |\n| Transparency | 3 / 5 | Clear milestone updates. |\n| Capital allocation | 2 / 5 | Raised $144M at $3.50 in Nov 2026 on top of a $500M shelf. |\n| Acquisitions | 3 / 5 | None. |\n| Buybacks | 1 / 5 | None. |\n| Dilution | 1 / 5 | Repeated large offerings; stock pay far above revenue. |\n| Insider ownership | 2 / 5 | Insiders own a modest stake; venture backers larger. |\n| Compensation | 2 / 5 | Stock pay is large relative to the business. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 3 / 5 | Steady and milestone-focused. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (3), CFO credibility (3), Guidance accuracy (3)\n- **Weakest:** Buybacks (1), Dilution (1), Capital allocation (2)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our forensic and earnings-call notes.",
+   "tickers": [
+    "PRME"
+   ],
+   "sectors": [
+    "Gene editing biotech"
+   ],
+   "takes": [
+    {
+     "sym": "PRME",
+     "t": "Leadership 2.4/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "vrt-leadership",
+   "title": "Vertiv Holdings Co (VRT): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.7/5 across twelve areas. Acts like long-term owners: Partly. Excellent operators who keep raising guidance, but directors have sold heavily with no buying, and management owns little.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Excellent operators who keep raising guidance, but directors have sold heavily with no buying, and management owns little.\n- **Average score: 3.7 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Giordano Albertazzi (since 2023); CFO David Fallon.\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 5 / 5 | Margins and orders surged under his leadership; orders more than doubled. |\n| CFO credibility | 4 / 5 | Clear targets, consistently met. |\n| Guidance accuracy | 5 / 5 | Repeated beat-and-raise quarters. |\n| Transparency | 3 / 5 | Does not disclose backlog in dollars. |\n| Capital allocation | 4 / 5 | Invests in capacity; reduced debt. |\n| Acquisitions | 4 / 5 | Small cooling acquisitions fit well. |\n| Buybacks | 2 / 5 | No buybacks over four quarters. |\n| Dilution | 5 / 5 | Stock pay under 1% of revenue. |\n| Insider ownership | 2 / 5 | About $130M of director sales, mostly discretionary, and no buying. |\n| Compensation | 3 / 5 | Standard industrial pay. |\n| Board quality | 3 / 5 | No notable issues found, though several directors have sold heavily. |\n| Communication style | 4 / 5 | Confident and specific. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (5), Guidance accuracy (5), Dilution (5)\n- **Weakest:** Buybacks (2), Insider ownership (2), Transparency (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our forensic and earnings-call notes; company filings.",
+   "tickers": [
+    "VRT"
+   ],
+   "sectors": [
+    "AI data center infrastructure"
+   ],
+   "takes": [
+    {
+     "sym": "VRT",
+     "t": "Leadership 3.7/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "glw-leadership",
+   "title": "Corning Incorporated (GLW): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.2/5 across twelve areas. Acts like long-term owners: Partly. A long-serving CEO with a long-term mindset and steady dividends, but capital-heavy bets have had mixed returns and insiders own little.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** A long-serving CEO with a long-term mindset and steady dividends, but capital-heavy bets have had mixed returns and insiders own little.\n- **Average score: 3.2 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO and Chair Wendell Weeks (CEO since 2005).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Very long tenure; repositioned Corning toward optical fiber for AI. |\n| CFO credibility | 4 / 5 | Credible; Springboard targets ahead of plan. |\n| Guidance accuracy | 4 / 5 | Core EPS within or above guide. |\n| Transparency | 3 / 5 | Relies on \"core\" (adjusted) metrics. |\n| Capital allocation | 3 / 5 | Heavy capex with uneven returns in past cycles. |\n| Acquisitions | 3 / 5 | Few acquisitions. |\n| Buybacks | 3 / 5 | Modest buybacks; steady dividend. |\n| Dilution | 4 / 5 | Low dilution. |\n| Insider ownership | 2 / 5 | Executives own a small percentage. |\n| Compensation | 3 / 5 | Pay tied to core EPS and cash flow. |\n| Board quality | 2 / 5 | Combined CEO and chair with a very long tenure. |\n| Communication style | 4 / 5 | Confident and growth-focused. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (4), CFO credibility (4), Guidance accuracy (4)\n- **Weakest:** Insider ownership (2), Board quality (2), Transparency (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call notes; company filings.",
+   "tickers": [
+    "GLW"
+   ],
+   "sectors": [
+    "Optical fiber and materials"
+   ],
+   "takes": [
+    {
+     "sym": "GLW",
+     "t": "Leadership 3.2/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "fps-leadership",
+   "title": "Forgent Power Solutions, Inc. (FPS): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 2.9/5 across twelve areas. Acts like long-term owners: No. The controlling private-equity owner has been selling heavily, a $483M tax agreement pays former owners, and the dual-class structure limits minority holders.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: No.** The controlling private-equity owner has been selling heavily, a $483M tax agreement pays former owners, and the dual-class structure limits minority holders.\n- **Average score: 2.9 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Gary Niederpruem; controlled by Neos Partners.\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Grew revenue about 89% with a $3B backlog. |\n| CFO credibility | 3 / 5 | Too early to judge as a public company. |\n| Guidance accuracy | 4 / 5 | Beat and raised guidance. |\n| Transparency | 3 / 5 | Controlled-company disclosures are adequate but limited. |\n| Capital allocation | 2 / 5 | Cash used to buy out pre-IPO owners (about $1.5B of repurchases) rather than lower debt for minority holders. |\n| Acquisitions | 3 / 5 | None. |\n| Buybacks | 2 / 5 | The \"buybacks\" were mostly unit purchases from pre-IPO owners at the IPO. |\n| Dilution | 3 / 5 | Shares up about 19% in a year. |\n| Insider ownership | 2 / 5 | The controlling owner sold about $650M of stock in 12 months. |\n| Compensation | 3 / 5 | Not yet assessed. |\n| Board quality | 2 / 5 | Controlled company with dual-class shares and fewer independence requirements. |\n| Communication style | 4 / 5 | Confident on demand. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (4), Guidance accuracy (4), Communication style (4)\n- **Weakest:** Capital allocation (2), Buybacks (2), Insider ownership (2)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Fortune; Form 4 summaries; our forensic note.",
+   "tickers": [
+    "FPS"
+   ],
+   "sectors": [
+    "Electrical equipment"
+   ],
+   "takes": [
+    {
+     "sym": "FPS",
+     "t": "Leadership 2.9/5; owner mindset: No"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "amtm-leadership",
+   "title": "Amentum Holdings, Inc. (AMTM): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.0/5 across twelve areas. Acts like long-term owners: Partly. Started buybacks and is cutting debt, but revenue is shrinking and leverage is high after the merger.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Started buybacks and is cutting debt, but revenue is shrinking and leverage is high after the merger.\n- **Average score: 3.0 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO John Heller (since the 2024 combination).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 3 / 5 | Integrating Jacobs' government business; revenue down about 2%. |\n| CFO credibility | 3 / 5 | No issues found. |\n| Guidance accuracy | 3 / 5 | EPS beat; revenue soft. |\n| Transparency | 3 / 5 | Clear on backlog and recompetes. |\n| Capital allocation | 3 / 5 | Prioritizing debt reduction and a first buyback. |\n| Acquisitions | 3 / 5 | The merger created scale but heavy debt. |\n| Buybacks | 3 / 5 | First buyback authorized. |\n| Dilution | 3 / 5 | Merger share issuance; little since. |\n| Insider ownership | 2 / 5 | Management owns a small stake. |\n| Compensation | 3 / 5 | Standard government services pay. |\n| Board quality | 3 / 5 | Includes former sponsor representatives. |\n| Communication style | 4 / 5 | Steady and shareholder-focused. |\n## Strongest and weakest areas\n- **Strongest:** Communication style (4), CEO track record (3), CFO credibility (3)\n- **Weakest:** Insider ownership (2), CEO track record (3), CFO credibility (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our forensic and earnings-call notes.",
+   "tickers": [
+    "AMTM"
+   ],
+   "sectors": [
+    "Government services"
+   ],
+   "takes": [
+    {
+     "sym": "AMTM",
+     "t": "Leadership 3.0/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "app-leadership",
+   "title": "AppLovin Corporation (APP): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.9/5 across twelve areas. Acts like long-term owners: Yes. A co-founder CEO owning about 11%, very large buybacks and a focused strategy look like owner behavior, offset by legal overhangs and heavy insider selling.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Yes.** A co-founder CEO owning about 11%, very large buybacks and a focused strategy look like owner behavior, offset by legal overhangs and heavy insider selling.\n- **Average score: 3.9 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO and co-founder Adam Foroughi (about 11% owner).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 5 / 5 | Rebuilt the company around its AI ad engine; operating margin about 78%. |\n| CFO credibility | 4 / 5 | Conservative guidance that is regularly beaten. |\n| Guidance accuracy | 5 / 5 | Large beats. |\n| Transparency | 2 / 5 | Securities class action (Sep 2026) and SEC inquiry into data practices; status reported differently by sources. |\n| Capital allocation | 5 / 5 | Sold the games business to focus on ads; very high returns on capital. |\n| Acquisitions | 4 / 5 | Past acquisitions (MoPub, Wurl) fed the ad engine. |\n| Buybacks | 5 / 5 | About $3.2B of buybacks over four quarters. |\n| Dilution | 4 / 5 | Stock pay about 4% of revenue, offset by buybacks. |\n| Insider ownership | 4 / 5 | Founder owns about 11%, though insiders sell often. |\n| Compensation | 3 / 5 | Large founder awards; no clear red flags found. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 3 / 5 | Confident and expansive; combative with short sellers. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (5), Guidance accuracy (5), Capital allocation (5)\n- **Weakest:** Transparency (2), Compensation (3), Board quality (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Simply Wall St and Benzinga (ownership); our forensic note.",
+   "tickers": [
+    "APP"
+   ],
+   "sectors": [
+    "Ad tech"
+   ],
+   "takes": [
+    {
+     "sym": "APP",
+     "t": "Leadership 3.9/5; owner mindset: Yes"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "naut-leadership",
+   "title": "Nautilus Biotechnology, Inc. (NAUT): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.0/5 across twelve areas. Acts like long-term owners: Yes. Founders own large stakes, have been candid about delays and run the company frugally, though the business has yet to prove itself.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Yes.** Founders own large stakes, have been candid about delays and run the company frugally, though the business has yet to prove itself.\n- **Average score: 3.0 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Sujal Patel (co-founder; founded Isilon); co-founder and chief scientist Parag Mallick.\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 3 / 5 | Built Isilon before; Voyager launch slipped to 2027. |\n| CFO credibility | 3 / 5 | No issues found. |\n| Guidance accuracy | 2 / 5 | Launch delayed from late 2026. |\n| Transparency | 4 / 5 | Candid about delays; peer-reviewed science published. |\n| Capital allocation | 4 / 5 | Frugal burn for a platform company. |\n| Acquisitions | 3 / 5 | None. |\n| Buybacks | 1 / 5 | None (pre-revenue). |\n| Dilution | 3 / 5 | Modest so far; a raise is likely. |\n| Insider ownership | 4 / 5 | Founders hold large stakes. |\n| Compensation | 3 / 5 | Standard for a tools startup. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 3 / 5 | Patient, slipping timelines. |\n## Strongest and weakest areas\n- **Strongest:** Transparency (4), Capital allocation (4), Insider ownership (4)\n- **Weakest:** Buybacks (1), Guidance accuracy (2), CEO track record (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our NAUT notes; company filings.",
+   "tickers": [
+    "NAUT"
+   ],
+   "sectors": [
+    "Life science tools"
+   ],
+   "takes": [
+    {
+     "sym": "NAUT",
+     "t": "Leadership 3.0/5; owner mindset: Yes"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "p-leadership",
+   "title": "Everpure, Inc. (P): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.2/5 across twelve areas. Acts like long-term owners: Partly. A strong long-tenured operator that raises guidance and buys back stock, but stock pay is high (about 13% of revenue) and buybacks mostly offset it.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** A strong long-tenured operator that raises guidance and buys back stock, but stock pay is high (about 13% of revenue) and buybacks mostly offset it.\n- **Average score: 3.2 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Charles Giancarlo (since 2017).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Shifted the company to subscriptions and won hyperscaler deals. |\n| CFO credibility | 4 / 5 | Credible guidance, raised three times. |\n| Guidance accuracy | 5 / 5 | Third straight raise. |\n| Transparency | 3 / 5 | Relies on non-GAAP metrics. |\n| Capital allocation | 3 / 5 | Buybacks mainly offset stock pay. |\n| Acquisitions | 3 / 5 | Few acquisitions. |\n| Buybacks | 3 / 5 | About $334M over four quarters. |\n| Dilution | 2 / 5 | Stock pay about 13% of revenue. |\n| Insider ownership | 2 / 5 | Executives own a small stake. |\n| Compensation | 2 / 5 | Stock pay is high for a mature company. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 4 / 5 | Confident and consistent. |\n## Strongest and weakest areas\n- **Strongest:** Guidance accuracy (5), CEO track record (4), CFO credibility (4)\n- **Weakest:** Dilution (2), Insider ownership (2), Compensation (2)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call notes; company filings.",
+   "tickers": [
+    "P"
+   ],
+   "sectors": [
+    "Data storage"
+   ],
+   "takes": [
+    {
+     "sym": "P",
+     "t": "Leadership 3.2/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "qucy-leadership",
+   "title": "Quantum Cyber N.V. (QUCY): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 1.3/5 across twelve areas. Acts like long-term owners: No. Material control weaknesses, a short-seller allegation about the CEO's convertible stake, heavy dilution and a sub-$1 stock price point away from owner behavior.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: No.** Material control weaknesses, a short-seller allegation about the CEO's convertible stake, heavy dilution and a sub-$1 stock price point away from owner behavior.\n- **Average score: 1.3 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO controls a large convertible equity position (per short-seller allegations, disputed by the company).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 1 / 5 | Revenue tiny and not from the stated strategy. |\n| CFO credibility | 1 / 5 | Ineffective financial controls reported. |\n| Guidance accuracy | 2 / 5 | No credible guidance. |\n| Transparency | 1 / 5 | Short-seller allegations; material weaknesses unchanged. |\n| Capital allocation | 1 / 5 | Funded by warrant exercises and share issuance. |\n| Acquisitions | 2 / 5 | Acquired Arcade business also lacks controls. |\n| Buybacks | 1 / 5 | None. |\n| Dilution | 1 / 5 | Severe dilution risk (alleged 477M-share convertible). |\n| Insider ownership | 2 / 5 | CEO stake is via convertibles, not purchased shares. |\n| Compensation | 1 / 5 | Stock pay several times revenue. |\n| Board quality | 1 / 5 | Weak oversight given control failures. |\n| Communication style | 2 / 5 | No calls; promotional releases. |\n## Strongest and weakest areas\n- **Strongest:** Guidance accuracy (2), Acquisitions (2), Insider ownership (2)\n- **Weakest:** CEO track record (1), CFO credibility (1), Transparency (1)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our forensic note.",
+   "tickers": [
+    "QUCY"
+   ],
+   "sectors": [
+    "Micro-cap: quantum, cyber and defense"
+   ],
+   "takes": [
+    {
+     "sym": "QUCY",
+     "t": "Leadership 1.3/5; owner mindset: No"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "leu-leadership",
+   "title": "Centrus Energy Corp. (LEU): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 2.8/5 across twelve areas. Acts like long-term owners: Partly. Management executes well and won a large DOE contract, but convertible notes add dilution and earnings rely on non-operating items.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Management executes well and won a large DOE contract, but convertible notes add dilution and earnings rely on non-operating items.\n- **Average score: 2.8 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Amir Vexler (since 2023).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Shipped the first commercial centrifuge two months early; won a $900M DOE contract. |\n| CFO credibility | 3 / 5 | Clear, but profit depends on non-operating items. |\n| Guidance accuracy | 3 / 5 | Lumpy deliveries make results hard to predict. |\n| Transparency | 3 / 5 | Cautious on policy risks. |\n| Capital allocation | 3 / 5 | Raised convertible notes for expansion. |\n| Acquisitions | 3 / 5 | None. |\n| Buybacks | 1 / 5 | None. |\n| Dilution | 2 / 5 | About $650–700M of convertible notes; shares up about 12% in a year. |\n| Insider ownership | 3 / 5 | Moderate insider ownership. |\n| Compensation | 3 / 5 | No notable issues found. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 3 / 5 | Constructive but cautious. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (4), CFO credibility (3), Guidance accuracy (3)\n- **Weakest:** Buybacks (1), Dilution (2), CFO credibility (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our forensic and earnings-call notes; Dow Jones (DOE contract).",
+   "tickers": [
+    "LEU"
+   ],
+   "sectors": [
+    "Nuclear fuel"
+   ],
+   "takes": [
+    {
+     "sym": "LEU",
+     "t": "Leadership 2.8/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "zeta-leadership",
+   "title": "Zeta Global Holdings Corp. (ZETA): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.1/5 across twelve areas. Acts like long-term owners: Partly. A co-founder CEO who bought stock after short reports and is cutting stock pay, but acquisitions muddy organic growth.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** A co-founder CEO who bought stock after short reports and is cutting stock pay, but acquisitions muddy organic growth.\n- **Average score: 3.1 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO and co-founder David Steinberg.\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Built a profitable marketing-data platform; organic growth accelerating. |\n| CFO credibility | 3 / 5 | Conservative guidance. |\n| Guidance accuracy | 4 / 5 | Beats its own conservative ranges. |\n| Transparency | 3 / 5 | Organic growth must be separated from acquisitions. |\n| Capital allocation | 3 / 5 | Mix of acquisitions and buybacks. |\n| Acquisitions | 3 / 5 | Several deals add growth but complexity. |\n| Buybacks | 3 / 5 | About $121M over four quarters. |\n| Dilution | 2 / 5 | Stock pay about 12% of revenue (down from higher levels). |\n| Insider ownership | 4 / 5 | Founder holds a meaningful stake; insiders bought after short reports. |\n| Compensation | 2 / 5 | Historically very high stock pay. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 3 / 5 | Confident with conservative framing. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (4), Guidance accuracy (4), Insider ownership (4)\n- **Weakest:** Dilution (2), Compensation (2), CFO credibility (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our forensic and earnings-call notes.",
+   "tickers": [
+    "ZETA"
+   ],
+   "sectors": [
+    "Marketing software"
+   ],
+   "takes": [
+    {
+     "sym": "ZETA",
+     "t": "Leadership 3.1/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "oscr-leadership",
+   "title": "Oscar Health, Inc. (OSCR): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.2/5 across twelve areas. Acts like long-term owners: Yes. An experienced CEO who bought about $12M of stock himself and turned the company profitable, though founders keep voting control.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Yes.** An experienced CEO who bought about $12M of stock himself and turned the company profitable, though founders keep voting control.\n- **Average score: 3.2 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Mark Bertolini (former Aetna CEO, since 2023).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 5 / 5 | Turned Oscar from heavy losses to its \"strongest year\". |\n| CFO credibility | 3 / 5 | CFO sold about $2.75M of stock. |\n| Guidance accuracy | 4 / 5 | Raised guidance during the year. |\n| Transparency | 3 / 5 | Profit relies on risk-adjustment estimates. |\n| Capital allocation | 3 / 5 | Keeps capital for regulatory needs. |\n| Acquisitions | 3 / 5 | None. |\n| Buybacks | 1 / 5 | None. |\n| Dilution | 2 / 5 | Shares up about 19% in a year. |\n| Insider ownership | 4 / 5 | CEO bought about $11.9M of shares. |\n| Compensation | 3 / 5 | No notable issues found. |\n| Board quality | 3 / 5 | Founders retain influence through high-vote Class B shares. |\n| Communication style | 4 / 5 | Very upbeat but specific. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (5), Guidance accuracy (4), Insider ownership (4)\n- **Weakest:** Buybacks (1), Dilution (2), CFO credibility (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our forensic note; Fierce Healthcare.",
+   "tickers": [
+    "OSCR"
+   ],
+   "sectors": [
+    "Health insurance"
+   ],
+   "takes": [
+    {
+     "sym": "OSCR",
+     "t": "Leadership 3.2/5; owner mindset: Yes"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "mrvl-leadership",
+   "title": "Marvell Technology, Inc. (MRVL): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.1/5 across twelve areas. Acts like long-term owners: Partly. A long-serving CEO who built Marvell through bold deals, now betting the company on a $115B all-stock Lumentum merger while insiders sell heavily.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** A long-serving CEO who built Marvell through bold deals, now betting the company on a $115B all-stock Lumentum merger while insiders sell heavily.\n- **Average score: 3.1 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Matt Murphy (since 2016).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Repositioned Marvell around data center and custom AI chips. |\n| CFO credibility | 3 / 5 | CFO transition; outgoing CFO filed to sell about half his shares. |\n| Guidance accuracy | 4 / 5 | Raised guidance twice in two months. |\n| Transparency | 3 / 5 | Large acquisition amortization makes GAAP results hard to read. |\n| Capital allocation | 3 / 5 | Big bets with uneven returns. |\n| Acquisitions | 2 / 5 | The all-stock Lumentum deal gives up about a third of the company. |\n| Buybacks | 4 / 5 | About $1.9B of buybacks over four quarters. |\n| Dilution | 2 / 5 | The Lumentum deal will issue a lot of stock; stock pay about 9% of revenue. |\n| Insider ownership | 2 / 5 | About $632M of insider sales in three months. |\n| Compensation | 3 / 5 | Standard large-cap tech pay. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 4 / 5 | Very bullish and specific. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (4), Guidance accuracy (4), Buybacks (4)\n- **Weakest:** Acquisitions (2), Dilution (2), Insider ownership (2)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Marvell press release (Lumentum); our forensic note.",
+   "tickers": [
+    "MRVL"
+   ],
+   "sectors": [
+    "AI semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "MRVL",
+     "t": "Leadership 3.1/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "lmt-leadership",
+   "title": "Lockheed Martin Corporation (LMT): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.3/5 across twelve areas. Acts like long-term owners: Partly. Disciplined dividends and buybacks, but recurring program charges and F-35 problems show weaker execution.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Disciplined dividends and buybacks, but recurring program charges and F-35 problems show weaker execution.\n- **Average score: 3.3 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Jim Taiclet (since 2020).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 3 / 5 | Record backlog, but repeated charges on fixed-price programs. |\n| CFO credibility | 3 / 5 | Raised free cash flow guidance. |\n| Guidance accuracy | 3 / 5 | Charges have caused misses in past years. |\n| Transparency | 3 / 5 | Classified programs limit disclosure. |\n| Capital allocation | 4 / 5 | Steady dividend growth and buybacks. |\n| Acquisitions | 3 / 5 | Few large deals. |\n| Buybacks | 4 / 5 | About $750M over four quarters; long record of reducing shares. |\n| Dilution | 5 / 5 | Minimal dilution. |\n| Insider ownership | 2 / 5 | Executives own a small percentage. |\n| Compensation | 3 / 5 | Large but conventional defense pay. |\n| Board quality | 4 / 5 | Experienced, independent board. |\n| Communication style | 3 / 5 | Confident on demand, cautious on F-35. |\n## Strongest and weakest areas\n- **Strongest:** Dilution (5), Capital allocation (4), Buybacks (4)\n- **Weakest:** Insider ownership (2), CEO track record (3), CFO credibility (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call notes; company filings.",
+   "tickers": [
+    "LMT"
+   ],
+   "sectors": [
+    "Defense"
+   ],
+   "takes": [
+    {
+     "sym": "LMT",
+     "t": "Leadership 3.3/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "sls-leadership",
+   "title": "SELLAS Life Sciences Group, Inc. (SLS): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 2.6/5 across twelve areas. Acts like long-term owners: Partly. The founder-led team delivered a positive Phase 3, but repeated dilutive financings and warrant deals cost shareholders.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** The founder-led team delivered a positive Phase 3, but repeated dilutive financings and warrant deals cost shareholders.\n- **Average score: 2.6 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Angelos Stergiou (founder).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Delivered a positive Phase 3 trial (REGAL). |\n| CFO credibility | 3 / 5 | No issues found. |\n| Guidance accuracy | 3 / 5 | Trial timing slipped before readout. |\n| Transparency | 3 / 5 | Promotional releases. |\n| Capital allocation | 2 / 5 | Repeated raises and warrant inducements. |\n| Acquisitions | 3 / 5 | None. |\n| Buybacks | 1 / 5 | None. |\n| Dilution | 1 / 5 | Shares up about 63% in a year; warrants refilled. |\n| Insider ownership | 3 / 5 | Founder holds a stake; modest overall. |\n| Compensation | 3 / 5 | No notable issues found. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 2 / 5 | Strongly positive tone. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (4), CFO credibility (3), Guidance accuracy (3)\n- **Weakest:** Buybacks (1), Dilution (1), Capital allocation (2)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our forensic note; company releases.",
+   "tickers": [
+    "SLS"
+   ],
+   "sectors": [
+    "Cancer vaccine biotech"
+   ],
+   "takes": [
+    {
+     "sym": "SLS",
+     "t": "Leadership 2.6/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "nvts-leadership",
+   "title": "Navitas Semiconductor Corporation (NVTS): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 2.0/5 across twelve areas. Acts like long-term owners: No. Heavy director selling, stock pay near 88% of revenue, an at-the-market share program and a leadership change point away from owner behavior.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: No.** Heavy director selling, stock pay near 88% of revenue, an at-the-market share program and a leadership change point away from owner behavior.\n- **Average score: 2.0 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO change in 2025 (co-founder stepped back).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 2 / 5 | Revenue halved in 2025; turnaround under way. |\n| CFO credibility | 2 / 5 | CFO also sold stock. |\n| Guidance accuracy | 3 / 5 | Recent quarters met lowered expectations. |\n| Transparency | 3 / 5 | Optimistic about AI power. |\n| Capital allocation | 2 / 5 | Funding through share sales. |\n| Acquisitions | 2 / 5 | Legacy merger earn-out issued 3.3M shares. |\n| Buybacks | 1 / 5 | None. |\n| Dilution | 1 / 5 | Shares up about 22%; at-the-market program. |\n| Insider ownership | 2 / 5 | Director sold about $114M. |\n| Compensation | 1 / 5 | Stock pay about 88% of revenue. |\n| Board quality | 2 / 5 | Directors selling heavily. |\n| Communication style | 3 / 5 | Optimistic. |\n## Strongest and weakest areas\n- **Strongest:** Guidance accuracy (3), Transparency (3), Communication style (3)\n- **Weakest:** Buybacks (1), Dilution (1), Compensation (1)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our forensic note.",
+   "tickers": [
+    "NVTS"
+   ],
+   "sectors": [
+    "Power semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "NVTS",
+     "t": "Leadership 2.0/5; owner mindset: No"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "alb-leadership",
+   "title": "Albemarle Corporation (ALB): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 2.8/5 across twelve areas. Acts like long-term owners: Partly. Management cut costs and capex quickly in the downturn and kept the dividend, but expanded at the cycle peak and issued convertible preferred stock.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Management cut costs and capex quickly in the downturn and kept the dividend, but expanded at the cycle peak and issued convertible preferred stock.\n- **Average score: 2.8 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Kent Masters (since 2020).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 3 / 5 | Navigated a severe lithium price crash. |\n| CFO credibility | 3 / 5 | No issues found. |\n| Guidance accuracy | 3 / 5 | Results swing with lithium prices. |\n| Transparency | 3 / 5 | Defensive on prices. |\n| Capital allocation | 3 / 5 | Big capex at the peak, then sharp cuts. |\n| Acquisitions | 3 / 5 | Few acquisitions. |\n| Buybacks | 1 / 5 | None. |\n| Dilution | 3 / 5 | Mandatory convertible preferred adds future shares. |\n| Insider ownership | 2 / 5 | Executives own little. |\n| Compensation | 3 / 5 | No notable issues found. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 3 / 5 | Defensive on prices, positive on demand. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (3), CFO credibility (3), Guidance accuracy (3)\n- **Weakest:** Buybacks (1), Insider ownership (2), CEO track record (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call notes; company filings.",
+   "tickers": [
+    "ALB"
+   ],
+   "sectors": [
+    "Lithium"
+   ],
+   "takes": [
+    {
+     "sym": "ALB",
+     "t": "Leadership 2.8/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "lly-leadership",
+   "title": "Eli Lilly and Company (LLY): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 4.1/5 across twelve areas. Acts like long-term owners: Yes. Exceptional execution with heavy long-term investment, rising dividends and buybacks; executives own little personally, but the Lilly Endowment is a long-term anchor holder.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Yes.** Exceptional execution with heavy long-term investment, rising dividends and buybacks; executives own little personally, but the Lilly Endowment is a long-term anchor holder.\n- **Average score: 4.1 / 5.** Confidence in this assessment: High.\n- **People:** CEO Dave Ricks (since 2017).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 5 / 5 | Built the leading obesity franchise; revenue up about 39%. |\n| CFO credibility | 4 / 5 | Guidance raised repeatedly. |\n| Guidance accuracy | 5 / 5 | Beats and raises. |\n| Transparency | 4 / 5 | Detailed disclosures; some one-time items. |\n| Capital allocation | 5 / 5 | Tens of billions invested in manufacturing ahead of demand. |\n| Acquisitions | 4 / 5 | Bolt-on biotech deals. |\n| Buybacks | 3 / 5 | About $5.8B over four quarters (under 1% of value). |\n| Dilution | 5 / 5 | Minimal dilution. |\n| Insider ownership | 3 / 5 | Small executive stakes; Lilly Endowment is a large long-term holder. |\n| Compensation | 3 / 5 | Large pay tied to performance. |\n| Board quality | 4 / 5 | Strong, experienced board. |\n| Communication style | 4 / 5 | Confident on volume, careful on price. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (5), Guidance accuracy (5), Capital allocation (5)\n- **Weakest:** Buybacks (3), Insider ownership (3), Compensation (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call notes; company filings.",
+   "tickers": [
+    "LLY"
+   ],
+   "sectors": [
+    "Pharma: obesity and diabetes"
+   ],
+   "takes": [
+    {
+     "sym": "LLY",
+     "t": "Leadership 4.1/5; owner mindset: Yes"
+    }
+   ],
+   "updated": "2026-12-15"
   }
  ]
 }
