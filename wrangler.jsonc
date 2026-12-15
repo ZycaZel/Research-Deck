@@ -1,0 +1,7 @@
+{
+  // Cloudflare Workers static-assets config (used when the repo is imported via Workers & Pages).
+  // Build command: bash scripts/build-site.sh   Deploy command: npx wrangler deploy
+  "name": "research-deck",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./_site", "not_found_handling": "404-page" }
+}

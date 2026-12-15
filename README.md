@@ -75,8 +75,8 @@ To refresh the price snapshots: `node scripts/fetch-prices.mjs`. Install the Ver
 
 The same static site deploys to Cloudflare Pages straight from this repository.
 
-1. In the Cloudflare dashboard: **Workers & Pages → Create → Pages → Connect to Git**, and pick this repository.
-2. Build settings: framework preset **None**, build command `bash scripts/build-site.sh`, build output directory `_site`.
+1. In the Cloudflare dashboard: **Create app → Import a repository** (or **Workers & Pages → Create**), and pick this repository.
+2. Build command: `bash scripts/build-site.sh`. Deploy command: `npx wrangler deploy` (uses `wrangler.jsonc`, which serves `_site`). On the classic Pages flow instead, use build output directory `_site` and no deploy command.
 3. Environment variable: `NODE_VERSION` = `22`.
 4. Deploy. Every push to `main` redeploys automatically.
 
