@@ -1,0 +1,1281 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Investment committee debate</title>
+<meta name="claude:search" content="Simulated investment committee debate for each stock: a bull analyst and a bear analyst argue growth, valuation, business quality, risks, financials, management and upcoming catalysts, and a neutral judge says which side has stronger evidence, what is uncertain and what to verify next.">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#5d6170,#a3a6b8);--line:light-dark(#e3e5ec,#262838);--soft:light-dark(#f4f5f9,#161827);--acc:light-dark(#1d2bd8,#8f99ff);--up:light-dark(#137a3a,#5fd38b);--dn:light-dark(#c0262d,#ff7b80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:980px;margin:0 auto;padding:0 max(5vw,16px)}
+header{background:var(--acc);color:light-dark(#fff,#0d0e18);padding:clamp(28px,5vw,56px) 0}
+header h1{font:500 clamp(34px,6vw,52px)/1.05 Spectral,Georgia,serif;margin:0 0 10px}
+header p{margin:0;max-width:62ch;opacity:.92}
+h2{font:500 clamp(26px,3.6vw,34px)/1.1 Spectral,Georgia,serif;margin:0 0 6px}
+h3{font:600 17px Inter,sans-serif;margin:26px 0 6px}
+a{color:var(--acc)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:28px 0}
+.kpis div{background:var(--soft);border-radius:12px;padding:14px 16px}.kpis b{display:block;font:600 26px Spectral,Georgia,serif}.kpis span{font-size:14px;color:var(--mute)}
+.find{font:500 clamp(19px,2.3vw,22px)/1.45 Spectral,Georgia,serif;max-width:60ch}
+.bars{margin:10px 0 8px}.bar{display:grid;grid-template-columns:4.4em minmax(0,1fr) 3.4em 3.6em;gap:10px;align-items:center;padding:3px 0;font-size:14px}
+.track{background:var(--soft);border-radius:4px;height:14px}.track i{display:block;height:100%;border-radius:4px}
+i.up{background:var(--up)}i.dn{background:var(--dn)}.up{color:var(--up)}.dn{color:var(--dn)}.v,.pl{text-align:right;font-variant-numeric:tabular-nums}
+.t a{color:var(--ink);font-weight:600;text-decoration:none}
+.note{font-size:14px;color:var(--mute)}
+.scroll{display:flex;gap:6px;overflow-x:auto;padding:12px 0;border-block:1px solid var(--line);margin:24px 0}
+.scroll a{flex:none;text-decoration:none;font:600 13px Inter;padding:6px 9px;border-radius:6px;background:var(--soft);color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--mute);font-weight:500}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.stock{border-top:2px solid var(--ink);padding:30px 0 10px;margin-top:30px}
+.sym{font:600 15px Inter;color:var(--mute);vertical-align:middle}
+.theme{margin:0;color:var(--acc);font-weight:500;font-size:14px}
+.lead{font:500 19px/1.45 Spectral,Georgia,serif;margin:10px 0 14px;max-width:62ch}
+.pos{background:light-dark(#eef0ff,#191c3a);border-radius:10px;padding:12px 14px;font-size:15px;margin:0 0 6px}
+.stock p,.stock li{max-width:70ch}.stock ul{padding-left:20px;margin:4px 0}.stock li{margin:3px 0}
+.stock li a,.stock p a{overflow-wrap:anywhere}
+.top{font-size:14px}footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td.n{text-align:start}}
+
+.big5{padding-left:22px;margin:10px 0 24px}.big5 li{margin:8px 0;max-width:75ch;font-size:17px}
+.stock td{vertical-align:top}a{overflow-wrap:anywhere}
+
+table.stack td:first-child a{white-space:nowrap}
+ul.deb{list-style:none;padding-left:0}ul.deb li{padding:10px 14px;margin:8px 0;border-radius:10px;border-left:4px solid}
+ul.deb li.bull{background:#eef0ff;border-color:#2433c8}ul.deb li.bear{background:#f6f6f8;border-color:#5a5f73}
+.edge{display:inline-block;font:600 12px Inter,sans-serif;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.e-bull{background:#2433c8;color:#fff}.e-bear{background:#4a4f63;color:#fff}.e-even{border:1px solid #a9b1c8;color:#4a4f63}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body id="top"><header><div class="wrap"><p style="margin:0 0 6px"><a href="./" style="color:inherit">← Reports</a></p><h1>Investment committee debate</h1><p>A bull analyst and a bear analyst debate each stock on growth, valuation, business quality, risks, financials, management and catalysts, using the facts in our reports. A neutral judge then says which side has the stronger evidence, what is uncertain and what to verify next. 24 portfolio holdings. Simulated and educational, not a recommendation to buy or sell.</p></div></header>
+<main class="wrap">
+<h2 style="margin-top:28px">Portfolio: 5 biggest takeaways</h2><ol class="big5"><li><b>The judge sided with the bull on 11 of 24 holdings, with the bear on 7, and called 6 balanced.</b> The clearest bull cases are Vistra and Oscar Health (6 of 7 topics each) and Vertiv (5 of 7). The clearest bear cases are Quantum Computing Inc. (6 of 7 topics) and Nautilus (5 of 7).</li><li><b>Valuation is the bear&#x27;s best weapon.</b> It won valuation on 14 of 24 stocks, including strong businesses like Eli Lilly, Marvell, Zeta, Corning and Modine. A good company can still be priced for perfection. Our DCF base value is below today&#x27;s price for all 14.</li><li><b>The bull wins mostly on growth, quality and clean accounts.</b> Growth favored the bull 11 times, business quality 11 times, and low forensic risk 13 times. These are facts about the business today. The bear&#x27;s points are mostly about price and the future.</li><li><b>The bear cases are mostly early-stage companies that burn cash.</b> Nautilus, SELLAS, Prime Medicine and Quantum Computing Inc. have little or no revenue. Their value rests on one event: a launch, an FDA decision or first human data. For these, the catalyst dates matter more than any multiple.</li><li><b>What to verify across the portfolio:</b> confirmed Q4 earnings dates (most of ours are estimates), insider ownership and pay in the spring proxy statements, and whether 2027 guidance supports the growth the price assumes. Management was &#x27;even&#x27; on 14 stocks because our scores there are approximate.</li></ol>
+<h2>How the judge decides</h2>
+<ul><li>Each of the seven topics is marked <span class="edge e-bull">Bull</span>, <span class="edge e-bear">Bear</span> or <span class="edge e-even">Even</span> using the same rules for every stock: for example, revenue growth above 25% favors the bull (once revenue passes $50M); a DCF base case more than 20% above the price, or a "cheap" peer verdict, favors the bull on valuation; a forensic score of 6 or more favors the bear on risks.</li>
+<li>A side "has the stronger evidence" when it wins at least two more topics than the other. Otherwise the evidence is balanced.</li>
+<li>Strong evidence on both sides is common: a great business can still be too expensive.</li></ul>
+<h2>Portfolio verdicts</h2><div class="scroll tbl"><table class="stack"><thead><tr><th>Ticker</th><th>Company</th><th>Stronger evidence</th><th>Bull–bear topics</th><th>Growth</th><th>Valuation</th><th>Quality</th><th>Risks</th><th>Financials</th><th>Management</th><th>Catalysts</th></tr></thead><tbody><tr><td><a href="#MOD"><b>MOD</b></a></td><td>Modexus Solutions, Inc.</td><td><b>Balanced</b></td><td>2–2</td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#OUST"><b>OUST</b></a></td><td>Ouster, Inc.</td><td><b>Balanced</b></td><td>1–1</td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#VST"><b>VST</b></a></td><td>Vistra Corp.</td><td><b>Bull</b></td><td>6–0</td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td></tr><tr><td><a href="#INFQ"><b>INFQ</b></a></td><td>Infleqtion, Inc.</td><td><b>Bear</b></td><td>0–2</td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#IAM"><b>IAM</b></a></td><td>Iambic Therapeutics, Inc.</td><td><b>Bull</b></td><td>2–0</td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#FLNC"><b>FLNC</b></a></td><td>Fluence Energy, Inc.</td><td><b>Bear</b></td><td>1–4</td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#PRME"><b>PRME</b></a></td><td>Prime Medicine, Inc.</td><td><b>Bear</b></td><td>0–4</td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td></tr><tr><td><a href="#VRT"><b>VRT</b></a></td><td>Vertiv Holdings Co</td><td><b>Bull</b></td><td>5–0</td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#GLW"><b>GLW</b></a></td><td>Corning Incorporated</td><td><b>Balanced</b></td><td>2–1</td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#FPS"><b>FPS</b></a></td><td>Forgent Power Solutions, Inc.</td><td><b>Balanced</b></td><td>1–1</td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#AMTM"><b>AMTM</b></a></td><td>Amentum Holdings, Inc.</td><td><b>Balanced</b></td><td>2–1</td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#APP"><b>APP</b></a></td><td>AppLovin Corporation</td><td><b>Bull</b></td><td>4–0</td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#NAUT"><b>NAUT</b></a></td><td>Nautilus Biotechnology, Inc.</td><td><b>Bear</b></td><td>0–5</td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bear">Bear</span></td></tr><tr><td><a href="#P"><b>P</b></a></td><td>Everpure, Inc.</td><td><b>Bull</b></td><td>4–1</td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#QUCY"><b>QUCY</b></a></td><td>Quantum Cyber N.V.</td><td><b>Bear</b></td><td>0–5</td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#LEU"><b>LEU</b></a></td><td>Centrus Energy Corp.</td><td><b>Balanced</b></td><td>3–2</td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td></tr><tr><td><a href="#ZETA"><b>ZETA</b></a></td><td>Zeta Global Holdings Corp.</td><td><b>Bull</b></td><td>3–1</td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#OSCR"><b>OSCR</b></a></td><td>Oscar Health, Inc.</td><td><b>Bull</b></td><td>6–0</td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td></tr><tr><td><a href="#MRVL"><b>MRVL</b></a></td><td>Marvell Technology, Inc.</td><td><b>Bull</b></td><td>3–1</td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#LMT"><b>LMT</b></a></td><td>Lockheed Martin Corporation</td><td><b>Bull</b></td><td>4–0</td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td></tr><tr><td><a href="#SLS"><b>SLS</b></a></td><td>SELLAS Life Sciences Group, Inc.</td><td><b>Bear</b></td><td>0–4</td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#NVTS"><b>NVTS</b></a></td><td>Navitas Semiconductor Corporation</td><td><b>Bear</b></td><td>0–3</td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-even">Even</span></td></tr><tr><td><a href="#ALB"><b>ALB</b></a></td><td>Albemarle Corporation</td><td><b>Bull</b></td><td>4–0</td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td></tr><tr><td><a href="#LLY"><b>LLY</b></a></td><td>Eli Lilly and Company</td><td><b>Bull</b></td><td>5–1</td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bear">Bear</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-even">Even</span></td><td><span class="edge e-bull">Bull</span></td><td><span class="edge e-bull">Bull</span></td></tr></tbody></table></div>
+<nav class="scroll" aria-label="Stocks"><a href="#MOD">MOD</a><a href="#OUST">OUST</a><a href="#VST">VST</a><a href="#INFQ">INFQ</a><a href="#IAM">IAM</a><a href="#FLNC">FLNC</a><a href="#PRME">PRME</a><a href="#VRT">VRT</a><a href="#GLW">GLW</a><a href="#FPS">FPS</a><a href="#AMTM">AMTM</a><a href="#APP">APP</a><a href="#NAUT">NAUT</a><a href="#P">P</a><a href="#QUCY">QUCY</a><a href="#LEU">LEU</a><a href="#ZETA">ZETA</a><a href="#OSCR">OSCR</a><a href="#MRVL">MRVL</a><a href="#LMT">LMT</a><a href="#SLS">SLS</a><a href="#NVTS">NVTS</a><a href="#ALB">ALB</a><a href="#LLY">LLY</a></nav>
+<section class="stock" id="MOD"><h2>Modexus Solutions, Inc. <span class="sym">MOD</span></h2><p class="theme">AI data center infrastructure</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Data center revenue grows at the top of the 50% to 70% target range, margins recover to around 20%, and cash flow turns strongly positive as capex falls. Key drivers: Ramp of new chiller lines toward the $3 billion data center capacity target; Liquid cooling and CDU adoption in AI racks; Simpler, higher-margin portfolio once Performance Technologies is separated.</li>
+<li class="bear"><b>Bear analyst:</b> Hyperscaler orders slow or shift to rivals, new lines run below plan, and the high multiple compresses toward industrial peers. Key risks: Customer concentration in a handful of hyperscalers; a pause in their spending would hit orders fast; Execution: supply constraints already dented margins in Q1 fiscal 2027; Debt rose to about $724 million by Sep 30, 2026 while free cash flow turned negative.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 35% over the last four quarters versus the four before, to $3.6B. Main driver: Ramp of new chiller lines toward the $3 billion data center capacity target.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 20% to 8% by year 5, and the bear case starts at 6%. Main risk: Customer concentration in a handful of hyperscalers; a pause in their spending would hit orders fast.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks expensive: GAAP P/E (about 104x) and EV/EBITDA (about 30x vs a 19x peer median) are well above Vertiv, Trane, Johnson Controls and nVent, even though Modine&#x27;s operating margin (11%) is far lower than theirs (about 18%). On sales (EV/revenue 3.9x) it is in line with peers. Reported earnings are depressed by spin-off and restructuring items, so the P/E overstates how expensive it is. Our DCF bull case is $334 per share against $254 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $134 per share, -47% versus the price, and buying today would earn about 6.6% a year if it plays out, against the 9.5% required. The bear case is $32.67. What could compress the multiple: Another margin miss.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 3.0/5 with a stable trend. Strongest sources: brand (3/5: Known name in heat transfer; not a data center brand leader) and switching costs (3/5). Key advantage: Fast-growing data center cooling franchise with record orders and backlog.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and regulation (1/5). Biggest threat: Larger rivals with better margins and broader portfolios bundle power and cooling. Modine&#x27;s gross margin (about 22%) is well below Vertiv (38%), Trane (35%) and nVent (37%), which suggests less pricing power than the category leaders.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 2/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is margins (severity 3/5): Data Center adjusted EBITDA margin was 15.4% versus the 19% to 20% management targeted for the quarter; EPS missed ($1.35 vs $1.55).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was −$10M over four quarters with a 11% operating margin; cash of $151M against debt of $724M.</li>
+<li class="bear"><b>Bear:</b> The weak spots are cash burn of $10M a year; net debt of $574M.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.1/5. Strongest: CEO track record (4/5: Led the 80/20 simplification and the shift into data center cooling; margins and orders rose sharply).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is guidance accuracy (2/5: Latest quarter missed EPS ($1.35 vs $1.55) and data center margin (15.4% vs a 19–20% target)).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Q3 fiscal 2027 results (Feb 3, 2027): Data center margin reaches the 19–20% target and free cash flow turns positive.</li>
+<li class="bear"><b>Bear:</b> Q3 fiscal 2027 results: Margins stay below target or data center orders slow; the high multiple compresses.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: Balanced: neither side clearly wins</b> (2 topics favor the bull, 2 topics the bear, 3 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bull">Bull</span></td><td>Revenue growth 35% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $134 vs price $254; peer verdict expensive</td></tr><tr><td>Business quality</td><td><span class="edge e-even">Even</span></td><td>Moat 3.0/5, stable</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 2/10</td></tr><tr><td>Financials</td><td><span class="edge e-bear">Bear</span></td><td>Free cash flow −$10M; net cash −$574M</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 3.1/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>1 high-impact event in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $96.89 to $201 per share across discount rates of 11.5% to 7.5%, and about 61% of the value comes after year 10. The key assumption behind the current price: Data center sales keep growing near 90% to 100% a year. Timing of this event, which has no confirmed date: Separation of the Performance Technologies business.</li>
+<li><b>What to verify next:</b> In the next report: Data center margin in fiscal Q3 2027 versus the 19% to 20% target. The margins flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q3 fiscal 2027 results (our Feb 3, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="OUST"><h2>Ouster, Inc. <span class="sym">OUST</span></h2><p class="theme">Lidar and physical AI sensors</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Rev8 ramps on schedule, gross margin holds near 50%, and the company reaches breakeven while revenue grows 40% or more. Key drivers: Rev8 sensor ramp: hundreds of units in Q3 to thousands in Q4 and tens of thousands by the end of 2027 (management) [1]; Growth in the Stereolabs camera line; Royalty income from its patent portfolio.</li>
+<li class="bear"><b>Bear analyst:</b> Price pressure squeezes margins below 40%, the Rev8 ramp slips, and cash burn forces dilution. Key risks: Price competition from Chinese lidar makers; Still burning cash: trailing free cash flow about -$97 million; Royalty revenue can be lumpy.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 50% over the last four quarters versus the four before, to $225M. Main driver: Rev8 sensor ramp: hundreds of units in Q3 to thousands in Q4 and tens of thousands by the end of 2027 (management) [1].</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 35% to 20% by year 5, and the bear case starts at 15%. Main risk: Price competition from Chinese lidar makers.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks expensive: Unprofitable, so P/E and EV/EBITDA don&#x27;t apply. EV/revenue of 6.6x is below the peer median (about 8.6x), but that median is pulled up by two money-losing rivals (Aeva and Innoviz). Against the profitable scale leader Hesai (about 2.5x sales) and Mobileye (about 1.3x), Ouster is expensive. Our DCF bull case is $25.59 per share against $26.92 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $11.72 per share, -56% versus the price, and buying today would earn about 8.2% a year if it plays out, against the 15.0% required. The bear case is $2.79. What could compress the multiple: Hesai price cuts.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 2.8/5 with a stable trend. Strongest sources: IP (4/5: Large lidar patent portfolio, earning royalties) and brand (3/5). Key advantage: Patent portfolio that already generates royalty income.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and switching costs (2/5). Biggest threat: Hesai and RoboSense have far larger volumes and lower costs. Ouster&#x27;s gross margin (about 49%) beats Hesai (41%), but Hesai has roughly 16x the revenue (CNY 3.6B) and is profitable at the operating line; Aeva and Innoviz are far smaller.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 5/10. The serious flags are known and priced in, in our view.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is margins (severity 4/5): Gross margin fell 17.7 points, from 60.2% (2025-12-31) to 42.6% (2026-09-30). Also: dilution (3/5): Shares outstanding rose 22% in about a year (to 73 million as of 2026-09-30).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was −$97M over four quarters with a -26% operating margin; cash of $420M against debt of $15M.</li>
+<li class="bear"><b>Bear:</b> The weak spots are cash burn of $97M a year; dilution: shares outstanding rose 22% in about a year, to 73 million as of 2026-09-30.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 2.8/5. Strongest: guidance accuracy (4/5: Recent revenue beat guidance).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is buybacks (1/5: No buybacks).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Q4 2026 results (Mar 3, 2027): Revenue at or above the $61–64M guide with gross margin above 40%.</li>
+<li class="bear"><b>Bear:</b> Q4 2026 results: Revenue below guide or margin pressure from Chinese lidar makers.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: Balanced: neither side clearly wins</b> (1 topic favor the bull, 1 topic the bear, 5 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bull">Bull</span></td><td>Revenue growth 50% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $11.72 vs price $26.92; peer verdict expensive</td></tr><tr><td>Business quality</td><td><span class="edge e-even">Even</span></td><td>Moat 2.8/5, stable</td></tr><tr><td>Risks</td><td><span class="edge e-even">Even</span></td><td>Forensic score 5/10</td></tr><tr><td>Financials</td><td><span class="edge e-even">Even</span></td><td>Free cash flow −$97M; net cash $404M</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 2.8/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>1 high-impact event in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $10.25 to $13.85 per share across discount rates of 17.0% to 13.0%, and about 66% of the value comes after year 10. The key assumption behind the current price: Revenue keeps growing about 50% a year.</li>
+<li><b>What to verify next:</b> In the next report: Q4 2026 revenue against the $61 to $64 million guide. The margins flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q4 2026 results (our Mar 3, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="VST"><h2>Vistra Corp. <span class="sym">VST</span></h2><p class="theme">Power generation and AI electricity demand</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> More large data center contracts are signed, 2027 EBITDA lands at the top of guidance, and the market re-rates the stock toward contracted-utility multiples. Key drivers: More long-term contracts with data centers at premium prices; 2027 EBITDA growth from Cogentrix and new PPAs; Share buybacks funded by free cash flow.</li>
+<li class="bear"><b>Bear analyst:</b> Texas power prices keep falling and data center demand is delayed by permitting, pushing results toward the low end and pressuring a leveraged balance sheet. Key risks: Power prices: lower forward prices in Texas were flagged by management [1]; High debt load after acquisitions; Regulatory or political limits on data center deals with power plants.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 25% over the last four quarters versus the four before, to $20.4B. Main driver: More long-term contracts with data centers at premium prices.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 6% to 3% by year 5, and the bear case starts at -3%. Main risk: Power prices: lower forward prices in Texas were flagged by management [1].</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks cheap: Vistra trades at about 8x EV/EBITDA against a 16x peer median (Constellation, NRG, Talen, NextEra), with a similar P/E (17x vs 18x) and a much lower price/free cash flow (16x vs 52x). It has higher margins (23% operating) than most peers. The discount reflects Texas exposure and merchant power-price risk. Our DCF bull case is $343 per share against $128 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $165 per share, +29% versus the price, and buying today would earn about 10.3% a year if it plays out, against the 9.0% required. The bear case is $43.67. What could compress the multiple: Lower Texas power prices or data center permitting pauses.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 4.0/5 with an expanding trend. Strongest sources: scale (5/5: One of the largest US generation fleets) and cost advantage (4/5). Key advantage: Existing nuclear and gas fleet that cannot be quickly replicated.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and IP (1/5). Biggest threat: Power price swings and Texas policy (data center permitting pause). Vistra&#x27;s gross margin (about 42%) is above Constellation (24%) and NRG (20%) and close to Talen (43%) on Yahoo data; its integrated retail arm gives steadier cash than pure merchant generators.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 1/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> High debt load after acquisitions remains the main risk.</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $2.6B over four quarters with a 23% operating margin; cash of $2.7B against debt of $21.1B.</li>
+<li class="bear"><b>Bear:</b> The weak spot is net debt of $18.4B.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.8/5. Strongest: buybacks (5/5: About $1.2B of buybacks over four quarters; share count down sharply since 2021).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is mostly yes, and the weakest area is insider ownership (2/5: Executives own a small percentage).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Texas PUC approved the Amazon data center deal at Comanche Peak (about 1,200 MW, 20-year PPA), with curtailment conditions (Dec 11, 2026): Long-term contracted revenue; a template for more nuclear deals. Results: Q4 2026 and 2027 guidance confirmation (Feb 25, 2027): 2027 EBITDA guide confirmed or raised; new data center contracts announced.</li>
+<li class="bear"><b>Bear:</b> Texas PUC approved the Amazon data center deal at Comanche Peak (about 1,200 MW, 20-year PPA), with curtailment conditions: Curtailment conditions limit flexibility; objections could resurface. Results: Q4 2026 and 2027 guidance confirmation: Lower ERCOT power prices push guidance to the low end.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bull has the stronger evidence</b> (6 topics favor the bull, 0 topics the bear, 1 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bull">Bull</span></td><td>Revenue growth 25% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bull">Bull</span></td><td>DCF base $165 vs price $128; peer verdict cheap</td></tr><tr><td>Business quality</td><td><span class="edge e-bull">Bull</span></td><td>Moat 4.0/5, expanding</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 1/10</td></tr><tr><td>Financials</td><td><span class="edge e-even">Even</span></td><td>Free cash flow $2.6B; net cash −$18.4B</td></tr><tr><td>Management</td><td><span class="edge e-bull">Bull</span></td><td>Leadership 3.8/5; owner mindset: yes</td></tr><tr><td>Catalysts</td><td><span class="edge e-bull">Bull</span></td><td>3 high-impact events in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $112 to $265 per share across discount rates of 11.0% to 7.0%, and about 56% of the value comes after year 10. The key assumption behind the current price: Power prices stay firm as data center demand grows.</li>
+<li><b>What to verify next:</b> In the next report: New data center PPAs. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Results: Q4 2026 and 2027 guidance confirmation (our Feb 25, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="INFQ"><h2>Infleqtion, Inc. <span class="sym">INFQ</span></h2><p class="theme">Quantum computing</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Hits 2026 guidance, wins larger multi-year government programs, and shows clear progress toward 100 logical qubits, attracting enterprise customers. Key drivers: Meeting the 2026 revenue guide and converting RPO into revenue; Logical-qubit progress toward the 2028 target; New government sensing contracts.</li>
+<li class="bear"><b>Bear analyst:</b> Contract delays repeat, guidance is missed, and quantum sentiment cools, pushing the valuation down even though cash is ample. Key risks: Q4 needs a big step-up to hit guidance; Losses are widening fast; Technology risk: competing qubit approaches may win.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 25% in the last fiscal year, to $39M. Main driver: Meeting the 2026 revenue guide and converting RPO into revenue. (The base is still small, so percentages swing a lot.)</li>
+<li class="bear"><b>Bear:</b> Revenue is still a forecast: the base case needs $215M by year 5, and the bear case only $75M. Main risk: Q4 needs a big step-up to hit guidance.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Peer multiples are not meaningful here: Revenue is small (about $40M) and losses are large, so earnings multiples don&#x27;t apply. EV/revenue (about 50x) is below the quantum peer median (about 122x), but every quantum stock is priced on hopes, not current business. Our DCF bull case is $4.68 per share against $8.88 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $1.58 per share, -82% versus the price, and buying today would earn about 5.6% a year if it plays out, against the 15.5% required. The bear case is $0.00. What could compress the multiple: Missed Q4 target, more insider selling, sector-wide quantum sell-off.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 2.6/5 with a stable trend. Strongest sources: IP (4/5: Neutral-atom and atomic-clock know-how) and regulation (3/5). Key advantage: Neutral-atom platform plus quantum sensing (clocks, navigation) with nearer-term revenue.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and cost advantage (1/5). Biggest threat: IBM, Google, Quantinuum and QuEra have deeper resources. Infleqtion&#x27;s revenue (about $40M) is similar in scale to IonQ&#x27;s quarterly run-rate but its gross margin (17%) is below IonQ (24%) and Rigetti (40%); none of the listed quantum firms is near operating profit.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 5/10. The serious flags are known and priced in, in our view.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is margins (severity 4/5): Negative gross margin (-12% in the quarter to 2026-09-30). Also: insider activity (4/5): About $380.7M of insider stock sales in May 2026 alone (directors including David Singer and Maverick Capital, plus CEO Matthew Kinsella), with more sales in August; one tracker classes the selling as discretionary.</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was −$36M over four quarters; cash of $479M against debt of $17M.</li>
+<li class="bear"><b>Bear:</b> The weak spot is cash burn of $36M a year.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 2.2/5. Strongest: CEO track record (3/5: Took the company public via a SPAC and won government work; revenue is still small).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is not convincingly, and the weakest area is buybacks (1/5: None).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Q4 2026 results (Mar 10, 2027): Q4 revenue at or above about $12.5M; growing contract backlog.</li>
+<li class="bear"><b>Bear:</b> Q4 2026 results: Revenue miss or delayed government contracts.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bear has the stronger evidence</b> (0 topics favor the bull, 2 topics the bear, 5 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-even">Even</span></td><td>Revenue growth 25% (last fiscal year)</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $1.58 vs price $8.88; peer verdict not meaningful</td></tr><tr><td>Business quality</td><td><span class="edge e-even">Even</span></td><td>Moat 2.6/5, stable</td></tr><tr><td>Risks</td><td><span class="edge e-even">Even</span></td><td>Forensic score 5/10</td></tr><tr><td>Financials</td><td><span class="edge e-even">Even</span></td><td>Free cash flow −$36M; net cash $462M</td></tr><tr><td>Management</td><td><span class="edge e-bear">Bear</span></td><td>Leadership 2.2/5; owner mindset: no</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>1 high-impact event in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $1.40 to $1.85 per share across discount rates of 17.5% to 13.5%. The key assumption behind the current price: Neutral-atom systems reach error-corrected (logical) qubits ahead of rivals. Timing of this event, which has no confirmed date: Logical qubit milestones.</li>
+<li><b>What to verify next:</b> In the next report: Q4 2026 revenue against the roughly $12.5 million implied. The margins flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q4 2026 results (our Mar 10, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="IAM"><h2>Iambic Therapeutics, Inc. <span class="sym">IAM</span></h2><p class="theme">AI drug discovery biotech</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> IAM1363 shows strong responses, especially in brain metastases, leading to a big partnership or a fast path to pivotal trials. Key drivers: Phase 1/1b efficacy data for IAM1363; New candidates entering the clinic; Pharma partnerships that validate the AI platform.</li>
+<li class="bear"><b>Bear analyst:</b> Disappointing safety or efficacy data for IAM1363 cuts the value of the pipeline sharply. Key risks: Clinical failure risk is high for early-stage drugs; Crowded HER2 landscape with approved competitors; Future share sales to fund later-stage trials.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 689% in the last fiscal year, to $9M. Main driver: Phase 1/1b efficacy data for IAM1363. (The base is still small, so percentages swing a lot.)</li>
+<li class="bear"><b>Bear:</b> Revenue is still a forecast: the base case needs $120M by year 5, and the bear case only $20M. Main risk: Clinical failure risk is high for early-stage drugs.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Peer multiples are not meaningful here: Iambic has collaboration revenue only; value depends on its drug pipeline and AI platform. EV/revenue is above AI-biotech peers (Recursion, Schrodinger) but none of them is valued on revenue. Our DCF bull case is $59.13 per share against $20.20 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $18.51 per share, -8% versus the price, and buying today would earn about 11.2% a year if it plays out, against the 12.0% required. The bear case is $0.00. What could compress the multiple: Trial setbacks, need for more funding.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 3.0/5 with an expanding trend. Strongest sources: IP (4/5: Patents on drug candidates plus AI platform) and data (4/5). Key advantage: AI platform validated by large pharma partners.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and switching costs (1/5). Biggest threat: Clinical failure of the lead program. Like Recursion and Absci, Iambic has little revenue; its differentiation is a lead drug in the clinic plus pharma partnerships, while larger AI-biotech rivals have more capital.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 2/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is revenue quality (severity 2/5): Little or no revenue (trailing 12 months about $9.4M). Also: cash flow (2/5): Free cash flow was -$60.1M over the last 12 months against $207.9M of cash and short-term investments (about 3.5 years at this burn rate).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Cash flow data are limited; cash of $208M against debt of $5M.</li>
+<li class="bear"><b>Bear:</b> The weak spot is limited financial history.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.1/5. Strongest: CEO track record (4/5: Took IAM1363 from start to clinic in about two years and signed AbbVie, Takeda and other partners).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is buybacks (1/5: None (clinical-stage)).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> IAM1363 (HER2) Phase 1/1b data, possibly at ASCO (late May–early June) (Jun 2027): Strong responses, especially in brain metastases.</li>
+<li class="bear"><b>Bear:</b> IAM1363 (HER2) Phase 1/1b data, possibly at ASCO (late May–early June): Weak efficacy or safety issues.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bull has the stronger evidence</b> (2 topics favor the bull, 0 topics the bear, 5 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-even">Even</span></td><td>Revenue growth 689% (last fiscal year)</td></tr><tr><td>Valuation</td><td><span class="edge e-even">Even</span></td><td>DCF base $18.51 vs price $20.20; peer verdict not meaningful</td></tr><tr><td>Business quality</td><td><span class="edge e-bull">Bull</span></td><td>Moat 3.0/5, expanding</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 2/10</td></tr><tr><td>Financials</td><td><span class="edge e-even">Even</span></td><td>Free cash flow n/a; net cash $203M</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 3.1/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>1 high-impact event in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $14.13 to $25.84 per share across discount rates of 14.0% to 10.0%. The key assumption behind the current price: IAM1363 succeeds in trials. Timing of this event, which has no confirmed date: IAM1363 (HER2) Phase 1/1b data, possibly at ASCO (late May–early June).</li>
+<li><b>What to verify next:</b> In the next report: IAM1363 data readouts. The revenue quality flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q4 2026 results (second report as a public company) (our Mar 25, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="FLNC"><h2>Fluence Energy, Inc. <span class="sym">FLNC</span></h2><p class="theme">Energy storage</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> The new team fixes delivery problems, gross margins recover to the low teens, and the backlog converts, so the low sales multiple re-rates sharply. Key drivers: Converting the $8.9 billion backlog into revenue at positive margins; Fixing the Houston manufacturing ramp; US domestic-content products that qualify for tax credits.</li>
+<li class="bear"><b>Bear analyst:</b> More delays and penalties, a further cash drain, and the need to raise capital. Key risks: Execution: liquidated damages and cost overruns hit fiscal 2026 [2]; Leadership transition with no guidance yet; Thin margins in a price-competitive market.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 8% over the last four quarters versus the four before, to $2.6B. Main driver: Converting the $8.9 billion backlog into revenue at positive margins.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 15% to 10% by year 5, and the bear case starts at 0%. Main risk: Execution: liquidated damages and cost overruns hit fiscal 2026 [2].</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks cheap: EV/revenue of about 0.3x is far below Sungrow (1.6x), Wärtsilä (2.0x) and Tesla, but Fluence is losing money (negative gross margin last quarter) while peers earn 13% to 16% operating margins. Cheap for a reason: a value trap risk unless margins recover. Our DCF bull case is $27.28 per share against $5.04 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $8.93 per share, +77% versus the price, and buying today would earn about 15.6% a year if it plays out, against the 11.5% required. The bear case is $0.00. What could compress the multiple: More losses, litigation, losing share to Chinese integrators.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 3.0/5 with a shrinking trend. Strongest sources: brand (3/5: Well-known utility-scale storage name) and scale (3/5). Key advantage: US-based supplier able to meet domestic-content rules.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and cost advantage (1/5). Biggest threat: Sungrow, Tesla, CATL and BYD have scale and cell cost advantages. Fluence&#x27;s gross margin (about 9% TTM, negative in the latest quarter) trails Sungrow (30%) and Wärtsilä (49% group); Tesla&#x27;s energy business is larger and vertically integrated.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 7/10. The serious flags are known and priced in, in our view.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is margins (severity 4/5): Fluence reported a negative gross margin in its latest quarter (from the call review). Also: debt (4/5): Net debt $52.8M with negative operating cash flow (-$100.8M TTM).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was −$132M over four quarters with a -4% operating margin; cash of $339M against debt of $392M.</li>
+<li class="bear"><b>Bear:</b> The weak spots are cash burn of $132M a year; net debt of $53M.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 2.1/5. Strongest: dilution (4/5: Little dilution so far).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is not convincingly, and the weakest area is CEO track record (1/5: Former CEO left after delivery problems and about $90M of penalties; interim leadership now).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Results: Q1 fiscal 2027 and full-year guidance (Feb 9, 2027): Gross margin turns positive and guidance is credible.</li>
+<li class="bear"><b>Bear:</b> Results: Q1 fiscal 2027 and full-year guidance: More project delays or penalties; liquidity concerns.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bear has the stronger evidence</b> (1 topic favor the bull, 4 topics the bear, 2 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-even">Even</span></td><td>Revenue growth 8% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bull">Bull</span></td><td>DCF base $8.93 vs price $5.04; peer verdict cheap</td></tr><tr><td>Business quality</td><td><span class="edge e-bear">Bear</span></td><td>Moat 3.0/5, shrinking</td></tr><tr><td>Risks</td><td><span class="edge e-bear">Bear</span></td><td>Forensic score 7/10</td></tr><tr><td>Financials</td><td><span class="edge e-bear">Bear</span></td><td>Free cash flow −$132M; net cash −$53M</td></tr><tr><td>Management</td><td><span class="edge e-bear">Bear</span></td><td>Leadership 2.1/5; owner mindset: no</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>1 high-impact event in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $6.63 to $12.64 per share across discount rates of 13.5% to 9.5%, and about 64% of the value comes after year 10. The key assumption behind the current price: Gross margin returns to the 10% to 13% range.</li>
+<li><b>What to verify next:</b> In the next report: Fiscal 2027 guidance in February. The margins flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Results: Q1 fiscal 2027 and full-year guidance (our Feb 9, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="PRME"><h2>Prime Medicine, Inc. <span class="sym">PRME</span></h2><p class="theme">Gene editing biotech</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Clean, strong 2027 data in Wilson disease and AATD prove in vivo prime editing works, attracting a major pharma partner. Key drivers: First human data from in vivo prime editing in 2027; PM359 BLA filing and potential approval; Partnerships for additional diseases.</li>
+<li class="bear"><b>Bear analyst:</b> Safety problems or weak editing efficiency in humans, forcing deep cuts and dilutive financing. Key risks: Runway only through 2027, so more financing is likely; Clinical and safety risk of a new editing technology; Small market for ultra-rare diseases like CGD.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 244% over the last four quarters versus the four before, to $7M. Main driver: First human data from in vivo prime editing in 2027. (The base is still small, so percentages swing a lot.)</li>
+<li class="bear"><b>Bear:</b> Revenue is still a forecast: the base case needs $30M by year 5, and the bear case only $5M. Main risk: Runway only through 2027, so more financing is likely.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Peer multiples are not meaningful here: Pre-revenue gene editing company valued on its platform. Its market value (about $0.7B) is below Beam ($2.8B) and CRISPR Therapeutics ($3.8B), reflecting earlier-stage programs and funding needs. Our DCF bull case is $3.94 per share against $4.07 today.</li>
+<li class="bear"><b>Bear:</b> Our DCF gives about $0 per share in the base case: the cash flows we can model do not cover the costs and dilution needed to get there, and even the bull case is only $3.94. What could compress the multiple: Trial setbacks, more dilution.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 2.8/5 with a stable trend. Strongest sources: IP (5/5: Foundational prime-editing patents from the Broad Institute) and regulation (3/5). Key advantage: Exclusive rights to prime editing, a versatile gene-editing approach.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and switching costs (1/5). Biggest threat: Funding constraints and dilution. Like Beam, Intellia and CRISPR Therapeutics, Prime has little revenue; its patent position is distinctive but its cash runway is shorter than Beam&#x27;s or CRISPR&#x27;s.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 5/10. The serious flags are known and priced in, in our view.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is cash flow (severity 4/5): Cash was $108.8M at June 30, 2026 against about $160M of annual burn; the November raise extends the runway, but the company still guides only &quot;into 2027&quot;. Also: debt (4/5): Net debt $49.3M with negative operating cash flow (-$157.7M TTM).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was −$159M over four quarters; cash of $61M against debt of $110M.</li>
+<li class="bear"><b>Bear:</b> The weak spots are cash burn of $159M a year; net debt of $49M; dilution: raised $143.7M in November 2026 by selling 41.1M new shares at $3.50, on top of a $500M shelf registration filed in March 2026.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 2.4/5. Strongest: CEO track record (3/5: Restructured to focus on lead programs; first in-body dosing achieved).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is buybacks (1/5: None).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Q4 2026 results (Mar 4, 2027): Cash runway extended by partnerships. Initial Wilson disease and AATD data (in vivo prime editing) (second half of 2027): Clean, strong editing data proves the platform and attracts a partner.</li>
+<li class="bear"><b>Bear:</b> Q4 2026 results: Larger-than-expected share sale. Initial Wilson disease and AATD data (in vivo prime editing): Low editing efficiency or safety issues.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bear has the stronger evidence</b> (0 topics favor the bull, 4 topics the bear, 3 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-even">Even</span></td><td>Revenue growth 244% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $0.00 vs price $4.07; peer verdict not meaningful</td></tr><tr><td>Business quality</td><td><span class="edge e-even">Even</span></td><td>Moat 2.8/5, stable</td></tr><tr><td>Risks</td><td><span class="edge e-even">Even</span></td><td>Forensic score 5/10</td></tr><tr><td>Financials</td><td><span class="edge e-bear">Bear</span></td><td>Free cash flow −$159M; net cash −$49M</td></tr><tr><td>Management</td><td><span class="edge e-bear">Bear</span></td><td>Leadership 2.4/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-bear">Bear</span></td><td>2 high-impact events in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Whether the business can reach the scale in our forecast at all: the DCF base is about $0 across every discount rate we tested. The key assumption behind the current price: Prime editing works safely in patients.</li>
+<li><b>What to verify next:</b> In the next report: Wilson disease and AATD initial data (2027). The cash flow flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q4 2026 results (our Mar 4, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="VRT"><h2>Vertiv Holdings Co <span class="sym">VRT</span></h2><p class="theme">AI data center infrastructure</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Doubling orders turn into 40% or more revenue growth in 2027 with margins approaching 27%, restoring the stock toward prior highs. Key drivers: Orders more than doubling feed 2027 revenue; Liquid cooling and high-voltage power content per rack rising; Margin expansion from scale.</li>
+<li class="bear"><b>Bear analyst:</b> An AI capex pause or digestion period cuts orders, and the stock de-rates to industrial averages. Key risks: Dependence on hyperscaler capex cycles; Competition from Schneider and Eaton; Supply chain and tariff costs.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 61% over the last four quarters versus the four before, to $13.1B. Main driver: Orders more than doubling feed 2027 revenue.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 25% to 10% by year 5, and the bear case starts at 5%. Main risk: Dependence on hyperscaler capex cycles.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks fair: Vertiv trades at a modest premium to Eaton, Schneider, ABB and Trane on EV/revenue (5.0x vs 3.9x) and in line on EV/EBITDA (21x vs 20x) and P/E (31x vs 30x), but it is growing far faster (about 61% vs 16%) and has a cheaper price/free cash flow (21x vs 29x). Consensus forward P/E was about 40x in August. Growth-adjusted, it looks reasonable. Our DCF bull case is $221 per share against $177 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $117 per share, -34% versus the price, and buying today would earn about 9.6% a year if it plays out, against the 12.5% required. The bear case is $44.74. What could compress the multiple: AI capex slowdown, pricing pressure from hyperscalers.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 4.0/5 with an expanding trend. Strongest sources: brand (4/5: Leading data center power and cooling brand) and switching costs (4/5). Key advantage: End-to-end power plus cooling portfolio for AI data centers.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and regulation (1/5). Biggest threat: Schneider, Eaton and ABB compete across the same stack. Vertiv&#x27;s operating margin (about 20%) beats Eaton (17%), Schneider (17.5%) and ABB (17.6%) on TTM data, a sign of pricing power in its niche.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 2/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is revenue quality (severity 3/5): Inventory is building faster than sales: days of inventory rose from 79 to 112 (2025-09-30 to 2026-09-30). Also: insider activity (3/5): About $130M of open-market insider sales over 12 months with no purchases; trackers class roughly 85% as discretionary (directors Fradin about $51M, Monser about $26M, Reinemund about $25M).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $3.1B over four quarters with a 20% operating margin; cash of $3.7B against debt of $3.4B.</li>
+<li class="bear"><b>Bear:</b> The weak spot is not the balance sheet but whether the 20% operating margin holds through a downturn.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.7/5. Strongest: CEO track record (5/5: Margins and orders surged under his leadership; orders more than doubled).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is buybacks (2/5: No buybacks over four quarters).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Results: Q4 2026 and 2027 guidance (Feb 17, 2027): Orders keep growing and 2027 guidance implies 25%+ growth.</li>
+<li class="bear"><b>Bear:</b> Results: Q4 2026 and 2027 guidance: Orders slow (AI capex digestion) or margins disappoint.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bull has the stronger evidence</b> (5 topics favor the bull, 0 topics the bear, 2 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bull">Bull</span></td><td>Revenue growth 61% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-even">Even</span></td><td>DCF base $117 vs price $177; peer verdict fair</td></tr><tr><td>Business quality</td><td><span class="edge e-bull">Bull</span></td><td>Moat 4.0/5, expanding</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 2/10</td></tr><tr><td>Financials</td><td><span class="edge e-bull">Bull</span></td><td>Free cash flow $3.1B; net cash $355M</td></tr><tr><td>Management</td><td><span class="edge e-bull">Bull</span></td><td>Leadership 3.7/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>1 high-impact event in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $95.01 to $150 per share across discount rates of 14.5% to 10.5%, and about 46% of the value comes after year 10. The key assumption behind the current price: AI data center spending keeps growing through 2027-2028.</li>
+<li><b>What to verify next:</b> In the next report: Q4 2026 organic orders. The revenue quality flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Results: Q4 2026 and 2027 guidance (our Feb 17, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="GLW"><h2>Corning Incorporated <span class="sym">GLW</span></h2><p class="theme">Optical fiber and materials</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Optical keeps growing 30% or more and Springboard targets are hit early, lifting margins and earnings. Key drivers: AI data center fiber demand; Springboard targets: $30 billion run rate by 2028 and $40 billion by 2030 [1]; Solar and US manufacturing.</li>
+<li class="bear"><b>Bear analyst:</b> Data center fiber orders slow after a stocking phase and the elevated multiple contracts. Key risks: Fiber demand tied to hyperscaler spending; Display and consumer electronics cyclicality; Large swings in the stock this year.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 18% over the last four quarters versus the four before, to $17.7B. Main driver: AI data center fiber demand.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 10% to 5% by year 5, and the bear case starts at 2%. Main risk: Fiber demand tied to hyperscaler spending.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks expensive: Corning trades at about 21x EV/EBITDA and 40x P/E, roughly double the fiber and cable peer median (12x and 19x: Prysmian, Fujikura, Sumitomo Electric, Amphenol), with slower growth (18% vs 38%) and similar margins. Investors are paying for its AI fiber contracts and materials franchise. Our DCF bull case is $77.98 per share against $103 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $41.89 per share, -59% versus the price, and buying today would earn about 6.3% a year if it plays out, against the 10.5% required. The bear case is $14.90. What could compress the multiple: Fiber capacity additions by Prysmian and Fujikura, AI capex cuts.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 4.2/5 with an expanding trend. Strongest sources: IP (5/5: Deep materials science patents and trade secrets) and brand (4/5). Key advantage: Materials science IP and manufacturing know-how built over decades.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and regulation (1/5). Biggest threat: Fiber capacity additions by Prysmian, Fujikura and Chinese makers. Corning&#x27;s operating margin (about 16%) is above Prysmian (8%) but below Fujikura (22%); Corning leads data center cable per MarketsandMarkets, in a market where the top five hold about 43% to 53%.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 1/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> Display and consumer electronics cyclicality remains the main risk.</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $2.5B over four quarters with a 16% operating margin; cash of $2.5B against debt of $9.2B.</li>
+<li class="bear"><b>Bear:</b> The weak spot is net debt of $6.6B.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.2/5. Strongest: CEO track record (4/5: Very long tenure; repositioned Corning toward optical fiber for AI).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is insider ownership (2/5: Executives own a small percentage).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Q4 2026 results (Jan 27, 2027): Core EPS at or above the $0.96–1.00 guide; optical growth stays strong.</li>
+<li class="bear"><b>Bear:</b> Q4 2026 results: Fiber orders slow after stocking.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: Balanced: neither side clearly wins</b> (2 topics favor the bull, 1 topic the bear, 4 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-even">Even</span></td><td>Revenue growth 18% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $41.89 vs price $103; peer verdict expensive</td></tr><tr><td>Business quality</td><td><span class="edge e-bull">Bull</span></td><td>Moat 4.2/5, expanding</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 1/10</td></tr><tr><td>Financials</td><td><span class="edge e-even">Even</span></td><td>Free cash flow $2.5B; net cash −$6.6B</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 3.2/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>1 high-impact event in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $31.31 to $59.63 per share across discount rates of 12.5% to 8.5%, and about 51% of the value comes after year 10. The key assumption behind the current price: Hyperscaler fiber contracts (Meta, Amazon and two others) drive multi-year growth.</li>
+<li><b>What to verify next:</b> In the next report: Optical Communications growth rate. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q4 2026 results (our Jan 27, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="FPS"><h2>Forgent Power Solutions, Inc. <span class="sym">FPS</span></h2><p class="theme">Electrical equipment</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Growth stays above 50% with expanding margins as capacity comes online; the governance discount narrows. Key drivers: Converting the $3 billion backlog; Capacity expansion; Pricing power during equipment shortages.</li>
+<li class="bear"><b>Bear analyst:</b> Order slowdown as shortages ease, plus continued selling by pre-IPO holders. Key risks: Governance: controlled company, dual-class, and TRA payments to legacy owners; Short public track record; Equipment shortages could ease and pricing soften.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 69% over the last four quarters versus the four before, to $1.6B. Main driver: Converting the $3 billion backlog.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 45% to 10% by year 5, and the bear case starts at 20%. Main risk: Governance: controlled company, dual-class, and TRA payments to legacy owners.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks expensive: Forgent trades at 49x P/E and 48x price/free cash flow versus a peer median of 28x and 23x (Eaton, Powell, Hubbell, Vertiv), with lower operating margins (14% vs 20%). EV/revenue is in line. Its growth (about 69%) is the main justification. Our DCF bull case is $34.00 per share against $22.39 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $15.04 per share, -33% versus the price, and buying today would earn about 10.4% a year if it plays out, against the 12.5% required. The bear case is $1.98. What could compress the multiple: Shortage easing as Eaton and others add capacity, more selling by the controlling owner.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 3.0/5 with a stable trend. Strongest sources: switching costs (3/5: Engineered-to-order gear specified into projects) and cost advantage (3/5). Key advantage: Speed of delivery during an electrical equipment shortage.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and data (1/5). Biggest threat: Large incumbents (Eaton, Schneider, Siemens, ABB) expanding capacity. Forgent&#x27;s operating margin (about 14%) is below Eaton (17%), Hubbell (20%) and Powell (22%), suggesting it competes mainly on availability rather than price.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 5/10. The serious flags are known and priced in, in our view.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is insider activity (severity 4/5): The controlling private-equity owner (Neos Partners) and other insiders sold about $650M of stock in 12 months, all discretionary, through the IPO, a March follow-on at $29.50 and open-market sales; the stock later traded near $21, below the follow-on price. Also: dilution (2/5): Shares outstanding rose 19% in about a year (to 275 million as of 2026-09-30).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $122M over four quarters with a 14% operating margin; cash of $200M against debt of $704M.</li>
+<li class="bear"><b>Bear:</b> The weak spots are net debt of $504M; dilution: shares outstanding rose 19% in about a year, to 275 million as of 2026-09-30.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 2.9/5. Strongest: CEO track record (4/5: Grew revenue about 89% with a $3B backlog).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is not convincingly, and the weakest area is capital allocation (2/5: Cash used to buy out pre-IPO owners (about $1.5B of repurchases) rather than lower debt for minority holders).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Q2 fiscal 2027 results (Feb 10, 2027): Q2 revenue at or above $560–590M with stable margins.</li>
+<li class="bear"><b>Bear:</b> Q2 fiscal 2027 results: Margins dip further; orders slow.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: Balanced: neither side clearly wins</b> (1 topic favor the bull, 1 topic the bear, 5 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bull">Bull</span></td><td>Revenue growth 69% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $15.04 vs price $22.39; peer verdict expensive</td></tr><tr><td>Business quality</td><td><span class="edge e-even">Even</span></td><td>Moat 3.0/5, stable</td></tr><tr><td>Risks</td><td><span class="edge e-even">Even</span></td><td>Forensic score 5/10</td></tr><tr><td>Financials</td><td><span class="edge e-even">Even</span></td><td>Free cash flow $122M; net cash −$504M</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 2.9/5; owner mindset: no</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>1 high-impact event in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $11.27 to $20.79 per share across discount rates of 14.5% to 10.5%, and about 51% of the value comes after year 10. The key assumption behind the current price: Electrical equipment shortages last for years.</li>
+<li><b>What to verify next:</b> In the next report: Quarterly backlog and book-to-bill. The insider activity flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q2 fiscal 2027 results (our Feb 10, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="AMTM"><h2>Amentum Holdings, Inc. <span class="sym">AMTM</span></h2><p class="theme">Government services</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Revenue returns to mid-single-digit growth from the $48 billion backlog while buybacks and deleveraging lift EPS. Key drivers: Free cash flow used for debt paydown and buybacks; Nuclear and space program wins; Margin improvement from merger synergies.</li>
+<li class="bear"><b>Bear analyst:</b> Contract losses or budget cuts reduce revenue and the stock stays a value trap. Key risks: Flat to slightly falling revenue; Government budget, shutdown and contract-recompete risk; Leverage.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue fell 2% over the last four quarters versus the four before, to $14.1B. Main driver: Free cash flow used for debt paydown and buybacks.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 2% to 3% by year 5, and the bear case starts at -3%. Main risk: Flat to slightly falling revenue.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks fair: Amentum looks cheap on sales (EV/revenue 0.7x vs 1.3x) and in line on EV/EBITDA (10x vs 11x), but its P/E (30x) is about double peers (14x) because amortization and interest reduce reported profit. Low margins (4%) and debt explain the sales discount. Our DCF bull case is $91.59 per share against $25.10 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $49.82 per share, +99% versus the price, and buying today would earn about 12.3% a year if it plays out, against the 8.5% required. The bear case is $23.04. What could compress the multiple: Contract losses, government budget cuts.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 3.4/5 with a stable trend. Strongest sources: scale (4/5: $14B revenue; large backlog) and regulation (4/5). Key advantage: Incumbency on long nuclear clean-up and defense programs.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and IP (1/5). Biggest threat: Recompete losses and budget cuts. Amentum&#x27;s operating margin (about 3.6%) trails Leidos (12%), SAIC (8%) and KBR (7%), reflecting a lower-margin mix of work.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 2/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is debt (severity 3/5): Net debt $3.37B is 6.7x operating cash flow ($505.0M TTM).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $474M over four quarters with a 4% operating margin; cash of $459M against debt of $3.8B.</li>
+<li class="bear"><b>Bear:</b> The weak spot is net debt of $3.4B.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.0/5. Strongest: communication style (4/5: Steady and shareholder-focused).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is insider ownership (2/5: Management owns a small stake).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Q1 fiscal 2027 results (Feb 3, 2027): Revenue near $3.15B and new contract wins.</li>
+<li class="bear"><b>Bear:</b> Q1 fiscal 2027 results: Contract losses or budget delays.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: Balanced: neither side clearly wins</b> (2 topics favor the bull, 1 topic the bear, 4 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bear">Bear</span></td><td>Revenue growth -2% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bull">Bull</span></td><td>DCF base $49.82 vs price $25.10; peer verdict fair</td></tr><tr><td>Business quality</td><td><span class="edge e-even">Even</span></td><td>Moat 3.4/5, stable</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 2/10</td></tr><tr><td>Financials</td><td><span class="edge e-even">Even</span></td><td>Free cash flow $474M; net cash −$3.4B</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 3.0/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>1 high-impact event in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $33.63 to $82.23 per share across discount rates of 10.5% to 6.5%, and about 58% of the value comes after year 10. The key assumption behind the current price: Backlog of about $48B converts steadily. Timing of this event, which has no confirmed date: Large contract recompetes.</li>
+<li><b>What to verify next:</b> In the next report: Q1 fiscal 2027 revenue near $3.15 billion. The debt flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q1 fiscal 2027 results (our Feb 3, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="APP"><h2>AppLovin Corporation <span class="sym">APP</span></h2><p class="theme">Ad tech</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Non-gaming advertisers scale quickly and growth stays above 40% into 2027, with cash flow funding big buybacks. Key drivers: Next-generation AXON models; Self-serve ad platform for e-commerce and non-gaming advertisers; Buybacks from very strong cash flow.</li>
+<li class="bear"><b>Bear analyst:</b> Regulatory action or a platform policy change disrupts targeting, and growth and the multiple both fall. Key risks: Short-seller and regulatory scrutiny of its data practices; Dependence on mobile gaming advertisers; Platform rules from Apple and Google.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 55% over the last four quarters versus the four before, to $7.6B. Main driver: Next-generation AXON models.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 30% to 12% by year 5, and the bear case starts at 10%. Main risk: Short-seller and regulatory scrutiny of its data practices.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks fair: AppLovin is expensive on sales (EV/revenue about 19x vs 7x) but its margins are extraordinary (78% operating vs 25% peer median). On profit-based measures it is close to fair: P/E 28x vs 21x, run-rate P/E 25x vs 44x, and price/free cash flow 29x vs 48x (Alphabet, Meta, Unity, The Trade Desk). Growth (about 55%) is above all peers. Our DCF bull case is $543 per share against $433 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $330 per share, -24% versus the price, and buying today would earn about 10.4% a year if it plays out, against the 12.5% required. The bear case is $134. What could compress the multiple: Class action or regulatory findings, slowing growth.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 4.8/5 with an expanding trend. Strongest sources: network effects (5/5: MAX mediation plus AppDiscovery: more apps bring more data and advertisers) and scale (5/5). Key advantage: Data network effect from MAX mediation feeding the AXON targeting engine.</li>
+<li class="bear"><b>Bear:</b> Weak spots are regulation (1/5) and brand (4/5). Biggest threat: Regulatory or legal action over data practices (class action, prior SEC inquiry). AppLovin&#x27;s operating margin (about 78%) far exceeds Meta (33%), Alphabet (33%) and Unity (-18%); Unity&#x27;s LevelPlay is a distant second in mediation.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 5/10. The serious flags are known and priced in, in our view.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is legal (severity 4/5): A securities class action was filed Sep 16, 2026 against AppLovin, its CEO and CFO (class period Feb 12 to Aug 5, 2026). An SEC inquiry into data-collection practices, prompted by a whistleblower and short-seller reports, was closed with no recommended action according to the CFO. Also: insider activity (3/5): 155 insider transactions in the three months to Mar 26, 2026 with virtually no buying, a pattern short sellers have highlighted.</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $4.9B over four quarters with a 78% operating margin; cash of $3.2B against debt of $3.5B.</li>
+<li class="bear"><b>Bear:</b> The weak spot is net debt of $342M.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.9/5. Strongest: CEO track record (5/5: Rebuilt the company around its AI ad engine; operating margin about 78%).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is mostly yes, and the weakest area is transparency (2/5: Securities class action (Sep 2026) and SEC inquiry into data practices; status reported differently by sources).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Q4 2026 results (Feb 11, 2027): Revenue ahead of guide and non-gaming advertisers keep growing. SEC probe into data-collection practices (still active as of Feb 2026) (2027): Probe closed with no action.</li>
+<li class="bear"><b>Bear:</b> Q4 2026 results: Growth slows or regulatory headlines weigh. SEC probe into data-collection practices (still active as of Feb 2026): Enforcement action or limits on targeting.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bull has the stronger evidence</b> (4 topics favor the bull, 0 topics the bear, 3 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bull">Bull</span></td><td>Revenue growth 55% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-even">Even</span></td><td>DCF base $330 vs price $433; peer verdict fair</td></tr><tr><td>Business quality</td><td><span class="edge e-bull">Bull</span></td><td>Moat 4.8/5, expanding</td></tr><tr><td>Risks</td><td><span class="edge e-even">Even</span></td><td>Forensic score 5/10</td></tr><tr><td>Financials</td><td><span class="edge e-bull">Bull</span></td><td>Free cash flow $4.9B; net cash −$342M</td></tr><tr><td>Management</td><td><span class="edge e-bull">Bull</span></td><td>Leadership 3.9/5; owner mindset: yes</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>2 high-impact events in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $268 to $423 per share across discount rates of 14.5% to 10.5%, and about 46% of the value comes after year 10. The key assumption behind the current price: E-commerce advertising scales like gaming did. Timing of this event, which has no confirmed date: SEC probe into data-collection practices (still active as of Feb 2026).</li>
+<li><b>What to verify next:</b> In the next report: Q4 2026 revenue against the guide. The legal flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q4 2026 results (our Feb 11, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="NAUT"><h2>Nautilus Biotechnology, Inc. <span class="sym">NAUT</span></h2><p class="theme">Life science tools</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Voyager launches in early 2027 with strong data that wins pharma customers and a partner. Key drivers: Successful Voyager launch with early-access customers; Tau and AKT1 proteoform assays (planned by mid-2027); Partnerships with pharma.</li>
+<li class="bear"><b>Bear analyst:</b> Further delays or weak performance data, forcing heavy dilution. Key risks: Launch delays have already happened; Funding: a raise is likely before the business can sustain itself; Customer adoption risk for a new technology.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> There is no meaningful revenue yet, so the case rests on future products. Main driver: Successful Voyager launch with early-access customers. (The base is still small, so percentages swing a lot.)</li>
+<li class="bear"><b>Bear:</b> Revenue is still a forecast: the base case needs $90M by year 5, and the bear case only $16M. Main risk: Launch delays have already happened.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Peer multiples are not meaningful here: No revenue yet; value depends on the delayed Voyager launch. Our DCF bull case is $5.93 per share against $2.38 today.</li>
+<li class="bear"><b>Bear:</b> Our DCF gives about $0 per share in the base case: the cash flows we can model do not cover the costs and dilution needed to get there, and even the bull case is only $5.93. What could compress the multiple: Further delays, dilution.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 2.2/5 with a shrinking trend. Strongest sources: IP (4/5: Single-molecule protein analysis patents) and brand (2/5). Key advantage: Potentially more complete protein measurement than existing tools.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and cost advantage (1/5). Biggest threat: Launch delays and funding. Nautilus has no revenue, while Thermo Fisher earns about 19% operating margins and already sells Olink proteomics; Seer and Quantum-Si are small but already on the market.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 5/10. The serious flags are known and priced in, in our view.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is cash flow (severity 4/5): Free cash flow was -$55.1M over the last 12 months against $86.6M of cash and short-term investments (about 1.6 years at this burn rate). Also: management language (3/5): Product launch pushed into 2027 (from the call review).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was −$55M over four quarters; cash of $87M against debt of $27M.</li>
+<li class="bear"><b>Bear:</b> The weak spot is cash burn of $55M a year.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.0/5. Strongest: transparency (4/5: Candid about delays; peer-reviewed science published).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is mostly yes, and the weakest area is buybacks (1/5: None (pre-revenue)).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Q4 2026 results (Feb 25, 2027): Voyager preorders announced on schedule. First Voyager instrument shipments (mid-2027); tau and AKT1 proteoform assays (Jun 2027): On-time shipments and early customer data.</li>
+<li class="bear"><b>Bear:</b> Q4 2026 results: Further delays; cash concerns. First Voyager instrument shipments (mid-2027); tau and AKT1 proteoform assays: Slip into late 2027.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bear has the stronger evidence</b> (0 topics favor the bull, 5 topics the bear, 2 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bear">Bear</span></td><td>No meaningful revenue yet</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $0.00 vs price $2.38; peer verdict not meaningful</td></tr><tr><td>Business quality</td><td><span class="edge e-bear">Bear</span></td><td>Moat 2.2/5, shrinking</td></tr><tr><td>Risks</td><td><span class="edge e-even">Even</span></td><td>Forensic score 5/10</td></tr><tr><td>Financials</td><td><span class="edge e-bear">Bear</span></td><td>Free cash flow −$55M; net cash $60M</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 3.0/5; owner mindset: yes</td></tr><tr><td>Catalysts</td><td><span class="edge e-bear">Bear</span></td><td>3 high-impact events in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Whether the business can reach the scale in our forecast at all: the DCF base is about $0 across every discount rate we tested. The key assumption behind the current price: Voyager launches in 2027 and wins adoption.</li>
+<li><b>What to verify next:</b> In the next report: Voyager commercial launch date. The cash flow flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q4 2026 results (our Feb 25, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="P"><h2>Everpure, Inc. <span class="sym">P</span></h2><p class="theme">Data storage</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Hyperscaler business scales faster than expected while enterprise subscriptions grow, lifting margins. Key drivers: Hyperscaler deals ramping into 2027-28; Subscription growth; AI data management software.</li>
+<li class="bear"><b>Bear analyst:</b> Hyperscaler orders slip and enterprise demand softens, compressing the multiple. Key risks: Hyperscaler deals can be lumpy and margin-dilutive; Competition from Dell, NetApp and VAST; NAND flash price swings.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 38% over the last four quarters versus the four before, to $4.3B. Main driver: Hyperscaler deals ramping into 2027-28.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 22% to 12% by year 5, and the bear case starts at 10%. Main risk: Hyperscaler deals can be lumpy and margin-dilutive.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks expensive: On GAAP numbers Everpure looks very expensive (P/E about 140x, EV/EBITDA about 90x) versus NetApp, Dell, HPE and IBM (13x to 23x), because heavy stock compensation and investment depress reported profit. EV/revenue of 8x is nearly triple peers, justified only partly by faster growth (about 38%) and a NetApp-like 70% gross margin. Our DCF bull case is $53.31 per share against $109 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $24.75 per share, -77% versus the price, and buying today would earn about 5.2% a year if it plays out, against the 13.0% required. The bear case is $6.85. What could compress the multiple: Hyperscaler orders slip, competition from Dell and NetApp.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 3.8/5 with an expanding trend. Strongest sources: brand (4/5: Strong enterprise storage brand) and switching costs (4/5). Key advantage: DirectFlash technology with better power and density than competitors.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and regulation (1/5). Biggest threat: Dell, NetApp and HPE bundle storage with servers. Everpure&#x27;s gross margin (about 70%) matches NetApp (71%) and far exceeds Dell (20%) and HPE (37%), but its operating margin (5%) is below NetApp (26%) as it invests in growth.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 2/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is revenue quality (severity 3/5): Receivables are growing faster than sales: days sales outstanding (DSO) rose from 56 days (2025-07-31) to 79 days (2026-07-31).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $128M over four quarters with a 5% operating margin; cash of $1.0B against debt of $225M.</li>
+<li class="bear"><b>Bear:</b> The weak spot is thin margins (5% operating) that leave little room for error.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.2/5. Strongest: guidance accuracy (5/5: Third straight raise).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is dilution (2/5: Stock pay about 13% of revenue).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Results: Q4 fiscal 2027 and fiscal 2028 guidance (Feb 24, 2027): Hyperscaler deployments on track; subscription growth holds.</li>
+<li class="bear"><b>Bear:</b> Results: Q4 fiscal 2027 and fiscal 2028 guidance: Hyperscaler timing slips.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bull has the stronger evidence</b> (4 topics favor the bull, 1 topic the bear, 2 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bull">Bull</span></td><td>Revenue growth 38% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $24.75 vs price $109; peer verdict expensive</td></tr><tr><td>Business quality</td><td><span class="edge e-bull">Bull</span></td><td>Moat 3.8/5, expanding</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 2/10</td></tr><tr><td>Financials</td><td><span class="edge e-bull">Bull</span></td><td>Free cash flow $128M; net cash $783M</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 3.2/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>1 high-impact event in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $20.37 to $31.29 per share across discount rates of 15.0% to 11.0%, and about 49% of the value comes after year 10. The key assumption behind the current price: Hyperscaler wins scale into a large new revenue stream.</li>
+<li><b>What to verify next:</b> In the next report: Q3 fiscal 2027 results. The revenue quality flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Results: Q4 fiscal 2027 and fiscal 2028 guidance (our Feb 24, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="QUCY"><h2>Quantum Cyber N.V. <span class="sym">QUCY</span></h2><p class="theme">Micro-cap: quantum, cyber and defense</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> A real defense or drone contract materializes and the company funds it without crushing dilution. Key drivers: Evidence of real contracts or revenue from the new strategy.</li>
+<li class="bear"><b>Bear analyst:</b> Cash runs out, heavy dilution or reverse split, possible delisting notice. Key risks: Very high dilution risk given low cash and ongoing losses; Strategy pivot with unproven execution; Short-seller allegations.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue fell 40% over the last four quarters versus the four before, to $2M. Main driver: Evidence of real contracts or revenue from the new strategy. (The base is still small, so percentages swing a lot.)</li>
+<li class="bear"><b>Bear:</b> Revenue is still a forecast: the base case needs $16M by year 5, and the bear case only $2M. Main risk: Very high dilution risk given low cash and ongoing losses.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Peer multiples are not meaningful here: Tiny revenue, large losses and control weaknesses; multiples don&#x27;t apply. Our DCF bull case is $0.78 per share against $0.80 today.</li>
+<li class="bear"><b>Bear:</b> Our DCF gives about $0 per share in the base case: the cash flows we can model do not cover the costs and dilution needed to get there, and even the bull case is only $0.78. What could compress the multiple: Dilution, governance issues.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 1.0/5 with a shrinking trend. Strongest sources: brand (1/5: New name, little recognition) and network effects (1/5). Key advantage: None identifiable yet.</li>
+<li class="bear"><b>Bear:</b> Weak spots are brand (1/5) and network effects (1/5). Biggest threat: Funding and dilution. Peers such as Unusual Machines, Red Cat and Ondas all have more revenue; none of them earns an operating profit.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 8/10. The serious flags are known and priced in, in our view.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is cash flow (severity 5/5): Free cash flow was -$17.1M over the last 12 months against $5.0M of cash and short-term investments (about 0.3 years at this burn rate). Also: dilution (5/5): Short seller White Diamond Research alleges the CEO invested about $6M for convertible equity representing about 477M shares and calls the stock a vehicle for insider sales; the company calls the report &quot;materially misleading&quot;. The CEO became the controlling shareholder via a private placement and has pledged an $8M unsecured funding commitment.</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was −$17M over four quarters; cash of $5M against debt of $0M.</li>
+<li class="bear"><b>Bear:</b> The weak spots are cash burn of $17M a year; dilution: short seller White Diamond Research alleges the CEO invested about $6M for convertible equity representing about 477M shares and calls the stock a vehicle for insider sales; the company calls the report &quot;materially misleading&quot;. The CEO became the controlling shareholder via a private placement and has pledged an $8M unsecured funding commitment.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 1.3/5. Strongest: guidance accuracy (2/5: No credible guidance).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is not convincingly, and the weakest area is CEO track record (1/5: Revenue tiny and not from the stated strategy).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Nasdaq listing compliance (share price under $1) (2027): Price recovers above $1.</li>
+<li class="bear"><b>Bear:</b> Nasdaq listing compliance (share price under $1): Reverse split or delisting notice.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bear has the stronger evidence</b> (0 topics favor the bull, 5 topics the bear, 2 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-even">Even</span></td><td>Revenue growth -40% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $0.00 vs price $0.80; peer verdict not meaningful</td></tr><tr><td>Business quality</td><td><span class="edge e-bear">Bear</span></td><td>Moat 1.0/5, shrinking</td></tr><tr><td>Risks</td><td><span class="edge e-bear">Bear</span></td><td>Forensic score 8/10</td></tr><tr><td>Financials</td><td><span class="edge e-bear">Bear</span></td><td>Free cash flow −$17M; net cash $5M</td></tr><tr><td>Management</td><td><span class="edge e-bear">Bear</span></td><td>Leadership 1.3/5; owner mindset: no</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>1 high-impact event in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Whether the business can reach the scale in our forecast at all: the DCF base is about $0 across every discount rate we tested. The key assumption behind the current price: The new drone strategy produces real revenue. Timing of this event, which has no confirmed date: Drone production contracts.</li>
+<li><b>What to verify next:</b> In the next report: Latest 6-K or 10-Q cash balance and share count. The cash flow flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="LEU"><h2>Centrus Energy Corp. <span class="sym">LEU</span></h2><p class="theme">Nuclear fuel</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Government and private funding arrive for a full-scale centrifuge plant, turning the backlog into a long growth runway. Key drivers: Funding and contracts for a large US enrichment build-out; Long-term LEU and HALEU contracts with utilities and reactor developers; Policy support for domestic fuel supply.</li>
+<li class="bear"><b>Bear analyst:</b> No HALEU funding, Russian supply disruptions and expensive financing for expansion. Key risks: Loss of DOE HALEU funding [2]; Reliance on Russian supply during the transition; Huge capital needs to build enrichment capacity.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue fell 26% over the last four quarters versus the four before, to $454M. Main driver: Funding and contracts for a large US enrichment build-out.</li>
+<li class="bear"><b>Bear:</b> Revenue is still a forecast: the base case needs $950M by year 5, and the bear case only $520M. Main risk: Loss of DOE HALEU funding [2].</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks cheap: On trailing numbers Centrus looks cheap (P/E 19x, EV/EBITDA about 5x) versus Cameco and BWX Technologies (66x and 39x medians), but its profit is lumpy (boosted by a one-time warrant gain) and revenue fell. The market values its HALEU and enrichment expansion option, which current earnings don&#x27;t capture. Our DCF bull case is $248 per share against $72.39 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $108 per share, +49% versus the price, and buying today would earn about 12.9% a year if it plays out, against the 9.5% required. The bear case is $34.34. What could compress the multiple: Loss of DOE HALEU backlog, dilution from convertibles.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 3.6/5 with an expanding trend. Strongest sources: regulation (5/5: Licensing and US policy against Russian uranium) and IP (4/5). Key advantage: Only operating US-owned HALEU production capability.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and data (1/5). Biggest threat: Dependence on DOE funding decisions. Centrus is far smaller than Urenco and Orano (both private or state-owned); listed peer Cameco has a 14% operating margin versus Centrus&#x27;s slightly negative margin.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 7/10. The serious flags are known and priced in, in our view.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is margins (severity 4/5): Negative gross margin (-19% in the quarter to 2026-09-30). Also: cash flow (4/5): Reported profit ($76.2M TTM) but operating cash flow was negative (-$59.5M).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was −$296M over four quarters with a -1% operating margin; cash of $2.2B against debt of $1.2B.</li>
+<li class="bear"><b>Bear:</b> The weak spots are cash burn of $296M a year; dilution: issued about $650M to $700M of convertible notes due 2032 in December 2025, which can convert into shares.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 2.8/5. Strongest: CEO track record (4/5: Shipped the first commercial centrifuge two months early; won a $900M DOE contract).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is buybacks (1/5: None).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Q4 2026 results (Feb 24, 2027): Deliveries and backlog conversion; expansion financing progress. Executing the $900M DOE HALEU task order (total value up to about $1.07B); first new commercial capacity by 2029 (2027): Faster expansion and new utility contracts.</li>
+<li class="bear"><b>Bear:</b> Q4 2026 results: Lumpy deliveries cause a revenue miss. Executing the $900M DOE HALEU task order (total value up to about $1.07B); first new commercial capacity by 2029: Funding delays; cost overruns.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: Balanced: neither side clearly wins</b> (3 topics favor the bull, 2 topics the bear, 2 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bear">Bear</span></td><td>Revenue growth -26% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bull">Bull</span></td><td>DCF base $108 vs price $72.39; peer verdict cheap</td></tr><tr><td>Business quality</td><td><span class="edge e-bull">Bull</span></td><td>Moat 3.6/5, expanding</td></tr><tr><td>Risks</td><td><span class="edge e-bear">Bear</span></td><td>Forensic score 7/10</td></tr><tr><td>Financials</td><td><span class="edge e-even">Even</span></td><td>Free cash flow −$296M; net cash $1.1B</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 2.8/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-bull">Bull</span></td><td>3 high-impact events in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $83.01 to $155 per share across discount rates of 11.5% to 7.5%. The key assumption behind the current price: DOE funds HALEU and US enrichment expansion. Timing of this event, which has no confirmed date: Federal budget for fiscal 2027 DOE programs.</li>
+<li><b>What to verify next:</b> In the next report: FY2027 DOE budget outcome. The margins flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q4 2026 results (our Feb 24, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="ZETA"><h2>Zeta Global Holdings Corp. <span class="sym">ZETA</span></h2><p class="theme">Marketing software</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Organic growth stays near 30% with expanding free cash flow, and the market values it like premium SaaS. Key drivers: Athena AI agent adoption; Cross-selling into acquired customer bases; Margin expansion toward its Rule of 40-plus goals.</li>
+<li class="bear"><b>Bear analyst:</b> A macro ad-spending slowdown or privacy rules hit usage revenue, and the multiple contracts. Key risks: Acquisitions flatter headline growth; Data privacy regulation; Concentration in large enterprise customers.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 46% over the last four quarters versus the four before, to $1.7B. Main driver: Athena AI agent adoption.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 22% to 12% by year 5, and the bear case starts at 10%. Main risk: Acquisitions flatter headline growth.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks expensive: On GAAP numbers Zeta is very expensive (P/E about 210x, EV/EBITDA about 47x) versus Salesforce, Adobe, Braze and The Trade Desk (EV/EBITDA median about 9x), because stock compensation absorbs most profit. On adjusted earnings it trades nearer 28x forward (Koala Gains, Oct 2026). It is growing faster (about 46%) than peers. Our DCF bull case is $30.65 per share against $34.59 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $17.26 per share, -50% versus the price, and buying today would earn about 8.4% a year if it plays out, against the 13.0% required. The bear case is $6.93. What could compress the multiple: Growth slowdown, renewed short-seller attention.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 3.2/5 with a stable trend. Strongest sources: data (4/5: Large proprietary consumer data set) and switching costs (3/5). Key advantage: Proprietary consumer data set plus AI tools.</li>
+<li class="bear"><b>Bear:</b> Weak spots are regulation (1/5) and brand (2/5). Biggest threat: Salesforce and Adobe bundles. Zeta&#x27;s gross margin (about 60%) is below Salesforce (77%), Adobe (89%) and Braze (66%), and its operating margin (5%) trails the leaders.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 1/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is accounting (severity 2/5): Two November 2024 short reports alleged a &quot;round-trip&quot; arrangement with Kubient; Zeta published a rebuttal and insiders bought stock afterwards. A related class action was sought; status unknown.</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $236M over four quarters with a 5% operating margin; cash of $340M against debt of $244M.</li>
+<li class="bear"><b>Bear:</b> The weak spot is thin margins (5% operating) that leave little room for error.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.1/5. Strongest: CEO track record (4/5: Built a profitable marketing-data platform; organic growth accelerating).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is dilution (2/5: Stock pay about 12% of revenue (down from higher levels)).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Results: Q4 2026 and 2027 guidance (Feb 24, 2027): Organic growth near 25% and higher free cash flow.</li>
+<li class="bear"><b>Bear:</b> Results: Q4 2026 and 2027 guidance: Organic growth slows; ad budgets cut.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bull has the stronger evidence</b> (3 topics favor the bull, 1 topic the bear, 3 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bull">Bull</span></td><td>Revenue growth 46% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $17.26 vs price $34.59; peer verdict expensive</td></tr><tr><td>Business quality</td><td><span class="edge e-even">Even</span></td><td>Moat 3.2/5, stable</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 1/10</td></tr><tr><td>Financials</td><td><span class="edge e-bull">Bull</span></td><td>Free cash flow $236M; net cash $96M</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 3.1/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>1 high-impact event in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $14.05 to $22.05 per share across discount rates of 15.0% to 11.0%, and about 47% of the value comes after year 10. The key assumption behind the current price: Growth stays above 25% with rising adjusted margins.</li>
+<li><b>What to verify next:</b> In the next report: Organic growth excluding acquisitions. The accounting flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Results: Q4 2026 and 2027 guidance (our Feb 24, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="OSCR"><h2>Oscar Health, Inc. <span class="sym">OSCR</span></h2><p class="theme">Health insurance</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Enrollment holds despite policy changes, MLR stays near 81%, and earnings grow in 2027. Key drivers: 2027 premium increases of about 14%; Admin cost efficiency from technology; ICHRA growth.</li>
+<li class="bear"><b>Bear analyst:</b> Subsidy changes shrink the ACA market and sicker members remain, pushing MLR back toward 88%. Key risks: ACA subsidy policy changes could cut enrollment; Risk adjustment estimates can reverse; Medical cost spikes.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 72% over the last four quarters versus the four before, to $17.5B. Main driver: 2027 premium increases of about 14%.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 3% to 6% by year 5, and the bear case starts at -15%. Main risk: ACA subsidy policy changes could cut enrollment.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks cheap: Oscar trades at about 8x P/E, well below UnitedHealth, Elevance, Centene and Molina (P/E median about 19x), with much faster revenue growth (about 72%). Policy risk (ACA subsidies) is the reason for the discount. Our DCF bull case is $52.43 per share against $23.63 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $27.31 per share, +16% versus the price, and buying today would earn about 11.8% a year if it plays out, against the 10.5% required. The bear case is $7.73. What could compress the multiple: Subsidy cuts, risk-adjustment surprises, rising medical costs.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 3.2/5 with an expanding trend. Strongest sources: scale (4/5: Market share in its footprint rose from 17% to 30%) and brand (3/5). Key advantage: Cost-efficient tech platform in the ACA niche.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and IP (1/5). Biggest threat: ACA subsidy policy. Oscar&#x27;s operating margin is similar in scale to Centene (about 1%) and Molina (1%) on thin insurance economics, below UnitedHealth (5%).</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 2/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is customer concentration (severity 3/5): Revenue depends on the ACA individual market and federal subsidies; risk-adjustment transfers are a large, estimate-driven accrual. Also: dilution (2/5): Shares outstanding rose 19% in about a year (to 311 million as of 2026-09-30).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $4.1B over four quarters; cash of $7.5B against debt of $432M.</li>
+<li class="bear"><b>Bear:</b> The weak spot is dilution: shares outstanding rose 19% in about a year, to 311 million as of 2026-09-30.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.2/5. Strongest: CEO track record (5/5: Turned Oscar from heavy losses to its &quot;strongest year&quot;).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is mostly yes, and the weakest area is buybacks (1/5: None).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> ACA open enrollment for 2027 coverage ends (federal exchange; benchmark premiums up about 42% since 2025) (Jan 15, 2027): Enrollment holds better than feared. Results: Q4 2026, 2027 enrollment and guidance (Feb 5, 2027): Enrollment holds despite higher premiums; medical cost ratio near 81%.</li>
+<li class="bear"><b>Bear:</b> ACA open enrollment for 2027 coverage ends (federal exchange; benchmark premiums up about 42% since 2025): Big enrollment losses as subsidies are smaller. Results: Q4 2026, 2027 enrollment and guidance: Enrollment falls sharply; sicker members raise costs.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bull has the stronger evidence</b> (6 topics favor the bull, 0 topics the bear, 1 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bull">Bull</span></td><td>Revenue growth 72% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bull">Bull</span></td><td>DCF base $27.31 vs price $23.63; peer verdict cheap</td></tr><tr><td>Business quality</td><td><span class="edge e-bull">Bull</span></td><td>Moat 3.2/5, expanding</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 2/10</td></tr><tr><td>Financials</td><td><span class="edge e-bull">Bull</span></td><td>Free cash flow $4.1B; net cash $7.1B</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 3.2/5; owner mindset: yes</td></tr><tr><td>Catalysts</td><td><span class="edge e-bull">Bull</span></td><td>3 high-impact events in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $21.84 to $36.45 per share across discount rates of 12.5% to 8.5%, and about 48% of the value comes after year 10. The key assumption behind the current price: ACA subsidies are not cut sharply. Timing of this event, which has no confirmed date: Congress debate on ACA premium tax credits.</li>
+<li><b>What to verify next:</b> In the next report: 2027 ACA open-enrollment numbers. The customer concentration flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Results: Q4 2026, 2027 enrollment and guidance (our Feb 5, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="MRVL"><h2>Marvell Technology, Inc. <span class="sym">MRVL</span></h2><p class="theme">AI semiconductors</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> The fiscal 2028 outlook is beaten, custom silicon triples as planned, and the Lumentum deal creates an optical leader. Key drivers: 1.6T optical ramp; Custom XPU programs including a new Tier 1 customer; Lumentum combination adding lasers and optical modules.</li>
+<li class="bear"><b>Bear analyst:</b> A hyperscaler shifts programs to Broadcom or in-house teams, and the deal dilutes shareholders while the integration distracts. Key risks: Customer concentration (a few hyperscalers); Integration and dilution from a very large all-stock deal; Custom silicon programs can be won or lost per generation.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 37% over the last four quarters versus the four before, to $9.5B. Main driver: 1.6T optical ramp.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 30% to 12% by year 5, and the bear case starts at 10%. Main risk: Customer concentration (a few hyperscalers).</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks fair: Marvell trades below peers on EV/revenue (14x vs 17x) and EV/EBITDA (28x vs 46x: Broadcom, Credo, Astera Labs, AMD), and in line on P/E (50x vs 57x), but its margins (17% operating) are far lower than Broadcom (49%). Run-rate P/E (about 108x) is high because the latest quarter had charges. Our DCF bull case is $119 per share against $156 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $65.11 per share, -58% versus the price, and buying today would earn about 7.7% a year if it plays out, against the 13.0% required. The bear case is $24.50. What could compress the multiple: Losing a hyperscaler program, Broadcom pricing pressure.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 4.0/5 with a stable trend. Strongest sources: IP (5/5: Optical DSP and SerDes IP) and switching costs (4/5). Key advantage: Leading optical DSP technology for 800G and 1.6T links.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and regulation (2/5). Biggest threat: Broadcom&#x27;s larger share and scale. Marvell&#x27;s operating margin (about 17%) is far below Broadcom (49%) and Astera Labs (26%) and below Credo (32%), reflecting lower pricing power in custom silicon.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 2/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is insider activity (severity 3/5): Insiders sold about $632M of shares in three months (TipRanks data); the outgoing CFO filed to sell close to half his holding; the CEO&#x27;s sales were under a plan. Also: customer concentration (3/5): Custom AI chip revenue depends on a few hyperscalers, with Amazon&#x27;s Trainium program central.</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $1.7B over four quarters with a 17% operating margin; cash of $3.9B against debt of $5.3B.</li>
+<li class="bear"><b>Bear:</b> The weak spot is net debt of $1.4B.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.1/5. Strongest: CEO track record (4/5: Repositioned Marvell around data center and custom AI chips).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is acquisitions (2/5: The all-stock Lumentum deal gives up about a third of the company).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Q4 fiscal 2027 results (Mar 4, 2027): Revenue at or above the $3.9B guide; custom chip ramps on track. Marvell and Lumentum shareholder votes on the $115B all-stock merger (first half of 2027): Strong approval; investors embrace the optical strategy.</li>
+<li class="bear"><b>Bear:</b> Q4 fiscal 2027 results: Custom programs slip to Broadcom or in-house teams. Marvell and Lumentum shareholder votes on the $115B all-stock merger: Vote opposition or a lower share price that changes deal value.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bull has the stronger evidence</b> (3 topics favor the bull, 1 topic the bear, 3 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bull">Bull</span></td><td>Revenue growth 37% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $65.11 vs price $156; peer verdict fair</td></tr><tr><td>Business quality</td><td><span class="edge e-bull">Bull</span></td><td>Moat 4.0/5, stable</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 2/10</td></tr><tr><td>Financials</td><td><span class="edge e-even">Even</span></td><td>Free cash flow $1.7B; net cash −$1.4B</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 3.1/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>2 high-impact events in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $52.67 to $83.68 per share across discount rates of 15.0% to 11.0%, and about 46% of the value comes after year 10. The key assumption behind the current price: Custom AI chip revenue grows strongly into fiscal 2028.</li>
+<li><b>What to verify next:</b> In the next report: Q4 fiscal 2027 against the $3.9 billion guide. The insider activity flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q4 fiscal 2027 results (our Mar 4, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="LMT"><h2>Lockheed Martin Corporation <span class="sym">LMT</span></h2><p class="theme">Defense</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Missile demand and backlog conversion drive mid-to-high single-digit growth while F-35 terms are settled favourably. Key drivers: Missile production ramps; Golden Dome and other missile-defense programs; International F-35 and munitions demand.</li>
+<li class="bear"><b>Bear analyst:</b> F-35 funding gaps and new program charges cut earnings and cash flow. Key risks: F-35 contract funding and fixed-price program losses; US budget and continuing-resolution delays; Program charges have hit results in past years.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 11% over the last four quarters versus the four before, to $79.1B. Main driver: Missile production ramps.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 4% to 4% by year 5, and the bear case starts at 1%. Main risk: F-35 contract funding and fixed-price program losses.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks fair: Lockheed trades slightly below RTX, Northrop, General Dynamics and L3Harris on every measure (P/E 22x vs 23x, EV/EBITDA 14x vs 16x, price/free cash flow 17x vs 19x), with similar margins and growth. The small discount reflects F-35 program charges and fixed-price risk. Our DCF bull case is $1,192 per share against $607 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $655 per share, +8% versus the price, and buying today would earn about 7.8% a year if it plays out, against the 7.5% required. The bear case is $337. What could compress the multiple: Program charges, budget delays.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 4.8/5 with a stable trend. Strongest sources: switching costs (5/5: Decades-long platforms (F-35) with sustainment) and scale (5/5). Key advantage: Incumbency on multi-decade platforms such as F-35.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and data (2/5). Biggest threat: Fixed-price program charges. Lockheed&#x27;s operating margin (about 12%) is similar to RTX (12%) and above General Dynamics (10%) and Northrop (11%).</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 1/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is customer concentration (severity 2/5): The US government is the dominant customer; F-35 Lot 20 funding timing affects cash flow (from the call review).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $8.4B over four quarters with a 12% operating margin; cash of $6.0B against debt of $20.5B.</li>
+<li class="bear"><b>Bear:</b> The weak spot is net debt of $14.5B.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 3.3/5. Strongest: dilution (5/5: Minimal dilution).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is insider ownership (2/5: Executives own a small percentage).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Results: Q4 2026 and 2027 guidance (Jan 26, 2027): 2027 guidance shows steady growth and no new program charges. F-35 multiyear production contract (10-year framework; formal award needs multiyear authority and funding) (2027): Contract award removes uncertainty.</li>
+<li class="bear"><b>Bear:</b> Results: Q4 2026 and 2027 guidance: New charges on fixed-price programs. F-35 multiyear production contract (10-year framework; formal award needs multiyear authority and funding): Funding delays; Lot 20 stays undefinitized.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bull has the stronger evidence</b> (4 topics favor the bull, 0 topics the bear, 3 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-even">Even</span></td><td>Revenue growth 11% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-even">Even</span></td><td>DCF base $655 vs price $607; peer verdict fair</td></tr><tr><td>Business quality</td><td><span class="edge e-bull">Bull</span></td><td>Moat 4.8/5, stable</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 1/10</td></tr><tr><td>Financials</td><td><span class="edge e-bull">Bull</span></td><td>Free cash flow $8.4B; net cash −$14.5B</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 3.3/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-bull">Bull</span></td><td>2 high-impact events in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $448 to $1,138 per share across discount rates of 9.5% to 5.5%, and about 63% of the value comes after year 10. The key assumption behind the current price: Defense budgets stay elevated. Timing of this event, which has no confirmed date: F-35 multiyear production contract (10-year framework; formal award needs multiyear authority and funding).</li>
+<li><b>What to verify next:</b> In the next report: F-35 Lot 20+ contract settlement. The customer concentration flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Results: Q4 2026 and 2027 guidance (our Jan 26, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="SLS"><h2>SELLAS Life Sciences Group, Inc. <span class="sym">SLS</span></h2><p class="theme">Cancer vaccine biotech</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> The FDA accepts the BLA with priority review, approval comes in 2027, and a larger partner commercializes GPS. Key drivers: BLA submission and FDA acceptance; Partnership or acquisition interest; Full data presentation at a medical meeting.</li>
+<li class="bear"><b>Bear analyst:</b> The FDA requires another trial or questions the data, and the valuation falls back sharply. Key risks: A small trial (126 patients) with p=0.035 may face FDA scrutiny; Commercial launch costs and execution for a small company; Likely equity raise to fund launch.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> There is no meaningful revenue yet, so the case rests on future products. Main driver: BLA submission and FDA acceptance.</li>
+<li class="bear"><b>Bear:</b> Revenue is still a forecast: the base case needs $150M by year 5, and the bear case only $0M. Main risk: A small trial (126 patients) with p=0.035 may face FDA scrutiny.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Peer multiples are not meaningful here: No revenue; value rests on approval of galinpepimut-S. Our DCF bull case is $7.08 per share against $14.48 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $1.53 per share, -89% versus the price, and buying today would earn about 4.1% a year if it plays out, against the 12.0% required. The bear case is $0.13. What could compress the multiple: Regulatory delay, dilution.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 2.2/5 with an expanding trend. Strongest sources: IP (4/5: Patents on galinpepimut-S) and regulation (3/5). Key advantage: Phase 3 survival benefit in a niche with few maintenance options.</li>
+<li class="bear"><b>Bear:</b> Weak spots are brand (1/5) and network effects (1/5). Biggest threat: Regulatory review outcome. SELLAS has no revenue; AML competitors Syndax and Kura already sell or are near selling menin inhibitors.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 5/10. The serious flags are known and priced in, in our view.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is dilution (severity 4/5): Shares outstanding rose 63% in about a year (to 204 million as of 2026-09-30).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was −$27M over four quarters; cash of $135M against debt of $1M.</li>
+<li class="bear"><b>Bear:</b> The weak spots are cash burn of $27M a year; dilution: shares outstanding rose 63% in about a year, to 204 million as of 2026-09-30.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 2.6/5. Strongest: CEO track record (4/5: Delivered a positive Phase 3 trial (REGAL)).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is buybacks (1/5: None).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> FDA meeting on an accelerated filing strategy for galinpepimut-S (GPS) in AML (Q1 2027): FDA agrees the REGAL data support a filing. BLA submission for GPS (first half of 2027): Filing accepted, possibly with priority review.</li>
+<li class="bear"><b>Bear:</b> FDA meeting on an accelerated filing strategy for galinpepimut-S (GPS) in AML: FDA asks for more data. BLA submission for GPS: Delay or refusal to file.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bear has the stronger evidence</b> (0 topics favor the bull, 4 topics the bear, 3 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bear">Bear</span></td><td>No meaningful revenue yet</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $1.53 vs price $14.48; peer verdict not meaningful</td></tr><tr><td>Business quality</td><td><span class="edge e-bear">Bear</span></td><td>Moat 2.2/5, expanding</td></tr><tr><td>Risks</td><td><span class="edge e-even">Even</span></td><td>Forensic score 5/10</td></tr><tr><td>Financials</td><td><span class="edge e-even">Even</span></td><td>Free cash flow −$27M; net cash $134M</td></tr><tr><td>Management</td><td><span class="edge e-bear">Bear</span></td><td>Leadership 2.6/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>2 high-impact events in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $1.16 to $2.13 per share across discount rates of 14.0% to 10.0%. The key assumption behind the current price: Regulatory approval after positive Phase 3 data. Timing of this event, which has no confirmed date: Full REGAL data at a medical meeting (possibly EHA in June).</li>
+<li><b>What to verify next:</b> In the next report: FDA meeting outcome. The dilution flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q4 2026 results (our Mar 12, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="NVTS"><h2>Navitas Semiconductor Corporation <span class="sym">NVTS</span></h2><p class="theme">Power semiconductors</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> 800V architecture adoption ramps in 2027-28 and Navitas wins meaningful share, so revenue grows severalfold. Key drivers: 800V AI data center design wins turning into volume; US-made GaN supply; Grid and energy infrastructure products.</li>
+<li class="bear"><b>Bear analyst:</b> Larger rivals win the 800V sockets, and the company keeps burning cash with little growth. Key risks: Revenue is tiny relative to valuation; Design wins may take years to ramp; Big competitors with far more scale.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 38% over the last four quarters versus the four before, to $40M. Main driver: 800V AI data center design wins turning into volume. (The base is still small, so percentages swing a lot.)</li>
+<li class="bear"><b>Bear:</b> Revenue is still a forecast: the base case needs $300M by year 5, and the bear case only $65M. Main risk: Revenue is tiny relative to valuation.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks expensive: EV/revenue of about 30x is roughly eight times Infineon, onsemi and Power Integrations (about 4x). Revenue roughly halved in 2025 (from $83M to $46M) and is only now recovering (+38% year on year in the September quarter, from a low base), while operating losses are larger than revenue. The price reflects hopes for AI data center power chips, not current results. Our DCF bull case is $4.77 per share against $6.96 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $2.12 per share, -70% versus the price, and buying today would earn about 5.5% a year if it plays out, against the 13.0% required. The bear case is $0.43. What could compress the multiple: Design wins slip or go to larger rivals (Infineon, onsemi, Texas Instruments).</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 2.2/5 with a shrinking trend. Strongest sources: IP (3/5: GaN IC patents) and brand (2/5). Key advantage: Early GaN integration know-how.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and cost advantage (1/5). Biggest threat: Infineon, onsemi, TI and Innoscience have far more scale. Navitas has about $40M of revenue versus Infineon (EUR 15.6B) and onsemi ($6.4B); its operating margin is deeply negative versus 15% to 19% for those leaders.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 5/10. The serious flags are known and priced in, in our view.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is dilution (severity 4/5): Stock-based compensation is 88% of revenue ($35.7M TTM).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was −$76M over four quarters; cash of $531M against debt of $7M.</li>
+<li class="bear"><b>Bear:</b> The weak spots are cash burn of $76M a year; dilution: stock-based compensation is 88% of revenue, $35.7M TTM.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 2.0/5. Strongest: guidance accuracy (3/5: Recent quarters met lowered expectations).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is not convincingly, and the weakest area is buybacks (1/5: None).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Q4 2026 results (Feb 25, 2027): AI data center revenue grows as a share of sales. Nvidia GTC 2027: timing of 800V data center power architecture (Mar 15, 2027): Navitas named in 800V designs.</li>
+<li class="bear"><b>Bear:</b> Q4 2026 results: Revenue miss; continued heavy losses. Nvidia GTC 2027: timing of 800V data center power architecture: Larger rivals win the sockets.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bear has the stronger evidence</b> (0 topics favor the bull, 3 topics the bear, 4 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-even">Even</span></td><td>Revenue growth 38% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $2.12 vs price $6.96; peer verdict expensive</td></tr><tr><td>Business quality</td><td><span class="edge e-bear">Bear</span></td><td>Moat 2.2/5, shrinking</td></tr><tr><td>Risks</td><td><span class="edge e-even">Even</span></td><td>Forensic score 5/10</td></tr><tr><td>Financials</td><td><span class="edge e-even">Even</span></td><td>Free cash flow −$76M; net cash $525M</td></tr><tr><td>Management</td><td><span class="edge e-bear">Bear</span></td><td>Leadership 2.0/5; owner mindset: no</td></tr><tr><td>Catalysts</td><td><span class="edge e-even">Even</span></td><td>2 high-impact events in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $1.89 to $2.50 per share across discount rates of 15.0% to 11.0%. The key assumption behind the current price: 800V data center GaN and SiC products ramp meaningfully in 2027-2028.</li>
+<li><b>What to verify next:</b> In the next report: AI infrastructure revenue share. The dilution flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Q4 2026 results (our Feb 25, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="ALB"><h2>Albemarle Corporation <span class="sym">ALB</span></h2><p class="theme">Lithium</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Lithium prices rise toward $30/kg and Albemarle earns far more with low capex. Key drivers: Lithium price level; Volume growth from existing projects; Cost cuts and lower capex.</li>
+<li class="bear"><b>Bear analyst:</b> Prices fall back toward $10/kg and earnings collapse again. Key risks: Lithium price volatility; EV demand slowdowns; Chinese supply.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 19% over the last four quarters versus the four before, to $6.2B. Main driver: Lithium price level.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 5% to 4% by year 5, and the bear case starts at -15%. Main risk: Lithium price volatility.</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks fair: Albemarle trades near peers on EV/EBITDA (5.6x vs 5.1x) and below on price/free cash flow (6x vs 16x), but its P/E (18x) is above SQM, Ganfeng and Mineral Resources because its margins are lower. Lithium stocks swing with prices, so trailing multiples mislead. Our DCF bull case is $282 per share against $80.57 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $111 per share, +37% versus the price, and buying today would earn about 13.1% a year if it plays out, against the 10.0% required. The bear case is $39.47. What could compress the multiple: New Chinese and African supply, price relapse.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 3.4/5 with a stable trend. Strongest sources: cost advantage (4/5: Chilean brine is among the lowest-cost lithium) and scale (4/5). Key advantage: Low-cost Chilean brine assets.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and data (1/5). Biggest threat: Lithium price volatility and Chinese supply. Albemarle&#x27;s operating margin (about 16%) is below SQM (42%), PLS (29%) and Ganfeng (19%) in the recent recovery.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 2/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> The biggest concern is margins (severity 3/5): Gross margin fell from about 34% to 19% quarter over quarter, and the company guided Q4 lower (from the call review).</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $1.4B over four quarters with a 16% operating margin; cash of $1.8B against debt of $1.9B.</li>
+<li class="bear"><b>Bear:</b> The weak spot is net debt of $35M.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 2.8/5. Strongest: CEO track record (3/5: Navigated a severe lithium price crash).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is partly, and the weakest area is buybacks (1/5: None).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Results: Q4 2026 and 2027 outlook (Feb 11, 2027): Volume growth and cost cuts protect margins. Lithium carbonate prices (monthly) (2027): Prices rise toward $30/kg.</li>
+<li class="bear"><b>Bear:</b> Results: Q4 2026 and 2027 outlook: Lithium price weakness; margin compression. Lithium carbonate prices (monthly): Prices fall toward $10/kg.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bull has the stronger evidence</b> (4 topics favor the bull, 0 topics the bear, 3 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-even">Even</span></td><td>Revenue growth 19% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bull">Bull</span></td><td>DCF base $111 vs price $80.57; peer verdict fair</td></tr><tr><td>Business quality</td><td><span class="edge e-even">Even</span></td><td>Moat 3.4/5, stable</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 2/10</td></tr><tr><td>Financials</td><td><span class="edge e-bull">Bull</span></td><td>Free cash flow $1.4B; net cash −$35M</td></tr><tr><td>Management</td><td><span class="edge e-even">Even</span></td><td>Leadership 2.8/5; owner mindset: partly</td></tr><tr><td>Catalysts</td><td><span class="edge e-bull">Bull</span></td><td>2 high-impact events in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $87.22 to $151 per share across discount rates of 12.0% to 8.0%, and about 50% of the value comes after year 10. The key assumption behind the current price: Lithium prices hold their 2026 recovery.</li>
+<li><b>What to verify next:</b> In the next report: Lithium carbonate prices. The margins flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Results: Q4 2026 and 2027 outlook (our Feb 11, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="LLY"><h2>Eli Lilly and Company <span class="sym">LLY</span></h2><p class="theme">Pharma: obesity and diabetes</p><p>A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.</p>
+<h3>Opening statements</h3>
+<ul class="deb">
+<li class="bull"><b>Bull analyst:</b> Obesity volumes keep compounding and oral drugs open new markets, with EPS growing more than 30% a year. Key drivers: Continued tirzepatide volume growth; Oral obesity pill launches; New uses and international expansion.</li>
+<li class="bear"><b>Bear analyst:</b> Price erosion and competition slow growth sharply, and the premium multiple compresses. Key risks: Falling prices per patient (-15% in Q3) [1]; Competition from Novo Nordisk and new entrants; Political pressure on drug pricing.</li>
+</ul>
+<h3>1. Growth</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Revenue grew 39% over the last four quarters versus the four before, to $86.5B. Main driver: Continued tirzepatide volume growth.</li>
+<li class="bear"><b>Bear:</b> Even our base case has growth fading from 20% to 6% by year 5, and the bear case starts at 8%. Main risk: Falling prices per patient (-15% in Q3) [1].</li>
+</ul>
+<h3>2. Valuation</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Versus peers, the stock looks expensive: Lilly trades at about 44x P/E, 27x EV/EBITDA and 104x price/free cash flow (heavy manufacturing capex), far above Novo Nordisk, Amgen, AstraZeneca and Pfizer (P/E median about 26x). Consensus forward P/E was about 35x in August. The premium reflects much faster growth (about 39% vs 6%) and the best margins in the group. Our DCF bull case is $2,328 per share against $1,369 today.</li>
+<li class="bear"><b>Bear:</b> The DCF base case is $1,089 per share, -20% versus the price, and buying today would earn about 6.6% a year if it plays out, against the 7.5% required. The bear case is $421. What could compress the multiple: Deeper price cuts, competitor pills, slower prescriptions.</li>
+</ul>
+<h3>3. Business quality</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Moat 5.0/5 with an expanding trend. Strongest sources: brand (5/5: Zepbound and Mounjaro are household names) and scale (5/5). Key advantage: Best-in-class obesity drugs with patents into the 2030s.</li>
+<li class="bear"><b>Bear:</b> Weak spots are network effects (1/5) and switching costs (3/5). Biggest threat: Price cuts and government pricing deals. Lilly&#x27;s operating margin (about 51%) exceeds Novo Nordisk (42%), Amgen (34%) and AstraZeneca (24%), and it has overtaken Novo in US obesity prescriptions.</li>
+</ul>
+<h3>4. Risks</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> The forensic red-flag score is 1/10 (low). No serious accounting or legal flags were found.</li>
+<li class="bear"><b>Bear:</b> Competition from Novo Nordisk and new entrants remains the main risk.</li>
+</ul>
+<h3>5. Financials</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Free cash flow was $11.7B over four quarters with a 51% operating margin; cash of $4.9B against debt of $49.5B.</li>
+<li class="bear"><b>Bear:</b> The weak spot is net debt of $44.6B.</li>
+</ul>
+<h3>6. Management</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> Leadership averages 4.1/5. Strongest: CEO track record (5/5: Built the leading obesity franchise; revenue up about 39%).</li>
+<li class="bear"><b>Bear:</b> Do they act like long-term owners? Our answer is mostly yes, and the weakest area is buybacks (3/5: About $5.8B over four quarters (under 1% of value)).</li>
+</ul>
+<h3>7. Upcoming catalysts</h3>
+<ul class="deb">
+<li class="bull"><b>Bull:</b> FDA approved Foundayo (orforglipron) for type 2 diabetes, adding to its April 2026 obesity approval (Dec 11, 2026): A second large market for the oral drug in 2027. Results: Q4 2026 and 2027 guidance (Feb 4, 2027): 2027 guidance shows continued 20%+ growth.</li>
+<li class="bear"><b>Bear:</b> FDA approved Foundayo (orforglipron) for type 2 diabetes, adding to its April 2026 obesity approval: Slow uptake against injectables. Results: Q4 2026 and 2027 guidance: Price cuts slow growth more than expected.</li>
+</ul>
+<h3>Judge&#x27;s summary</h3>
+<ul>
+<li><b>Verdict: The bull has the stronger evidence</b> (5 topics favor the bull, 1 topic the bear, 1 even).</li>
+</ul>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Topic</th><th>Edge</th><th>Deciding fact</th></tr></thead><tbody><tr><td>Growth</td><td><span class="edge e-bull">Bull</span></td><td>Revenue growth 39% (trailing 12 months)</td></tr><tr><td>Valuation</td><td><span class="edge e-bear">Bear</span></td><td>DCF base $1,089 vs price $1,369; peer verdict expensive</td></tr><tr><td>Business quality</td><td><span class="edge e-bull">Bull</span></td><td>Moat 5.0/5, expanding</td></tr><tr><td>Risks</td><td><span class="edge e-bull">Bull</span></td><td>Forensic score 1/10</td></tr><tr><td>Financials</td><td><span class="edge e-even">Even</span></td><td>Free cash flow $11.7B; net cash −$44.6B</td></tr><tr><td>Management</td><td><span class="edge e-bull">Bull</span></td><td>Leadership 4.1/5; owner mindset: yes</td></tr><tr><td>Catalysts</td><td><span class="edge e-bull">Bull</span></td><td>2 high-impact events in the next 12 months</td></tr></tbody></table></div>
+<ul>
+<li><b>What is uncertain:</b> Valuation is highly sensitive: the DCF base ranges from $743 to $1,900 per share across discount rates of 9.5% to 5.5%, and about 67% of the value comes after year 10. The key assumption behind the current price: Tirzepatide and oral obesity drugs keep growing 25%+ for years.</li>
+<li><b>What to verify next:</b> In the next report: 2027 guidance. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The confirmed date of this event: Results: Q4 2026 and 2027 guidance (our Feb 4, 2027 date is an estimate).</li>
+</ul>
+<h3>How to read this</h3>
+<p>The bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.</p><p class="top"><a href="#top">Back to top</a></p></section>
+
+<footer><p><b>Method and limits.</b> The analysts are fictional and argue only from facts and estimates already in our research: peer valuation, DCF scenarios, moat analysis, forensic red flags, leadership scores and the catalyst calendar, each with its own sources. Rules for the judge are mechanical and simple; they do not replace your own judgment. Not a recommendation to buy or sell. Educational research only.</p></footer></main></body></html>
