@@ -45,6 +45,7 @@ nav button:hover{border-color:#fff;background:rgba(255,255,255,.1)}
 #sug button.on,#sug button:hover{background:var(--soft)}
 #sug b{font-weight:600;min-width:4.5em}
 #sug small{color:var(--mute);font-size:13px;margin-left:auto}
+.ro #bNote,.ro #bTick,.ro #bData,.ro [data-a="note"],.ro [data-a="tick"],.ro [data-a="prices"]{display:none!important}
 .chips{margin-top:18px}
 .chips .crow,.chips .cgrid{display:flex;flex-wrap:wrap;gap:8px}
 .chips .clab{font:600 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;opacity:.8;margin:0 0 8px}
@@ -565,6 +566,7 @@ async function start(){
  const tk=merge((lib?.tickers||[]).filter(t=>t?.sym).map(t=>({...t,id:tid(t.sym)})),rem?.tickers);
  T=new Map([...tk.values()].map(x=>{const sym=x.sym||x.id;return [tid(sym),{...x,sym,id:tid(sym)}]}));
  N=merge(lib?.notes,rem?.notes);
+ document.documentElement.classList.toggle('ro',!remote);
  got.t=got.n=true;failed=!lib&&!rem;render();
 }
 setTimeout(()=>{if(!got.n){const v=$('#view');if(v)v.innerHTML='<p class="muted">Still loading… The connection looks slow. <a href="" onclick="location.reload();return false">Reload</a></p>'}},12000);
