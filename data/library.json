@@ -13451,6 +13451,534 @@
     }
    ],
    "updated": "2026-12-15"
+  },
+  {
+   "id": "msft-moat-analysis",
+   "title": "Microsoft Corporation (MSFT): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 5.0/5 (Wide), trend expanding. Strongest advantage: Enterprise software lock-in (Microsoft 365, Windows, Teams)",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 5.0 / 5 (Wide)**, the average of its five strongest moat sources\n- **Trend: Expanding**. Azure grew 48% and commercial bookings of $677B (up 73%) lock in years of revenue, though Azure's share slipped from 20% to 19% as Google Cloud gained.\n- Average across all ten sources: 4.4 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 5 | Windows, Office, Azure, Xbox |\n| Network effects | 4 | Office file formats, Teams and developer ecosystems |\n| Switching costs | 5 | Enterprises run on Microsoft 365 and Azure |\n| Cost advantage | 5 | Huge scale in data centers and software |\n| Scale | 5 | Second-largest cloud |\n| IP | 4 | Software and AI models |\n| Distribution | 5 | Enterprise agreements reach almost every company |\n| Regulation | 2 | Antitrust scrutiny |\n| Data | 4 | Usage data across products |\n| Customer loyalty | 5 | Decades-long enterprise loyalty |\n## Strongest advantages\n- Enterprise software lock-in (Microsoft 365, Windows, Teams)\n- Azure cloud with $677B of contracted future revenue\n## Biggest threats\n- Google Cloud gaining share\n- Capacity shortages and AI capex returns\n## Compared with competitors\nMicrosoft's operating margin (about 47%) exceeds Alphabet (33%), Oracle (34%) and Amazon (12% group); Synergy puts Azure at 19% of cloud infrastructure versus AWS 26% and Google 16%.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Microsoft Corporation (MSFT) | $346.4B | 68% | 47% |\n| Amazon.com, Inc. (AMZN) | $777.0B | 51% | 12% |\n| Alphabet Inc. (GOOGL) | $471.1B | 61% | 33% |\n| Oracle Corporation (ORCL) | $71.8B | 64% | 34% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Cloud market share Q3 2026 (CRN Asia), 2026-11: https://www.crnasia.com/news-network/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10\n- [2] Microsoft revenue jumps as Azure and AI demand fuel growth (Redmond Magazine), 2026-10-30: https://redmondmag.com/articles/2026/10/30/microsoft-revenue-jumps-as-azure-and-ai-demand--fuel-growth.aspx",
+   "tickers": [
+    "MSFT"
+   ],
+   "sectors": [
+    "Big tech and AI"
+   ],
+   "takes": [
+    {
+     "sym": "MSFT",
+     "t": "Moat wide (5.0/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "scco-moat-analysis",
+   "title": "Southern Copper Corporation (SCCO): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 3.2/5 (Narrow), trend stable. Strongest advantage: Very large, low-cost copper reserves",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 3.2 / 5 (Narrow)**, the average of its five strongest moat sources\n- **Trend: Stable**. Low-cost reserves are durable, but Tia Maria slipped to 2028 and cost inflation is rising.\n- Average across all ten sources: 2.1 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 2 | Known among metals buyers |\n| Network effects | 1 | None |\n| Switching costs | 1 | Commodity |\n| Cost advantage | 5 | Among the lowest-cost copper producers with byproduct credits |\n| Scale | 4 | Large reserves |\n| IP | 1 | Little |\n| Distribution | 2 | Global commodity markets |\n| Regulation | 3 | Mining concessions in Peru and Mexico |\n| Data | 1 | Little |\n| Customer loyalty | 1 | Price-driven |\n## Strongest advantages\n- Very large, low-cost copper reserves\n## Biggest threats\n- Political and community risk in Peru and Mexico\n- Copper price swings\n## Compared with competitors\nSouthern Copper's adjusted EBITDA margin (about 65%) is above Freeport's operating margin (25%), BHP (43%) and Antofagasta (39%).\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Southern Copper Corporation (SCCO) | n/a | n/a | n/a |\n| Freeport-McMoRan Inc. (FCX) | $26.4B | 28% | 25% |\n| BHP Group Limited (BHP) | $58.8B | 76% | 43% |\n| Antofagasta plc (ANTO.L) | $8.6B | 50% | 39% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Southern Copper Q3 2026 press release (SEC 8-K), 2026-10-20: https://www.sec.gov/Archives/edgar/data/0001001838/000110465926117588/scco-ex99d1.htm\n- [2] Southern Copper Q3 2026 press release (SEC 8-K), 2026-10-20: https://www.sec.gov/Archives/edgar/data/0001001838/000110465926117588/scco-ex99d1.htm",
+   "tickers": [
+    "SCCO"
+   ],
+   "sectors": [
+    "Copper mining"
+   ],
+   "takes": [
+    {
+     "sym": "SCCO",
+     "t": "Moat narrow (3.2/5), stable"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "rbrk-moat-analysis",
+   "title": "Rubrik, Inc. (RBRK): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 3.6/5 (Narrow), trend expanding. Strongest advantage: Cyber-recovery platform embedded in backup data",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 3.6 / 5 (Narrow)**, the average of its five strongest moat sources\n- **Trend: Expanding**. Subscription ARR is up 32% and cyber recovery is a growing need, though net-new ARR growth slowed.\n- Average across all ten sources: 3.0 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 3 | Growing security brand |\n| Network effects | 1 | None |\n| Switching costs | 4 | Backup data and recovery workflows are hard to move |\n| Cost advantage | 3 | Software margins |\n| Scale | 3 | $1.8B ARR |\n| IP | 4 | Zero-trust backup IP |\n| Distribution | 3 | Channel partners |\n| Regulation | 2 | Compliance rules |\n| Data | 3 | Backup metadata |\n| Customer loyalty | 4 | Net retention about 119% |\n## Strongest advantages\n- Cyber-recovery platform embedded in backup data\n## Biggest threats\n- Commvault, Veeam and security platforms\n- Slowing net-new ARR\n## Compared with competitors\nRubrik's gross margin (about 84%) is close to Commvault (85%) and above Palo Alto (69%) and CrowdStrike (75%).\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Rubrik, Inc. (RBRK) | $1.5B | 84% | -19% |\n| Commvault Systems, Inc. (CVLT) | $1.2B | 85% | 10% |\n| Palo Alto Networks, Inc. (PANW) | $12.5B | 69% | 4% |\n| CrowdStrike Holdings, Inc. (CRWD) | $5.4B | 75% | -2% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Rubrik reports Q3 fiscal 2027 results (Finviz), 2026-11-30: https://finviz.com/news/428092/rubrik-reports-third-quarter-fiscal-year-2027-financial-results\n- [2] Rubrik Q3 fiscal 2027 results (Finviz), 2026-11-30: https://finviz.com/news/428092/rubrik-reports-third-quarter-fiscal-year-2027-financial-results",
+   "tickers": [
+    "RBRK"
+   ],
+   "sectors": [
+    "Cybersecurity software"
+   ],
+   "takes": [
+    {
+     "sym": "RBRK",
+     "t": "Moat narrow (3.6/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "rklb-moat-analysis",
+   "title": "Rocket Lab Corporation (RKLB): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 3.2/5 (Narrow), trend expanding. Strongest advantage: Proven Electron launch cadence and in-house spacecraft components",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 3.2 / 5 (Narrow)**, the average of its five strongest moat sources\n- **Trend: Expanding**. Electron is the second-most launched US rocket (100th launch in Nov 2026) and Neutron plus Iridium add scale; Neutron delays are the risk.\n- Average across all ten sources: 2.7 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 4 | Best-known small launcher |\n| Network effects | 1 | None |\n| Switching costs | 3 | Repeat launch customers |\n| Cost advantage | 3 | Reusability and vertical integration |\n| Scale | 3 | Growing with Iridium |\n| IP | 3 | Engines and spacecraft |\n| Distribution | 3 | Government and commercial |\n| Regulation | 3 | Launch licenses |\n| Data | 1 | Little |\n| Customer loyalty | 3 | Backlog $3.57B |\n## Strongest advantages\n- Proven Electron launch cadence and in-house spacecraft components\n- Large backlog\n## Biggest threats\n- SpaceX dominance\n- Neutron delays\n## Compared with competitors\nRocket Lab's gross margin (about 36%) beats Firefly (23%) and Intuitive Machines (19%).\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Rocket Lab Corporation (RKLB) | $882M | 36% | -28% |\n| Firefly Aerospace Inc. (FLY) | $367M | 23% | -103% |\n| Intuitive Machines, Inc. (LUNR) | $700M | 19% | -22% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Rocket Lab hits 100 Electron launches (ASDNews), 2026-11-14: https://asdnews.com/news/aerospace/2026/11/14/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket-reach-milestone\n- [2] Rocket Lab record Q3 revenue and backlog (Pulse 2.0), 2026-11: https://pulse2.com/rocket-lab-record-q3-revenue-reaches-268-million-and-backlog-grows-to-3-57-billion/",
+   "tickers": [
+    "RKLB"
+   ],
+   "sectors": [
+    "Space launch and systems"
+   ],
+   "takes": [
+    {
+     "sym": "RKLB",
+     "t": "Moat narrow (3.2/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "googl-moat-analysis",
+   "title": "Alphabet Inc. (GOOGL): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 5.0/5 (Wide), trend stable. Strongest advantage: Search and YouTube scale plus TPU chips",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 5.0 / 5 (Wide)**, the average of its five strongest moat sources\n- **Trend: Stable**. Google Cloud gained the most share (16%), but search growth slowed to 12% as AI Mode answers are monetized less and Meta overtook Google in ad revenue.\n- Average across all ten sources: 4.5 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 5 | Google is a verb |\n| Network effects | 5 | Search, YouTube, Android |\n| Switching costs | 4 | Defaults and Android |\n| Cost advantage | 5 | Scale data centers and TPUs |\n| Scale | 5 | Huge |\n| IP | 5 | Search, AI and TPU IP |\n| Distribution | 5 | Android and default deals |\n| Regulation | 2 | Antitrust remedies |\n| Data | 5 | Search and usage data |\n| Customer loyalty | 4 | Habit |\n## Strongest advantages\n- Search and YouTube scale plus TPU chips\n- Fast-growing cloud with $561B backlog\n## Biggest threats\n- AI assistants changing search habits\n- Antitrust remedies\n## Compared with competitors\nAlphabet's operating margin (about 33%) equals Meta's and trails Microsoft (47%); Google Cloud grew share from 13% to 16%.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Alphabet Inc. (GOOGL) | $471.1B | 61% | 33% |\n| Meta Platforms, Inc. (META) | $237.8B | 82% | 33% |\n| Microsoft Corporation (MSFT) | $346.4B | 68% | 47% |\n| Amazon.com, Inc. (AMZN) | $777.0B | 51% | 12% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Cloud market share Q3 2026 (CRN Asia), 2026-11: https://www.crnasia.com/news-network/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10\n- [2] Alphabet Q3: Cloud jumps 103% but search and ads miss (InvestingLive), 2026-10-28: https://investinglive.com/stocks/alphabet-q3-google-cloud-revenue-jumps-103-but-search-and-ad-sales-miss-forecasts/",
+   "tickers": [
+    "GOOGL"
+   ],
+   "sectors": [
+    "Big tech and AI"
+   ],
+   "takes": [
+    {
+     "sym": "GOOGL",
+     "t": "Moat wide (5.0/5), stable"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "satl-moat-analysis",
+   "title": "Satellogic Inc. (SATL): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 2.4/5 (Weak), trend expanding. Strongest advantage: Low-cost high-resolution satellites",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 2.4 / 5 (Weak)**, the average of its five strongest moat sources\n- **Trend: Expanding**. Low-cost satellites sell to governments that want their own constellations.\n- Average across all ten sources: 2.0 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 2 | Known in sovereign imaging |\n| Network effects | 1 | None |\n| Switching costs | 2 | Sovereign contracts |\n| Cost advantage | 3 | Low-cost satellites |\n| Scale | 1 | Small |\n| IP | 3 | Satellite designs |\n| Distribution | 2 | Sovereign deals |\n| Regulation | 2 | Licenses |\n| Data | 2 | Imagery archive |\n| Customer loyalty | 2 | Few customers |\n## Strongest advantages\n- Low-cost high-resolution satellites\n## Biggest threats\n- Planet, Vantor and ICEYE\n## Compared with competitors\nSatellogic's gross margin (about 79%) is similar to BlackSky (73%), but both are far smaller than Planet.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Satellogic Inc. (SATL) | $44M | 79% | -35% |\n| Planet Labs PBC (PL) | $378M | 55% | -27% |\n| BlackSky Technology Inc. (BKSY) | $132M | 73% | -23% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Satellogic reports Q3 2026 results (Finviz), 2026-11-10: https://finviz.com/news/420504/satellogic-reports-third-quarter-2026-financial-results",
+   "tickers": [
+    "SATL"
+   ],
+   "sectors": [
+    "Satellite data"
+   ],
+   "takes": [
+    {
+     "sym": "SATL",
+     "t": "Moat weak (2.4/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "poet-moat-analysis",
+   "title": "POET Technologies Inc. (POET): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 1.4/5 (None), trend shrinking. Strongest advantage: Optical interposer packaging",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 1.4 / 5 (None)**, the average of its five strongest moat sources\n- **Trend: Shrinking**. The Marvell order cancellation dented credibility; rivals have scale.\n- Average across all ten sources: 1.2 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 1 | Little known |\n| Network effects | 1 | None |\n| Switching costs | 1 | Lost Marvell order |\n| Cost advantage | 1 | None |\n| Scale | 1 | Tiny |\n| IP | 3 | Optical interposer IP |\n| Distribution | 1 | Few customers |\n| Regulation | 1 | None |\n| Data | 1 | None |\n| Customer loyalty | 1 | Few |\n## Strongest advantages\n- Optical interposer packaging\n## Biggest threats\n- Coherent, Lumentum and Chinese module makers\n## Compared with competitors\nPOET has about $1M revenue versus Lumentum ($3.7B, 23% operating margin).\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| POET Technologies Inc. (POET) | $2M | n/a | -2163% |\n| Coherent Corp. (COHR) | $7.9B | 38% | 14% |\n| Lumentum Holdings Inc. (LITE) | $3.7B | 46% | 23% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] POET reports record Q3 2026 revenue (Morningstar/GlobeNewswire), 2026-11: https://www.morningstar.com/news/globe-newswire/9878071/poet-technologies-reports-record-q3-2026-revenue-of-103m-up-244",
+   "tickers": [
+    "POET"
+   ],
+   "sectors": [
+    "Optical components for AI"
+   ],
+   "takes": [
+    {
+     "sym": "POET",
+     "t": "Moat none (1.4/5), shrinking"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "powi-moat-analysis",
+   "title": "Power Integrations, Inc. (POWI): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 3.2/5 (Narrow), trend stable. Strongest advantage: High-voltage GaN and integrated power ICs",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 3.2 / 5 (Narrow)**, the average of its five strongest moat sources\n- **Trend: Stable**. Data center pipeline tripled, but revenue only starts in 2027 and consumer markets are mature.\n- Average across all ten sources: 2.4 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 3 | Known in power conversion |\n| Network effects | 1 | None |\n| Switching costs | 3 | Designed into chargers and appliances |\n| Cost advantage | 3 | Fabless efficiency |\n| Scale | 2 | Mid-size |\n| IP | 4 | GaN and switching IP |\n| Distribution | 3 | Distributors |\n| Regulation | 1 | None |\n| Data | 1 | Little |\n| Customer loyalty | 3 | Long design wins |\n## Strongest advantages\n- High-voltage GaN and integrated power ICs\n## Biggest threats\n- Infineon, onsemi and Navitas\n## Compared with competitors\nPower Integrations' gross margin (about 54%) is close to Monolithic Power (55%) and above onsemi (39%), but its operating margin (10%) is lower.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Power Integrations, Inc. (POWI) | $456M | 54% | 10% |\n| Infineon Technologies AG (IFX.DE) | EUR 15.6B | 39% | 15% |\n| ON Semiconductor Corporation (ON) | $6.4B | 39% | 19% |\n| Monolithic Power Systems, Inc. (MPWR) | $3.7B | 55% | 29% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Power Integrations Q3 results (Morningstar/Business Wire), 2026-11-04: https://www.morningstar.com/news/business-wire/20261104621043/power-integrations-reports-third-quarter-financial-results",
+   "tickers": [
+    "POWI"
+   ],
+   "sectors": [
+    "Power semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "POWI",
+     "t": "Moat narrow (3.2/5), stable"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "xe-moat-analysis",
+   "title": "X-Energy, Inc. (XE): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 3.2/5 (Narrow), trend expanding. Strongest advantage: NRC construction permit and TRISO fuel",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 3.2 / 5 (Narrow)**, the average of its five strongest moat sources\n- **Trend: Expanding**. An NRC construction permit is a rare regulatory asset; the first plant is still years away.\n- Average across all ten sources: 2.1 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 2 | Known in advanced nuclear |\n| Network effects | 1 | None |\n| Switching costs | 1 | None |\n| Cost advantage | 1 | Pre-commercial |\n| Scale | 1 | Small |\n| IP | 4 | Reactor and TRISO fuel IP |\n| Distribution | 3 | Dow, AEP and Amazon |\n| Regulation | 5 | NRC construction permit |\n| Data | 1 | Little |\n| Customer loyalty | 2 | Few |\n## Strongest advantages\n- NRC construction permit and TRISO fuel\n## Biggest threats\n- Long timelines and cost overruns\n- Rival reactor designs\n## Compared with competitors\nX-Energy, Oklo and NANO Nuclear are pre-revenue; BWX Technologies earns about 10% operating margin from naval reactors.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| X-Energy, Inc. (XE) | $175M | -78% | -221% |\n| Oklo Inc. (OKLO) | $3M | n/a | -8596% |\n| NANO Nuclear Energy Inc. (NNE) | $0M | n/a | -24454% |\n| BWX Technologies, Inc. (BWXT) | $3.6B | 23% | 10% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] X-Energy reports Q3 2026 results (Finviz), 2026-11-12: https://finviz.com/news/421403/x-energy-reports-third-quarter-2026-results",
+   "tickers": [
+    "XE"
+   ],
+   "sectors": [
+    "Nuclear power"
+   ],
+   "takes": [
+    {
+     "sym": "XE",
+     "t": "Moat narrow (3.2/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "amd-moat-analysis",
+   "title": "Advanced Micro Devices, Inc. (AMD): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 4.0/5 (Wide), trend expanding. Strongest advantage: EPYC server CPUs gaining share from Intel",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 4.0 / 5 (Wide)**, the average of its five strongest moat sources\n- **Trend: Expanding**. Data center revenue nearly doubled, and OpenAI, Meta, Microsoft, Oracle and Anthropic use MI450 racks; still about 5% to 7% of AI accelerators.\n- Average across all ten sources: 3.2 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 4 | Strong chip brand |\n| Network effects | 2 | ROCm ecosystem growing |\n| Switching costs | 3 | x86 compatibility |\n| Cost advantage | 3 | Fabless with TSMC |\n| Scale | 4 | Large |\n| IP | 5 | CPU and GPU IP |\n| Distribution | 4 | All major OEMs and clouds |\n| Regulation | 2 | Export rules |\n| Data | 2 | Some |\n| Customer loyalty | 3 | Customers dual-source |\n## Strongest advantages\n- EPYC server CPUs gaining share from Intel\n- MI450 GPUs winning major AI customers\n## Biggest threats\n- Nvidia's CUDA lock-in\n- Custom chips\n## Compared with competitors\nAMD's operating margin (about 18%) trails Nvidia (65%) and Broadcom (49%) but beats Intel (10%).\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Advanced Micro Devices, Inc. (AMD) | $45.4B | 54% | 18% |\n| NVIDIA Corporation (NVDA) | $303.0B | 75% | 65% |\n| Intel Corporation (INTC) | $59.9B | 40% | 10% |\n| Broadcom Inc. (AVGO) | $89.1B | 69% | 49% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] AMD Q3 shines as data center revenue nearly doubles (Constellation Research), 2026-11: https://www.constellationr.com/insights/news/amd-q3-shines-data-center-revenue-nearly-doubles",
+   "tickers": [
+    "AMD"
+   ],
+   "sectors": [
+    "AI semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "AMD",
+     "t": "Moat wide (4.0/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "keel-moat-analysis",
+   "title": "Keel Infrastructure Corp. (KEEL): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 1.6/5 (None), trend shrinking. Strongest advantage: Owned sites with power",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 1.6 / 5 (None)**, the average of its five strongest moat sources\n- **Trend: Shrinking**. Withdrew lease targets; no tenant yet.\n- Average across all ten sources: 1.3 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 1 | Little known |\n| Network effects | 1 | None |\n| Switching costs | 1 | No tenants |\n| Cost advantage | 2 | Owned sites |\n| Scale | 2 | Mid-size |\n| IP | 1 | None |\n| Distribution | 1 | None |\n| Regulation | 2 | Permits |\n| Data | 1 | None |\n| Customer loyalty | 1 | None |\n## Strongest advantages\n- Owned sites with power\n## Biggest threats\n- No signed leases\n## Compared with competitors\nApplied Digital and IREN already have tenants; Keel does not.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Keel Infrastructure Corp. (KEEL) | $145M | -99% | -208% |\n| Applied Digital Corporation (APLD) | $854M | 20% | -29% |\n| IREN Limited (IREN) | $695M | 63% | -74% |\n| Cipher Digital Inc. (CIFR) | $146M | -53% | -299% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Keel Infrastructure Q3 2026 results (SEC 8-K), 2026-11-05: https://www.sec.gov/Archives/edgar/data/0001812477/000181247726000041/keelinfrastructureq326resu.htm",
+   "tickers": [
+    "KEEL"
+   ],
+   "sectors": [
+    "AI data center development"
+   ],
+   "takes": [
+    {
+     "sym": "KEEL",
+     "t": "Moat none (1.6/5), shrinking"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "now-moat-analysis",
+   "title": "ServiceNow, Inc. (NOW): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 4.4/5 (Wide), trend stable. Strongest advantage: System of record for IT workflows with very high switching costs",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 4.4 / 5 (Wide)**, the average of its five strongest moat sources\n- **Trend: Stable**. ServiceNow ranks first in ITSM by Gartner share (its claim), but growth guidance slowed and AI agents from Salesforce and others compete.\n- Average across all ten sources: 3.7 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 4 | Leading enterprise workflow brand |\n| Network effects | 2 | Platform ecosystem |\n| Switching costs | 5 | Deeply embedded IT workflows |\n| Cost advantage | 4 | Platform scale |\n| Scale | 4 | $15B revenue |\n| IP | 4 | Platform and AI agents |\n| Distribution | 4 | Partners and enterprise sales |\n| Regulation | 1 | None |\n| Data | 4 | Workflow data |\n| Customer loyalty | 5 | Very high renewal rates |\n## Strongest advantages\n- System of record for IT workflows with very high switching costs\n## Biggest threats\n- AI agents changing seat-based pricing\n- Salesforce Agentforce\n## Compared with competitors\nServiceNow's operating margin (about 10% GAAP) is below Salesforce (22%) and Adobe (36%) and similar to Workday (12%).\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| ServiceNow, Inc. (NOW) | $15.4B | 73% | 10% |\n| Salesforce, Inc. (CRM) | $43.9B | 77% | 22% |\n| Workday, Inc. (WDAY) | $10.2B | 76% | 12% |\n| Adobe Inc. (ADBE) | $26.0B | 89% | 36% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Gartner ITOM market share abstract, 2026-06: https://www.gartner.com/en/documents/7946073\n- [2] NOW stock declines after earnings miss and AI concerns (Stocktwits), 2026-10-28: https://stocktwits.com/news-articles/markets/equity/now-stock-declines-double-digits-after-hours-on-earnings-miss-and-ai-concerns/cZUQ2ikR9GA",
+   "tickers": [
+    "NOW"
+   ],
+   "sectors": [
+    "Enterprise software"
+   ],
+   "takes": [
+    {
+     "sym": "NOW",
+     "t": "Moat wide (4.4/5), stable"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "indi-moat-analysis",
+   "title": "indie Semiconductor, Inc. (INDI): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 2.6/5 (Weak), trend stable. Strongest advantage: Automotive radar and ADAS chips in production",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 2.6 / 5 (Weak)**, the average of its five strongest moat sources\n- **Trend: Stable**. Radar in volume production, but losses persist and larger chipmakers compete.\n- Average across all ten sources: 1.9 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 2 | Small |\n| Network effects | 1 | None |\n| Switching costs | 3 | Auto design wins last years |\n| Cost advantage | 1 | Subscale |\n| Scale | 1 | Small |\n| IP | 3 | Radar and vision IP |\n| Distribution | 2 | Tier 1 suppliers |\n| Regulation | 2 | Auto qualifications |\n| Data | 1 | Little |\n| Customer loyalty | 3 | Program customers |\n## Strongest advantages\n- Automotive radar and ADAS chips in production\n## Biggest threats\n- NXP, Mobileye and onsemi\n## Compared with competitors\nindie's gross margin (about 36%) trails NXP (57%) and Mobileye (49%).\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| indie Semiconductor, Inc. (INDI) | $248M | 36% | -59% |\n| Mobileye Global Inc. (MBLY) | $2.0B | 49% | -18% |\n| NXP Semiconductors N.V. (NXPI) | $13.8B | 57% | 29% |\n| ON Semiconductor Corporation (ON) | $6.4B | 39% | 19% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] indie Semiconductor Q3 2026 earnings call transcript (Nasdaq), 2026-11: https://nasdaq.com/articles/indie-semiconductor-indi-q3-2026-earnings-call-transcript",
+   "tickers": [
+    "INDI"
+   ],
+   "sectors": [
+    "Automotive semiconductors"
+   ],
+   "takes": [
+    {
+     "sym": "INDI",
+     "t": "Moat weak (2.6/5), stable"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "mu-moat-analysis",
+   "title": "Micron Technology, Inc. (MU): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 4.0/5 (Wide), trend stable. Strongest advantage: One of only three DRAM/HBM suppliers",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 4.0 / 5 (Wide)**, the average of its five strongest moat sources\n- **Trend: Stable**. Memory is a three-player oligopoly and HBM is sold out through 2027, but Micron's HBM share fell to about 18% as Samsung ramped HBM4.\n- Average across all ten sources: 3.1 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 3 | Known memory brand |\n| Network effects | 1 | None |\n| Switching costs | 3 | Qualified HBM |\n| Cost advantage | 4 | Process technology |\n| Scale | 5 | Oligopoly of three |\n| IP | 4 | Memory process IP |\n| Distribution | 4 | Direct to Nvidia and clouds |\n| Regulation | 3 | US CHIPS support |\n| Data | 1 | Little |\n| Customer loyalty | 3 | Long-term HBM contracts |\n## Strongest advantages\n- One of only three DRAM/HBM suppliers\n- Contracted 2027 HBM supply\n## Biggest threats\n- Samsung HBM4 gains\n- Memory cycles\n## Compared with competitors\nMicron's operating margin (about 75%) matches SK hynix (75%) and exceeds Samsung (46%); Counterpoint puts HBM share at SK hynix 50%, Samsung 33%, Micron 18% in Q2 2026.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Micron Technology, Inc. (MU) | $133.2B | 81% | 75% |\n| Western Digital Corporation (WDC) | $14.5B | 53% | 41% |\n| SK hynix Inc. (000660.KS) | KRW 269337.2B | 82% | 75% |\n| Samsung Electronics Co., Ltd. (005930.KS) | KRW 594463.5B | 64% | 46% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Global DRAM and HBM market share (Counterpoint), 2026: https://counterpointresearch.com/insights/global-dram-and-hbm-market-share\n- [2] Micron reports record fiscal Q4 and FY2026 results (Finviz), 2026-09-30: https://finviz.com/news/397277/micron-technology-inc-reports-record-fiscal-fourth-quarter-and-full-year-2026-results",
+   "tickers": [
+    "MU"
+   ],
+   "sectors": [
+    "Memory chips"
+   ],
+   "takes": [
+    {
+     "sym": "MU",
+     "t": "Moat wide (4.0/5), stable"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "asts-moat-analysis",
+   "title": "AST SpaceMobile, Inc. (ASTS): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 3.6/5 (Narrow), trend expanding. Strongest advantage: Spectrum and carrier partnerships for satellite-to-phone service",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 3.6 / 5 (Narrow)**, the average of its five strongest moat sources\n- **Trend: Expanding**. Spectrum and carrier partnerships are hard to copy, but launches keep slipping and SpaceX Starlink Direct to Cell competes.\n- Average across all ten sources: 2.8 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 3 | Well-known space brand |\n| Network effects | 3 | Carrier partners bring subscribers |\n| Switching costs | 3 | Carrier agreements |\n| Cost advantage | 2 | Large satellites |\n| Scale | 2 | Growing |\n| IP | 4 | Direct-to-phone patents |\n| Distribution | 4 | AT&T, Verizon, Vodafone |\n| Regulation | 4 | Spectrum rights |\n| Data | 1 | Little |\n| Customer loyalty | 2 | Pre-service |\n## Strongest advantages\n- Spectrum and carrier partnerships for satellite-to-phone service\n## Biggest threats\n- SpaceX Starlink\n- Launch delays\n## Compared with competitors\nAST SpaceMobile is pre-service versus Iridium ($0.9B revenue, 24% operating margin).\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| AST SpaceMobile, Inc. (ASTS) | $143M | 37% | -393% |\n| Iridium Communications Inc. (IRDM) | $884M | 72% | 24% |\n| Globalstar, Inc. (GSAT) | $278M | 61% | 4% |\n| Viasat, Inc. (VSAT) | $4.7B | 33% | 2% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] AST SpaceMobile Q3 2026 press release (SEC 8-K), 2026-11-09: https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
+   "tickers": [
+    "ASTS"
+   ],
+   "sectors": [
+    "Satellite communications"
+   ],
+   "takes": [
+    {
+     "sym": "ASTS",
+     "t": "Moat narrow (3.6/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "wulf-moat-analysis",
+   "title": "TeraWulf Inc. (WULF): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 2.6/5 (Weak), trend expanding. Strongest advantage: $19B Anthropic lease with Google backstop",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 2.6 / 5 (Weak)**, the average of its five strongest moat sources\n- **Trend: Expanding**. Long investment-grade-backed leases turn TeraWulf into a landlord.\n- Average across all ten sources: 1.8 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 1 | Little known |\n| Network effects | 1 | None |\n| Switching costs | 4 | 20-year lease with Anthropic |\n| Cost advantage | 2 | Power sites |\n| Scale | 2 | Mid-size |\n| IP | 1 | None |\n| Distribution | 1 | One tenant |\n| Regulation | 2 | Permits |\n| Data | 1 | None |\n| Customer loyalty | 3 | Long lease, Google backstop |\n## Strongest advantages\n- $19B Anthropic lease with Google backstop\n## Biggest threats\n- Tenant concentration\n- Financing costs\n## Compared with competitors\nTeraWulf, IREN, Cipher and Applied Digital all lose money at the operating line.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| TeraWulf Inc. (WULF) | $191M | 69% | -230% |\n| IREN Limited (IREN) | $695M | 63% | -74% |\n| Cipher Digital Inc. (CIFR) | $146M | -53% | -299% |\n| Applied Digital Corporation (APLD) | $854M | 20% | -29% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] TeraWulf Q3 2026 press release (SEC 8-K), 2026-11-06: https://www.sec.gov/Archives/edgar/data/0001083301/000162828026071306/a_wulfearningsreleaseq32026.htm",
+   "tickers": [
+    "WULF"
+   ],
+   "sectors": [
+    "AI data center development"
+   ],
+   "takes": [
+    {
+     "sym": "WULF",
+     "t": "Moat weak (2.6/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "trt-moat-analysis",
+   "title": "Trio-Tech International (TRT): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 2.0/5 (Weak), trend stable. Strongest advantage: Low-cost burn-in services",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 2.0 / 5 (Weak)**, the average of its five strongest moat sources\n- **Trend: Stable**. Small test provider.\n- Average across all ten sources: 1.5 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 1 | Little known |\n| Network effects | 1 | None |\n| Switching costs | 2 | Test services |\n| Cost advantage | 2 | Low-cost Asia |\n| Scale | 1 | Small |\n| IP | 2 | Know-how |\n| Distribution | 2 | Regional |\n| Regulation | 1 | None |\n| Data | 1 | None |\n| Customer loyalty | 2 | Repeat |\n## Strongest advantages\n- Low-cost burn-in services\n## Biggest threats\n- Larger test firms\n## Compared with competitors\nTrio-Tech is small next to Cohu and Aehr.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Trio-Tech International (TRT) | $67M | 18% | 2% |\n| Cohu, Inc. (COHU) | $569M | 44% | -2% |\n| Aehr Test Systems, Inc. (AEHR) | $72M | 41% | -6% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Trio-Tech reports 33% sequential and 29% revenue growth for Q1 fiscal 2027 (Finviz/Business Wire), 2026-11-12: https://finviz.com/news/421735/trio-tech-reports-33-sequential-and-29-year-over-year-revenue-growth-for-first-quarter-of-fiscal-2027",
+   "tickers": [
+    "TRT"
+   ],
+   "sectors": [
+    "Micro-cap: semiconductor testing"
+   ],
+   "takes": [
+    {
+     "sym": "TRT",
+     "t": "Moat weak (2.0/5), stable"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "pltr-moat-analysis",
+   "title": "Palantir Technologies Inc. (PLTR): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 4.2/5 (Wide), trend expanding. Strongest advantage: Ontology-based AI platform embedded in operations",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 4.2 / 5 (Wide)**, the average of its five strongest moat sources\n- **Trend: Expanding**. US commercial revenue overtook government; bookings growth slowed to about 6%.\n- Average across all ten sources: 3.8 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 4 | Strong brand |\n| Network effects | 2 | Ontology reuse |\n| Switching costs | 5 | Deeply embedded in operations |\n| Cost advantage | 3 | Software margins |\n| Scale | 4 | Large |\n| IP | 4 | Ontology and AIP |\n| Distribution | 4 | Government and enterprise |\n| Regulation | 4 | Security clearances |\n| Data | 4 | Customer data models |\n| Customer loyalty | 4 | High retention |\n## Strongest advantages\n- Ontology-based AI platform embedded in operations\n- Security clearances\n## Biggest threats\n- Slower bookings\n- Hyperscaler AI platforms\n## Compared with competitors\nPalantir's operating margin (about 46%) far exceeds Salesforce (22%), ServiceNow (10%) and Snowflake (-23%).\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Palantir Technologies Inc. (PLTR) | $7.3B | 85% | 46% |\n| Snowflake Inc. (SNOW) | $5.4B | 67% | -23% |\n| Salesforce, Inc. (CRM) | $43.9B | 77% | 22% |\n| ServiceNow, Inc. (NOW) | $15.4B | 73% | 10% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Palantir Q3 FY 2026: US commercial overtakes US government (Futurum), 2026-11: https://futurumgroup.com/insights/palantir-q3-fy-2026-earnings-us-commercial-revenue-overtakes-us-government/",
+   "tickers": [
+    "PLTR"
+   ],
+   "sectors": [
+    "AI software"
+   ],
+   "takes": [
+    {
+     "sym": "PLTR",
+     "t": "Moat wide (4.2/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "hyln-moat-analysis",
+   "title": "Hyliion Holdings Corp. (HYLN): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 1.8/5 (None), trend stable. Strongest advantage: Fuel-flexible KARNO generator",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 1.8 / 5 (None)**, the average of its five strongest moat sources\n- **Trend: Stable**. Navy work grows but commercial units slip.\n- Average across all ten sources: 1.4 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 1 | Little known |\n| Network effects | 1 | None |\n| Switching costs | 1 | None |\n| Cost advantage | 1 | None |\n| Scale | 1 | Tiny |\n| IP | 3 | KARNO generator IP |\n| Distribution | 2 | Navy |\n| Regulation | 2 | Defense |\n| Data | 1 | None |\n| Customer loyalty | 1 | Few |\n## Strongest advantages\n- Fuel-flexible KARNO generator\n## Biggest threats\n- Caterpillar and turbines\n## Compared with competitors\nHyliion is pre-scale versus Caterpillar ($78B revenue).\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Hyliion Holdings Corp. (HYLN) | $16M | 8% | -358% |\n| Caterpillar Inc. (CAT) | $77.8B | 33% | 18% |\n| GE Vernova Inc. (GEV) | $44.0B | 22% | 6% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Hyliion beats and raises again on Navy work, but hardware slips (Earnings Whispers via Finviz), 2026-11: https://finviz.com/news/421170/hyliion-beats-and-raises-again-on-navy-work-but-hardware-slips-and-a-dropped-financing-keep-the-karno-story-on-a-short-leash",
+   "tickers": [
+    "HYLN"
+   ],
+   "sectors": [
+    "Power generation technology"
+   ],
+   "takes": [
+    {
+     "sym": "HYLN",
+     "t": "Moat none (1.8/5), stable"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "htz-moat-analysis",
+   "title": "Hertz Global Holdings, Inc. (HTZ): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 3.2/5 (Narrow), trend shrinking. Strongest advantage: Airport locations and brand",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 3.2 / 5 (Narrow)**, the average of its five strongest moat sources\n- **Trend: Shrinking**. Enterprise holds about 55% of US rentals; Hertz and Avis together about 39%, with Hertz's share reportedly eroding and debt limiting investment.\n- Average across all ten sources: 2.3 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 4 | Iconic rental brand |\n| Network effects | 1 | None |\n| Switching costs | 1 | Low switching costs |\n| Cost advantage | 2 | Fleet scale but high debt |\n| Scale | 4 | Large |\n| IP | 1 | None |\n| Distribution | 4 | Airport locations |\n| Regulation | 2 | Airport concessions |\n| Data | 2 | Some |\n| Customer loyalty | 2 | Price-driven |\n## Strongest advantages\n- Airport locations and brand\n## Biggest threats\n- Enterprise's scale\n- Debt maturities\n## Compared with competitors\nHertz's operating margin (about 3%) is similar to Avis (3%).\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Hertz Global Holdings, Inc. (HTZ) | $9.0B | 14% | 3% |\n| Avis Budget Group, Inc. (CAR) | $11.6B | 70% | 3% |\n| Uber Technologies, Inc. (UBER) | $56.5B | 43% | 12% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Avis and Hertz hope leaner fleets mean better results (Travel Weekly), 2026: https://www.travelweekly.com/Travel-News/Car-Rental-News/Avis-and-Hertz-hope-leaner-fleets-mean-better-results\n- [2] Hertz announces Q3 2026 results (Finviz/Business Wire), 2026-11-05: https://finviz.com/news/416966/hertz-announces-q3-2026-results-strongest-quarterly-revenue-and-ebitda-performance-in-three-years",
+   "tickers": [
+    "HTZ"
+   ],
+   "sectors": [
+    "Car rental (distressed)"
+   ],
+   "takes": [
+    {
+     "sym": "HTZ",
+     "t": "Moat narrow (3.2/5), shrinking"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "apld-moat-analysis",
+   "title": "Applied Digital Corporation (APLD): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 3.0/5 (Narrow), trend expanding. Strongest advantage: Long leases with CoreWeave and a hyperscaler",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 3.0 / 5 (Narrow)**, the average of its five strongest moat sources\n- **Trend: Expanding**. About $36B of lease revenue under 15-year terms, with new leases at 15%+ higher rates.\n- Average across all ten sources: 2.2 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 2 | Growing |\n| Network effects | 1 | None |\n| Switching costs | 4 | 15-year take-or-pay leases |\n| Cost advantage | 3 | Low-cost North Dakota power |\n| Scale | 3 | 1.41 GW leased |\n| IP | 1 | None |\n| Distribution | 2 | Few tenants |\n| Regulation | 2 | Permits |\n| Data | 1 | None |\n| Customer loyalty | 3 | Long leases |\n## Strongest advantages\n- Long leases with CoreWeave and a hyperscaler\n## Biggest threats\n- Tenant concentration\n- Debt\n## Compared with competitors\nApplied Digital's gross margin (about 20%) exceeds CoreWeave (9% on Yahoo data); all these developers lose money at the operating line.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Applied Digital Corporation (APLD) | $854M | 20% | -29% |\n| CoreWeave, Inc. (CRWV) | $9.9B | 9% | -1% |\n| IREN Limited (IREN) | $695M | 63% | -74% |\n| Cipher Digital Inc. (CIFR) | $146M | -53% | -299% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Applied Digital fiscal Q1 2027 results (Morningstar/GlobeNewswire), 2026-10: https://www.morningstar.com/news/globe-newswire/9841712/applied-digital-reports-fiscal-first-quarter-2027-results",
+   "tickers": [
+    "APLD"
+   ],
+   "sectors": [
+    "AI data center development"
+   ],
+   "takes": [
+    {
+     "sym": "APLD",
+     "t": "Moat narrow (3.0/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "uamy-moat-analysis",
+   "title": "United States Antimony Corporation (UAMY): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 2.2/5 (Weak), trend stable. Strongest advantage: Only US antimony smelting",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 2.2 / 5 (Weak)**, the average of its five strongest moat sources\n- **Trend: Stable**. Only US antimony smelter, but guidance was withdrawn and prices fell.\n- Average across all ten sources: 1.6 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 1 | Little known |\n| Network effects | 1 | None |\n| Switching costs | 2 | DLA contracts |\n| Cost advantage | 2 | Own smelters |\n| Scale | 1 | Small |\n| IP | 1 | Little |\n| Distribution | 2 | Defense Logistics Agency |\n| Regulation | 3 | Only US antimony smelter |\n| Data | 1 | None |\n| Customer loyalty | 2 | Government |\n## Strongest advantages\n- Only US antimony smelting\n## Biggest threats\n- Price swings\n- Perpetua Resources\n## Compared with competitors\nUS Antimony is far smaller than MP Materials; Perpetua is pre-revenue.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| United States Antimony Corporation (UAMY) | $38M | 23% | n/a |\n| MP Materials Corp. (MP) | $375M | -2% | -12% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] United States Antimony Q3 2026 results (Finviz), 2026-11-12: https://finviz.com/news/422075/united-states-antimony-corporation-reports-third-quarter-and-nine-months-ended-september-30-2026-financial-and-operating-results",
+   "tickers": [
+    "UAMY"
+   ],
+   "sectors": [
+    "Critical minerals"
+   ],
+   "takes": [
+    {
+     "sym": "UAMY",
+     "t": "Moat weak (2.2/5), stable"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "aaoi-moat-analysis",
+   "title": "Applied Optoelectronics, Inc. (AAOI): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 2.8/5 (Weak), trend expanding. Strongest advantage: In-house lasers and US manufacturing",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 2.8 / 5 (Weak)**, the average of its five strongest moat sources\n- **Trend: Expanding**. A $1B to $1.5B 1.6T hyperscaler deal and US manufacturing help, but InnoLight dominates and margins are thin.\n- Average across all ten sources: 2.2 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 2 | Moderate |\n| Network effects | 1 | None |\n| Switching costs | 3 | Qualified transceivers |\n| Cost advantage | 3 | US and Taiwan plants |\n| Scale | 2 | Small |\n| IP | 3 | Laser IP |\n| Distribution | 3 | Hyperscalers |\n| Regulation | 2 | US-made preference |\n| Data | 1 | Little |\n| Customer loyalty | 2 | Concentrated |\n## Strongest advantages\n- In-house lasers and US manufacturing\n## Biggest threats\n- InnoLight and Eoptolink\n- Dilution\n## Compared with competitors\nAAOI's gross margin (about 29%) trails InnoLight (46%), Lumentum (46%) and Coherent (38%).\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Applied Optoelectronics, Inc. (AAOI) | $747M | 29% | -6% |\n| Coherent Corp. (COHR) | $7.9B | 38% | 14% |\n| Lumentum Holdings Inc. (LITE) | $3.7B | 46% | 23% |\n| Zhongji Innolight Co., Ltd. (300308.SZ) | CNY 82.8B | 46% | 41% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Applied Optoelectronics reports Q3 2026 results (Finviz), 2026-11-05: https://finviz.com/news/417752/applied-optoelectronics-reports-third-quarter-2026-results",
+   "tickers": [
+    "AAOI"
+   ],
+   "sectors": [
+    "Optical components for AI"
+   ],
+   "takes": [
+    {
+     "sym": "AAOI",
+     "t": "Moat weak (2.8/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "bfly-moat-analysis",
+   "title": "Butterfly Network, Inc. (BFLY): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 3.0/5 (Narrow), trend stable. Strongest advantage: Ultrasound-on-chip technology",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 3.0 / 5 (Narrow)**, the average of its five strongest moat sources\n- **Trend: Stable**. Licensing helps but core growth is slow.\n- Average across all ten sources: 2.3 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 3 | Known handheld ultrasound |\n| Network effects | 1 | None |\n| Switching costs | 2 | Subscriptions |\n| Cost advantage | 3 | Chip-based ultrasound |\n| Scale | 1 | Small |\n| IP | 4 | Ultrasound-on-chip IP |\n| Distribution | 2 | Health systems |\n| Regulation | 3 | FDA clearances |\n| Data | 2 | Some |\n| Customer loyalty | 2 | Moderate |\n## Strongest advantages\n- Ultrasound-on-chip technology\n## Biggest threats\n- GE HealthCare and Philips\n## Compared with competitors\nButterfly's gross margin (about 70%) exceeds GE HealthCare (40%) and Philips (47%), but it loses money.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Butterfly Network, Inc. (BFLY) | $123M | 70% | -47% |\n| GE HealthCare Technologies Inc. (GEHC) | $21.6B | 40% | 13% |\n| Koninklijke Philips N.V. (PHG) | EUR 17.4B | 47% | 9% |\n| Integra LifeSciences Holdings Corporation (IART) | $1.7B | 52% | 4% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Butterfly Network Q3 2026 press release (SEC 8-K), 2026-10-29: https://www.sec.gov/Archives/edgar/data/0001804176/000180417626000038/bfly-20261029xexx991.htm",
+   "tickers": [
+    "BFLY"
+   ],
+   "sectors": [
+    "Medical devices"
+   ],
+   "takes": [
+    {
+     "sym": "BFLY",
+     "t": "Moat narrow (3.0/5), stable"
+    }
+   ],
+   "updated": "2026-12-15"
   }
  ]
 }
