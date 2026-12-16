@@ -2,3 +2,6 @@
 # Tickers in your profiles and notes are included automatically.
 # Example:
 # AAPL
+# Benchmarks for the charts (compare with the S&P 500) and the baht rate for the position size calculator
+SPY
+THB=X

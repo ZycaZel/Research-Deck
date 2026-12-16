@@ -106,3 +106,16 @@ Settings → Variables and Secrets): a fine-grained GitHub token limited to Zyca
 | `data/catalysts.json` | ZycaScan digest (next day's events) |
 | `data/latest-prices.json` | Scorecard, thesis tracker, ZycaScan digest (fair-value crossings) |
 
+
+## Sign in (private data)
+
+The Cloudflare copy of the site has a small API in `worker.js` (`/api/*`) backed by one SQLite Durable Object (`Store`):
+chart drawings and price plans synced between devices, the trade journal (`#journal`), alert settings and phone
+notification subscriptions. You sign in once per device with the **private-site password**: the Worker checks it by asking
+the `research-deck-private` Worker through the `PRIVATE` service binding, so no extra secret is needed. Each device gets
+its own token (only a hash is stored); "Sign out everywhere" revokes them all.
+
+Every 5 minutes during the US session the cron in `worker.js` checks drawings with the bell turned on, saved price plans
+(entry, stop, target) and ZycaScan's intraday breakouts, and sends Web Push notifications (VAPID keys are created and kept
+inside the Durable Object; payloads are encrypted in `push.js`) and, if you saved a webhook in Account, a Discord message.
+On iPhone, notifications need the Home Screen app (iOS 16.4 or later).

@@ -4,7 +4,13 @@
   "name": "research-deck",
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./_site", "binding": "ASSETS", "not_found_handling": "404-page" },
-  // Starts ZycaScan's workflows on time (see worker.js). Times are UTC.
+  // Files are served directly; /api/* always goes to worker.js (sign-in, sync, journal, notifications).
+  "assets": { "directory": "./_site", "binding": "ASSETS", "not_found_handling": "404-page", "run_worker_first": ["/api/*"] },
+  // Your private data (drawings, plans, journal, settings, notification subscriptions): one SQLite Durable Object.
+  "durable_objects": { "bindings": [{ "name": "STORE", "class_name": "Store" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Store"] }],
+  // Sign-in checks your private-site password by asking the private Worker (no extra secret here).
+  "services": [{ "binding": "PRIVATE", "service": "research-deck-private" }],
+  // Starts ZycaScan's workflows on time and checks alerts every 5 minutes in the US session (see worker.js). Times are UTC.
   "triggers": { "crons": ["*/5 13-21 * * MON-FRI", "45 21 * * MON-FRI", "10 23 * * MON-FRI", "0 13 * * SUN"] }
 }

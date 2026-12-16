@@ -52,7 +52,7 @@ const server = http.createServer((req, res) => {
       const page = await ctx.newPage();
       const errs = [];
       page.on('pageerror', (e) => errs.push(e.message));
-      page.on('response', (r) => { if (r.status() >= 400 && r.url().startsWith(base) && !/\/data\/prices\//.test(r.url())) errs.push(`${r.status()} ${r.url().slice(base.length)}`); });
+      page.on('response', (r) => { if (r.status() >= 400 && r.url().startsWith(base) && !/\/data\/prices\/|\/api\//.test(r.url())) errs.push(`${r.status()} ${r.url().slice(base.length)}`); });
       try {
         await page.goto(base + url, { waitUntil: 'load', timeout: 30000 });
         await page.waitForTimeout(url.includes('#') ? 2500 : 1200);

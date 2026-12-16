@@ -176,6 +176,17 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 .dt-s{display:block;font-size:13px;color:var(--mute);margin-top:4px;min-height:20px}
 .rd-dlayer{position:absolute;inset:0;z-index:5;display:none;touch-action:none;cursor:crosshair}.rd-dlayer.on{display:block}
 @media(max-width:600px){.dt-row{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}}
+.indbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}.ind-k{font-size:13px;color:var(--mute);margin-right:2px}
+.ind{min-height:34px;padding:0 11px;border-radius:99px;font-size:14px}.ind[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#0d0e18)}
+.sizer{margin:22px 0 0;border:1px solid var(--line);border-radius:12px;padding:16px 18px}.sizer h3{margin:0 0 4px;font-size:22px}.sz-lede{margin:0 0 12px;font-size:15px}
+.sz-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px}.sz-pair{display:flex;gap:6px}.sz-pair input{min-width:0;flex:1}.sz-pair select{width:auto}
+.sz-out{background:var(--soft);border-radius:10px;padding:12px 14px;margin:12px 0}.sz-out p,.sz-out ul{margin:0 0 6px}.sz-out ul{padding-left:18px}.sz-big{font-size:18px}.warn{color:var(--bear)}
+.sz-btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.sz-msg{font-size:14px}.chk{display:flex!important;flex-direction:row!important;align-items:center;gap:8px;font-weight:400}.chk input{width:auto;min-height:0}
+.jh{font-size:32px;margin:0 0 6px}.jstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px;margin:16px 0}.jstats>div{background:var(--soft);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column}
+.jstats span{font-size:13px;color:var(--mute)}.jstats b{font:600 22px/1.2 Spectral,Georgia,serif}.jstats small{font-size:12px;color:var(--mute)}.up{color:var(--bull)}.dn{color:var(--bear)}
+.jform{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 18px}.jform summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center}.jform form{display:grid;gap:10px;margin-top:8px}
+.jwarn{border:1px solid var(--bear);border-radius:10px;padding:10px 14px;margin:10px 0;font-size:14px}.tw{overflow-x:auto}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.alog{margin:4px 0;padding-left:18px;font-size:14px;max-height:220px;overflow:auto}
 .cnote{font-size:13px;color:var(--mute);margin:8px 0 0}
 .cempty{border:1px dashed var(--line);border-radius:12px;padding:20px 22px}
 .cempty h3{font-size:22px}
@@ -186,7 +197,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 <body>
 <header class="hero band">
  <div class="wrap">
-  <nav><a class="brand" href="#">Research desk</a><a class="navlink" href="reports/">Reports</a><button id="bNote" type="button">New note</button><button id="bTick" type="button">Add ticker</button><button id="bData" type="button">Backup</button></nav>
+  <nav><a class="brand" href="#">Research desk</a><a class="navlink" href="reports/">Reports</a><a class="navlink" href="#journal">Journal</a><button id="bAcct" type="button" hidden>Sign in</button><button id="bNote" type="button">New note</button><button id="bTick" type="button">Add ticker</button><button id="bData" type="button">Backup</button></nav>
   <h1>Look up a ticker</h1>
   <p>Type a symbol, company or sector. Everything you've written about it shows up here.</p>
   <div class="sbox">
@@ -274,6 +285,10 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script src="lib/lightweight-charts.js"></script>
 <script src="lib/draw.js"></script>
+<script src="lib/account.js"></script>
+<script src="lib/ind.js"></script>
+<script src="lib/sizer.js"></script>
+<script src="lib/journal.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -437,9 +452,9 @@ async function fillScores(id,sym){
 
 /* ---------- prices, chart, signals ---------- */
 const num=x=>{const n=parseFloat(String(x??'').replace(/[^0-9.\-]/g,''));return isFinite(n)&&n>0?n:null};
-let P=new Map(),pSub=null,pId=null,pLoad=new Set(),ch=null,drw=null,rng='1y',strat='trend';
+let P=new Map(),pSub=null,pId=null,pLoad=new Set(),ch=null,drw=null,ind=null,rng='1y',strat='trend';
 try{strat=localStorage.getItem('rd-strat')||'trend';rng=localStorage.getItem('rd-rng')||'1y'}catch{}
-const killChart=()=>{if(drw){try{drw.destroy()}catch{}drw=null}if(ch){try{ch.remove()}catch{}ch=null}};
+const killChart=()=>{if(ind){try{ind.destroy()}catch{}ind=null}if(drw){try{drw.destroy()}catch{}drw=null}if(ch){try{ch.remove()}catch{}ch=null}};
 const unwatch=()=>{if(typeof pSub==='function')pSub();pSub=null;pId=null};
 const fileCache=new Map();
 async function fileP(id){if(fileCache.has(id))return fileCache.get(id);let r=null;try{const x=await fetch('data/prices/'+encodeURIComponent(id)+'.json');if(x.ok){const j=await x.json();if(Array.isArray(j?.d)&&j.d.length)r=j}}catch{}fileCache.set(id,r);return r}
@@ -484,7 +499,7 @@ function drawChart(){
  else if(bt.open){head=`<span class="pill bull"><i class="dot"></i>Hold</span>`;body=`The rule bought on ${esc(fdate(d[bt.open.i]))} at ${usd(c[bt.open.i])}; now ${usd(c[n-1])} (${pct(bt.un)}). It sells when ${esc(S.sell)}.`}
  else if(last){head=`<span class="pill neutral"><i class="dot"></i>Wait</span>`;body=`The rule sold on ${esc(fdate(d[last.i]))} at ${usd(c[last.i])}. It buys again when ${esc(S.buy)}.`}
  else{head=`<span class="pill neutral"><i class="dot"></i>Wait</span>`;body=`No signal in this price history. It buys when ${esc(S.buy)}.`}
- const tg=num(t?.target),bz=num(t?.buy),st=num(t?.stop),lc=c[n-1],plan=[];
+ const sp=window.RDA?.plan(sym)||null,tg=sp?sp.target:num(t?.target),bz=sp?sp.entry:num(t?.buy),st=sp?sp.stop:num(t?.stop),lc=c[n-1],plan=[];
  if(bz)plan.push(lc<=bz?`<b class="bull">In your buy zone</b>: ${usd(lc)} is at or below ${usd(bz)}`:`Buy zone ${usd(bz)}: price is ${pct(lc/bz-1)} above it`);
  if(st)plan.push(lc<=st?`<b class="bear">Below your stop</b> of ${usd(st)}`:`Stop ${usd(st)}: ${pct(st/lc-1)} away`);
  if(tg)plan.push(lc>=tg?`<b class="bull">Reached your target</b> of ${usd(tg)}`:`Target ${usd(tg)}: ${pct(tg/lc-1)} upside`);
@@ -492,9 +507,10 @@ function drawChart(){
  <select id="strat" aria-label="Signal rule">${Object.entries(STRATS).map(([k,v])=>`<option value="${k}"${k===strat?' selected':''}>${esc(v.name)}</option>`).join('')}</select><span class="sp"></span><button type="button" data-a="prices">Import prices</button></div>
  <div class="sigs"><div><div class="k">Signal now</div><div class="big">${head}</div><p>${body}</p></div>
  <div><div class="k">This rule on ${esc(sym)} since ${esc(fdate(d[0]))}</div><div class="big">${pct(bt.ret)}</div><p>${bt.tr.length} closed trade${bt.tr.length===1?'':'s'}${bt.win!=null?`, ${Math.round(bt.win*100)}% winners`:''}${bt.open?', one still open':''}. Buy and hold: ${pct(bh)}.</p></div>
- <div><div class="k">Your plan · last close ${usd(lc)}</div>${plan.length?`<ul>${plan.map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>Add a buy zone, stop loss and target to the profile to see them here and on the chart.</p>`}</div></div>
- <div class="dtools" id="dtools"></div><p class="leg" id="leg"></p><div id="chart"></div>
- <p class="cnote">${n} trading days to ${esc(fdate(d[n-1]))}, updated ${esc(fdate(p.updated))}${p.source?' from '+esc(p.source):''}. Signals come from a fixed rule applied to past prices: a guide for timing, not a recommendation, and past results don't predict future ones.</p>`;
+ <div><div class="k">Your plan · last close ${usd(lc)}</div>${plan.length?`<ul>${plan.map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>Set an entry, stop loss and target in <b>Position size</b> below the chart to see them here and on the chart.</p>`}</div></div>
+ <div class="indbar" id="indbar"></div><div class="dtools" id="dtools"></div><p class="leg" id="leg"></p><div id="chart"></div>
+ <p class="cnote">${n} trading days to ${esc(fdate(d[n-1]))}, updated ${esc(fdate(p.updated))}${p.source?' from '+esc(p.source):''}. Signals come from a fixed rule applied to past prices: a guide for timing, not a recommendation, and past results don't predict future ones.</p>
+ <section class="sizer" id="sizer" aria-label="Position size"></section>`;
  const bull=col('--bull'),bear=col('--bear'),ln=col('--line'),mu=col('--mute');
  ch=L.createChart($('#chart'),{autoSize:true,layout:{background:{type:'solid',color:col('--bg')},textColor:mu,fontFamily:'Inter, sans-serif',panes:{separatorColor:ln}},grid:{vertLines:{color:alpha(ln,.6)},horzLines:{color:alpha(ln,.6)}},rightPriceScale:{borderColor:ln},timeScale:{borderColor:ln},crosshair:{mode:0}});
  const cs=ch.addSeries(L.CandlestickSeries,{upColor:bull,downColor:bear,wickUpColor:bull,wickDownColor:bear,borderVisible:false});
@@ -502,11 +518,13 @@ function drawChart(){
  if((p.v||[]).some(x=>x>0)){const vs=ch.addSeries(L.HistogramSeries,{priceScaleId:'vol',priceFormat:{type:'volume'},lastValueVisible:false,priceLineVisible:false});ch.priceScale('vol').applyOptions({scaleMargins:{top:.82,bottom:0}});vs.setData(d.map((x,i)=>({time:x,value:p.v[i]||0,color:alpha(c[i]>=p.o[i]?bull:bear,.35)})))}
  for(const [nm,arr,cv] of r.lines){const s2=ch.addSeries(L.LineSeries,{color:col(cv),lineWidth:2,priceLineVisible:false,lastValueVisible:false,crosshairMarkerVisible:false,title:nm});s2.setData(d.map((x,i)=>arr[i]==null?{time:x}:{time:x,value:arr[i]}))}
  const pl=(price,color,title)=>cs.createPriceLine({price,color,lineWidth:1,lineStyle:2,axisLabelVisible:true,title});
- if(bz)pl(bz,col('--acc'),'Buy zone');if(st)pl(st,bear,'Stop');if(tg)pl(tg,bull,'Target');
  L.createSeriesMarkers(cs,r.sig.map(x=>({time:d[x.i],position:x.b?'belowBar':'aboveBar',color:x.b?bull:bear,shape:x.b?'arrowUp':'arrowDown',text:x.b?'Buy':'Sell'})));
  if(r.rsi){const rs=ch.addSeries(L.LineSeries,{color:col('--acc'),lineWidth:2,priceLineVisible:false,title:'RSI 14'},1);rs.setData(d.map((x,i)=>r.rsi[i]==null?{time:x}:{time:x,value:r.rsi[i]}));rs.createPriceLine({price:70,color:bear,lineWidth:1,lineStyle:2,axisLabelVisible:true,title:''});rs.createPriceLine({price:30,color:bull,lineWidth:1,lineStyle:2,axisLabelVisible:true,title:''});const ps=ch.panes();if(ps[1]){ps[0].setStretchFactor(1);ps[1].setStretchFactor(.32)}}
  setRange(d);
- if(window.RDDraw)try{drw=RDDraw.attach({chart:ch,series:cs,data:{d,o:p.o,h:p.h,l:p.l,c},key:sym,toolbar:$('#dtools'),container:$('#chart')})}catch(e){console.warn('drawing tools',e)}
+ if(window.RDInd)try{RDInd.bar($('#indbar'),()=>drawChart());ind=RDInd.apply({L,ch,cs,p,col,alpha,sym,skipRsi:!!r.rsi,hasVol:(p.v||[]).some(x=>x>0)})}catch(e){console.warn('indicators',e)}
+ let sz=null;
+ if(window.RDDraw)try{drw=RDDraw.attach({chart:ch,series:cs,data:{d,o:p.o,h:p.h,l:p.l,c},key:sym,toolbar:$('#dtools'),container:$('#chart'),onPlan:(pp,done)=>sz&&sz.fromChart(pp,done)})}catch(e){console.warn('drawing tools',e)}
+ if(window.RDSizer)try{sz=RDSizer.mount({el:$('#sizer'),sym,last:c[n-1],plan:sp||(bz||st||tg?{entry:bz,stop:st,target:tg}:null),saved:!!sp,drw,fdate})}catch(e){console.warn('position size',e)}
  const leg=$('#leg'),f2=x=>(+x).toFixed(2),dflt=`${fdate(d[n-1])}  O ${f2(p.o[n-1])}  H ${f2(p.h[n-1])}  L ${f2(p.l[n-1])}  C ${f2(c[n-1])}  ${pct(n>1?c[n-1]/c[n-2]-1:0)}`;
  leg.textContent=dflt;
  ch.subscribeCrosshairMove(e=>{const b=e?.seriesData?.get(cs);leg.textContent=b&&e.time?`${fdate(e.time)}  O ${f2(b.open)}  H ${f2(b.high)}  L ${f2(b.low)}  C ${f2(b.close)}`:dflt});
@@ -574,8 +592,8 @@ function render(){
  const v=$('#view');chips();
  if(!got.t||!got.n){if(failed)v.innerHTML=`<div class="empty"><h2>The library couldn't load</h2><p class="muted">Check your connection and reload the page.</p></div>`;return}
  const h=decodeURIComponent(location.hash.slice(1));
- killChart();if(!h||h.startsWith('n-')||h.startsWith('s-')||h.startsWith('f-'))unwatch();
- if(!h)home(v);else if(h.startsWith('f-'))findView(v,h.slice(2));else if(h.startsWith('n-'))noteView(v,h.slice(2));else if(h.startsWith('s-'))sectorView(v,h.slice(2));else tickerView(v,tid(h));
+ killChart();if(!h||h==='journal'||h.startsWith('n-')||h.startsWith('s-')||h.startsWith('f-'))unwatch();
+ if(h==='journal'){document.title='Trade journal · Research desk';if(window.RDJournal)RDJournal.render(v);else v.innerHTML='<p class="muted">The journal did not load. Reload the page.</p>'}else if(!h)home(v);else if(h.startsWith('f-'))findView(v,h.slice(2));else if(h.startsWith('n-'))noteView(v,h.slice(2));else if(h.startsWith('s-'))sectorView(v,h.slice(2));else tickerView(v,tid(h));
 }
 const go=h=>{if(location.hash==='#'+h)render();else location.hash=h;window.scrollTo({top:0});$('#q').value='';$('#sug').innerHTML='';$('#q').setAttribute('aria-expanded','false')};
 addEventListener('hashchange',()=>{render();window.scrollTo({top:0})});
@@ -688,6 +706,7 @@ async function start(){
 }
 setTimeout(()=>{if(!got.n){const v=$('#view');if(v)v.innerHTML='<p class="muted">Still loading… The connection looks slow. <a href="" onclick="location.reload();return false">Reload</a></p>'}},12000);
 start();
+if(window.RDA){$('#bAcct').onclick=()=>RDA.open();RDA.on(w=>{if(w==='auth'||(w==='sync'&&location.hash==='#journal'))render()});RDA.init()}
 }
 </script>
 <script>

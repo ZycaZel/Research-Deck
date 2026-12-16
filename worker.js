@@ -1,10 +1,16 @@
-// research-deck Worker: serves the static site from _site/ and, on a schedule,
-// starts ZycaScan's GitHub Actions workflows on time (GitHub's own schedules
-// often start late or get skipped).
-//
-// Needs the secret GH_DISPATCH_TOKEN (Cloudflare: Workers & Pages -> research-deck ->
-// Settings -> Variables and Secrets): a fine-grained GitHub token for ZycaZel/ZycaScan
-// with "Actions: Read and write". Without it the scheduled runs log a note and do nothing.
+// research-deck Worker.
+// 1. Serves the static site from _site/ (Cloudflare serves files before this code runs).
+// 2. /api/*: your private data. Drawings, price plans, the trade journal, settings and phone
+//    notification subscriptions, kept in one Durable Object (SQLite). You sign in on each device
+//    with your private-site password: it is checked by asking the research-deck-private Worker
+//    (service binding PRIVATE), so no extra secret is needed here. Each device then gets its own
+//    sign-in token; only a hash of it is stored.
+// 3. On a schedule: starts ZycaScan's GitHub Actions workflows on time (needs the secret
+//    GH_DISPATCH_TOKEN: a fine-grained GitHub token for ZycaZel/ZycaScan with "Actions: Read and
+//    write"), and every 5 minutes during the US session checks your drawing alerts, price plans and
+//    ZycaScan breakouts, and sends phone notifications and Discord messages.
+import { DurableObject } from 'cloudflare:workers';
+import { b64u, encryptPush, vapidHeader } from './push.js';
 
 const REPO = 'ZycaZel/ZycaScan';
 // cron expression (UTC, must match wrangler.jsonc) -> workflow files to start
@@ -14,6 +20,7 @@ const JOBS = {
   '10 23 * * MON-FRI': ['research_alerts.yml'],  // after Research Deck saves closing prices
   '0 13 * * SUN': ['weekly.yml'],                // Sunday recap (8 pm Thailand)
 };
+const ALERT_CRON = '*/5 13-21 * * MON-FRI';
 
 async function dispatch(env, file) {
   const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${file}/dispatches`, {
@@ -31,15 +38,294 @@ async function dispatch(env, file) {
   else console.log(`dispatch ${file}: started`);
 }
 
+const store = (env) => env.STORE.get(env.STORE.idFromName('main'));
+
 export default {
-  // Static files are served before this runs; anything else gets the site's 404 page.
   async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname.startsWith('/api/')) {
+      if (!env.STORE) return json({ error: 'Storage is not set up on this copy of the site.' }, 501);
+      return store(env).fetch(request);
+    }
     return env.ASSETS.fetch(request);
   },
   async scheduled(event, env, ctx) {
     const files = JOBS[event.cron] || [];
-    if (!files.length) return console.log(`no job for cron "${event.cron}"`);
-    if (!env.GH_DISPATCH_TOKEN) return console.log('GH_DISPATCH_TOKEN is not set; skipping ' + files.join(', '));
-    ctx.waitUntil(Promise.all(files.map((f) => dispatch(env, f))));
+    if (files.length) {
+      if (!env.GH_DISPATCH_TOKEN) console.log('GH_DISPATCH_TOKEN is not set; skipping ' + files.join(', '));
+      else ctx.waitUntil(Promise.all(files.map((f) => dispatch(env, f))));
+    } else console.log(`no workflow for cron "${event.cron}"`);
+    if (event.cron === ALERT_CRON && env.STORE) ctx.waitUntil(store(env).checkAlerts().then((r) => console.log('alerts: ' + JSON.stringify(r))).catch((e) => console.log('alerts failed: ' + e.message)));
   },
 };
+
+// ---------------------------------------------------------------- helpers
+const te = new TextEncoder();
+function json(data, status = 200) {
+  return new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
+}
+const sha256 = async (s) => b64u(await crypto.subtle.digest('SHA-256', te.encode(s)));
+const SYM = /^[A-Z0-9][A-Z0-9.\-=^]{0,14}$/;
+const fmt = (p) => '$' + (Math.abs(p) >= 1 ? p.toFixed(2) : p.toPrecision(3));
+
+// NYSE trading days: weekdays minus exchange holidays (2025-2028).
+const HOLIDAYS = new Set(['2025-01-01', '2025-01-09', '2025-01-20', '2025-02-17', '2025-04-18', '2025-05-26', '2025-06-19', '2025-07-04', '2025-09-01', '2025-11-27', '2025-12-25',
+  '2026-01-01', '2026-01-19', '2026-02-16', '2026-04-03', '2026-05-25', '2026-06-19', '2026-07-03', '2026-09-07', '2026-11-26', '2026-12-25',
+  '2027-01-01', '2027-01-18', '2027-02-15', '2027-03-26', '2027-05-31', '2027-06-18', '2027-07-05', '2027-09-06', '2027-11-25', '2027-12-24',
+  '2028-01-17', '2028-02-21', '2028-04-14', '2028-05-29', '2028-06-19', '2028-07-04', '2028-09-04', '2028-11-23', '2028-12-25']);
+const isTradingDay = (d) => { const w = new Date(d + 'T12:00:00Z').getUTCDay(); return w > 0 && w < 6 && !HOLIDAYS.has(d); };
+function tradingDaysBetween(a, b) { // bars after a up to and including b (b >= a)
+  if (!a || !b || b <= a) return 0;
+  let n = 0; const t = new Date(a + 'T12:00:00Z'); const end = new Date(b + 'T12:00:00Z');
+  for (let i = 0; i < 4000 && t < end; i++) { t.setUTCDate(t.getUTCDate() + 1); if (isTradingDay(t.toISOString().slice(0, 10))) n++; }
+  return n;
+}
+const nyDate = (ms) => new Date(ms).toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+
+// ---------------------------------------------------------------- the store
+export class Store extends DurableObject {
+  constructor(ctx, env) {
+    super(ctx, env);
+    this.sql = ctx.storage.sql;
+    this.sql.exec(`CREATE TABLE IF NOT EXISTS kv (k TEXT PRIMARY KEY, v TEXT);
+      CREATE TABLE IF NOT EXISTS sessions (h TEXT PRIMARY KEY, device TEXT, created INTEGER, seen INTEGER);
+      CREATE TABLE IF NOT EXISTS drawings (sym TEXT PRIMARY KEY, data TEXT, updated INTEGER);
+      CREATE TABLE IF NOT EXISTS plans (sym TEXT PRIMARY KEY, data TEXT, updated INTEGER);
+      CREATE TABLE IF NOT EXISTS journal (id TEXT PRIMARY KEY, data TEXT, updated INTEGER);
+      CREATE TABLE IF NOT EXISTS subs (endpoint TEXT PRIMARY KEY, data TEXT, created INTEGER, device TEXT);
+      CREATE TABLE IF NOT EXISTS alertlog (ts INTEGER, kind TEXT, sym TEXT, title TEXT, body TEXT);`);
+  }
+  get(k, d = null) { const r = this.sql.exec('SELECT v FROM kv WHERE k=?', k).toArray()[0]; return r ? JSON.parse(r.v) : d; }
+  put(k, v) { this.sql.exec('INSERT INTO kv (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', k, JSON.stringify(v)); }
+  settings() { return { discord: '', push: { drawings: true, plans: true, breakouts: true }, account: null, ...this.get('settings', {}) }; }
+
+  async vapid() {
+    let v = this.get('vapid');
+    if (!v) {
+      const k = await crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, true, ['sign', 'verify']);
+      v = { priv: await crypto.subtle.exportKey('jwk', k.privateKey), pub: b64u(await crypto.subtle.exportKey('raw', k.publicKey)) };
+      this.put('vapid', v);
+    }
+    return v;
+  }
+
+  async checkPassword(pw) {
+    if (!this.env.PRIVATE) return { ok: false, why: 'This site is not linked to the private site.' };
+    const r = await this.env.PRIVATE.fetch('https://private.internal/index.html', { headers: { Authorization: 'Basic ' + btoa('rd:' + unescape(encodeURIComponent(pw))) } });
+    if (r.status === 401) return { ok: false, why: 'Wrong password.' };
+    if (r.status >= 500) return { ok: false, why: 'The private site is not set up (no password secret).' };
+    return { ok: true };
+  }
+  async session(request) {
+    const m = (request.headers.get('authorization') || '').match(/^Bearer ([\w-]{20,})$/);
+    if (!m) return null;
+    const h = await sha256(m[1]);
+    const s = this.sql.exec('SELECT * FROM sessions WHERE h=?', h).toArray()[0];
+    if (!s) return null;
+    if (Date.now() - s.seen > 3600e3) this.sql.exec('UPDATE sessions SET seen=? WHERE h=?', Date.now(), h);
+    return s;
+  }
+
+  async fetch(request) {
+    const url = new URL(request.url), path = url.pathname.replace(/^\/api\//, ''), method = request.method;
+    let body = null;
+    if (method === 'POST' || method === 'PUT') {
+      const t = await request.text();
+      if (t.length > 300000) return json({ error: 'Too much data in one request.' }, 413);
+      try { body = t ? JSON.parse(t) : {}; } catch { return json({ error: 'Bad JSON.' }, 400); }
+    }
+    if (path === 'login' && method === 'POST') {
+      const now = Date.now(), fails = (this.get('fails', []) || []).filter((t) => now - t < 15 * 60e3);
+      if (fails.length >= 5) return json({ error: 'Too many wrong passwords. Try again in 15 minutes.' }, 429);
+      const pw = String(body?.password || '');
+      const r = pw ? await this.checkPassword(pw) : { ok: false, why: 'Enter the password.' };
+      if (!r.ok) { fails.push(now); this.put('fails', fails); return json({ error: r.why }, 401); }
+      this.put('fails', []);
+      const token = b64u(crypto.getRandomValues(new Uint8Array(32)));
+      this.sql.exec('INSERT INTO sessions (h,device,created,seen) VALUES (?,?,?,?)', await sha256(token), String(body?.device || 'device').slice(0, 80), now, now);
+      return json({ token });
+    }
+    const s = await this.session(request);
+    if (!s) return json({ error: 'Not signed in.' }, 401);
+
+    if (path === 'me' && method === 'GET') {
+      const st = this.settings();
+      return json({ device: s.device, devices: this.sql.exec('SELECT COUNT(*) n FROM sessions').one().n, subs: this.sql.exec('SELECT COUNT(*) n FROM subs').one().n,
+        vapid: (await this.vapid()).pub, settings: { ...st, discord: st.discord ? 'set' : '' } });
+    }
+    if (path === 'logout' && method === 'POST') { this.sql.exec('DELETE FROM sessions WHERE h=?', s.h); return json({ ok: true }); }
+    if (path === 'logout-all' && method === 'POST') { this.sql.exec('DELETE FROM sessions'); return json({ ok: true }); }
+
+    if (path === 'sync' && method === 'GET') {
+      const D = {}, P = {};
+      for (const r of this.sql.exec('SELECT * FROM drawings')) D[r.sym] = { list: JSON.parse(r.data), updated: r.updated };
+      for (const r of this.sql.exec('SELECT * FROM plans')) P[r.sym] = { ...JSON.parse(r.data), updated: r.updated };
+      const st = this.settings();
+      return json({ drawings: D, plans: P, settings: { ...st, discord: st.discord ? 'set' : '' } });
+    }
+    let m;
+    if ((m = path.match(/^drawings\/([^/]+)$/)) && method === 'PUT') {
+      const sym = decodeURIComponent(m[1]).toUpperCase(); if (!SYM.test(sym)) return json({ error: 'Bad ticker.' }, 400);
+      const list = Array.isArray(body?.list) ? body.list.slice(0, 300) : null; if (!list) return json({ error: 'Missing list.' }, 400);
+      const updated = Number(body.updated) || Date.now();
+      const cur = this.sql.exec('SELECT updated FROM drawings WHERE sym=?', sym).toArray()[0];
+      if (cur && cur.updated > updated) return json({ ok: false, stale: true, updated: cur.updated }, 409);
+      if (!list.length) this.sql.exec('DELETE FROM drawings WHERE sym=?', sym);
+      else this.sql.exec('INSERT INTO drawings (sym,data,updated) VALUES (?,?,?) ON CONFLICT(sym) DO UPDATE SET data=excluded.data, updated=excluded.updated', sym, JSON.stringify(list), updated);
+      return json({ ok: true, updated });
+    }
+    if ((m = path.match(/^plans\/([^/]+)$/)) && method === 'PUT') {
+      const sym = decodeURIComponent(m[1]).toUpperCase(); if (!SYM.test(sym)) return json({ error: 'Bad ticker.' }, 400);
+      const n = (x) => (x == null || x === '' || !isFinite(+x) || +x <= 0 ? null : +x);
+      const p = { entry: n(body?.entry), stop: n(body?.stop), target: n(body?.target), alert: body?.alert !== false };
+      if (p.entry == null && p.stop == null && p.target == null) this.sql.exec('DELETE FROM plans WHERE sym=?', sym);
+      else this.sql.exec('INSERT INTO plans (sym,data,updated) VALUES (?,?,?) ON CONFLICT(sym) DO UPDATE SET data=excluded.data, updated=excluded.updated', sym, JSON.stringify(p), Date.now());
+      return json({ ok: true, plan: p });
+    }
+    if (path === 'settings' && method === 'PUT') {
+      const st = this.settings();
+      if (typeof body.discord === 'string') {
+        const d = body.discord.trim();
+        if (d && !/^https:\/\/(discord\.com|discordapp\.com|ptb\.discord\.com|canary\.discord\.com)\/api\/webhooks\/\d+\/[\w-]+$/.test(d)) return json({ error: 'That is not a Discord webhook link (it starts with https://discord.com/api/webhooks/).' }, 400);
+        st.discord = d;
+      }
+      if (body.push && typeof body.push === 'object') for (const k of ['drawings', 'plans', 'breakouts']) if (k in body.push) st.push[k] = !!body.push[k];
+      if (body.account !== undefined) st.account = body.account && typeof body.account === 'object' ? { size: +body.account.size || null, ccy: body.account.ccy === 'THB' ? 'THB' : 'USD', risk: Math.min(Math.max(+body.account.risk || 1, 0.1), 10) } : null;
+      this.put('settings', st);
+      return json({ ok: true, settings: { ...st, discord: st.discord ? 'set' : '' } });
+    }
+    if (path === 'journal' && method === 'GET') {
+      return json({ entries: this.sql.exec('SELECT data FROM journal ORDER BY id').toArray().map((r) => JSON.parse(r.data)) });
+    }
+    if ((m = path.match(/^journal\/([\w-]{4,40})$/))) {
+      if (method === 'DELETE') { this.sql.exec('DELETE FROM journal WHERE id=?', m[1]); return json({ ok: true }); }
+      if (method === 'PUT') {
+        const e = body || {}, sym = String(e.sym || '').toUpperCase().trim();
+        if (!SYM.test(sym) || !['buy', 'sell'].includes(e.side) || !(+e.qty > 0) || !(+e.price > 0) || !/^\d{4}-\d\d-\d\d$/.test(e.date || '')) return json({ error: 'A trade needs a date, ticker, buy or sell, shares and price.' }, 400);
+        const clean = { id: m[1], date: e.date, sym, side: e.side, qty: +e.qty, price: +e.price, fees: Math.max(+e.fees || 0, 0), reason: String(e.reason || '').slice(0, 60), note: String(e.note || '').slice(0, 2000) };
+        this.sql.exec('INSERT INTO journal (id,data,updated) VALUES (?,?,?) ON CONFLICT(id) DO UPDATE SET data=excluded.data, updated=excluded.updated', m[1], JSON.stringify(clean), Date.now());
+        return json({ ok: true, entry: clean });
+      }
+    }
+    if (path === 'push/subscribe' && method === 'POST') {
+      const sub = body?.sub;
+      if (!sub?.endpoint || !/^https:\/\//.test(sub.endpoint) || !sub.keys?.p256dh || !sub.keys?.auth) return json({ error: 'Bad subscription.' }, 400);
+      this.sql.exec('INSERT INTO subs (endpoint,data,created,device) VALUES (?,?,?,?) ON CONFLICT(endpoint) DO UPDATE SET data=excluded.data, device=excluded.device', sub.endpoint, JSON.stringify({ endpoint: sub.endpoint, keys: sub.keys }), Date.now(), s.device);
+      const st = this.settings(); st.origin = url.origin; this.put('settings', st);
+      return json({ ok: true });
+    }
+    if (path === 'push/unsubscribe' && method === 'POST') { this.sql.exec('DELETE FROM subs WHERE endpoint=?', String(body?.endpoint || '')); return json({ ok: true }); }
+    if (path === 'push/test' && method === 'POST') {
+      const r = await this.notify([{ kind: 'test', sym: '', title: 'Research Deck notifications are on', body: 'You will get alerts here when the price crosses a line you set an alert on.', url: '/' }], { discord: !!body?.discord, log: false });
+      return json(r);
+    }
+    if (path === 'alerts' && method === 'GET') {
+      return json({ log: this.sql.exec('SELECT * FROM alertlog ORDER BY ts DESC LIMIT 60').toArray(), last: this.get('lastCheck') });
+    }
+    if (path === 'alerts/check' && method === 'POST') return json(await this.checkAlerts({ force: true }));
+    return json({ error: 'Not found.' }, 404);
+  }
+
+  // Send to every phone subscription and, if set, Discord. Expired subscriptions are removed.
+  async notify(events, opt = {}) {
+    if (!events.length) return { sent: 0 };
+    const st = this.settings(), vapid = await this.vapid(), subject = st.origin || 'https://research-deck.zycaresearch.workers.dev';
+    const want = events.filter((e) => e.kind === 'test' || st.push[e.kind] !== false);
+    let sent = 0, failed = 0, removed = 0;
+    if (want.length) {
+      const msg = want.length <= 3 ? want : [{ title: want.length + ' Research Deck alerts', body: want.map((e) => e.title).join(' · ').slice(0, 300), url: '/' }];
+      for (const r of this.sql.exec('SELECT * FROM subs').toArray()) {
+        const sub = JSON.parse(r.data);
+        for (const e of msg) {
+          try {
+            const res = await fetch(sub.endpoint, { method: 'POST', headers: { TTL: '43200', Urgency: 'high', 'Content-Encoding': 'aes128gcm', 'Content-Type': 'application/octet-stream', Authorization: await vapidHeader(vapid, sub.endpoint, subject) },
+              body: await encryptPush(sub, JSON.stringify({ title: e.title, body: e.body, url: e.url || '/', tag: e.tag || undefined })) });
+            if (res.status === 404 || res.status === 410) { this.sql.exec('DELETE FROM subs WHERE endpoint=?', r.endpoint); removed++; break; }
+            if (res.ok) sent++; else { failed++; console.log('push ' + res.status + ' ' + (await res.text()).slice(0, 200)); }
+          } catch (err) { failed++; console.log('push error ' + err.message); }
+        }
+      }
+    }
+    let discord = false;
+    if (st.discord && opt.discord !== false) {
+      const lines = events.map((e) => `**${e.title}**${e.body ? ' — ' + e.body : ''}`);
+      try { const r = await fetch(st.discord, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ username: 'Research Deck', content: ('🔔 ' + lines.join('\n')).slice(0, 1900) }) }); discord = r.ok; } catch {}
+    }
+    if (opt.log !== false) for (const e of events) this.sql.exec('INSERT INTO alertlog (ts,kind,sym,title,body) VALUES (?,?,?,?,?)', Date.now(), e.kind, e.sym || '', e.title, e.body || '');
+    this.sql.exec('DELETE FROM alertlog WHERE ts < ?', Date.now() - 60 * 864e5);
+    return { sent, failed, removed, discord, events: events.length };
+  }
+
+  async quote(sym) {
+    const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=1d&interval=1d`, { headers: { 'user-agent': 'Mozilla/5.0' } });
+    if (!r.ok) return null;
+    const m = (await r.json())?.chart?.result?.[0]?.meta;
+    return m?.regularMarketPrice ? { price: m.regularMarketPrice, time: (m.regularMarketTime || 0) * 1000 } : null;
+  }
+
+  // Checks every drawing with an alert, every price plan and today's ZycaScan breakouts.
+  async checkAlerts(opt = {}) {
+    const now = Date.now(), state = this.get('alertState', {}), events = [];
+    const drawings = this.sql.exec('SELECT * FROM drawings').toArray().map((r) => ({ sym: r.sym, list: JSON.parse(r.data).filter((d) => d.alert && ['trend', 'ray', 'hline', 'rect'].includes(d.type)) })).filter((x) => x.list.length);
+    const plans = this.sql.exec('SELECT * FROM plans').toArray().map((r) => ({ sym: r.sym, ...JSON.parse(r.data) })).filter((p) => p.alert !== false);
+    const syms = [...new Set([...drawings.map((x) => x.sym), ...plans.map((x) => x.sym)])].slice(0, 40);
+    const quotes = {};
+    await Promise.all(syms.map(async (s) => { try { quotes[s] = await this.quote(s); } catch {} }));
+    const cross = (key, side, ev) => { // fire on a change of side, at most once an hour per line
+      const prev = state[key], fired = prev?.fired || 0;
+      state[key] = { side, at: prev?.side === side ? prev.at : now, fired };
+      if (prev && prev.side !== side && ev && now - fired > 60 * 60e3) { events.push(ev); state[key].fired = now; }
+    };
+    for (const { sym, list } of drawings) {
+      const q = quotes[sym]; if (!q) continue;
+      const today = nyDate(q.time || now), price = q.price;
+      for (const d of list) {
+        const name = { trend: 'trend line', ray: 'ray', hline: 'line', rect: 'zone' }[d.type];
+        if (d.type === 'rect') {
+          const lo = Math.min(d.pts[0].p, d.pts[1].p), hi = Math.max(d.pts[0].p, d.pts[1].p), side = price < lo ? 'below' : price > hi ? 'above' : 'in';
+          cross('d:' + d.id, side, side === 'in' ? { kind: 'drawings', sym, title: `${sym} entered your zone ${fmt(lo)}–${fmt(hi)}`, body: `Now ${fmt(price)}.`, url: '/#' + sym, tag: 'd' + d.id } : { kind: 'drawings', sym, title: `${sym} left your zone ${side === 'above' ? 'upward' : 'downward'}`, body: `Now ${fmt(price)}; zone ${fmt(lo)}–${fmt(hi)}.`, url: '/#' + sym, tag: 'd' + d.id });
+          continue;
+        }
+        let level;
+        if (d.type === 'hline') level = d.pts[0].p;
+        else {
+          const x = tradingDaysBetween(d.ref, today), [a, b] = d.pts;
+          if (a.r == null || b.r == null || a.r === b.r) continue;
+          level = a.p + ((b.p - a.p) * (x - a.r)) / (b.r - a.r);
+          if (!(level > 0)) continue;
+        }
+        const side = price >= level ? 'above' : 'below';
+        cross('d:' + d.id, side, { kind: 'drawings', sym, title: `${sym} crossed ${side} your ${name}`, body: `Now ${fmt(price)}; ${name} at ${fmt(level)}${d.label ? ' (' + d.label + ')' : ''}.`, url: '/#' + sym, tag: 'd' + d.id });
+      }
+    }
+    for (const p of plans) {
+      const q = quotes[p.sym]; if (!q) continue; const price = q.price;
+      if (p.entry) cross('p:' + p.sym + ':entry', price <= p.entry ? 'in' : 'out', price <= p.entry ? { kind: 'plans', sym: p.sym, title: `${p.sym} is in your buy zone`, body: `Now ${fmt(price)}; your entry is ${fmt(p.entry)}.`, url: '/#' + p.sym } : null);
+      if (p.stop) cross('p:' + p.sym + ':stop', price <= p.stop ? 'hit' : 'ok', price <= p.stop ? { kind: 'plans', sym: p.sym, title: `${p.sym} reached your stop`, body: `Now ${fmt(price)}; your stop is ${fmt(p.stop)}.`, url: '/#' + p.sym } : null);
+      if (p.target) cross('p:' + p.sym + ':target', price >= p.target ? 'hit' : 'ok', price >= p.target ? { kind: 'plans', sym: p.sym, title: `${p.sym} reached your target`, body: `Now ${fmt(price)}; your target is ${fmt(p.target)}.`, url: '/#' + p.sym } : null);
+    }
+    // ZycaScan intraday breakouts for stocks in Research Deck
+    let breakouts = 0;
+    if (this.settings().push.breakouts !== false && this.sql.exec('SELECT COUNT(*) n FROM subs').one().n) {
+      try {
+        const [r, lp] = await Promise.all([fetch(`https://raw.githubusercontent.com/${REPO}/main/data/alerts/today.json?t=${Math.floor(now / 60e3)}`), this.env.ASSETS.fetch('https://assets.local/data/latest-prices.json')]);
+        const mine = lp.ok ? new Set(Object.keys(await lp.json())) : null, seen = new Set(this.get('seenBreakouts', []));
+        if (r.ok) {
+          const t = await r.json();
+          for (const a of t.alerts || []) {
+            if (seen.has(a.id)) continue; seen.add(a.id);
+            if (a.stale || (mine && !mine.has(a.s)) || now - Date.parse(a.at_utc || 0) > 3 * 3600e3) continue;
+            events.push({ kind: 'breakouts', sym: a.s, title: `${a.s} breakout: ${a.why}`, body: `${a.n || a.s} at ${fmt(a.last || a.close)}, above ${fmt(a.level)} on ${a.vol ? a.vol + '× usual volume' : 'strong volume'} (ZycaScan).`, url: '/#' + a.s, tag: 'b' + a.id });
+            breakouts++;
+          }
+          this.put('seenBreakouts', [...seen].slice(-400));
+        }
+      } catch (e) { console.log('breakouts: ' + e.message); }
+    }
+    for (const k of Object.keys(state)) if (now - (state[k].at || 0) > 120 * 864e5) delete state[k];
+    this.put('alertState', state);
+    this.put('lastCheck', { at: now, symbols: syms.length, quotes: Object.keys(quotes).filter((s) => quotes[s]).length, events: events.length });
+    const r = events.length ? await this.notify(events) : { sent: 0 };
+    return { symbols: syms.length, events: events.length, breakouts, ...r, list: opt.force ? events.map((e) => e.title) : undefined };
+  }
+}
