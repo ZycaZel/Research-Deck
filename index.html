@@ -482,13 +482,18 @@ const sma=(a,n)=>{let s=0;return a.map((x,i)=>{s+=x;if(i>=n)s-=a[i-n];return i<n
 const rsi=(c,n=14)=>{const o=c.map(()=>null);let g=0,l=0;for(let i=1;i<c.length;i++){const d=c[i]-c[i-1],u=d>0?d:0,w=d<0?-d:0;if(i<=n){g+=u/n;l+=w/n;if(i<n)continue}else{g=(g*(n-1)+u)/n;l=(l*(n-1)+w)/n}o[i]=l?100-100/(1+g/l):100}return o};
 const roll=(a,n,f)=>a.map((_,i)=>i<n?null:f(...a.slice(i-n,i)));
 const walk=(c,B,S)=>{const o=[];let inn=false,e=0;for(let i=1;i<c.length;i++){if(!inn&&B(i)){inn=true;e=c[i];o.push({i,b:1})}else if(inn&&S(i,e)){inn=false;o.push({i,b:0})}}return o};
+// Trend suite momentum score (same maths as lib/ind.js): (12-day EMA - 26-day EMA) / 14-day ATR x 25, capped at +/-45
+const emaS=(a,n)=>{const k=2/(n+1);let p=null,s=0;return a.map((x,i)=>{if(i<n-1){s+=x;return null}if(p==null){s+=x;p=s/n;return p}p=x*k+p*(1-k);return p})};
+const momScore=p=>{const c=p.c,n=c.length,A=[];let a=null;for(let i=0;i<n;i++){const tr=i?Math.max(p.h[i]-p.l[i],Math.abs(p.h[i]-c[i-1]),Math.abs(p.l[i]-c[i-1])):p.h[i]-p.l[i];a=a==null?tr:(a*13+tr)/14;A.push(i<13?null:a)}const f=emaS(c,12),s=emaS(c,26);return c.map((_,i)=>f[i]==null||s[i]==null||!A[i]?null:Math.max(-45,Math.min(45,(f[i]-s[i])/A[i]*25)))};
 const STRATS={
  trend:{name:'Trend: 20/50-day average cross',buy:'the 20-day average crosses above the 50-day average',sell:'the 20-day average crosses back below the 50-day average',
   run(p){const a=ema(p.c,20),b=ema(p.c,50);return{lines:[['20-day',a,'--acc'],['50-day',b,'--watch']],sig:walk(p.c,i=>a[i-1]!=null&&b[i-1]!=null&&a[i-1]<=b[i-1]&&a[i]>b[i],i=>a[i-1]>=b[i-1]&&a[i]<b[i])}}},
  dip:{name:'Dip buy: RSI 30 / 70',buy:'RSI(14) climbs back above 30 while the price is above its 200-day average',sell:'RSI(14) reaches 70, or the price falls 10% below the buy price',
   run(p){const r=rsi(p.c),f=sma(p.c,200);return{lines:[['200-day',f,'--mute']],rsi:r,sig:walk(p.c,i=>r[i-1]!=null&&r[i-1]<30&&r[i]>=30&&(f[i]==null||p.c[i]>f[i]),(i,e)=>r[i]>=70||p.c[i]<e*0.9)}}},
  breakout:{name:'Breakout: 20-day high / 10-day low',buy:'the price closes above its highest high of the previous 20 days',sell:'the price closes below its lowest low of the previous 10 days',
-  run(p){const hh=roll(p.h,20,Math.max),ll=roll(p.l,10,Math.min);return{lines:[['20-day high',hh,'--bull'],['10-day low',ll,'--bear']],sig:walk(p.c,i=>hh[i]!=null&&p.c[i]>hh[i],i=>ll[i]!=null&&p.c[i]<ll[i])}}}
+  run(p){const hh=roll(p.h,20,Math.max),ll=roll(p.l,10,Math.min);return{lines:[['20-day high',hh,'--bull'],['10-day low',ll,'--bear']],sig:walk(p.c,i=>hh[i]!=null&&p.c[i]>hh[i],i=>ll[i]!=null&&p.c[i]<ll[i])}}},
+ momentum:{name:'Momentum turn: green arrow (Trend suite)',buy:'momentum climbs back above −20 after being oversold (the green arrow in the Trend suite)',sell:'momentum turns back below +20 after a rally, or drops back below −20 (the bounce failed)',
+  run(p){const m=momScore(p),ok=i=>m[i-1]!=null&&m[i]!=null;return{lines:[],sig:walk(p.c,i=>ok(i)&&m[i-1]<-20&&m[i]>=-20,i=>ok(i)&&((m[i-1]>20&&m[i]<=20)||(m[i-1]>=-20&&m[i]<-20)))}}}
 };
 if(!STRATS[strat])strat='trend';
 function backtest(c,sig){let eq=1,tr=[],open=null;for(const x of sig){if(x.b)open=x;else if(open){const r=c[x.i]/c[open.i]-1;tr.push(r);eq*=1+r;open=null}}const un=open?c[c.length-1]/c[open.i]-1:null;if(open)eq*=1+un;return{tr,ret:eq-1,open,un,win:tr.length?tr.filter(x=>x>0).length/tr.length:null}}
