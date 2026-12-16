@@ -513,7 +513,7 @@ function drawChart(){
  if(bz)plan.push(lc<=bz?`<b class="bull">In your buy zone</b>: ${usd(lc)} is at or below ${usd(bz)}`:`Buy zone ${usd(bz)}: price is ${pct(lc/bz-1)} above it`);
  if(st)plan.push(lc<=st?`<b class="bear">Below your stop</b> of ${usd(st)}`:`Stop ${usd(st)}: ${pct(st/lc-1)} away`);
  if(tg)plan.push(lc>=tg?`<b class="bull">Reached your target</b> of ${usd(tg)}`:`Target ${usd(tg)}: ${pct(tg/lc-1)} upside`);
- box.innerHTML=`<div class="ctop"><div class="seg" role="group" aria-label="Time range">${['3m','6m','1y','3y','all'].map(k=>`<button type="button" data-rng="${k}" aria-pressed="${rng===k}">${k.toUpperCase()}</button>`).join('')}</div>
+ box.innerHTML=`<div class="ctop"><div class="seg" role="group" aria-label="Time range">${['1d','5d','3m','6m','1y','3y','all'].map(k=>`<button type="button" data-rng="${k}" aria-pressed="${rng===k}">${k.toUpperCase()}</button>`).join('')}</div>
  <select id="strat" aria-label="Signal rule">${Object.entries(STRATS).map(([k,v])=>`<option value="${k}"${k===strat?' selected':''}>${esc(v.name)}</option>`).join('')}</select><span class="sp"></span><a class="cmpbtn" href="reports/compare.html?a=${encodeURIComponent(sym)}">⚖️ Compare</a><button type="button" data-a="prices">Import prices</button></div>
  <div class="sigs"><div><div class="k">Signal now</div><div class="big">${head}</div><p>${body}</p></div>
  <div><div class="k">This rule on ${esc(sym)} since ${esc(fdate(d[0]))}</div><div class="big">${pct(bt.ret)}</div><p>${bt.tr.length} closed trade${bt.tr.length===1?'':'s'}${bt.win!=null?`, ${Math.round(bt.win*100)}% winners`:''}${bt.open?', one still open':''}. Buy and hold: ${pct(bh)}.</p></div>
@@ -522,6 +522,24 @@ function drawChart(){
  <p class="cnote">${n} trading days to ${esc(fdate(d[n-1]))}, updated ${esc(fdate(p.updated))}${p.source?' from '+esc(p.source):''}. Signals come from a fixed rule applied to past prices: a guide for timing, not a recommendation, and past results don't predict future ones.</p>
  <section class="sizer" id="sizer" aria-label="Position size"></section>`;
  const bull=col('--bull'),bear=col('--bear'),ln=col('--line'),mu=col('--mute');
+ if(rng==='1d'||rng==='5d'){ // intraday view: 5-minute (1D) or 15-minute (5D) candles, live
+  $('#indbar').hidden=true;$('#dtools').innerHTML='<p class="tiny muted" style="margin:0 0 6px">Drawing tools, indicators and the signal rules use daily candles: pick 3M or longer to use them.</p>';
+  ch=L.createChart($('#chart'),{autoSize:true,layout:{background:{type:'solid',color:col('--bg')},textColor:mu,fontFamily:'Inter, sans-serif'},grid:{vertLines:{color:alpha(ln,.6)},horzLines:{color:alpha(ln,.6)}},rightPriceScale:{borderColor:ln},timeScale:{borderColor:ln,timeVisible:true,secondsVisible:false},crosshair:{mode:0}});
+  const ics=ch.addSeries(L.CandlestickSeries,{upColor:bull,downColor:bear,wickUpColor:bull,wickDownColor:bear,borderVisible:false});
+  const ivs=ch.addSeries(L.HistogramSeries,{priceScaleId:'vol',priceFormat:{type:'volume'},lastValueVisible:false,priceLineVisible:false});ch.priceScale('vol').applyOptions({scaleMargins:{top:.82,bottom:0}});
+  const leg=$('#leg'),f2=x=>(+x).toFixed(2),ny=(s,z)=>new Date(s*1000).toLocaleString('en-US',{timeZone:z,month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});let ipl=null,idf='';
+  const itick=async first=>{if(!ch||pId!==id)return;let j=null;try{const r=await fetch('/api/intraday?sym='+encodeURIComponent(sym)+'&r='+rng,{cache:'no-store'});if(r.ok)j=await r.json()}catch{}
+   if(!ch||pId!==id)return;
+   if(j&&j.ok&&j.bars.length){const off=j.off;ics.setData(j.bars.map(b=>({time:b[0]+off,open:b[1],high:b[2],low:b[3],close:b[4]})));ivs.setData(j.bars.map(b=>({time:b[0]+off,value:b[5],color:alpha(b[4]>=b[1]?bull:bear,.35)})));
+    if(rng==='1d'&&j.prev&&!ipl)ipl=ics.createPriceLine({price:j.prev,color:mu,lineWidth:1,lineStyle:2,axisLabelVisible:true,title:'Prev close'});
+    if(first)ch.timeScale().fitContent();
+    const lb=j.bars[j.bars.length-1],dd=s=>new Date((s+j.off)*1000).toISOString().slice(0,10),pd=rng==='5d'?([...j.bars].reverse().find(b=>dd(b[0])!==dd(lb[0]))||[])[4]:j.prev;idf=`${j.marketOpen?'● Live':'Last trade'} ${ny(lb[0],'America/New_York')} New York · ${rng==='1d'?'5-minute':'15-minute'} candles · ${f2(j.price)} ${pd?pct(j.price/pd-1):''}`;leg.textContent=idf;leg.classList.toggle('live',!!j.marketOpen)}
+   else if(first)leg.textContent='Intraday prices are not available right now.';
+   liveT=setTimeout(()=>itick(false),j&&j.marketOpen&&document.visibilityState==='visible'?60e3:300e3)};
+  ch.subscribeCrosshairMove(e=>{const b=e?.seriesData?.get(ics);leg.textContent=b&&e.time?`${ny(e.time,'UTC')}  O ${f2(b.open)}  H ${f2(b.high)}  L ${f2(b.low)}  C ${f2(b.close)}`:idf});
+  itick(true);
+  if(window.RDSizer)try{RDSizer.mount({el:$('#sizer'),sym,last:c[n-1],plan:sp||(bz||st||tg?{entry:bz,stop:st,target:tg}:null),saved:!!sp,drw:null,fdate})}catch(e){console.warn(e)}
+  return}
  ch=L.createChart($('#chart'),{autoSize:true,layout:{background:{type:'solid',color:col('--bg')},textColor:mu,fontFamily:'Inter, sans-serif',panes:{separatorColor:ln}},grid:{vertLines:{color:alpha(ln,.6)},horzLines:{color:alpha(ln,.6)}},rightPriceScale:{borderColor:ln},timeScale:{borderColor:ln},crosshair:{mode:0}});
  const cs=ch.addSeries(L.CandlestickSeries,{upColor:bull,downColor:bear,wickUpColor:bull,wickDownColor:bear,borderVisible:false});
  cs.setData(d.map((x,i)=>({time:x,open:p.o[i],high:p.h[i],low:p.l[i],close:c[i]})));
@@ -552,7 +570,7 @@ function drawChart(){
   liveT=setTimeout(liveTick,j&&j.marketOpen&&document.visibilityState==='visible'?60e3:300e3)};
  liveTick();
 }
-document.addEventListener('click',e=>{const b=e.target.closest('[data-rng]');if(!b)return;rng=b.dataset.rng;try{localStorage.setItem('rd-rng',rng)}catch{}for(const x of document.querySelectorAll('[data-rng]'))x.setAttribute('aria-pressed',x.dataset.rng===rng);const p=P.get(pId);if(p)setRange(p.d)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rng]');if(!b)return;const was=rng;rng=b.dataset.rng;if(['1d','5d'].includes(was)||['1d','5d'].includes(rng)){try{localStorage.setItem('rd-rng',rng)}catch{}drawChart();return}try{localStorage.setItem('rd-rng',rng)}catch{}for(const x of document.querySelectorAll('[data-rng]'))x.setAttribute('aria-pressed',x.dataset.rng===rng);const p=P.get(pId);if(p)setRange(p.d)});
 document.addEventListener('change',e=>{if(e.target.id!=='strat')return;strat=e.target.value;try{localStorage.setItem('rd-strat',strat)}catch{}drawChart()});
 const themeWatch=new MutationObserver(()=>drawChart());themeWatch.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>drawChart())}catch{}

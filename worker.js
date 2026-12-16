@@ -64,12 +64,33 @@ async function live(url, ctx) {
   return resp;
 }
 
+// Intraday candles for the 1D (5-minute) and 5D (15-minute) chart views, cached 60 seconds.
+async function intraday(url, ctx) {
+  const sym = (url.searchParams.get('sym') || '').toUpperCase(), r = url.searchParams.get('r') === '5d' ? '5d' : '1d';
+  if (!/^[A-Z0-9][A-Z0-9.\-=^]{0,14}$/.test(sym)) return json({ error: 'Bad ticker.' }, 400);
+  const key = new Request(`https://intraday.cache/${sym}/${r}`), cache = caches.default;
+  const hit = await cache.match(key); if (hit) return hit;
+  let out = { sym, ok: false };
+  try {
+    const res = (await (await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=${r}&interval=${r === '5d' ? '15m' : '5m'}&includePrePost=false`, { headers: { 'user-agent': 'Mozilla/5.0' } })).json())?.chart?.result?.[0];
+    const m = res?.meta, q = res?.indicators?.quote?.[0] || {}, per = m?.currentTradingPeriod?.regular;
+    if (m && res.timestamp) {
+      const bars = res.timestamp.map((t, k) => [t, q.open?.[k], q.high?.[k], q.low?.[k], q.close?.[k], q.volume?.[k] || 0]).filter((b) => b[1] != null && b[4] != null);
+      out = { sym, ok: true, r, bars, off: m.gmtoffset || 0, prev: m.chartPreviousClose ?? m.previousClose, price: m.regularMarketPrice, time: (m.regularMarketTime || 0) * 1000, marketOpen: !!(per && Date.now() / 1000 >= per.start && Date.now() / 1000 < per.end) };
+    }
+  } catch (e) { out.error = 'Price service did not answer.'; }
+  const resp = new Response(JSON.stringify(out), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=60' } });
+  if (out.ok) ctx.waitUntil(cache.put(key, resp.clone()));
+  return resp;
+}
+
 const store = (env) => env.STORE.get(env.STORE.idFromName('main'));
 
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname === '/api/live') return live(url, ctx);
+    if (url.pathname === '/api/intraday') return intraday(url, ctx);
     if (url.pathname.startsWith('/api/')) {
       if (!env.STORE) return json({ error: 'Storage is not set up on this copy of the site.' }, 501);
       return store(env).fetch(request);
