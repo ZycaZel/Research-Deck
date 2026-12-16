@@ -21,6 +21,7 @@ const JOBS = {
   '0 13 * * SUN': ['weekly.yml'],                // Sunday recap (8 pm Thailand)
 };
 const ALERT_CRON = '*/5 13-21 * * MON-FRI';
+const BRIEF_CRON = '0 0 * * TUE-SAT';   // 7:00 am Bangkok, after each US trading day
 
 async function dispatch(env, file) {
   const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${file}/dispatches`, {
@@ -55,6 +56,7 @@ export default {
       if (!env.GH_DISPATCH_TOKEN) console.log('GH_DISPATCH_TOKEN is not set; skipping ' + files.join(', '));
       else ctx.waitUntil(Promise.all(files.map((f) => dispatch(env, f))));
     } else console.log(`no workflow for cron "${event.cron}"`);
+    if (event.cron === BRIEF_CRON && env.STORE) ctx.waitUntil(store(env).morningBrief().then((r) => console.log('brief: ' + JSON.stringify(r).slice(0, 300))).catch((e) => console.log('brief failed: ' + e.message)));
     if (event.cron === ALERT_CRON && env.STORE) ctx.waitUntil(store(env).checkAlerts().then((r) => console.log('alerts: ' + JSON.stringify(r))).catch((e) => console.log('alerts failed: ' + e.message)));
   },
 };
@@ -99,7 +101,7 @@ export class Store extends DurableObject {
   }
   get(k, d = null) { const r = this.sql.exec('SELECT v FROM kv WHERE k=?', k).toArray()[0]; return r ? JSON.parse(r.v) : d; }
   put(k, v) { this.sql.exec('INSERT INTO kv (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', k, JSON.stringify(v)); }
-  settings() { return { discord: '', push: { drawings: true, plans: true, breakouts: true }, account: null, ...this.get('settings', {}) }; }
+  settings() { const s = { discord: '', account: null, movePct: 5, ...this.get('settings', {}) }; s.push = { drawings: true, plans: true, breakouts: true, moves: true, fair: true, brief: true, ...(s.push || {}) }; return s; }
 
   async vapid() {
     let v = this.get('vapid');
@@ -192,7 +194,8 @@ export class Store extends DurableObject {
         if (d && !/^https:\/\/(discord\.com|discordapp\.com|ptb\.discord\.com|canary\.discord\.com)\/api\/webhooks\/\d+\/[\w-]+$/.test(d)) return json({ error: 'That is not a Discord webhook link (it starts with https://discord.com/api/webhooks/).' }, 400);
         st.discord = d;
       }
-      if (body.push && typeof body.push === 'object') for (const k of ['drawings', 'plans', 'breakouts']) if (k in body.push) st.push[k] = !!body.push[k];
+      if (body.push && typeof body.push === 'object') for (const k of ['drawings', 'plans', 'breakouts', 'moves', 'fair', 'brief']) if (k in body.push) st.push[k] = !!body.push[k];
+      if (body.movePct !== undefined) st.movePct = Math.min(Math.max(+body.movePct || 5, 2), 30);
       if (body.account !== undefined) st.account = body.account && typeof body.account === 'object' ? { size: +body.account.size || null, ccy: body.account.ccy === 'THB' ? 'THB' : 'USD', risk: Math.min(Math.max(+body.account.risk || 1, 0.1), 10) } : null;
       this.put('settings', st);
       return json({ ok: true, settings: { ...st, discord: st.discord ? 'set' : '' } });
@@ -222,6 +225,8 @@ export class Store extends DurableObject {
       const r = await this.notify([{ kind: 'test', sym: '', title: 'Research Deck notifications are on', body: 'You will get alerts here when the price crosses a line you set an alert on.', url: '/' }], { discord: !!body?.discord, log: false });
       return json(r);
     }
+    if (path === 'brief' && method === 'GET') return json({ brief: this.get('brief'), history: this.get('briefs', []) });
+    if (path === 'brief/now' && method === 'POST') return json(await this.morningBrief({ send: !!body?.send }));
     if (path === 'stats' && method === 'GET') return json(this.stats(Math.min(Math.max(+url.searchParams.get('days') || 30, 1), 365)));
     if (path === 'alerts' && method === 'GET') {
       return json({ log: this.sql.exec('SELECT * FROM alertlog ORDER BY ts DESC LIMIT 60').toArray(), last: this.get('lastCheck') });
@@ -265,6 +270,36 @@ export class Store extends DurableObject {
     return { days, from, daily: Object.entries(daily).map(([d, x]) => ({ d, ...x })), uniqueDaily: uniq, pages: sum('page').slice(0, 25), countries: sum('country').slice(0, 25), devices: sum('device'), apps: sum('app'), refs: sum('ref').slice(0, 20), since: this.get('statsSince') || (this.put('statsSince', new Date().toISOString().slice(0, 10)), new Date().toISOString().slice(0, 10)) };
   }
 
+  // ---- morning brief: 7:00 am Bangkok after each US trading day
+  async morningBrief(opt = {}) {
+    const [lp, scores, cats, sl] = await Promise.all([this.asset('data/latest-prices.json'), this.asset('data/scores.json'), this.asset('data/catalysts.json'), this.asset('data/shortlist.json')]);
+    const rows = scores?.rows || {}, mine = Object.keys(rows);
+    const ch = mine.map((s) => { const x = lp?.[s]; return x && x[1] && x[2] ? { s, ch: x[1] / x[2] - 1, price: x[1], d: x[0] } : null; }).filter(Boolean);
+    const dates = ch.map((x) => x.d).sort(); const last = dates[dates.length - 1] || nyDate(Date.now());
+    const fresh = ch.filter((x) => x.d === last).sort((a, b) => b.ch - a.ch);
+    const up = fresh.filter((x) => x.ch > 0).slice(0, 3), down = fresh.filter((x) => x.ch < 0).slice(-3).reverse();
+    let next = last; const t = new Date(last + 'T12:00:00Z'); for (let i = 0; i < 10; i++) { t.setUTCDate(t.getUTCDate() + 1); const d = t.toISOString().slice(0, 10); if (isTradingDay(d)) { next = d; break; } }
+    const earn = Object.entries(cats?.stocks || {}).filter(([s, v]) => (v.events || []).some((e) => e.type === 'Earnings' && e.when === next)).map(([s]) => s);
+    const picks = sl?.picks || []; const pick = picks.slice().sort((a, b) => b.date.localeCompare(a.date))[0] || null;
+    const since = Date.now() - 24 * 3600e3, alerts = this.sql.exec('SELECT title FROM alertlog WHERE ts > ? AND kind != ? ORDER BY ts DESC', since, 'brief').toArray().map((r) => r.title);
+    const avg = fresh.length ? fresh.reduce((n, x) => n + x.ch, 0) / fresh.length : null;
+    const pc = (x) => (x >= 0 ? '+' : '−') + Math.abs(x * 100).toFixed(1) + '%';
+    const nice = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
+    const brief = { at: Date.now(), session: last, next, up: up.map((x) => [x.s, x.ch, x.price]), down: down.map((x) => [x.s, x.ch, x.price]), avg, count: fresh.length, earnings: earn, pick: pick ? { sym: pick.sym, name: pick.name, date: pick.date, one: pick.one } : null, alerts: alerts.slice(0, 10) };
+    const parts = [];
+    if (up.length) parts.push('▲ ' + up.map((x) => `${x.s} ${pc(x.ch)}`).join(', '));
+    if (down.length) parts.push('▼ ' + down.map((x) => `${x.s} ${pc(x.ch)}`).join(', '));
+    if (earn.length) parts.push(`Results ${nice(next)}: ${earn.slice(0, 5).join(', ')}${earn.length > 5 ? ' +' + (earn.length - 5) : ''}`);
+    if (pick) parts.push(`Pick: ${pick.sym}`);
+    if (alerts.length) parts.push(`${alerts.length} alert${alerts.length === 1 ? '' : 's'} yesterday`);
+    brief.title = `Morning brief · ${nice(last)} close`; brief.body = parts.join(' · ') || 'No price data yet.';
+    this.put('brief', brief);
+    const hist = this.get('briefs', []).filter((b) => b.session !== brief.session); hist.unshift(brief); this.put('briefs', hist.slice(0, 14));
+    if (opt.send === false) return { brief };
+    const r = await this.notify([{ kind: 'brief', title: brief.title, body: brief.body.slice(0, 230), url: '/#brief', tag: 'brief' }], { log: false });
+    return { brief, ...r };
+  }
+
   // Send to every phone subscription and, if set, Discord. Expired subscriptions are removed.
   async notify(events, opt = {}) {
     if (!events.length) return { sent: 0 };
@@ -302,14 +337,32 @@ export class Store extends DurableObject {
     return m?.regularMarketPrice ? { price: m.regularMarketPrice, time: (m.regularMarketTime || 0) * 1000 } : null;
   }
 
-  // Checks every drawing with an alert, every price plan and today's ZycaScan breakouts.
+  async spark(syms) {
+    const out = {}, chunks = [];
+    for (let i = 0; i < syms.length; i += 20) chunks.push(syms.slice(i, i + 20));
+    await Promise.all(chunks.map(async (c) => {
+      try {
+        const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/spark?symbols=${c.map(encodeURIComponent).join(',')}&range=1d&interval=5m`, { headers: { 'user-agent': 'Mozilla/5.0' } });
+        if (!r.ok) return;
+        const j = await r.json();
+        for (const [s, v] of Object.entries(j || {})) {
+          const cl = (v?.close || []).filter((x) => x != null), ts = v?.timestamp || [];
+          if (cl.length && v.chartPreviousClose) out[s] = { price: cl[cl.length - 1], prev: v.chartPreviousClose, time: (ts[ts.length - 1] || 0) * 1000 };
+        }
+      } catch {}
+    }));
+    return out;
+  }
+  async asset(path) { try { const r = await this.env.ASSETS.fetch('https://assets.local/' + path); return r.ok ? await r.json() : null; } catch { return null; } }
+
+  // Checks every drawing with an alert, every price plan, big daily moves, fair-value levels and today's ZycaScan breakouts.
   async checkAlerts(opt = {}) {
     const now = Date.now(), state = this.get('alertState', {}), events = [];
     const drawings = this.sql.exec('SELECT * FROM drawings').toArray().map((r) => ({ sym: r.sym, list: JSON.parse(r.data).filter((d) => d.alert && ['trend', 'ray', 'hline', 'rect'].includes(d.type)) })).filter((x) => x.list.length);
     const plans = this.sql.exec('SELECT * FROM plans').toArray().map((r) => ({ sym: r.sym, ...JSON.parse(r.data) })).filter((p) => p.alert !== false);
-    const syms = [...new Set([...drawings.map((x) => x.sym), ...plans.map((x) => x.sym)])].slice(0, 40);
-    const quotes = {};
-    await Promise.all(syms.map(async (s) => { try { quotes[s] = await this.quote(s); } catch {} }));
+    const scores = (await this.asset('data/scores.json'))?.rows || {};
+    const syms = [...new Set([...drawings.map((x) => x.sym), ...plans.map((x) => x.sym), ...Object.keys(scores)])].slice(0, 300);
+    const quotes = await this.spark(syms);
     const cross = (key, side, ev) => { // fire on a change of side, at most once an hour per line
       const prev = state[key], fired = prev?.fired || 0;
       state[key] = { side, at: prev?.side === side ? prev.at : now, fired };
@@ -343,6 +396,20 @@ export class Store extends DurableObject {
       if (p.stop) cross('p:' + p.sym + ':stop', price <= p.stop ? 'hit' : 'ok', price <= p.stop ? { kind: 'plans', sym: p.sym, title: `${p.sym} reached your stop`, body: `Now ${fmt(price)}; your stop is ${fmt(p.stop)}.`, url: '/#' + p.sym } : null);
       if (p.target) cross('p:' + p.sym + ':target', price >= p.target ? 'hit' : 'ok', price >= p.target ? { kind: 'plans', sym: p.sym, title: `${p.sym} reached your target`, body: `Now ${fmt(price)}; your target is ${fmt(p.target)}.`, url: '/#' + p.sym } : null);
     }
+    // big daily moves and fair-value levels for every stock in Research Deck
+    const st0 = this.settings(), thr = (st0.movePct || 5) / 100;
+    const moves = [];
+    for (const s of Object.keys(scores)) {
+      const q = quotes[s]; if (!q || !q.prev) continue;
+      const day = nyDate(q.time || now), ch = q.price / q.prev - 1, key = 'mv:' + s + ':' + day;
+      if (Math.abs(ch) >= thr && !state[key]) { state[key] = { side: 'fired', at: now }; moves.push({ s, ch, price: q.price }); }
+      const fv = scores[s]?.dcf?.base;
+      if (fv > 0) { const near = q.price <= fv * 1.10; cross('fv:' + s, near ? 'near' : 'far', near ? { kind: 'fair', sym: s, title: `${s} is ${q.price <= fv ? 'below' : 'within 10% of'} our fair value`, body: `Now ${fmt(q.price)}; base-case fair value ${fmt(fv)} (DCF scenarios).`, url: '/#' + s, tag: 'fv' + s } : null); }
+    }
+    moves.sort((a, b) => Math.abs(b.ch) - Math.abs(a.ch));
+    const pc = (x) => (x >= 0 ? '+' : '−') + Math.abs(x * 100).toFixed(1) + '%';
+    if (moves.length === 1) { const m = moves[0]; events.push({ kind: 'moves', sym: m.s, title: `${m.s} ${m.ch >= 0 ? 'up' : 'down'} ${pc(m.ch).slice(1)} today`, body: `Now ${fmt(m.price)}; a move of ${pc(m.ch)} since yesterday's close.`, url: '/#' + m.s, tag: 'mv' + m.s }); }
+    else if (moves.length > 1) events.push({ kind: 'moves', sym: moves[0].s, title: `${moves.length} big moves today`, body: moves.slice(0, 8).map((m) => `${m.s} ${pc(m.ch)}`).join(', '), url: '/#' + moves[0].s, tag: 'mv' + now });
     // ZycaScan intraday breakouts for stocks in Research Deck
     let breakouts = 0;
     if (this.settings().push.breakouts !== false && this.sql.exec('SELECT COUNT(*) n FROM subs').one().n) {
