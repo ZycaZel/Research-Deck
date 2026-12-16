@@ -577,6 +577,7 @@ function drawChart(){
   if(!ch||pId!==id)return;
   const bars=(j&&j.ok&&j.bars||[]).filter(x=>x.date>=d[n-1]);
   if(bars.length){for(const x of bars){try{cs.update({time:x.date,open:x.open,high:x.high,low:x.low,close:x.close});if(vsr&&x.volume)vsr.update({time:x.date,value:x.volume,color:alpha(x.close>=x.open?bull:bear,.35)})}catch{}}
+   if(ind&&ind.live)ind.live(bars);
    const x=bars[bars.length-1],pr=j.prev,tm=new Date(j.time).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/New_York'});
    dflt=`${j.marketOpen?'● Live':'Last trade'} ${fdate(x.date)} ${tm} New York  O ${f2(x.open)}  H ${f2(x.high)}  L ${f2(x.low)}  C ${f2(x.close)}  ${pct(pr?x.close/pr-1:0)}`;leg.textContent=dflt;leg.classList.toggle('live',!!j.marketOpen);
    // would today's live price set off the selected rule at the close?
