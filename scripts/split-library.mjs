@@ -15,4 +15,9 @@ for (const n of lib.notes || []) {
   fs.writeFileSync(path.join(out, 'notes', encodeURIComponent(n.id) + '.json'), JSON.stringify({ body: body || '', bodyTh: bodyTh || '' }));
 }
 fs.writeFileSync(path.join(out, 'index.json'), JSON.stringify({ ...lib, notes }));
-console.log(`Split ${notes.length} notes; index ${(fs.statSync(path.join(out, 'index.json')).size / 1024).toFixed(0)} KB`);
+// Full-text search file (loaded only when someone searches inside notes).
+const plain = (s) => String(s || '').replace(/https?:\/\/\S+/g, ' ').replace(/[*#|>`_]+/g, ' ').replace(/\[(\d+)\]/g, ' ').replace(/-{3,}/g, ' ').replace(/\s+/g, ' ').trim();
+const search = (lib.notes || []).filter((n) => n && n.id).map((n) => ({ i: n.id, t: n.title || '', d: n.date || '', k: n.tickers || [],
+  x: plain([n.title, n.summary, n.body, n.summaryTh, n.bodyTh, (n.takes || []).map((t) => t.t + ' ' + (t.tTh || '')).join(' ')].join(' \n ')) }));
+fs.writeFileSync(path.join(out, 'search.json'), JSON.stringify(search));
+console.log(`Split ${notes.length} notes; index ${(fs.statSync(path.join(out, 'index.json')).size / 1024).toFixed(0)} KB; search ${(fs.statSync(path.join(out, 'search.json')).size / 1024).toFixed(0)} KB`);

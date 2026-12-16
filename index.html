@@ -90,7 +90,7 @@ nav button:hover{border-color:#fff;background:rgba(255,255,255,.1)}
 .fvh{font-size:14px;margin-bottom:10px}.fvbar{position:relative;height:10px;background:#eef0f5;border-radius:6px;margin:4px 6px}
 .fvz{position:absolute;top:0;bottom:0;background:#d9ddfb;border-radius:6px}.fvbar i{position:absolute;top:-3px;width:2px;height:16px;background:#8a90a6}.fvbar i.b{background:#2433c8;width:3px}
 .fvbar em{position:absolute;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#111;border:2px solid #fff;box-shadow:0 0 0 1px #111}
-.thl{font-size:14px;margin:4px 0 12px}.linkish{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}.fresh{background:#fff6e0;border:1px solid #f0d48a;border-radius:8px;padding:8px 12px;font-size:14px;margin:8px 0}ul.fil{margin:4px 0 12px;padding-left:18px;font-size:14px}ul.fil li{margin:3px 0}.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
+.thl{font-size:14px;margin:4px 0 12px}.srch{display:block;padding:14px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.srch:hover b{text-decoration:underline}.srch p{margin:4px 0 0;font-size:14px;color:var(--mute)}.srch mark{background:#fff2a8;color:#111;border-radius:2px}.linkish{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}.fresh{background:#fff6e0;border:1px solid #f0d48a;border-radius:8px;padding:8px 12px;font-size:14px;margin:8px 0}ul.fil{margin:4px 0 12px;padding-left:18px;font-size:14px}ul.fil li{margin:3px 0}.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
 .figs em.muted{display:block;font-style:normal;font-size:12px;font-weight:400;max-width:220px}.figs a.muted{display:block;font-size:12px}
 .lead{font:500 clamp(20px,2.4vw,24px)/1.4 Spectral,'Noto Serif Thai',Georgia,serif;max-width:46ch;margin:8px 0 24px}
 .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-bottom:36px}
@@ -319,6 +319,25 @@ function home(v){
  v.innerHTML=`<div class="grid2"><section><h2>Latest research</h2><div class="notes">${ns.map(n=>nrow(n)).join('')||'<p class="muted">No notes yet.</p>'}</div></section><section class="cov"><h2>Coverage</h2>${cov}</section></div>`;
 }
 
+/* ---------- full-text search ---------- */
+let SRCH=null;
+async function findView(v,q){
+ q=q.trim();document.title='Search: '+q;
+ v.innerHTML=`<p class="crumb"><a href="#">Library</a> / Search</p><h1 class="nt">Search: “${esc(q)}”</h1><p class="muted">Searching all notes…</p>`;
+ if(SRCH===null){try{const r=await fetch('data/search.json');SRCH=r.ok?await r.json():[]}catch{SRCH=[]}}
+ if(decodeURIComponent(location.hash.slice(3))!==q)return;
+ const terms=q.toLowerCase().split(/\s+/).filter(Boolean);
+ const res=[];
+ for(const n of SRCH){const x=n.x.toLowerCase();if(!terms.every(t=>x.includes(t)))continue;
+  let sc=0;for(const t of terms){let i=-1,c=0;while((i=x.indexOf(t,i+1))>=0&&c<50)c++;sc+=c+(n.t.toLowerCase().includes(t)?20:0)+(n.k.some(k=>k.toLowerCase()===t)?30:0)}
+  const at=x.indexOf(terms[0]),a=Math.max(0,at-90),snip=(a>0?'…':'')+n.x.slice(a,at+terms[0].length+150)+'…';
+  res.push({n,sc,snip})}
+ res.sort((a,b)=>b.sc-a.sc||String(b.n.d).localeCompare(String(a.n.d)));
+ const mark=s=>{let h=esc(s);for(const t of terms){const re=new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');h=h.replace(re,'<mark>$1</mark>')}return h};
+ v.innerHTML=`<p class="crumb"><a href="#">Library</a> / Search</p><h1 class="nt">Search: “${esc(q)}”</h1><p class="muted">${res.length} note${res.length===1?'':'s'} contain ${terms.length>1?'all of these words':'this'}.${res.length>60?' Showing the 60 best matches.':''}</p>
+ <div class="notes">${res.slice(0,60).map(({n,snip})=>`<a class="srch" href="#n-${esc(n.i)}"><b>${esc(n.t)}</b><span class="muted"> · ${esc(fdate(n.d))}${n.k.length?' · '+esc(n.k.slice(0,6).join(', ')):''}</span><p>${mark(snip)}</p></a>`).join('')||'<p class="muted">No notes contain that. Try fewer or shorter words.</p>'}</div>`;
+}
+
 function tickerView(v,id){
  const t=T.get(id),ns=notesFor(id),sym=t?.sym||allSyms().get(id)||id.replace(/-/g,'.');
  const sec=t?.sector;
@@ -528,8 +547,8 @@ function render(){
  const v=$('#view');chips();
  if(!got.t||!got.n){if(failed)v.innerHTML=`<div class="empty"><h2>The library couldn't load</h2><p class="muted">Check your connection and reload the page.</p></div>`;return}
  const h=decodeURIComponent(location.hash.slice(1));
- killChart();if(!h||h.startsWith('n-')||h.startsWith('s-'))unwatch();
- if(!h)home(v);else if(h.startsWith('n-'))noteView(v,h.slice(2));else if(h.startsWith('s-'))sectorView(v,h.slice(2));else tickerView(v,tid(h));
+ killChart();if(!h||h.startsWith('n-')||h.startsWith('s-')||h.startsWith('f-'))unwatch();
+ if(!h)home(v);else if(h.startsWith('f-'))findView(v,h.slice(2));else if(h.startsWith('n-'))noteView(v,h.slice(2));else if(h.startsWith('s-'))sectorView(v,h.slice(2));else tickerView(v,tid(h));
 }
 const go=h=>{if(location.hash==='#'+h)render();else location.hash=h;window.scrollTo({top:0});$('#q').value='';$('#sug').innerHTML='';$('#q').setAttribute('aria-expanded','false')};
 addEventListener('hashchange',()=>{render();window.scrollTo({top:0})});
@@ -546,6 +565,7 @@ function suggest(){
  out.sort((a,b)=>a.r-b.r);hits=out.slice(0,8);
  const sq=SYM(q);
  if(sq&&/^[A-Z][A-Z0-9.]{0,9}$/.test(sq)&&!hits.some(x=>x.h===tid(sq)))hits.push({h:tid(sq),b:sq,l:'Not in your library yet',k:'Ticker'});
+ if(q.length>=3){const f={h:'f-'+encodeURIComponent(q),b:'Search',l:'Search inside all notes for "'+q+'"',k:'Full text'};if(hits.length&&hits[0].r===0)hits.splice(1,0,f);else hits.unshift(f);hits=hits.slice(0,9)}
  act=0;paint();
 }
 function paint(){$('#sug').innerHTML=hits.map((x,i)=>`<button type="button" role="option" class="${i===act?'on':''}" data-h="${esc(x.h)}"><b>${esc(x.b)}</b><span>${esc(x.l)}</span><small>${esc(x.k)}</small></button>`).join('');$('#q').setAttribute('aria-expanded',hits.length?'true':'false')}
