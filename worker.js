@@ -12,6 +12,7 @@ const JOBS = {
   '*/5 13-21 * * MON-FRI': ['breakouts.yml'],   // every 5 minutes through the New York session
   '45 21 * * MON-FRI': ['nightly.yml'],          // after the close (summer and winter)
   '10 23 * * MON-FRI': ['research_alerts.yml'],  // after Research Deck saves closing prices
+  '0 13 * * SUN': ['weekly.yml'],                // Sunday recap (8 pm Thailand)
 };
 
 async function dispatch(env, file) {

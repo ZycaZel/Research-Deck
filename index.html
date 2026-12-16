@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Research desk</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2433c8">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Research">
 <meta name="description" content="A personal stock research library: type a ticker or a sector and every saved research note about it appears, with the stance, conviction, bull case, bear case and what to watch. Notes can cover several tickers at once, each with its own takeaway. Add, edit and delete ticker profiles and research notes, and switch a note between English and Thai. Each ticker page has a candlestick price chart with buy and sell signals from simple trading rules, a backtest of each rule, and your own buy zone, stop and target lines; daily prices are imported from a CSV. Editorial layout with a large ultramarine search band, like a private research wiki or equity research terminal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@500;600&display=swap" rel="stylesheet">
@@ -84,7 +90,7 @@ nav button:hover{border-color:#fff;background:rgba(255,255,255,.1)}
 .fvh{font-size:14px;margin-bottom:10px}.fvbar{position:relative;height:10px;background:#eef0f5;border-radius:6px;margin:4px 6px}
 .fvz{position:absolute;top:0;bottom:0;background:#d9ddfb;border-radius:6px}.fvbar i{position:absolute;top:-3px;width:2px;height:16px;background:#8a90a6}.fvbar i.b{background:#2433c8;width:3px}
 .fvbar em{position:absolute;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#111;border:2px solid #fff;box-shadow:0 0 0 1px #111}
-.thl{font-size:14px;margin:4px 0 12px}.fresh{background:#fff6e0;border:1px solid #f0d48a;border-radius:8px;padding:8px 12px;font-size:14px;margin:8px 0}ul.fil{margin:4px 0 12px;padding-left:18px;font-size:14px}ul.fil li{margin:3px 0}.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
+.thl{font-size:14px;margin:4px 0 12px}.linkish{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}.fresh{background:#fff6e0;border:1px solid #f0d48a;border-radius:8px;padding:8px 12px;font-size:14px;margin:8px 0}ul.fil{margin:4px 0 12px;padding-left:18px;font-size:14px}ul.fil li{margin:3px 0}.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
 .figs em.muted{display:block;font-style:normal;font-size:12px;font-weight:400;max-width:220px}.figs a.muted{display:block;font-size:12px}
 .lead{font:500 clamp(20px,2.4vw,24px)/1.4 Spectral,'Noto Serif Thai',Georgia,serif;max-width:46ch;margin:8px 0 24px}
 .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-bottom:36px}
@@ -183,7 +189,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
  </div>
 </header>
 <main class="band"><div class="wrap" id="view"><p class="muted">Opening your library…</p></div></main>
-<footer class="band"><div class="wrap">Notes are your own research, not investment advice. Prices from Yahoo Finance, may be delayed. Charts by <a href="https://www.tradingview.com/" target="_blank" rel="noopener">TradingView</a> Lightweight Charts. Press / to search.</div></footer>
+<footer class="band"><div class="wrap">Notes are your own research, not investment advice. Prices from Yahoo Finance, may be delayed. Charts by <a href="https://www.tradingview.com/" target="_blank" rel="noopener">TradingView</a> Lightweight Charts. Press / to search. <button type="button" id="offline" class="linkish" hidden>Save everything for offline reading</button> <span id="offmsg" class="muted"></span></div></footer>
 
 <dialog id="dT"><form id="fT">
  <h2 id="dTh">Ticker profile</h2>
@@ -329,7 +335,7 @@ function tickerView(v,id){
 }
 
 /* ---------- research scores, fair value and ZycaScan setup ---------- */
-let SC=null,SCAN=null,LP=null,TH=null,LIVE=null,FIL=null;
+let SC=null,SCAN=null,LP=null,TH=null,LIVE=null,FIL=null,ZA=null;
 const ZS='https://raw.githubusercontent.com/ZycaZel/ZycaScan/main/data/';
 const once=(u)=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
 async function fillScores(id,sym){
@@ -366,6 +372,15 @@ async function fillScores(id,sym){
   box.insertAdjacentHTML('beforeend',`<h3>Latest numbers <span class="muted" style="font-weight:400;font-size:13px">${lv.q?'quarter to '+esc(fdy(lv.q))+' · ':''}checked ${esc(fd(lv.checked))}</span></h3><div class="figs"><span>Revenue (${lv.basis==='FY'?'last year':'4 quarters'})<strong>${B(lv.rev)}</strong></span><span>Growth<strong>${lv.g==null?'–':(lv.g>=0?'+':'')+P(lv.g)}</strong></span><span>Operating margin<strong>${P(lv.om)}</strong></span><span>Free cash flow<strong>${B(lv.fcf)}</strong></span><span>Cash / debt<strong>${B(lv.cash)} / ${B(lv.debt)}</strong></span><span>Checklist today<strong>${lv.yes}/5${ch}</strong></span></div>`)}
  const fl=(FIL.rows?.[k]||[]).slice(0,6);
  if(fl.length&&$('#fvbox')===box)box.insertAdjacentHTML('beforeend',`<h3>Recent SEC filings</h3><ul class="fil">${fl.map(f=>`<li>${f.flag==='high'?'⚠️ ':''}<b>${esc(fd(f.date))}</b> · ${esc(f.form)}${f.labels&&f.labels.length?': '+esc(f.labels.join('; ')):''} <a href="${esc(f.url)}" target="_blank" rel="noopener">open</a></li>`).join('')}</ul>`);
+ if(ZA===null)ZA=await once('https://raw.githubusercontent.com/ZycaZel/ZycaAlgo/main/data/watchlist.json')||{};
+ const ins=FIL.insiders?.[k],za=(ZA.tickers||[]).find(x=>x.ticker===k);
+ if((ins||za)&&$('#fvbox')===box){
+  const $k=v=>v>=1e6?'$'+(v/1e6).toFixed(1)+'M':'$'+Math.round(v/1e3)+'k';
+  let h='<h3>Insider activity <span class="muted" style="font-weight:400;font-size:13px">open-market trades from SEC Form 4, last 90 days</span></h3>';
+  if(ins){h+=`<div class="figs"><span>Insider buys<strong>${ins.buy_n?$k(ins.buy_value)+' ('+ins.buy_n+')':'none'}</strong></span><span>Insider sales<strong>${ins.sell_n?$k(ins.sell_value)+' ('+ins.sell_n+')':'none'}</strong></span>${ins.planned_sell_share!=null?`<span>Sales under a pre-set plan<strong>${Math.round(ins.planned_sell_share*100)}%</strong></span>`:''}</div>`;
+   if(ins.recent&&ins.recent.length)h+=`<ul class="fil">${ins.recent.slice(0,5).map(x=>`<li><b>${esc(fd(x.date))}</b> · ${esc(x.owner)} (${esc(x.role)}) ${x.code==='P'?'<b>bought</b>':'sold'} ${$k(x.value)}${x.planned?' <span class="muted">(pre-set plan)</span>':''}</li>`).join('')}</ul>`}
+  if(za)h+=`<p class="thl"><b>ZycaAlgo:</b> flagged qualifying insider buying ${za.signal_count} time${za.signal_count>1?'s':''} (first ${esc(fd(za.first_seen))}, latest ${esc(fd(za.last_seen))}). <a href="https://zyca-algo.vercel.app/watchlist.html" target="_blank" rel="noopener">ZycaAlgo →</a></p>`;
+  box.insertAdjacentHTML('beforeend',h)}
  if(TH===null)TH=await once('data/theses.json')||{};
  const th=TH.theses?.[k];
  if(th&&$('#fvbox')===box){const c={};th.checks.forEach(x=>c[x.status]=(c[x.status]||0)+1);const s=['confirmed','on track','mixed','broken','open'].filter(x=>c[x]).map(x=>c[x]+' '+x).join(' · ');
@@ -626,6 +641,19 @@ async function start(){
 }
 setTimeout(()=>{if(!got.n){const v=$('#view');if(v)v.innerHTML='<p class="muted">Still loading… The connection looks slow. <a href="" onclick="location.reload();return false">Reload</a></p>'}},12000);
 start();
+}
+</script>
+<script>
+/* installable app + offline reading (sw.js) */
+if('serviceWorker' in navigator&&location.protocol!=='file:'){
+ navigator.serviceWorker.register('sw.js').then(()=>{const b=document.getElementById('offline');if(b)b.hidden=false}).catch(()=>{});
+ navigator.serviceWorker.addEventListener('message',e=>{if(e.data?.type==='save-progress'){const m=document.getElementById('offmsg');if(m)m.textContent=e.data.done<e.data.total?`Saving… ${e.data.done}/${e.data.total}`:`Saved ${e.data.total} pages for offline reading.`}});
+ document.addEventListener('click',async e=>{if(e.target?.id!=='offline')return;
+  const m=document.getElementById('offmsg');m.textContent='Preparing…';
+  try{const idx=await (await fetch('data/index.json')).json();
+   const rep=['index','scorecard','theses','status','research-report','earnings-call-review','forensic-red-flags','moat-analysis','valuation-comps','dcf-scenarios','catalyst-calendar','leadership','committee-debate','beginner-guide'].map(r=>'reports/'+r+'.html');
+   const urls=[...idx.notes.map(n=>'data/notes/'+encodeURIComponent(n.id)+'.json'),...rep,...[...new Set(idx.tickers.map(t=>String(t.sym).toUpperCase().replace(/\./g,'-')))].map(s=>'data/prices/'+encodeURIComponent(s)+'.json')];
+   const reg=await navigator.serviceWorker.ready;reg.active.postMessage({type:'save-all',urls});}catch{m.textContent='Could not prepare the offline copy. Try again online.'}});
 }
 </script>
 </body>

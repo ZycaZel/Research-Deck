@@ -5,7 +5,9 @@
 set -euo pipefail
 rm -rf _site
 mkdir -p _site
-cp -r index.html lib data reports _site/
+cp -r index.html lib data reports icons manifest.webmanifest sw.js _site/
+# give each deploy a fresh offline cache
+sed -i "s/__BUILD__/$(date -u +%Y%m%d%H%M%S)/" _site/sw.js
 node scripts/split-library.mjs _site/data
 # Static hosts (Cloudflare, GitHub Pages) have no api/ functions: tell the app not to call them,
 # and drop the full library.json (the app loads data/index.json plus data/notes/<id>.json).
