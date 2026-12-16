@@ -328,7 +328,7 @@ async function fillPick(v){
  const p=SL.picks.slice().sort((a,b)=>b.date.localeCompare(a.date))[0];
  if(LP===null)LP=await once('data/latest-prices.json')||{};
  const now=LP[p.sym],c=now?now[1]/p.price-1:null;
- box.innerHTML=`<section class="pick"><div class="muted" style="font-size:13px">Latest shortlist pick · ${esc(fdate(p.date))} · by ${esc(p.credit||'Nattawut & Claude')}</div><h2 style="margin:4px 0"><a href="#${esc(p.sym)}">${esc(p.name)}</a> <span class="muted" style="font-size:15px">${esc(p.sym)}</span></h2><p style="margin:4px 0">${esc(p.one)}</p><p class="muted" style="margin:4px 0;font-size:14px">Picked at $${p.price.toFixed(2)}${now?` · now $${now[1].toFixed(2)} (${c>=0?'+':''}${(c*100).toFixed(1)}%)`:''} · <a href="#n-${esc(p.note)}">Read our research</a> · <a href="reports/shortlist.html">All picks (${SL.picks.length})</a></p></section>`;
+ box.innerHTML=`<section class="pick"><div class="muted" style="font-size:13px">Latest shortlist pick · ${esc(fdate(p.date))} · Pick by ${esc(p.credit||'Zyca')}</div><h2 style="margin:4px 0"><a href="#${esc(p.sym)}">${esc(p.name)}</a> <span class="muted" style="font-size:15px">${esc(p.sym)}</span></h2><p style="margin:4px 0">${esc(p.one)}</p><p class="muted" style="margin:4px 0;font-size:14px">Picked at $${p.price.toFixed(2)}${now?` · now $${now[1].toFixed(2)} (${c>=0?'+':''}${(c*100).toFixed(1)}%)`:''} · <a href="#n-${esc(p.note)}">Read our research</a> · <a href="reports/shortlist.html">All picks (${SL.picks.length})</a></p></section>`;
 }
 
 /* ---------- full-text search ---------- */
