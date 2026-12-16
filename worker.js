@@ -66,13 +66,13 @@ async function live(url, ctx) {
 
 // Intraday candles for the 1D (5-minute) and 5D (15-minute) chart views, cached 60 seconds.
 async function intraday(url, ctx) {
-  const sym = (url.searchParams.get('sym') || '').toUpperCase(), r = url.searchParams.get('r') === '5d' ? '5d' : '1d';
+  const sym = (url.searchParams.get('sym') || '').toUpperCase(), IV = { '5m': ['5m', '5d'], '15m': ['15m', '1mo'], '1h': ['60m', '3mo'] }, r = IV[url.searchParams.get('iv')] ? url.searchParams.get('iv') : '5m', [yi, yr] = IV[r];
   if (!/^[A-Z0-9][A-Z0-9.\-=^]{0,14}$/.test(sym)) return json({ error: 'Bad ticker.' }, 400);
   const key = new Request(`https://intraday.cache/${sym}/${r}`), cache = caches.default;
   const hit = await cache.match(key); if (hit) return hit;
   let out = { sym, ok: false };
   try {
-    const res = (await (await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=${r}&interval=${r === '5d' ? '15m' : '5m'}&includePrePost=false`, { headers: { 'user-agent': 'Mozilla/5.0' } })).json())?.chart?.result?.[0];
+    const res = (await (await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=${yr}&interval=${yi}&includePrePost=false`, { headers: { 'user-agent': 'Mozilla/5.0' } })).json())?.chart?.result?.[0];
     const m = res?.meta, q = res?.indicators?.quote?.[0] || {}, per = m?.currentTradingPeriod?.regular;
     if (m && res.timestamp) {
       const bars = res.timestamp.map((t, k) => [t, q.open?.[k], q.high?.[k], q.low?.[k], q.close?.[k], q.volume?.[k] || 0]).filter((b) => b[1] != null && b[4] != null);
