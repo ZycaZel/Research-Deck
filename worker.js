@@ -82,7 +82,7 @@ export default {
       if (!env.GH_DISPATCH_TOKEN) console.log('GH_DISPATCH_TOKEN is not set; skipping ' + files.join(', '));
       else ctx.waitUntil(Promise.all(files.map((f) => dispatch(env, f))));
     } else console.log(`no workflow for cron "${event.cron}"`);
-    if (event.cron === BRIEF_CRON && env.STORE) ctx.waitUntil(store(env).morningBrief().then((r) => console.log('brief: ' + JSON.stringify(r).slice(0, 300))).catch((e) => console.log('brief failed: ' + e.message)));
+    if (event.cron === BRIEF_CRON && env.STORE) ctx.waitUntil(store(env).signalAlerts().catch((e) => console.log('signals failed: ' + e.message)).then(() => store(env).morningBrief()).then((r) => console.log('brief: ' + JSON.stringify(r).slice(0, 300))).catch((e) => console.log('brief failed: ' + e.message)));
     if (event.cron === ALERT_CRON && env.STORE) ctx.waitUntil(store(env).checkAlerts().then((r) => console.log('alerts: ' + JSON.stringify(r))).catch((e) => console.log('alerts failed: ' + e.message)));
   },
 };
@@ -127,7 +127,7 @@ export class Store extends DurableObject {
   }
   get(k, d = null) { const r = this.sql.exec('SELECT v FROM kv WHERE k=?', k).toArray()[0]; return r ? JSON.parse(r.v) : d; }
   put(k, v) { this.sql.exec('INSERT INTO kv (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', k, JSON.stringify(v)); }
-  settings() { const s = { discord: '', account: null, movePct: 5, ...this.get('settings', {}) }; s.push = { drawings: true, plans: true, breakouts: true, moves: true, fair: true, brief: true, ...(s.push || {}) }; return s; }
+  settings() { const s = { discord: '', account: null, movePct: 5, ...this.get('settings', {}) }; s.push = { drawings: true, plans: true, breakouts: true, moves: true, fair: true, brief: true, signals: true, ...(s.push || {}) }; return s; }
 
   async vapid() {
     let v = this.get('vapid');
@@ -220,7 +220,7 @@ export class Store extends DurableObject {
         if (d && !/^https:\/\/(discord\.com|discordapp\.com|ptb\.discord\.com|canary\.discord\.com)\/api\/webhooks\/\d+\/[\w-]+$/.test(d)) return json({ error: 'That is not a Discord webhook link (it starts with https://discord.com/api/webhooks/).' }, 400);
         st.discord = d;
       }
-      if (body.push && typeof body.push === 'object') for (const k of ['drawings', 'plans', 'breakouts', 'moves', 'fair', 'brief']) if (k in body.push) st.push[k] = !!body.push[k];
+      if (body.push && typeof body.push === 'object') for (const k of ['drawings', 'plans', 'breakouts', 'moves', 'fair', 'brief', 'signals']) if (k in body.push) st.push[k] = !!body.push[k];
       if (body.movePct !== undefined) st.movePct = Math.min(Math.max(+body.movePct || 5, 2), 30);
       if (body.account !== undefined) st.account = body.account && typeof body.account === 'object' ? { size: +body.account.size || null, ccy: body.account.ccy === 'THB' ? 'THB' : 'USD', risk: Math.min(Math.max(+body.account.risk || 1, 0.1), 10) } : null;
       this.put('settings', st);
@@ -300,7 +300,8 @@ export class Store extends DurableObject {
   async morningBrief(opt = {}) {
     const [lp, scores, cats, sl] = await Promise.all([this.asset('data/latest-prices.json'), this.asset('data/scores.json'), this.asset('data/catalysts.json'), this.asset('data/shortlist.json')]);
     const rows = scores?.rows || {}, mine = Object.keys(rows);
-    const ch = mine.map((s) => { const x = lp?.[s]; return x && x[1] && x[2] ? { s, ch: x[1] / x[2] - 1, price: x[1], d: x[0] } : null; }).filter(Boolean);
+    const live = await this.spark(mine);   // fresh closes (the saved price files can be late)
+    const ch = mine.map((s) => { const q = live[s]; if (q && q.prev) return { s, ch: q.price / q.prev - 1, price: q.price, d: nyDate(q.time || Date.now()) }; const x = lp?.[s]; return x && x[1] && x[2] ? { s, ch: x[1] / x[2] - 1, price: x[1], d: x[0] } : null; }).filter(Boolean);
     const dates = ch.map((x) => x.d).sort(); const last = dates[dates.length - 1] || nyDate(Date.now());
     const fresh = ch.filter((x) => x.d === last).sort((a, b) => b.ch - a.ch);
     const up = fresh.filter((x) => x.ch > 0).slice(0, 3), down = fresh.filter((x) => x.ch < 0).slice(-3).reverse();
@@ -316,6 +317,9 @@ export class Store extends DurableObject {
     if (up.length) parts.push('▲ ' + up.map((x) => `${x.s} ${pc(x.ch)}`).join(', '));
     if (down.length) parts.push('▼ ' + down.map((x) => `${x.s} ${pc(x.ch)}`).join(', '));
     if (earn.length) parts.push(`Results ${nice(next)}: ${earn.slice(0, 5).join(', ')}${earn.length > 5 ? ' +' + (earn.length - 5) : ''}`);
+    const sl2 = this.get('sigLast'); const sigs = sl2 && sl2.date >= last ? sl2.buys : [];
+    brief.signals = sigs;
+    if (sigs.length) parts.push('Buy signals: ' + [...new Set(sigs.map((x) => x[0]))].join(', '));
     if (pick) parts.push(`Pick: ${pick.sym}`);
     if (alerts.length) parts.push(`${alerts.length} alert${alerts.length === 1 ? '' : 's'} yesterday`);
     brief.title = `Morning brief · ${nice(last)} close`; brief.body = parts.join(' · ') || 'No price data yet.';
@@ -379,6 +383,19 @@ export class Store extends DurableObject {
     }));
     return out;
   }
+  // Buy signals from the stock-page rules, computed each evening after the close by ZycaScan (fresh prices)
+  async signalsFile() {
+    try { const r = await fetch(`https://raw.githubusercontent.com/${REPO}/main/data/research/signals.json?t=${Math.floor(Date.now() / 300e3)}`); if (r.ok) return await r.json(); } catch {}
+    return null;
+  }
+  async signalAlerts() {
+    const s = await this.signalsFile(); if (!s || !s.date || this.get('sigDone') === s.date) return { skipped: true };
+    const fmt2 = (x) => '$' + (+x).toFixed(2), buys = s.buys || [];
+    const ev = buys.length <= 3 ? buys.map((b) => ({ kind: 'signals', sym: b.sym, title: `Buy signal: ${b.sym}`, body: `${b.ruleName}: ${b.why}, at the close of ${fmt2(b.price)}. A rule-based signal, not a recommendation.`, url: '/#' + b.sym, tag: 'sg' + b.sym }))
+      : [{ kind: 'signals', sym: buys[0].sym, title: `${buys.length} buy signals at the close`, body: buys.map((b) => `${b.sym} (${b.rule})`).join(', '), url: '/#brief', tag: 'sg' + s.date }];
+    this.put('sigDone', s.date); this.put('sigLast', { date: s.date, buys: buys.map((b) => [b.sym, b.rule, b.ruleName]) });
+    return ev.length ? await this.notify(ev) : { sent: 0, none: true };
+  }
   async asset(path) { try { const r = await this.env.ASSETS.fetch('https://assets.local/' + path); return r.ok ? await r.json() : null; } catch { return null; } }
 
   // Checks every drawing with an alert, every price plan, big daily moves, fair-value levels and today's ZycaScan breakouts.
@@ -436,6 +453,17 @@ export class Store extends DurableObject {
     const pc = (x) => (x >= 0 ? '+' : '−') + Math.abs(x * 100).toFixed(1) + '%';
     if (moves.length === 1) { const m = moves[0]; events.push({ kind: 'moves', sym: m.s, title: `${m.s} ${m.ch >= 0 ? 'up' : 'down'} ${pc(m.ch).slice(1)} today`, body: `Now ${fmt(m.price)}; a move of ${pc(m.ch)} since yesterday's close.`, url: '/#' + m.s, tag: 'mv' + m.s }); }
     else if (moves.length > 1) events.push({ kind: 'moves', sym: moves[0].s, title: `${moves.length} big moves today`, body: moves.slice(0, 8).map((m) => `${m.s} ${pc(m.ch)}`).join(', '), url: '/#' + moves[0].s, tag: 'mv' + now });
+    // buy signals forming during the session: the price passes the level that would trigger a stock-page rule at the close
+    const sg = await this.signalsFile();
+    if (sg && sg.date && sg.watch) {
+      let nxt = sg.date; const tt = new Date(sg.date + 'T12:00:00Z'); for (let i = 0; i < 10; i++) { tt.setUTCDate(tt.getUTCDate() + 1); const d = tt.toISOString().slice(0, 10); if (isTradingDay(d)) { nxt = d; break; } }
+      for (const w of sg.watch) {
+        const q = quotes[w.sym]; if (!q) continue;
+        const day = nyDate(q.time || now); if (day !== nxt) continue;
+        const key = 'sg:' + w.sym + ':' + w.rule + ':' + day;
+        if (q.price >= w.level && !state[key]) { state[key] = { side: 'fired', at: now }; events.push({ kind: 'signals', sym: w.sym, title: `${w.sym} buy signal forming`, body: `${w.ruleName}: now ${fmt(q.price)}, above the ${fmt(w.level)} trigger. Confirmed if it closes above it.`, url: '/#' + w.sym, tag: 'sgf' + w.sym }); }
+      }
+    }
     // ZycaScan intraday breakouts for stocks in Research Deck
     let breakouts = 0;
     if (this.settings().push.breakouts !== false && this.sql.exec('SELECT COUNT(*) n FROM subs').one().n) {
