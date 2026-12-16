@@ -39,11 +39,37 @@ async function dispatch(env, file) {
   else console.log(`dispatch ${file}: started`);
 }
 
+// Today's candle for one stock (public, cached 30 seconds so many viewers cost one Yahoo request).
+async function live(url, ctx) {
+  const sym = (url.searchParams.get('sym') || '').toUpperCase();
+  if (!/^[A-Z0-9][A-Z0-9.\-=^]{0,14}$/.test(sym)) return json({ error: 'Bad ticker.' }, 400);
+  const key = new Request('https://live.cache/' + sym), cache = caches.default;
+  const hit = await cache.match(key); if (hit) return hit;
+  let out = { sym, ok: false };
+  try {
+    const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=5d&interval=1d`, { headers: { 'user-agent': 'Mozilla/5.0' } });
+    const res = (await r.json())?.chart?.result?.[0], m = res?.meta, q = res?.indicators?.quote?.[0] || {};
+    if (m?.regularMarketPrice) {
+      const ny = (s) => new Date(s * 1000).toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+      const bars = (res.timestamp || []).map((s, k) => ({ date: ny(s), open: q.open?.[k], high: q.high?.[k], low: q.low?.[k], close: q.close?.[k], volume: q.volume?.[k] || 0 })).filter((b) => b.close != null && b.open != null);
+      const t = (m.regularMarketTime || 0) * 1000, today = ny(t / 1000), per = m.currentTradingPeriod?.regular;
+      const last = bars[bars.length - 1];
+      if (last && last.date === today) { last.close = m.regularMarketPrice; last.high = Math.max(last.high, m.regularMarketDayHigh || 0, last.close); last.low = Math.min(last.low, m.regularMarketDayLow || Infinity, last.close); if (m.regularMarketVolume) last.volume = m.regularMarketVolume; }
+      const prevBar = bars.length > 1 ? bars[bars.length - 2] : null;
+      out = { sym, ok: true, bars, date: today, time: t, close: m.regularMarketPrice, prev: prevBar ? prevBar.close : m.chartPreviousClose, marketOpen: !!(per && Date.now() / 1000 >= per.start && Date.now() / 1000 < per.end) };
+    }
+  } catch (e) { out.error = 'Price service did not answer.'; }
+  const resp = new Response(JSON.stringify(out), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=30' } });
+  if (out.ok) ctx.waitUntil(cache.put(key, resp.clone()));
+  return resp;
+}
+
 const store = (env) => env.STORE.get(env.STORE.idFromName('main'));
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (url.pathname === '/api/live') return live(url, ctx);
     if (url.pathname.startsWith('/api/')) {
       if (!env.STORE) return json({ error: 'Storage is not set up on this copy of the site.' }, 501);
       return store(env).fetch(request);

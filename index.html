@@ -191,6 +191,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 .sbars{position:relative;margin:6px 0}.stip{position:absolute;top:0;right:0;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 10px;border-radius:8px}.sb:hover rect+rect{opacity:.8}
 .rd-lang{display:none!important}#bLang{font-weight:600}
 .cmpbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);font-weight:500}.cmpbtn:hover{border-color:var(--acc)}
+.leg.live{color:var(--ink)}
 .feat{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;margin:0 0 14px;scrollbar-width:thin}.feat a{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:99px;padding:7px 13px;text-decoration:none;color:var(--ink);font-size:14px;font-weight:500;background:var(--bg)}.feat a:hover{border-color:var(--acc);color:var(--acc)}.feat a.all{color:var(--acc);border-color:var(--acc)}.feat-k{flex:0 0 auto;align-self:center;font-size:13px;color:var(--mute);margin-right:2px}
 .alog{margin:4px 0;padding-left:18px;font-size:14px;max-height:220px;overflow:auto}
 .cnote{font-size:13px;color:var(--mute);margin:8px 0 0}
@@ -461,9 +462,9 @@ async function fillScores(id,sym){
 
 /* ---------- prices, chart, signals ---------- */
 const num=x=>{const n=parseFloat(String(x??'').replace(/[^0-9.\-]/g,''));return isFinite(n)&&n>0?n:null};
-let P=new Map(),pSub=null,pId=null,pLoad=new Set(),ch=null,drw=null,ind=null,rng='1y',strat='trend';
+let P=new Map(),pSub=null,pId=null,pLoad=new Set(),ch=null,drw=null,ind=null,liveT=null,rng='1y',strat='trend';
 try{strat=localStorage.getItem('rd-strat')||'trend';rng=localStorage.getItem('rd-rng')||'1y'}catch{}
-const killChart=()=>{if(ind){try{ind.destroy()}catch{}ind=null}if(drw){try{drw.destroy()}catch{}drw=null}if(ch){try{ch.remove()}catch{}ch=null}};
+const killChart=()=>{clearTimeout(liveT);liveT=null;if(ind){try{ind.destroy()}catch{}ind=null}if(drw){try{drw.destroy()}catch{}drw=null}if(ch){try{ch.remove()}catch{}ch=null}};
 const unwatch=()=>{if(typeof pSub==='function')pSub();pSub=null;pId=null};
 const fileCache=new Map();
 async function fileP(id){if(fileCache.has(id))return fileCache.get(id);let r=null;try{const x=await fetch('data/prices/'+encodeURIComponent(id)+'.json');if(x.ok){const j=await x.json();if(Array.isArray(j?.d)&&j.d.length)r=j}}catch{}fileCache.set(id,r);return r}
@@ -524,7 +525,8 @@ function drawChart(){
  ch=L.createChart($('#chart'),{autoSize:true,layout:{background:{type:'solid',color:col('--bg')},textColor:mu,fontFamily:'Inter, sans-serif',panes:{separatorColor:ln}},grid:{vertLines:{color:alpha(ln,.6)},horzLines:{color:alpha(ln,.6)}},rightPriceScale:{borderColor:ln},timeScale:{borderColor:ln},crosshair:{mode:0}});
  const cs=ch.addSeries(L.CandlestickSeries,{upColor:bull,downColor:bear,wickUpColor:bull,wickDownColor:bear,borderVisible:false});
  cs.setData(d.map((x,i)=>({time:x,open:p.o[i],high:p.h[i],low:p.l[i],close:c[i]})));
- if((p.v||[]).some(x=>x>0)){const vs=ch.addSeries(L.HistogramSeries,{priceScaleId:'vol',priceFormat:{type:'volume'},lastValueVisible:false,priceLineVisible:false});ch.priceScale('vol').applyOptions({scaleMargins:{top:.82,bottom:0}});vs.setData(d.map((x,i)=>({time:x,value:p.v[i]||0,color:alpha(c[i]>=p.o[i]?bull:bear,.35)})))}
+ let vsr=null;
+ if((p.v||[]).some(x=>x>0)){const vs=vsr=ch.addSeries(L.HistogramSeries,{priceScaleId:'vol',priceFormat:{type:'volume'},lastValueVisible:false,priceLineVisible:false});ch.priceScale('vol').applyOptions({scaleMargins:{top:.82,bottom:0}});vs.setData(d.map((x,i)=>({time:x,value:p.v[i]||0,color:alpha(c[i]>=p.o[i]?bull:bear,.35)})))}
  for(const [nm,arr,cv] of r.lines){const s2=ch.addSeries(L.LineSeries,{color:col(cv),lineWidth:2,priceLineVisible:false,lastValueVisible:false,crosshairMarkerVisible:false,title:nm});s2.setData(d.map((x,i)=>arr[i]==null?{time:x}:{time:x,value:arr[i]}))}
  const pl=(price,color,title)=>cs.createPriceLine({price,color,lineWidth:1,lineStyle:2,axisLabelVisible:true,title});
  L.createSeriesMarkers(cs,r.sig.map(x=>({time:d[x.i],position:x.b?'belowBar':'aboveBar',color:x.b?bull:bear,shape:x.b?'arrowUp':'arrowDown',text:x.b?'Buy':'Sell'})));
@@ -534,9 +536,18 @@ function drawChart(){
  let sz=null;
  if(window.RDDraw)try{drw=RDDraw.attach({chart:ch,series:cs,data:{d,o:p.o,h:p.h,l:p.l,c},key:sym,toolbar:$('#dtools'),container:$('#chart'),onPlan:(pp,done)=>sz&&sz.fromChart(pp,done)})}catch(e){console.warn('drawing tools',e)}
  if(window.RDSizer)try{sz=RDSizer.mount({el:$('#sizer'),sym,last:c[n-1],plan:sp||(bz||st||tg?{entry:bz,stop:st,target:tg}:null),saved:!!sp,drw,fdate})}catch(e){console.warn('position size',e)}
- const leg=$('#leg'),f2=x=>(+x).toFixed(2),dflt=`${fdate(d[n-1])}  O ${f2(p.o[n-1])}  H ${f2(p.h[n-1])}  L ${f2(p.l[n-1])}  C ${f2(c[n-1])}  ${pct(n>1?c[n-1]/c[n-2]-1:0)}`;
+ let leg=$('#leg'),f2=x=>(+x).toFixed(2),dflt=`${fdate(d[n-1])}  O ${f2(p.o[n-1])}  H ${f2(p.h[n-1])}  L ${f2(p.l[n-1])}  C ${f2(c[n-1])}  ${pct(n>1?c[n-1]/c[n-2]-1:0)}`;
  leg.textContent=dflt;
  ch.subscribeCrosshairMove(e=>{const b=e?.seriesData?.get(cs);leg.textContent=b&&e.time?`${fdate(e.time)}  O ${f2(b.open)}  H ${f2(b.high)}  L ${f2(b.low)}  C ${f2(b.close)}`:dflt});
+ // today's candle, live while the US market is open (the price files only update after the close)
+ const liveTick=async()=>{if(!ch||pId!==id)return;let j=null;try{const r=await fetch('/api/live?sym='+encodeURIComponent(sym),{cache:'no-store'});if(r.ok)j=await r.json()}catch{}
+  if(!ch||pId!==id)return;
+  const bars=(j&&j.ok&&j.bars||[]).filter(x=>x.date>=d[n-1]);
+  if(bars.length){for(const x of bars){try{cs.update({time:x.date,open:x.open,high:x.high,low:x.low,close:x.close});if(vsr&&x.volume)vsr.update({time:x.date,value:x.volume,color:alpha(x.close>=x.open?bull:bear,.35)})}catch{}}
+   const x=bars[bars.length-1],pr=j.prev,tm=new Date(j.time).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/New_York'});
+   dflt=`${j.marketOpen?'● Live':'Last trade'} ${fdate(x.date)} ${tm} New York  O ${f2(x.open)}  H ${f2(x.high)}  L ${f2(x.low)}  C ${f2(x.close)}  ${pct(pr?x.close/pr-1:0)}`;leg.textContent=dflt;leg.classList.toggle('live',!!j.marketOpen)}
+  liveT=setTimeout(liveTick,j&&j.marketOpen&&document.visibilityState==='visible'?60e3:300e3)};
+ liveTick();
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-rng]');if(!b)return;rng=b.dataset.rng;try{localStorage.setItem('rd-rng',rng)}catch{}for(const x of document.querySelectorAll('[data-rng]'))x.setAttribute('aria-pressed',x.dataset.rng===rng);const p=P.get(pId);if(p)setRange(p.d)});
 document.addEventListener('change',e=>{if(e.target.id!=='strat')return;strat=e.target.value;try{localStorage.setItem('rd-strat',strat)}catch{}drawChart()});
