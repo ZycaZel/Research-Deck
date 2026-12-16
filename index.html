@@ -191,7 +191,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 .sbars{position:relative;margin:6px 0}.stip{position:absolute;top:0;right:0;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 10px;border-radius:8px}.sb:hover rect+rect{opacity:.8}
 .rd-lang{display:none!important}#bLang{font-weight:600}
 .cmpbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);font-weight:500}.cmpbtn:hover{border-color:var(--acc)}
-.leg.live{color:var(--ink)}
+.leg.live{color:var(--ink)}.sigs .forming{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}.sigs .forming .pill{margin-right:6px}
 .feat{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;margin:0 0 14px;scrollbar-width:thin}.feat a{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:99px;padding:7px 13px;text-decoration:none;color:var(--ink);font-size:14px;font-weight:500;background:var(--bg)}.feat a:hover{border-color:var(--acc);color:var(--acc)}.feat a.all{color:var(--acc);border-color:var(--acc)}.feat-k{flex:0 0 auto;align-self:center;font-size:13px;color:var(--mute);margin-right:2px}
 .alog{margin:4px 0;padding-left:18px;font-size:14px;max-height:220px;overflow:auto}
 .cnote{font-size:13px;color:var(--mute);margin:8px 0 0}
@@ -545,7 +545,10 @@ function drawChart(){
   const bars=(j&&j.ok&&j.bars||[]).filter(x=>x.date>=d[n-1]);
   if(bars.length){for(const x of bars){try{cs.update({time:x.date,open:x.open,high:x.high,low:x.low,close:x.close});if(vsr&&x.volume)vsr.update({time:x.date,value:x.volume,color:alpha(x.close>=x.open?bull:bear,.35)})}catch{}}
    const x=bars[bars.length-1],pr=j.prev,tm=new Date(j.time).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/New_York'});
-   dflt=`${j.marketOpen?'● Live':'Last trade'} ${fdate(x.date)} ${tm} New York  O ${f2(x.open)}  H ${f2(x.high)}  L ${f2(x.low)}  C ${f2(x.close)}  ${pct(pr?x.close/pr-1:0)}`;leg.textContent=dflt;leg.classList.toggle('live',!!j.marketOpen)}
+   dflt=`${j.marketOpen?'● Live':'Last trade'} ${fdate(x.date)} ${tm} New York  O ${f2(x.open)}  H ${f2(x.high)}  L ${f2(x.low)}  C ${f2(x.close)}  ${pct(pr?x.close/pr-1:0)}`;leg.textContent=dflt;leg.classList.toggle('live',!!j.marketOpen);
+   // would today's live price set off the selected rule at the close?
+   const sb=document.querySelector('.sigs>div');if(sb&&j.marketOpen){const extra=bars.filter(b=>b.date>d[n-1]);if(extra.length){const q={...p,d:[...d,...extra.map(b=>b.date)],o:[...p.o,...extra.map(b=>b.open)],h:[...p.h,...extra.map(b=>b.high)],l:[...p.l,...extra.map(b=>b.low)],c:[...c,...extra.map(b=>b.close)],v:[...(p.v||[]),...extra.map(b=>b.volume)]};let z=null;try{const rr=S.run(q);z=rr.sig[rr.sig.length-1];if(z&&z.i!==q.c.length-1)z=null}catch{}
+    let fx=sb.querySelector('.forming');if(z){if(!fx){fx=document.createElement('p');fx.className='forming';sb.appendChild(fx)}fx.innerHTML=`<span class="pill ${z.b?'bull':'bear'}"><i class="dot"></i>${z.b?'Buy':'Sell'} signal forming</span> At the live price ${usd(x.close)} (${tm} New York): ${esc(z.b?S.buy:S.sell)}. It is confirmed only if this still holds at today's close.`}else if(fx)fx.remove()}}}
   liveT=setTimeout(liveTick,j&&j.marketOpen&&document.visibilityState==='visible'?60e3:300e3)};
  liveTick();
 }

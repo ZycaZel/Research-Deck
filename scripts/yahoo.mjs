@@ -27,6 +27,9 @@ export async function getPrices(symbol, range = '5y') {
     if ([o, h, l, c].some((v) => v == null) || c <= 0) return;
     rows.set(day(t), [o, Math.max(h, o, c), Math.min(l, o, c), c, q.volume?.[i] || 0]);
   });
+  // Today's bar is not a close until the regular session ends: leave it out while the market is open.
+  const per = x.meta?.currentTradingPeriod?.regular;
+  if (per && Date.now() / 1000 < per.end + 120) rows.delete(day(per.start));
   const d = [...rows.keys()].sort().slice(-1500);
   if (d.length < 2) throw new PriceError('Not enough price data', 404);
 
