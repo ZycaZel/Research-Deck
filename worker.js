@@ -93,7 +93,9 @@ export class Store extends DurableObject {
       CREATE TABLE IF NOT EXISTS plans (sym TEXT PRIMARY KEY, data TEXT, updated INTEGER);
       CREATE TABLE IF NOT EXISTS journal (id TEXT PRIMARY KEY, data TEXT, updated INTEGER);
       CREATE TABLE IF NOT EXISTS subs (endpoint TEXT PRIMARY KEY, data TEXT, created INTEGER, device TEXT);
-      CREATE TABLE IF NOT EXISTS alertlog (ts INTEGER, kind TEXT, sym TEXT, title TEXT, body TEXT);`);
+      CREATE TABLE IF NOT EXISTS alertlog (ts INTEGER, kind TEXT, sym TEXT, title TEXT, body TEXT);
+      CREATE TABLE IF NOT EXISTS hits (day TEXT, kind TEXT, k TEXT, n INTEGER, PRIMARY KEY (day, kind, k));
+      CREATE TABLE IF NOT EXISTS visitors (day TEXT, v TEXT, PRIMARY KEY (day, v));`);
   }
   get(k, d = null) { const r = this.sql.exec('SELECT v FROM kv WHERE k=?', k).toArray()[0]; return r ? JSON.parse(r.v) : d; }
   put(k, v) { this.sql.exec('INSERT INTO kv (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', k, JSON.stringify(v)); }
@@ -134,6 +136,7 @@ export class Store extends DurableObject {
       if (t.length > 300000) return json({ error: 'Too much data in one request.' }, 413);
       try { body = t ? JSON.parse(t) : {}; } catch { return json({ error: 'Bad JSON.' }, 400); }
     }
+    if (path === 'hit' && method === 'POST') return json(await this.hit(request, url, body));
     if (path === 'login' && method === 'POST') {
       const now = Date.now(), fails = (this.get('fails', []) || []).filter((t) => now - t < 15 * 60e3);
       if (fails.length >= 5) return json({ error: 'Too many wrong passwords. Try again in 15 minutes.' }, 429);
@@ -219,11 +222,47 @@ export class Store extends DurableObject {
       const r = await this.notify([{ kind: 'test', sym: '', title: 'Research Deck notifications are on', body: 'You will get alerts here when the price crosses a line you set an alert on.', url: '/' }], { discord: !!body?.discord, log: false });
       return json(r);
     }
+    if (path === 'stats' && method === 'GET') return json(this.stats(Math.min(Math.max(+url.searchParams.get('days') || 30, 1), 365)));
     if (path === 'alerts' && method === 'GET') {
       return json({ log: this.sql.exec('SELECT * FROM alertlog ORDER BY ts DESC LIMIT 60').toArray(), last: this.get('lastCheck') });
     }
     if (path === 'alerts/check' && method === 'POST') return json(await this.checkAlerts({ force: true }));
     return json({ error: 'Not found.' }, 404);
+  }
+
+  // ---- visitor counting (no cookies, no stored IP addresses)
+  // A page view is counted when a page loads. A visitor is a hash of the IP address, browser and a
+  // random salt that changes every day, so the same person counts once a day and cannot be traced.
+  async hit(request, url, body) {
+    const ua = request.headers.get('user-agent') || '';
+    if (/bot|crawl|spider|slurp|preview|headless|lighthouse|monitor|curl|wget|python|node-fetch/i.test(ua)) return { ok: true, skipped: 'bot' };
+    const owner = !!(await this.session(request));
+    const day = new Date().toISOString().slice(0, 10);
+    let salt = this.get('salt');
+    if (!salt || salt.day !== day) { salt = { day, v: b64u(crypto.getRandomValues(new Uint8Array(16))) }; this.put('salt', salt); this.sql.exec('DELETE FROM visitors WHERE day < ?', new Date(Date.now() - 400 * 864e5).toISOString().slice(0, 10)); }
+    const ip = request.headers.get('cf-connecting-ip') || request.headers.get('x-forwarded-for') || '';
+    const v = (await sha256(salt.v + ip + ua)).slice(0, 22);
+    const p = String(body?.p || '/').replace(/[?].*$/, '').slice(0, 80) || '/';
+    let ref = ''; try { const r = new URL(String(body?.r || '')); if (r.host && r.host !== url.host) ref = r.host.replace(/^www\./, '').slice(0, 60); } catch {}
+    const country = request.cf?.country || '??';
+    const dev = /iPad|Tablet/i.test(ua) ? 'Tablet' : /Mobi|iPhone|Android/i.test(ua) ? 'Phone' : 'Computer';
+    const app = body?.app ? 'Home Screen app' : 'Browser';
+    const inc = (kind, k) => this.sql.exec('INSERT INTO hits (day,kind,k,n) VALUES (?,?,?,1) ON CONFLICT(day,kind,k) DO UPDATE SET n=n+1', day, kind, k);
+    if (!this.get('statsSince')) this.put('statsSince', day);
+    if (owner) { inc('owner', 'views'); return { ok: true, owner: true }; }
+    inc('views', 'all'); inc('page', p);
+    const isNew = this.sql.exec('INSERT OR IGNORE INTO visitors (day,v) VALUES (?,?)', day, v).rowsWritten > 0;
+    if (isNew) { inc('visitors', 'all'); inc('country', country); inc('device', dev); inc('app', app); if (ref) inc('ref', ref); }
+    return { ok: true };
+  }
+  stats(days) {
+    const from = new Date(Date.now() - (days - 1) * 864e5).toISOString().slice(0, 10);
+    const rows = this.sql.exec('SELECT day, kind, k, n FROM hits WHERE day >= ?', from).toArray();
+    const daily = {}, sum = (kind) => { const m = {}; for (const r of rows) if (r.kind === kind) m[r.k] = (m[r.k] || 0) + r.n; return Object.entries(m).sort((a, b) => b[1] - a[1]); };
+    for (let i = 0; i < days; i++) { const d = new Date(Date.now() - (days - 1 - i) * 864e5).toISOString().slice(0, 10); daily[d] = { views: 0, visitors: 0, owner: 0 }; }
+    for (const r of rows) { if (!daily[r.day]) continue; if (r.kind === 'views') daily[r.day].views += r.n; if (r.kind === 'visitors') daily[r.day].visitors += r.n; if (r.kind === 'owner') daily[r.day].owner += r.n; }
+    const uniq = this.sql.exec('SELECT COUNT(DISTINCT v) n FROM visitors WHERE day >= ?', from).one().n;
+    return { days, from, daily: Object.entries(daily).map(([d, x]) => ({ d, ...x })), uniqueDaily: uniq, pages: sum('page').slice(0, 25), countries: sum('country').slice(0, 25), devices: sum('device'), apps: sum('app'), refs: sum('ref').slice(0, 20), since: this.get('statsSince') || (this.put('statsSince', new Date().toISOString().slice(0, 10)), new Date().toISOString().slice(0, 10)) };
   }
 
   // Send to every phone subscription and, if set, Discord. Expired subscriptions are removed.

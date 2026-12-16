@@ -4,7 +4,7 @@
 //   so anything you have opened before still works without a connection.
 // The build script replaces __BUILD__ so each deploy gets a fresh cache.
 const VERSION = 'rd-__BUILD__';
-const SHELL = ['./', 'index.html', 'lib/lightweight-charts.js', 'lib/draw.js', 'lib/account.js', 'lib/ind.js', 'lib/sizer.js', 'lib/journal.js', 'manifest.webmanifest', 'icons/icon-192.png',
+const SHELL = ['./', 'index.html', 'lib/lightweight-charts.js', 'lib/draw.js', 'lib/account.js', 'lib/ind.js', 'lib/sizer.js', 'lib/journal.js', 'lib/hit.js', 'lib/stats.js', 'manifest.webmanifest', 'icons/icon-192.png',
   'data/index.json', 'data/scores.json', 'data/theses.json', 'data/latest-prices.json',
   'reports/', 'reports/scorecard.html', 'reports/theses.html', 'reports/status.html'];
 
