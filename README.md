@@ -87,3 +87,22 @@ The `api/` folder holds Vercel serverless functions; Cloudflare Pages ignores it
 ## Reports
 
 `reports/` holds public versions of the stock research report, earnings call review, forensic red-flag review and competitive moat analysis. They contain no position sizes, values or profit and loss.
+
+## Cloudflare Worker extras
+
+`worker.js` serves the static site and, on cron triggers set in `wrangler.jsonc`, starts the
+[ZycaScan](https://github.com/ZycaZel/ZycaScan) workflows on time (breakout alerts every 5 minutes
+in the New York session, the nightly scan after the close, and the Research Deck digest after prices
+update). Add the secret `GH_DISPATCH_TOKEN` in Cloudflare (Workers & Pages → research-deck →
+Settings → Variables and Secrets): a fine-grained GitHub token limited to ZycaZel/ZycaScan with
+**Actions: Read and write**. Without it the triggers do nothing.
+
+## Data files other tools read
+
+| File | Used by |
+| --- | --- |
+| `data/scores.json` | Scorecard page, ticker-page research scores, ZycaScan digest (DCF values) |
+| `data/theses.json` | Thesis tracker page and ticker-page summary |
+| `data/catalysts.json` | ZycaScan digest (next day's events) |
+| `data/latest-prices.json` | Scorecard, thesis tracker, ZycaScan digest (fair-value crossings) |
+

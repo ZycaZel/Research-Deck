@@ -1,7 +1,10 @@
 {
-  // Cloudflare Workers static-assets config (used when the repo is imported via Workers & Pages).
+  // Cloudflare Workers config (used when the repo is imported via Workers & Pages).
   // Build command: bash scripts/build-site.sh   Deploy command: npx wrangler deploy
   "name": "research-deck",
+  "main": "worker.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./_site", "not_found_handling": "404-page" }
+  "assets": { "directory": "./_site", "binding": "ASSETS", "not_found_handling": "404-page" },
+  // Starts ZycaScan's workflows on time (see worker.js). Times are UTC.
+  "triggers": { "crons": ["*/5 13-21 * * MON-FRI", "45 21 * * MON-FRI", "10 23 * * MON-FRI"] }
 }
