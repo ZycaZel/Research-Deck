@@ -90,7 +90,7 @@ nav button:hover{border-color:#fff;background:rgba(255,255,255,.1)}
 .fvh{font-size:14px;margin-bottom:10px}.fvbar{position:relative;height:10px;background:#eef0f5;border-radius:6px;margin:4px 6px}
 .fvz{position:absolute;top:0;bottom:0;background:#d9ddfb;border-radius:6px}.fvbar i{position:absolute;top:-3px;width:2px;height:16px;background:#8a90a6}.fvbar i.b{background:#2433c8;width:3px}
 .fvbar em{position:absolute;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#111;border:2px solid #fff;box-shadow:0 0 0 1px #111}
-.thl{font-size:14px;margin:4px 0 12px}.srch{display:block;padding:14px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.srch:hover b{text-decoration:underline}.srch p{margin:4px 0 0;font-size:14px;color:var(--mute)}.srch mark{background:#fff2a8;color:#111;border-radius:2px}.linkish{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}.fresh{background:#fff6e0;border:1px solid #f0d48a;border-radius:8px;padding:8px 12px;font-size:14px;margin:8px 0}ul.fil{margin:4px 0 12px;padding-left:18px;font-size:14px}ul.fil li{margin:3px 0}.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
+.thl{font-size:14px;margin:4px 0 12px}.srch{display:block;padding:14px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.srch:hover b{text-decoration:underline}.srch p{margin:4px 0 0;font-size:14px;color:var(--mute)}.srch mark{background:#fff2a8;color:#111;border-radius:2px}table.er{border-collapse:collapse;font-size:13.5px;margin:4px 0 12px}table.er th,table.er td{padding:5px 10px 5px 0;text-align:left;border-bottom:1px solid var(--line)}.linkish{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}.fresh{background:#fff6e0;border:1px solid #f0d48a;border-radius:8px;padding:8px 12px;font-size:14px;margin:8px 0}ul.fil{margin:4px 0 12px;padding-left:18px;font-size:14px}ul.fil li{margin:3px 0}.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
 .figs em.muted{display:block;font-style:normal;font-size:12px;font-weight:400;max-width:220px}.figs a.muted{display:block;font-size:12px}
 .lead{font:500 clamp(20px,2.4vw,24px)/1.4 Spectral,'Noto Serif Thai',Georgia,serif;max-width:46ch;margin:8px 0 24px}
 .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-bottom:36px}
@@ -354,7 +354,7 @@ function tickerView(v,id){
 }
 
 /* ---------- research scores, fair value and ZycaScan setup ---------- */
-let SC=null,SCAN=null,LP=null,TH=null,LIVE=null,FIL=null,ZA=null;
+let SC=null,SCAN=null,LP=null,TH=null,LIVE=null,FIL=null,ZA=null,ER=null;
 const ZS='https://raw.githubusercontent.com/ZycaZel/ZycaScan/main/data/';
 const once=(u)=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
 async function fillScores(id,sym){
@@ -391,6 +391,11 @@ async function fillScores(id,sym){
   box.insertAdjacentHTML('beforeend',`<h3>Latest numbers <span class="muted" style="font-weight:400;font-size:13px">${lv.q?'quarter to '+esc(fdy(lv.q))+' · ':''}checked ${esc(fd(lv.checked))}</span></h3><div class="figs"><span>Revenue (${lv.basis==='FY'?'last year':'4 quarters'})<strong>${B(lv.rev)}</strong></span><span>Growth<strong>${lv.g==null?'–':(lv.g>=0?'+':'')+P(lv.g)}</strong></span><span>Operating margin<strong>${P(lv.om)}</strong></span><span>Free cash flow<strong>${B(lv.fcf)}</strong></span><span>Cash / debt<strong>${B(lv.cash)} / ${B(lv.debt)}</strong></span><span>Checklist today<strong>${lv.yes}/5${ch}</strong></span></div>`)}
  const fl=(FIL.rows?.[k]||[]).slice(0,6);
  if(fl.length&&$('#fvbox')===box)box.insertAdjacentHTML('beforeend',`<h3>Recent SEC filings</h3><ul class="fil">${fl.map(f=>`<li>${f.flag==='high'?'⚠️ ':''}<b>${esc(fd(f.date))}</b> · ${esc(f.form)}${f.labels&&f.labels.length?': '+esc(f.labels.join('; ')):''} <a href="${esc(f.url)}" target="_blank" rel="noopener">open</a></li>`).join('')}</ul>`);
+ if(ER===null)ER=await once(ZS+'research/earnings.json')||{};
+ const er=ER.rows?.[k];
+ if(er&&$('#fvbox')===box){const P1=x=>x==null?'–':(x>=0?'+':'')+(x*100).toFixed(1)+'%';
+  box.insertAdjacentHTML('beforeend',`<h3>Earnings reactions <span class="muted" style="font-weight:400;font-size:13px">first trading day after each results release</span></h3><div class="figs"><span>Typical move<strong>±${(er.avg_abs*100).toFixed(1)}%</strong></span><span>Rose after results<strong>${Math.round(er.up_rate*er.n)} of ${er.n}</strong></span><span>Last reaction<strong>${P1(er.last.move)}</strong><em class="muted">${esc(fd(er.last.session))}${er.last_vs_typical>=1.5?' · bigger than usual':''}</em></span></div>
+  <div class="scroll tbl" style="border:0"><table class="er"><thead><tr><th>Released</th><th>Timing</th><th>Day move</th><th>vs S&amp;P 500</th><th>5 days</th></tr></thead><tbody>${er.events.slice(0,8).map(x=>`<tr><td>${esc(fd(x.date))}</td><td>${esc(x.timing)}</td><td><b>${P1(x.move)}</b></td><td>${P1(x.excess)}</td><td>${P1(x.move5)}</td></tr>`).join('')}</tbody></table></div>`)}
  if(ZA===null)ZA=await once('https://raw.githubusercontent.com/ZycaZel/ZycaAlgo/main/data/watchlist.json')||{};
  const ins=FIL.insiders?.[k],za=(ZA.tickers||[]).find(x=>x.ticker===k);
  if((ins||za)&&$('#fvbox')===box){
@@ -671,7 +676,7 @@ if('serviceWorker' in navigator&&location.protocol!=='file:'){
  document.addEventListener('click',async e=>{if(e.target?.id!=='offline')return;
   const m=document.getElementById('offmsg');m.textContent='Preparing…';
   try{const idx=await (await fetch('data/index.json')).json();
-   const rep=['index','scorecard','theses','status','research-report','earnings-call-review','forensic-red-flags','moat-analysis','valuation-comps','dcf-scenarios','catalyst-calendar','leadership','committee-debate','beginner-guide'].map(r=>'reports/'+r+'.html');
+   const rep=['index','scorecard','theses','status','earnings-reactions','research-report','earnings-call-review','forensic-red-flags','moat-analysis','valuation-comps','dcf-scenarios','catalyst-calendar','leadership','committee-debate','beginner-guide'].map(r=>'reports/'+r+'.html');
    const urls=[...idx.notes.map(n=>'data/notes/'+encodeURIComponent(n.id)+'.json'),...rep,...[...new Set(idx.tickers.map(t=>String(t.sym).toUpperCase().replace(/\./g,'-')))].map(s=>'data/prices/'+encodeURIComponent(s)+'.json')];
    const reg=await navigator.serviceWorker.ready;reg.active.postMessage({type:'save-all',urls});}catch{m.textContent='Could not prepare the offline copy. Try again online.'}});
 }
