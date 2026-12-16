@@ -1,0 +1,1687 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Beginner's guide to each stock</title>
+<meta name="claude:search" content="Plain-language beginner lessons for each stock: what it does, how it makes money, why investors care, what could go right or wrong, profitability, growth, debt, valuation, top risks and a beginner checklist.">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#5d6170,#a3a6b8);--line:light-dark(#e3e5ec,#262838);--soft:light-dark(#f4f5f9,#161827);--acc:light-dark(#1d2bd8,#8f99ff);--up:light-dark(#137a3a,#5fd38b);--dn:light-dark(#c0262d,#ff7b80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:980px;margin:0 auto;padding:0 max(5vw,16px)}
+header{background:var(--acc);color:light-dark(#fff,#0d0e18);padding:clamp(28px,5vw,56px) 0}
+header h1{font:500 clamp(34px,6vw,52px)/1.05 Spectral,Georgia,serif;margin:0 0 10px}
+header p{margin:0;max-width:62ch;opacity:.92}
+h2{font:500 clamp(26px,3.6vw,34px)/1.1 Spectral,Georgia,serif;margin:0 0 6px}
+h3{font:600 17px Inter,sans-serif;margin:26px 0 6px}
+a{color:var(--acc)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:28px 0}
+.kpis div{background:var(--soft);border-radius:12px;padding:14px 16px}.kpis b{display:block;font:600 26px Spectral,Georgia,serif}.kpis span{font-size:14px;color:var(--mute)}
+.find{font:500 clamp(19px,2.3vw,22px)/1.45 Spectral,Georgia,serif;max-width:60ch}
+.bars{margin:10px 0 8px}.bar{display:grid;grid-template-columns:4.4em minmax(0,1fr) 3.4em 3.6em;gap:10px;align-items:center;padding:3px 0;font-size:14px}
+.track{background:var(--soft);border-radius:4px;height:14px}.track i{display:block;height:100%;border-radius:4px}
+i.up{background:var(--up)}i.dn{background:var(--dn)}.up{color:var(--up)}.dn{color:var(--dn)}.v,.pl{text-align:right;font-variant-numeric:tabular-nums}
+.t a{color:var(--ink);font-weight:600;text-decoration:none}
+.note{font-size:14px;color:var(--mute)}
+.scroll{display:flex;gap:6px;overflow-x:auto;padding:12px 0;border-block:1px solid var(--line);margin:24px 0}
+.scroll a{flex:none;text-decoration:none;font:600 13px Inter;padding:6px 9px;border-radius:6px;background:var(--soft);color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--mute);font-weight:500}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.stock{border-top:2px solid var(--ink);padding:30px 0 10px;margin-top:30px}
+.sym{font:600 15px Inter;color:var(--mute);vertical-align:middle}
+.theme{margin:0;color:var(--acc);font-weight:500;font-size:14px}
+.lead{font:500 19px/1.45 Spectral,Georgia,serif;margin:10px 0 14px;max-width:62ch}
+.pos{background:light-dark(#eef0ff,#191c3a);border-radius:10px;padding:12px 14px;font-size:15px;margin:0 0 6px}
+.stock p,.stock li{max-width:70ch}.stock ul{padding-left:20px;margin:4px 0}.stock li{margin:3px 0}
+.stock li a,.stock p a{overflow-wrap:anywhere}
+.top{font-size:14px}footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td.n{text-align:start}}
+
+.big5{padding-left:22px;margin:10px 0 24px}.big5 li{margin:8px 0;max-width:75ch;font-size:17px}
+.stock td{vertical-align:top}a{overflow-wrap:anywhere}
+
+table.stack td:first-child a{white-space:nowrap}
+.ck{display:inline-block;font:600 12px Inter,sans-serif;padding:2px 9px;border-radius:99px;white-space:nowrap}
+.ck-yes{background:#2433c8;color:#fff}.ck-partly{border:1px solid #2433c8;color:#2433c8}.ck-no{background:#4a4f63;color:#fff}
+.ck-early,.ck-hard{border:1px dashed #8a90a6;color:#4a4f63}
+dl.gl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px}dl.gl dt{font-weight:600}dl.gl dd{margin:0}
+@media(max-width:600px){dl.gl{grid-template-columns:1fr}dl.gl dd{margin-bottom:8px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body id="top"><header><div class="wrap"><p style="margin:0 0 6px"><a href="./" style="color:inherit">← Reports</a></p><h1>Beginner's guide to each stock</h1><p>Each company explained like a patient teacher would: what it does, how it makes money, why investors care, what could go right or wrong, profitability, growth, debt, valuation and top risks. Each ends with a beginner checklist. 24 portfolio holdings. Educational, not a recommendation to buy or sell.</p></div></header>
+<main class="wrap">
+<h2 style="margin-top:28px">Portfolio: 5 lessons from your holdings</h2><ol class="big5"><li><b>Start with the easiest lessons.</b> Albemarle passes all 5 checks today. It has a simple business (it mines and sells lithium), makes a profit, is growing, trades below our base-case value and has few red flags. Its profits swing with lithium prices, so that result can change quickly. Vistra, Vertiv, Everpure, Oscar Health and Lockheed Martin each pass 4 of 5.</li><li><b>Your holdings come in two kinds.</b> 13 of 24 are established businesses that make both a profit and cash. Six pass none of the 5 checks yet: Infleqtion, Nautilus, Prime Medicine, Navitas, SELLAS and Quantum Cyber. These are early-stage bets where one event (a trial, a launch, a contract) decides a lot. A single bad result can cut prices like these in half.</li><li><b>Growth is easy to find; a fair price is harder.</b> 13 of 24 holdings grow sales by more than 15% a year, but only 8 trade near or below our base-case value. Corning (base $42 against a $103 price) and Marvell ($65 against $156) are good companies whose prices already assume a lot of future success.</li><li><b>For money-losing companies, cash is oxygen.</b> Five holdings fail the financial strength check because they burn cash and have more debt than cash, or little cash left: Modexus, Fluence, Prime Medicine, Nautilus and Quantum Cyber. Quantum Cyber&#x27;s cash covers only about three and a half months at its current burn. Always check the cash runway first.</li><li><b>Practise the words with one example.</b> Vertiv keeps about $38 of every $100 of sales after making its products (gross margin) and $20 after all running costs (operating margin). It produced $3.1B of free cash flow and trades at about 31 times profit (P/E). Our DCF base value is $117 against a $177 price. If you can explain those four numbers, you can read any section of this guide.</li></ol>
+<h2>How to read the checklist</h2>
+<ul><li><span class="ck ck-yes">Yes</span> means the evidence clearly passes. <span class="ck ck-partly">Partly</span> means mixed. <span class="ck ck-no">No</span> means it clearly fails today. <span class="ck ck-early">Early</span> or <span class="ck ck-hard">Hard to tell</span> means there is not enough data yet.</li>
+<li><b>Easy to understand</b> is our judgment of how hard the business is for a beginner to follow. The other four use the same number rules for every stock: positive free cash flow and manageable debt; sales growth above 15%; our base-case value near the price; a low forensic red-flag score.</li>
+<li>Every stock "needs more research". The checklist tells you what to check first.</li></ul>
+<h2>Words to know</h2><dl class="gl"><dt>Revenue (sales)</dt><dd>All the money customers paid the company.</dd><dt>Gross margin</dt><dd>Share of sales left after the direct cost of making the product.</dd><dt>Operating margin</dt><dd>Share of sales left after all running costs (staff, research, offices).</dd><dt>Free cash flow</dt><dd>Cash left after paying for everything, including new equipment. The money a business could hand back to owners.</dd><dt>Debt and cash</dt><dd>What it owes versus what it has saved. More cash than debt is safer.</dd><dt>Burn rate</dt><dd>How much cash a money-losing company uses up each year.</dd><dt>Dilution</dt><dd>When a company sells new shares, each existing share owns a smaller slice.</dd><dt>P/E</dt><dd>Price divided by yearly profit per share: how many dollars you pay for $1 of profit.</dd><dt>DCF</dt><dd>Discounted cash flow: a model that turns forecast future cash into a value today. Small changes in assumptions move it a lot.</dd><dt>Moat</dt><dd>What protects a business from competitors, like a brand, patents or scale.</dd></dl>
+<h2>Portfolio checklist</h2><div class="scroll tbl"><table class="stack"><thead><tr><th>Ticker</th><th>Company</th><th>Easy to understand</th><th>Financially strong</th><th>Growing</th><th>Reasonably valued</th><th>Risks understood</th><th>Clear yes</th></tr></thead><tbody><tr><td><a href="#MOD"><b>MOD</b></a></td><td>Modexus Solutions, Inc.</td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>3</b> of 5</td></tr><tr><td><a href="#OUST"><b>OUST</b></a></td><td>Ouster, Inc.</td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-partly">Partly</span></td><td><b>1</b> of 5</td></tr><tr><td><a href="#VST"><b>VST</b></a></td><td>Vistra Corp.</td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>4</b> of 5</td></tr><tr><td><a href="#INFQ"><b>INFQ</b></a></td><td>Infleqtion, Inc.</td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-early">Early</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-partly">Partly</span></td><td><b>0</b> of 5</td></tr><tr><td><a href="#IAM"><b>IAM</b></a></td><td>Iambic Therapeutics, Inc.</td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-early">Early</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>2</b> of 5</td></tr><tr><td><a href="#FLNC"><b>FLNC</b></a></td><td>Fluence Energy, Inc.</td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-no">No</span></td><td><b>1</b> of 5</td></tr><tr><td><a href="#PRME"><b>PRME</b></a></td><td>Prime Medicine, Inc.</td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-early">Early</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-partly">Partly</span></td><td><b>0</b> of 5</td></tr><tr><td><a href="#VRT"><b>VRT</b></a></td><td>Vertiv Holdings Co</td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>4</b> of 5</td></tr><tr><td><a href="#GLW"><b>GLW</b></a></td><td>Corning Incorporated</td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>3</b> of 5</td></tr><tr><td><a href="#FPS"><b>FPS</b></a></td><td>Forgent Power Solutions, Inc.</td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-partly">Partly</span></td><td><b>2</b> of 5</td></tr><tr><td><a href="#AMTM"><b>AMTM</b></a></td><td>Amentum Holdings, Inc.</td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>3</b> of 5</td></tr><tr><td><a href="#APP"><b>APP</b></a></td><td>AppLovin Corporation</td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-partly">Partly</span></td><td><b>2</b> of 5</td></tr><tr><td><a href="#NAUT"><b>NAUT</b></a></td><td>Nautilus Biotechnology, Inc.</td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-early">Early</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-partly">Partly</span></td><td><b>0</b> of 5</td></tr><tr><td><a href="#P"><b>P</b></a></td><td>Everpure, Inc.</td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>4</b> of 5</td></tr><tr><td><a href="#QUCY"><b>QUCY</b></a></td><td>Quantum Cyber N.V.</td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-early">Early</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-no">No</span></td><td><b>0</b> of 5</td></tr><tr><td><a href="#LEU"><b>LEU</b></a></td><td>Centrus Energy Corp.</td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-no">No</span></td><td><b>1</b> of 5</td></tr><tr><td><a href="#ZETA"><b>ZETA</b></a></td><td>Zeta Global Holdings Corp.</td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>3</b> of 5</td></tr><tr><td><a href="#OSCR"><b>OSCR</b></a></td><td>Oscar Health, Inc.</td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>4</b> of 5</td></tr><tr><td><a href="#MRVL"><b>MRVL</b></a></td><td>Marvell Technology, Inc.</td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>2</b> of 5</td></tr><tr><td><a href="#LMT"><b>LMT</b></a></td><td>Lockheed Martin Corporation</td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>4</b> of 5</td></tr><tr><td><a href="#SLS"><b>SLS</b></a></td><td>SELLAS Life Sciences Group, Inc.</td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-early">Early</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-partly">Partly</span></td><td><b>0</b> of 5</td></tr><tr><td><a href="#NVTS"><b>NVTS</b></a></td><td>Navitas Semiconductor Corporation</td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-early">Early</span></td><td><span class="ck ck-no">No</span></td><td><span class="ck ck-partly">Partly</span></td><td><b>0</b> of 5</td></tr><tr><td><a href="#ALB"><b>ALB</b></a></td><td>Albemarle Corporation</td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>5</b> of 5</td></tr><tr><td><a href="#LLY"><b>LLY</b></a></td><td>Eli Lilly and Company</td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><span class="ck ck-partly">Partly</span></td><td><span class="ck ck-yes">Yes</span></td><td><b>3</b> of 5</td></tr></tbody></table></div>
+<nav class="scroll" aria-label="Stocks"><a href="#MOD">MOD</a><a href="#OUST">OUST</a><a href="#VST">VST</a><a href="#INFQ">INFQ</a><a href="#IAM">IAM</a><a href="#FLNC">FLNC</a><a href="#PRME">PRME</a><a href="#VRT">VRT</a><a href="#GLW">GLW</a><a href="#FPS">FPS</a><a href="#AMTM">AMTM</a><a href="#APP">APP</a><a href="#NAUT">NAUT</a><a href="#P">P</a><a href="#QUCY">QUCY</a><a href="#LEU">LEU</a><a href="#ZETA">ZETA</a><a href="#OSCR">OSCR</a><a href="#MRVL">MRVL</a><a href="#LMT">LMT</a><a href="#SLS">SLS</a><a href="#NVTS">NVTS</a><a href="#ALB">ALB</a><a href="#LLY">LLY</a></nav>
+<section class="stock" id="MOD"><h2>Modexus Solutions, Inc. <span class="sym">MOD</span></h2><p class="theme">AI data center infrastructure</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Thermal-management maker turning into a data center cooling company; growth is strong but this year&#x27;s cash flow is negative while it builds capacity.</p>
+<h3>What it does</h3>
+<p>Computers in AI data centers get extremely hot. Modexus (the company formerly called Modine) makes the big cooling machines, such as chillers and liquid-cooling units, that stop them from overheating. It also makes heating and cooling equipment for buildings and vehicles.</p>
+<h3>How it makes money</h3>
+<p>It sells cooling equipment to data center builders and industrial customers, mostly one project or order at a time.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Data Centers: chillers, CDUs and air handlers for hyperscale and colocation sites; the fastest-growing segment</li>
+<li>Climate Solutions (other): commercial HVAC, heat-transfer coils, heating products</li>
+<li>Performance Technologies: being reported as discontinued operations from fiscal Q3 2027</li>
+</ul>
+<h3>Why investors care</h3>
+<p>Every new AI data center needs a lot of cooling, so a company that was once a sleepy parts maker now has a fast-growing AI business. A bigger trend behind it: AI racks draw far more power per rack, which pushes cooling toward liquid and high-capacity chillers.</p>
+<h3>What could go right</h3>
+<p>Data center revenue grows at the top of the 50% to 70% target range, margins recover to around 20%, and cash flow turns strongly positive as capex falls.</p>
+<ul>
+<li>Ramp of new chiller lines toward the $3 billion data center capacity target</li>
+<li>Liquid cooling and CDU adoption in AI racks</li>
+<li>Simpler, higher-margin portfolio once Performance Technologies is separated</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Hyperscaler orders slow or shift to rivals, new lines run below plan, and the high multiple compresses toward industrial peers.</p>
+<ul>
+<li>Customer concentration in a handful of hyperscalers; a pause in their spending would hit orders fast</li>
+<li>Execution: supply constraints already dented margins in Q1 fiscal 2027</li>
+<li>Debt rose to about $724 million by Sep 30, 2026 while free cash flow turned negative</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 22%:</b> out of every $100 of sales, about $22 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 11%:</b> after also paying for staff, research and offices, about $11 of every $100 of sales is profit.</li>
+<li><b>Free cash flow −$10M</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Negative means it needs savings or outside money to keep going.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> It is profitable on paper, but it is spending more cash than it brings in right now (often on new factories or equipment).</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $3.6B over the last four quarters. In the latest quarter, sales grew 35% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is healthy growth. Many large companies grow less than 10% a year.</p>
+<p>Our base-case forecast assumes growth of 20% next year and 8% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $151M. Debt: $724M.</p>
+<p>It owes more than it holds in cash and is not producing cash to pay debt down. That makes it fragile if borrowing gets more expensive.</p>
+<p>It burns about $10M a year. At that pace its cash would last about 15.2 years, which gives it time.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $254, so the whole company is valued at about $13.5B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 104:</b> you pay about $104 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is above average. Investors usually pay more only when they expect strong growth, or when today&#x27;s profit is temporarily low.</li>
+<li><b>Compared with similar companies (expensive):</b> GAAP P/E (about 104x) and EV/EBITDA (about 30x vs a 19x peer median) are well above Vertiv, Trane, Johnson Controls and nVent, even though Modine&#x27;s operating margin (11%) is far lower than theirs (about 18%). On sales (EV/revenue 3.9x) it is in line with peers. Reported earnings are depressed by spin-off and restructuring items, so the P/E overstates how expensive it is.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $134 per share, -47% versus the price. The range runs from $32.67 (bear) to $334 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Customer concentration in a handful of hyperscalers; a pause in their spending would hit orders fast</li>
+<li>Execution: supply constraints already dented margins in Q1 fiscal 2027</li>
+<li>Debt rose to about $724 million by Sep 30, 2026 while free cash flow turned negative</li>
+</ol>
+<p>Red flag from our forensic review (margins, severity 3/5): Data Center adjusted EBITDA margin was 15.4% versus the 19% to 20% management targeted for the quarter; EPS missed ($1.35 vs $1.55).</p>
+<p>Biggest competitive threat: Larger rivals with better margins and broader portfolios bundle power and cooling.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-yes">Yes</span></td><td>Cooling machines are a physical product you can picture.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-no">No</span></td><td>It burns cash ($10M a year) and has more debt than cash.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 35% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-partly">Partly</span></td><td>Our base-case value ($134) is below the price ($254), so the market expects more than our base case.</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 2/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Data center margin in fiscal Q3 2027 versus the 19% to 20% target in the next report; the margins red flag in the latest quarterly filing; Q3 fiscal 2027 results (Feb 3, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 3 of 5 checks are a clear yes. It has real strengths, but at least one important question is open.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="OUST"><h2>Ouster, Inc. <span class="sym">OUST</span></h2><p class="theme">Lidar and physical AI sensors</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Digital lidar maker growing about 50% a year, still losing money but holding about $420 million in cash and little debt.</p>
+<h3>What it does</h3>
+<p>Ouster makes lidar sensors. Lidar works like radar but uses laser light, so a machine can &#x27;see&#x27; the world in 3D. Robots, warehouse vehicles, trucks, mining machines and smart traffic lights use them.</p>
+<h3>How it makes money</h3>
+<p>It sells sensors to companies that build robots, vehicles and smart infrastructure, and adds some software subscriptions on top.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Product sales: lidar sensors and Stereolabs cameras</li>
+<li>Software (for example traffic and security analytics on top of its sensors)</li>
+<li>Patent royalties from licensing its lidar IP</li>
+</ul>
+<h3>Why investors care</h3>
+<p>If robots and self-driving machines spread, they will need eyes, and lidar is one of the main options. A bigger trend behind it: Robots, autonomous forklifts and drones need cheap, reliable 3D perception.</p>
+<h3>What could go right</h3>
+<p>Rev8 ramps on schedule, gross margin holds near 50%, and the company reaches breakeven while revenue grows 40% or more.</p>
+<ul>
+<li>Rev8 sensor ramp: hundreds of units in Q3 to thousands in Q4 and tens of thousands by the end of 2027 (management)</li>
+<li>Growth in the Stereolabs camera line</li>
+<li>Royalty income from its patent portfolio</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Price pressure squeezes margins below 40%, the Rev8 ramp slips, and cash burn forces dilution.</p>
+<ul>
+<li>Price competition from Chinese lidar makers</li>
+<li>Still burning cash: trailing free cash flow about -$97 million</li>
+<li>Royalty revenue can be lumpy</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 49%:</b> out of every $100 of sales, about $49 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin -26%:</b> after also paying for staff, research and offices, it loses about $26 for every $100 of sales.</li>
+<li><b>Free cash flow −$97M</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Negative means it needs savings or outside money to keep going.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Not yet profitable. Watch whether losses shrink each quarter.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $225M over the last four quarters. In the latest quarter, sales grew 50% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is very fast growth. Ask whether it can last, because fast growth often slows.</p>
+<p>Our base-case forecast assumes growth of 35% next year and 20% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $420M. Debt: $15M.</p>
+<p>It has more cash than debt, which helps. But it is losing money, so that cash pile shrinks every quarter.</p>
+<p>It burns about $97M a year. At that pace its cash would last about 4.3 years, which gives it time.</p>
+<p>Dilution check: Shares outstanding rose 22% in about a year (to 73 million as of 2026-09-30).</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $26.92, so the whole company is valued at about $1.9B.</p>
+<ul>
+<li><b>No P/E:</b> it has no profit, so we use price to sales instead. At about 8.4, you pay $8.4 for each $1 of yearly sales.</li>
+<li><b>Compared with similar companies (expensive):</b> Unprofitable, so P/E and EV/EBITDA don&#x27;t apply. EV/revenue of 6.6x is below the peer median (about 8.6x), but that median is pulled up by two money-losing rivals (Aeva and Innoviz). Against the profitable scale leader Hesai (about 2.5x sales) and Mobileye (about 1.3x), Ouster is expensive.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $11.72 per share, -56% versus the price. The range runs from $2.79 (bear) to $25.59 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Price competition from Chinese lidar makers</li>
+<li>Still burning cash: trailing free cash flow about -$97 million</li>
+<li>Royalty revenue can be lumpy</li>
+</ol>
+<p>Red flag from our forensic review (margins, severity 4/5): Gross margin fell 17.7 points, from 60.2% (2025-12-31) to 42.6% (2026-09-30).</p>
+<p>Biggest competitive threat: Hesai and RoboSense have far larger volumes and lower costs.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-partly">Partly</span></td><td>The idea (3D vision for machines) is simple, but the markets are young and spread across many small industries.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-partly">Partly</span></td><td>It burns cash ($97M a year) but has about 4 years of cash at that pace.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 50% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-no">No</span></td><td>Our base-case value ($11.72) is less than half the price ($26.92).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-partly">Partly</span></td><td>Some red flags (forensic score 5/10). Read the top risk carefully.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Q4 2026 revenue against the $61 to $64 million guide in the next report; the margins red flag in the latest quarterly filing; Q4 2026 results (Mar 3, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 1 of 5 checks are a clear yes. This is an advanced, high-risk stock. Study it only after you understand simpler companies.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="VST"><h2>Vistra Corp. <span class="sym">VST</span></h2><p class="theme">Power generation and AI electricity demand</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Large Texas-centred power producer with gas, nuclear and retail power; profitable and cash generative, but its stock fell about 24% this year as forward power prices eased.</p>
+<h3>What it does</h3>
+<p>Vistra owns power plants (natural gas, nuclear, coal and some solar and batteries), mostly in Texas and other US states. It also sells electricity directly to millions of homes and businesses through brands such as TXU Energy.</p>
+<h3>How it makes money</h3>
+<p>It earns money by selling electricity, both to households and in the wholesale market where power companies trade. When demand and prices rise, it earns more.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Wholesale power and capacity sales (ERCOT in Texas, PJM in the Mid-Atlantic, and other markets)</li>
+<li>Retail electricity (TXU Energy and other brands)</li>
+<li>Long-term contracts, for example a Microsoft solar PPA and a Meta operating PPA</li>
+</ul>
+<h3>Why investors care</h3>
+<p>AI data centers use huge amounts of electricity, and power plants take years to build, so existing plants like Vistra&#x27;s become more valuable. A bigger trend behind it: Data centers, factories and electrification are lifting US electricity demand after years of stagnation.</p>
+<h3>What could go right</h3>
+<p>More large data center contracts are signed, 2027 EBITDA lands at the top of guidance, and the market re-rates the stock toward contracted-utility multiples.</p>
+<ul>
+<li>More long-term contracts with data centers at premium prices</li>
+<li>2027 EBITDA growth from Cogentrix and new PPAs</li>
+<li>Share buybacks funded by free cash flow</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Texas power prices keep falling and data center demand is delayed by permitting, pushing results toward the low end and pressuring a leveraged balance sheet.</p>
+<ul>
+<li>Power prices: lower forward prices in Texas were flagged by management</li>
+<li>High debt load after acquisitions</li>
+<li>Regulatory or political limits on data center deals with power plants</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 42%:</b> out of every $100 of sales, about $42 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 23%:</b> after also paying for staff, research and offices, about $23 of every $100 of sales is profit.</li>
+<li><b>Free cash flow $2.6B</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $20.4B over the last four quarters. In the latest quarter, sales grew 25% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is healthy growth. Many large companies grow less than 10% a year.</p>
+<p>Our base-case forecast assumes growth of 6% next year and 3% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $2.7B. Debt: $21.1B.</p>
+<p>It owes more than it holds in cash. Its debt equals about 8.1 years of free cash flow; under 3 years is usually comfortable, so this is on the heavy side.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $128, so the whole company is valued at about $42.7B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 17:</b> you pay about $17 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is about average.</li>
+<li><b>Compared with similar companies (cheap):</b> Vistra trades at about 8x EV/EBITDA against a 16x peer median (Constellation, NRG, Talen, NextEra), with a similar P/E (17x vs 18x) and a much lower price/free cash flow (16x vs 52x). It has higher margins (23% operating) than most peers. The discount reflects Texas exposure and merchant power-price risk.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $165 per share, +29% versus the price. The range runs from $43.67 (bear) to $343 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Power prices: lower forward prices in Texas were flagged by management</li>
+<li>High debt load after acquisitions</li>
+<li>Regulatory or political limits on data center deals with power plants</li>
+</ol>
+<p>Biggest competitive threat: Power price swings and Texas policy (data center permitting pause).</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-yes">Yes</span></td><td>Everyone understands making and selling electricity.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-partly">Partly</span></td><td>It makes cash, but debt ($21.1B) is large compared with its cash flow.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 25% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-yes">Yes</span></td><td>Our base-case value ($165) is close to or above the price ($128).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 1/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: New data center PPAs in the next report; Texas PUC approved the Amazon data center deal at Comanche Peak (about 1,200 MW, 20-year PPA), with curtailment conditions (Dec 11, 2026).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 4 of 5 checks are a clear yes. This is a solid company to study first.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="INFQ"><h2>Infleqtion, Inc. <span class="sym">INFQ</span></h2><p class="theme">Quantum computing</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Neutral-atom quantum computing and quantum sensing company with about $560 million of cash, small revenue and widening losses.</p>
+<h3>What it does</h3>
+<p>Infleqtion builds quantum computers that use single atoms held in place by lasers, plus quantum sensors such as ultra-precise clocks and navigation devices.</p>
+<h3>How it makes money</h3>
+<p>Today most of its small revenue comes from government contracts, research customers and sensor sales. Selling quantum computers at scale is still a hope for the future.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Government and research contracts (NASA, defense, national labs)</li>
+<li>Quantum sensing products: clocks, RF sensors, inertial navigation</li>
+<li>Quantum computing systems and services</li>
+</ul>
+<h3>Why investors care</h3>
+<p>If quantum computers become useful, they could solve problems normal computers cannot, and early leaders could become very valuable. A bigger trend behind it: Governments are funding quantum computing and sensing for national security.</p>
+<h3>What could go right</h3>
+<p>Hits 2026 guidance, wins larger multi-year government programs, and shows clear progress toward 100 logical qubits, attracting enterprise customers.</p>
+<ul>
+<li>Meeting the 2026 revenue guide and converting RPO into revenue</li>
+<li>Logical-qubit progress toward the 2028 target</li>
+<li>New government sensing contracts</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Contract delays repeat, guidance is missed, and quantum sentiment cools, pushing the valuation down even though cash is ample.</p>
+<ul>
+<li>Q4 needs a big step-up to hit guidance</li>
+<li>Losses are widening fast</li>
+<li>Technology risk: competing qubit approaches may win</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 17%:</b> out of every $100 of sales, about $17 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin:</b> its running costs are several times its sales, so it is far from making a profit.</li>
+<li><b>Free cash flow −$36M</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Negative means it needs savings or outside money to keep going.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Not yet profitable. Watch whether losses shrink each quarter.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $39M over the last four quarters. In the latest quarter, sales grew 25% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> the base is small, so big percentages are easy. Focus on whether sales reach real scale.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $479M. Debt: $17M.</p>
+<p>It has more cash than debt, which helps. But it is losing money, so that cash pile shrinks every quarter.</p>
+<p>It burns about $36M a year. At that pace its cash would last about 13.5 years, which gives it time.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $8.88, so the whole company is valued at about $1.9B.</p>
+<ul>
+<li><b>No P/E:</b> it has no profit, so we use price to sales instead. At about 48.6, you pay $48.6 for each $1 of yearly sales. That is a high price for a company without profits.</li>
+<li><b>Compared with similar companies (not meaningful):</b> Revenue is small (about $40M) and losses are large, so earnings multiples don&#x27;t apply. EV/revenue (about 50x) is below the quantum peer median (about 122x), but every quantum stock is priced on hopes, not current business.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $1.58 per share, -82% versus the price. The range runs from $0.00 (bear) to $4.68 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Q4 needs a big step-up to hit guidance</li>
+<li>Losses are widening fast</li>
+<li>Technology risk: competing qubit approaches may win</li>
+</ol>
+<p>Red flag from our forensic review (margins, severity 4/5): Negative gross margin (-12% in the quarter to 2026-09-30).</p>
+<p>Biggest competitive threat: IBM, Google, Quantinuum and QuEra have deeper resources.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-no">No</span></td><td>Quantum physics is hard even for experts, and no one knows yet which technology will win.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-partly">Partly</span></td><td>It burns cash ($36M a year) but has about 13 years of cash at that pace.</td></tr><tr><td>Growing</td><td><span class="ck ck-early">Early</span></td><td>Sales grew 25%, but from a very small base ($39M a year).</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-no">No</span></td><td>Our base-case value ($1.58) is less than half the price ($8.88).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-partly">Partly</span></td><td>Some red flags (forensic score 5/10). Read the top risk carefully.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Q4 2026 revenue against the roughly $12.5 million implied in the next report; the margins red flag in the latest quarterly filing; Q4 2026 results (Mar 10, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 0 of 5 checks are a clear yes. This is an advanced, high-risk stock. Study it only after you understand simpler companies.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="IAM"><h2>Iambic Therapeutics, Inc. <span class="sym">IAM</span></h2><p class="theme">AI drug discovery biotech</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Recently listed AI-driven cancer drug developer with an early-stage pipeline and cash runway the company says lasts through 2028.</p>
+<h3>What it does</h3>
+<p>Iambic Therapeutics uses artificial intelligence to design new cancer medicines faster. Its lead drug, IAM1363, targets a cancer signal called HER2 and is in early human trials.</p>
+<h3>How it makes money</h3>
+<p>It has almost no sales. It lives on the cash it raised from investors and may earn payments from partners. Real income only comes if a drug is approved, which takes years.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>No product revenue yet</li>
+<li>Possible future milestone and partnership payments from pharma collaborations</li>
+<li>Eventually, sales of approved drugs</li>
+</ul>
+<h3>Why investors care</h3>
+<p>If AI can design better drugs faster and cheaper, the first companies to prove it could be worth far more than today. A bigger trend behind it: AI-designed drugs are entering clinical trials, and investors are testing whether AI shortens drug discovery.</p>
+<h3>What could go right</h3>
+<p>IAM1363 shows strong responses, especially in brain metastases, leading to a big partnership or a fast path to pivotal trials.</p>
+<ul>
+<li>Phase 1/1b efficacy data for IAM1363</li>
+<li>New candidates entering the clinic</li>
+<li>Pharma partnerships that validate the AI platform</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Disappointing safety or efficacy data for IAM1363 cuts the value of the pipeline sharply.</p>
+<ul>
+<li>Clinical failure risk is high for early-stage drugs</li>
+<li>Crowded HER2 landscape with approved competitors</li>
+<li>Future share sales to fund later-stage trials</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<p>Not yet. It has almost no sales, so there are no profits to measure. It is spending investors&#x27; money to build its product.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>There are no real sales to grow yet. Future growth depends on this first: Phase 1/1b efficacy data for IAM1363.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $208M. Debt: $5M.</p>
+<p>It has more cash than debt, like a household with more savings than loans. That is a strong position.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $20.20, so the whole company is valued at about $1000M.</p>
+<ul>
+<li><b>Compared with similar companies (not meaningful):</b> Iambic has collaboration revenue only; value depends on its drug pipeline and AI platform. EV/revenue is above AI-biotech peers (Recursion, Schrodinger) but none of them is valued on revenue.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $18.51 per share, -8% versus the price. The range runs from $0.00 (bear) to $59.13 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Clinical failure risk is high for early-stage drugs</li>
+<li>Crowded HER2 landscape with approved competitors</li>
+<li>Future share sales to fund later-stage trials</li>
+</ol>
+<p>Biggest competitive threat: Clinical failure of the lead program.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-partly">Partly</span></td><td>&#x27;Make a cancer drug and sell it&#x27; is simple, but judging early trial data and AI chemistry is hard for a beginner.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-partly">Partly</span></td><td>Cash flow data are incomplete.</td></tr><tr><td>Growing</td><td><span class="ck ck-early">Early</span></td><td>No meaningful sales yet; growth is still a promise.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-yes">Yes</span></td><td>Our base-case value ($18.51) is close to or above the price ($20.20).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 2/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: IAM1363 data readouts in the next report; IAM1363 (HER2) Phase 1/1b data, possibly at ASCO (late May–early June) (Jun 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 2 of 5 checks are a clear yes. It has real strengths, but at least one important question is open.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="FLNC"><h2>Fluence Energy, Inc. <span class="sym">FLNC</span></h2><p class="theme">Energy storage</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Big battery-storage system integrator with a record backlog but losses, a guidance cut and a leadership change in 2026.</p>
+<h3>What it does</h3>
+<p>Fluence designs and installs giant battery systems for power grids. Utilities use them to store solar and wind power and release it when it is needed.</p>
+<h3>How it makes money</h3>
+<p>It sells battery storage projects (most of its revenue), then earns extra from service contracts and software that runs the batteries.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Energy storage products (the large majority of revenue)</li>
+<li>Services: long-term maintenance and performance contracts</li>
+<li>Digital: Mosaic bidding software and Nispera asset-management software</li>
+</ul>
+<h3>Why investors care</h3>
+<p>Grids need storage to use more renewable power and to handle new demand from data centers, so this market is growing fast. A bigger trend behind it: Grid batteries are booming as solar grows and data centers need flexible power.</p>
+<h3>What could go right</h3>
+<p>The new team fixes delivery problems, gross margins recover to the low teens, and the backlog converts, so the low sales multiple re-rates sharply.</p>
+<ul>
+<li>Converting the $8.9 billion backlog into revenue at positive margins</li>
+<li>Fixing the Houston manufacturing ramp</li>
+<li>US domestic-content products that qualify for tax credits</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>More delays and penalties, a further cash drain, and the need to raise capital.</p>
+<ul>
+<li>Execution: liquidated damages and cost overruns hit fiscal 2026</li>
+<li>Leadership transition with no guidance yet</li>
+<li>Thin margins in a price-competitive market</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 9%:</b> out of every $100 of sales, about $9 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin -4%:</b> after also paying for staff, research and offices, it loses about $4 for every $100 of sales.</li>
+<li><b>Free cash flow −$132M</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Negative means it needs savings or outside money to keep going.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Not yet profitable. Watch whether losses shrink each quarter.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $2.6B over the last four quarters. In the latest quarter, sales grew 8% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is slow to moderate growth. The stock then depends more on profits and dividends than on expansion.</p>
+<p>Our base-case forecast assumes growth of 15% next year and 10% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $339M. Debt: $392M.</p>
+<p>It owes more than it holds in cash and is not producing cash to pay debt down. That makes it fragile if borrowing gets more expensive.</p>
+<p>It burns about $132M a year. At that pace its cash would last about 2.6 years. It will probably need to raise money, either by borrowing or by selling new shares. New shares shrink each existing owner&#x27;s slice of the company (called dilution).</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $5.04, so the whole company is valued at about $721M.</p>
+<ul>
+<li><b>No P/E:</b> it has no profit, so we use price to sales instead. At about 0.3, you pay $0.3 for each $1 of yearly sales.</li>
+<li><b>Compared with similar companies (cheap):</b> EV/revenue of about 0.3x is far below Sungrow (1.6x), Wärtsilä (2.0x) and Tesla, but Fluence is losing money (negative gross margin last quarter) while peers earn 13% to 16% operating margins. Cheap for a reason: a value trap risk unless margins recover.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $8.93 per share, +77% versus the price. The range runs from $0.00 (bear) to $27.28 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Execution: liquidated damages and cost overruns hit fiscal 2026</li>
+<li>Leadership transition with no guidance yet</li>
+<li>Thin margins in a price-competitive market</li>
+</ol>
+<p>Red flag from our forensic review (margins, severity 4/5): Fluence reported a negative gross margin in its latest quarter (from the call review).</p>
+<p>Biggest competitive threat: Sungrow, Tesla, CATL and BYD have scale and cell cost advantages.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-partly">Partly</span></td><td>&#x27;Big batteries for the grid&#x27; is easy, but its profits depend on project timing, battery costs and trade rules.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-no">No</span></td><td>It burns cash ($132M a year) and has more debt than cash.</td></tr><tr><td>Growing</td><td><span class="ck ck-partly">Partly</span></td><td>Sales grew 8%: steady but not fast.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-yes">Yes</span></td><td>Our base-case value ($8.93) is close to or above the price ($5.04).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-no">No</span></td><td>Many red flags (forensic score 7/10). Study these before anything else.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Fiscal 2027 guidance in February in the next report; the margins red flag in the latest quarterly filing; Q1 fiscal 2027 and full-year guidance (Feb 9, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 1 of 5 checks are a clear yes. This is an advanced, high-risk stock. Study it only after you understand simpler companies.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="PRME"><h2>Prime Medicine, Inc. <span class="sym">PRME</span></h2><p class="theme">Gene editing biotech</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Prime editing pioneer that started its first in-body trial in October 2026, recently raised cash, and is planning its first approval filing in 2027.</p>
+<h3>What it does</h3>
+<p>Prime Medicine develops &#x27;prime editing&#x27;, a way to fix tiny spelling mistakes in a person&#x27;s DNA that cause genetic diseases. It started its first trial of editing genes inside the body in October 2026.</p>
+<h3>How it makes money</h3>
+<p>It has no product sales. It spends investors&#x27; cash and some partner money (for example from Bristol Myers Squibb) on research.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Collaboration revenue (about $4.2 million in Q3 2026)</li>
+<li>Future: sales of approved therapies, starting possibly with PM359 for chronic granulomatous disease</li>
+</ul>
+<h3>Why investors care</h3>
+<p>If gene editing can cure diseases with a single treatment, the companies with the best tools could be very valuable. A bigger trend behind it: Gene editing has moved from lab to approved medicine (Casgevy approved in 2023).</p>
+<h3>What could go right</h3>
+<p>Clean, strong 2027 data in Wilson disease and AATD prove in vivo prime editing works, attracting a major pharma partner.</p>
+<ul>
+<li>First human data from in vivo prime editing in 2027</li>
+<li>PM359 BLA filing and potential approval</li>
+<li>Partnerships for additional diseases</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Safety problems or weak editing efficiency in humans, forcing deep cuts and dilutive financing.</p>
+<ul>
+<li>Runway only through 2027, so more financing is likely</li>
+<li>Clinical and safety risk of a new editing technology</li>
+<li>Small market for ultra-rare diseases like CGD</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Operating margin:</b> its running costs are several times its sales, so it is far from making a profit.</li>
+<li><b>Free cash flow −$159M</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Negative means it needs savings or outside money to keep going.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Not yet profitable. Watch whether losses shrink each quarter.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $7M over the last four quarters. In the latest quarter, sales grew 244% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> the base is small, so big percentages are easy. Focus on whether sales reach real scale.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $61M. Debt: $110M.</p>
+<p>It owes more than it holds in cash and is not producing cash to pay debt down. That makes it fragile if borrowing gets more expensive.</p>
+<p>It burns about $159M a year. At that pace its cash would last about 0.4 years. It will probably need to raise money, either by borrowing or by selling new shares. New shares shrink each existing owner&#x27;s slice of the company (called dilution).</p>
+<p>Dilution check: Raised $143.7M in November 2026 by selling 41.1M new shares at $3.50, on top of a $500M shelf registration filed in March 2026.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $4.07, so the whole company is valued at about $720M.</p>
+<ul>
+<li><b>No P/E:</b> it has no profit, so we use price to sales instead. At about 102.0, you pay $102.0 for each $1 of yearly sales. That is a high price for a company without profits.</li>
+<li><b>Compared with similar companies (not meaningful):</b> Pre-revenue gene editing company valued on its platform. Its market value (about $0.7B) is below Beam ($2.8B) and CRISPR Therapeutics ($3.8B), reflecting earlier-stage programs and funding needs.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. For this company, the base case gives almost no value, because it must grow a lot before it produces cash. The bull case is $3.94. The price depends on the optimistic future arriving.</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Runway only through 2027, so more financing is likely</li>
+<li>Clinical and safety risk of a new editing technology</li>
+<li>Small market for ultra-rare diseases like CGD</li>
+</ol>
+<p>Red flag from our forensic review (cash flow, severity 4/5): Cash was $108.8M at June 30, 2026 against about $160M of annual burn; the November raise extends the runway, but the company still guides only &quot;into 2027&quot;.</p>
+<p>Biggest competitive threat: Funding constraints and dilution.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-no">No</span></td><td>Gene editing science is complex, and success depends on trial results that even experts find hard to predict.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-no">No</span></td><td>It burns cash ($159M a year) and has more debt than cash.</td></tr><tr><td>Growing</td><td><span class="ck ck-early">Early</span></td><td>Sales grew 244%, but from a very small base ($7M a year).</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-no">No</span></td><td>Our cash-flow model gives almost no value today; the price depends on a big future.</td></tr><tr><td>Risks understood</td><td><span class="ck ck-partly">Partly</span></td><td>Some red flags (forensic score 5/10). Read the top risk carefully.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Wilson disease and AATD initial data (2027) in the next report; the cash flow red flag in the latest quarterly filing; Q4 2026 results (Mar 4, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 0 of 5 checks are a clear yes. This is an advanced, high-risk stock. Study it only after you understand simpler companies.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="VRT"><h2>Vertiv Holdings Co <span class="sym">VRT</span></h2><p class="theme">AI data center infrastructure</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Leading data center power and cooling supplier with 61% sales growth and orders more than doubling in Q3 2026.</p>
+<h3>What it does</h3>
+<p>Vertiv makes the equipment that keeps data centers running: power systems that prevent outages (like giant backup batteries and switches) and cooling systems, including liquid cooling for AI chips.</p>
+<h3>How it makes money</h3>
+<p>It sells equipment to data center builders, cloud companies and telecom operators, then earns more from servicing that equipment for years.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Critical power: UPS, switchgear, busway, power distribution</li>
+<li>Thermal management: chillers, CDUs, liquid cooling</li>
+<li>Services and spares on the installed base</li>
+<li>Racks and integrated modular solutions</li>
+</ul>
+<h3>Why investors care</h3>
+<p>Every new AI data center needs much more power and cooling than an old one, and Vertiv is one of the biggest suppliers. A bigger trend behind it: AI data centers need much more power and cooling per rack.</p>
+<h3>What could go right</h3>
+<p>Doubling orders turn into 40% or more revenue growth in 2027 with margins approaching 27%, restoring the stock toward prior highs.</p>
+<ul>
+<li>Orders more than doubling feed 2027 revenue</li>
+<li>Liquid cooling and high-voltage power content per rack rising</li>
+<li>Margin expansion from scale</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>An AI capex pause or digestion period cuts orders, and the stock de-rates to industrial averages.</p>
+<ul>
+<li>Dependence on hyperscaler capex cycles</li>
+<li>Competition from Schneider and Eaton</li>
+<li>Supply chain and tariff costs</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 38%:</b> out of every $100 of sales, about $38 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 20%:</b> after also paying for staff, research and offices, about $20 of every $100 of sales is profit.</li>
+<li><b>Free cash flow $3.1B</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $13.1B over the last four quarters. In the latest quarter, sales grew 61% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is very fast growth. Ask whether it can last, because fast growth often slows.</p>
+<p>Our base-case forecast assumes growth of 25% next year and 10% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $3.7B. Debt: $3.4B.</p>
+<p>It has more cash than debt, like a household with more savings than loans. That is a strong position.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $177, so the whole company is valued at about $65.7B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 31:</b> you pay about $31 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is above average. Investors usually pay more only when they expect strong growth, or when today&#x27;s profit is temporarily low.</li>
+<li><b>Compared with similar companies (fair):</b> Vertiv trades at a modest premium to Eaton, Schneider, ABB and Trane on EV/revenue (5.0x vs 3.9x) and in line on EV/EBITDA (21x vs 20x) and P/E (31x vs 30x), but it is growing far faster (about 61% vs 16%) and has a cheaper price/free cash flow (21x vs 29x). Consensus forward P/E was about 40x in August. Growth-adjusted, it looks reasonable.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $117 per share, -34% versus the price. The range runs from $44.74 (bear) to $221 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Dependence on hyperscaler capex cycles</li>
+<li>Competition from Schneider and Eaton</li>
+<li>Supply chain and tariff costs</li>
+</ol>
+<p>Red flag from our forensic review (revenue quality, severity 3/5): Inventory is building faster than sales: days of inventory rose from 79 to 112 (2025-09-30 to 2026-09-30).</p>
+<p>Biggest competitive threat: Schneider, Eaton and ABB compete across the same stack.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-yes">Yes</span></td><td>Power and cooling equipment for buildings is easy to picture.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-yes">Yes</span></td><td>It makes cash ($3.1B free cash flow) and its debt is manageable.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 61% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-partly">Partly</span></td><td>Our base-case value ($117) is below the price ($177), so the market expects more than our base case.</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 2/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Q4 2026 organic orders in the next report; the revenue quality red flag in the latest quarterly filing; Q4 2026 and 2027 guidance (Feb 17, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 4 of 5 checks are a clear yes. This is a solid company to study first.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="GLW"><h2>Corning Incorporated <span class="sym">GLW</span></h2><p class="theme">Optical fiber and materials</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Materials maker whose optical fiber business grew 44% on AI data center demand; working toward a $30 billion sales run rate by 2028.</p>
+<h3>What it does</h3>
+<p>Corning is a glass and materials company. It makes optical fiber (the glass cables that carry internet data), Gorilla Glass for phones, glass for TV screens, solar materials and parts for car exhaust systems.</p>
+<h3>How it makes money</h3>
+<p>It sells these materials to manufacturers, telecom companies and data center builders.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Optical Communications: about $2.38 billion in Q3 2026, roughly half of sales</li>
+<li>Display glass</li>
+<li>Specialty Materials (Gorilla Glass)</li>
+<li>Environmental, Life Sciences and Hemlock/solar</li>
+</ul>
+<h3>Why investors care</h3>
+<p>AI data centers need far more fiber cables inside and between buildings, which has made Corning&#x27;s oldest business fast-growing again. A bigger trend behind it: AI clusters use far more fiber inside data centers than traditional networks.</p>
+<h3>What could go right</h3>
+<p>Optical keeps growing 30% or more and Springboard targets are hit early, lifting margins and earnings.</p>
+<ul>
+<li>AI data center fiber demand</li>
+<li>Springboard targets: $30 billion run rate by 2028 and $40 billion by 2030</li>
+<li>Solar and US manufacturing</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Data center fiber orders slow after a stocking phase and the elevated multiple contracts.</p>
+<ul>
+<li>Fiber demand tied to hyperscaler spending</li>
+<li>Display and consumer electronics cyclicality</li>
+<li>Large swings in the stock this year</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 36%:</b> out of every $100 of sales, about $36 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 16%:</b> after also paying for staff, research and offices, about $16 of every $100 of sales is profit.</li>
+<li><b>Free cash flow $2.5B</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $17.7B over the last four quarters. In the latest quarter, sales grew 18% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is healthy growth. Many large companies grow less than 10% a year.</p>
+<p>Our base-case forecast assumes growth of 10% next year and 5% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $2.5B. Debt: $9.2B.</p>
+<p>It owes more than it holds in cash. Its debt equals about 3.7 years of free cash flow; under 3 years is usually comfortable, so this is on the heavy side.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $103, so the whole company is valued at about $86.4B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 40:</b> you pay about $40 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is above average. Investors usually pay more only when they expect strong growth, or when today&#x27;s profit is temporarily low.</li>
+<li><b>Compared with similar companies (expensive):</b> Corning trades at about 21x EV/EBITDA and 40x P/E, roughly double the fiber and cable peer median (12x and 19x: Prysmian, Fujikura, Sumitomo Electric, Amphenol), with slower growth (18% vs 38%) and similar margins. Investors are paying for its AI fiber contracts and materials franchise.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $41.89 per share, -59% versus the price. The range runs from $14.90 (bear) to $77.98 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Fiber demand tied to hyperscaler spending</li>
+<li>Display and consumer electronics cyclicality</li>
+<li>Large swings in the stock this year</li>
+</ol>
+<p>Biggest competitive threat: Fiber capacity additions by Prysmian, Fujikura and Chinese makers.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-yes">Yes</span></td><td>You use Corning products every day: glass and cables.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-partly">Partly</span></td><td>It makes cash, but debt ($9.2B) is large compared with its cash flow.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 18% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-no">No</span></td><td>Our base-case value ($41.89) is less than half the price ($103).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 1/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Optical Communications growth rate in the next report; Q4 2026 results (Jan 27, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 3 of 5 checks are a clear yes. It has real strengths, but at least one important question is open.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="FPS"><h2>Forgent Power Solutions, Inc. <span class="sym">FPS</span></h2><p class="theme">Electrical equipment</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Recently listed maker of switchgear and power distribution gear growing about 90% a year with a $3 billion backlog.</p>
+<h3>What it does</h3>
+<p>Forgent Power Solutions makes switchgear and power distribution equipment: the large, heavy-duty circuit-breaker cabinets that route electricity safely through data centers, factories and utility sites.</p>
+<h3>How it makes money</h3>
+<p>It builds equipment to order and sells it to data center builders, utilities and industrial customers.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Switchgear and switchboards</li>
+<li>Transformers and power distribution units</li>
+<li>Equipment for utilities and industrial customers</li>
+</ul>
+<h3>Why investors care</h3>
+<p>Data centers and the power grid are short of this equipment, so orders are piling up faster than the industry can build it. A bigger trend behind it: Shortages of transformers and switchgear across the US grid.</p>
+<h3>What could go right</h3>
+<p>Growth stays above 50% with expanding margins as capacity comes online; the governance discount narrows.</p>
+<ul>
+<li>Converting the $3 billion backlog</li>
+<li>Capacity expansion</li>
+<li>Pricing power during equipment shortages</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Order slowdown as shortages ease, plus continued selling by pre-IPO holders.</p>
+<ul>
+<li>Governance: controlled company, dual-class, and TRA payments to legacy owners</li>
+<li>Short public track record</li>
+<li>Equipment shortages could ease and pricing soften</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 35%:</b> out of every $100 of sales, about $35 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 14%:</b> after also paying for staff, research and offices, about $14 of every $100 of sales is profit.</li>
+<li><b>Free cash flow $122M</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $1.6B over the last four quarters. In the latest quarter, sales grew 69% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is very fast growth. Ask whether it can last, because fast growth often slows.</p>
+<p>Our base-case forecast assumes growth of 45% next year and 10% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $200M. Debt: $704M.</p>
+<p>It owes more than it holds in cash. Its debt equals about 5.8 years of free cash flow; under 3 years is usually comfortable, so this is on the heavy side.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $22.39, so the whole company is valued at about $5.8B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 49:</b> you pay about $49 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is above average. Investors usually pay more only when they expect strong growth, or when today&#x27;s profit is temporarily low.</li>
+<li><b>Compared with similar companies (expensive):</b> Forgent trades at 49x P/E and 48x price/free cash flow versus a peer median of 28x and 23x (Eaton, Powell, Hubbell, Vertiv), with lower operating margins (14% vs 20%). EV/revenue is in line. Its growth (about 69%) is the main justification.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $15.04 per share, -33% versus the price. The range runs from $1.98 (bear) to $34.00 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Governance: controlled company, dual-class, and TRA payments to legacy owners</li>
+<li>Short public track record</li>
+<li>Equipment shortages could ease and pricing soften</li>
+</ol>
+<p>Red flag from our forensic review (insider activity, severity 4/5): The controlling private-equity owner (Neos Partners) and other insiders sold about $650M of stock in 12 months, all discretionary, through the IPO, a March follow-on at $29.50 and open-market sales; the stock later traded near $21, below the follow-on price.</p>
+<p>Biggest competitive threat: Large incumbents (Eaton, Schneider, Siemens, ABB) expanding capacity.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-yes">Yes</span></td><td>Electrical equipment that every big building needs.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-partly">Partly</span></td><td>It makes cash, but debt ($704M) is large compared with its cash flow.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 69% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-partly">Partly</span></td><td>Our base-case value ($15.04) is below the price ($22.39), so the market expects more than our base case.</td></tr><tr><td>Risks understood</td><td><span class="ck ck-partly">Partly</span></td><td>Some red flags (forensic score 5/10). Read the top risk carefully.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Quarterly backlog and book-to-bill in the next report; the insider activity red flag in the latest quarterly filing; Q2 fiscal 2027 results (Feb 10, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 2 of 5 checks are a clear yes. It has real strengths, but at least one important question is open.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="AMTM"><h2>Amentum Holdings, Inc. <span class="sym">AMTM</span></h2><p class="theme">Government services</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Large US government engineering and technical services contractor with a $48 billion backlog, slow revenue and a new $500 million buyback.</p>
+<h3>What it does</h3>
+<p>Amentum is a US government contractor. Governments pay it to run complex technical work: nuclear site cleanup, engineering for the military and space agencies, and support services.</p>
+<h3>How it makes money</h3>
+<p>It is paid through long government contracts, often at a cost plus a small fee, so margins are thin but steady.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Digital Solutions: IT, intelligence, space and cyber work</li>
+<li>Global Engineering Solutions: nuclear, environmental, energy and infrastructure</li>
+<li>Contracts with DoD, DOE, NASA and allied governments</li>
+</ul>
+<h3>Why investors care</h3>
+<p>It has a $48 billion backlog of signed work, which makes future revenue fairly predictable. A bigger trend behind it: US defense and nuclear clean-up budgets are large and multi-year.</p>
+<h3>What could go right</h3>
+<p>Revenue returns to mid-single-digit growth from the $48 billion backlog while buybacks and deleveraging lift EPS.</p>
+<ul>
+<li>Free cash flow used for debt paydown and buybacks</li>
+<li>Nuclear and space program wins</li>
+<li>Margin improvement from merger synergies</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Contract losses or budget cuts reduce revenue and the stock stays a value trap.</p>
+<ul>
+<li>Flat to slightly falling revenue</li>
+<li>Government budget, shutdown and contract-recompete risk</li>
+<li>Leverage</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 10%:</b> out of every $100 of sales, about $10 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 4%:</b> after also paying for staff, research and offices, about $4 of every $100 of sales is profit.</li>
+<li><b>Free cash flow $474M</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash. Margins are thin, though, so small cost changes matter.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $14.1B over the last four quarters. In the latest quarter, sales fell 2% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> shrinking sales are a warning sign, unless the company can show it is temporary.</p>
+<p>Our base-case forecast assumes growth of 2% next year and 3% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $459M. Debt: $3.8B.</p>
+<p>It owes more than it holds in cash. Its debt equals about 8.1 years of free cash flow; under 3 years is usually comfortable, so this is on the heavy side.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $25.10, so the whole company is valued at about $6.1B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 30:</b> you pay about $30 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is above average. Investors usually pay more only when they expect strong growth, or when today&#x27;s profit is temporarily low.</li>
+<li><b>Compared with similar companies (fair):</b> Amentum looks cheap on sales (EV/revenue 0.7x vs 1.3x) and in line on EV/EBITDA (10x vs 11x), but its P/E (30x) is about double peers (14x) because amortization and interest reduce reported profit. Low margins (4%) and debt explain the sales discount.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $49.82 per share, +99% versus the price. The range runs from $23.04 (bear) to $91.59 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Flat to slightly falling revenue</li>
+<li>Government budget, shutdown and contract-recompete risk</li>
+<li>Leverage</li>
+</ol>
+<p>Red flag from our forensic review (debt, severity 3/5): Net debt $3.37B is 6.7x operating cash flow ($505.0M TTM).</p>
+<p>Biggest competitive threat: Recompete losses and budget cuts.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-yes">Yes</span></td><td>The government hires it to do jobs and pays it. The individual contracts are complicated, but the model is simple.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-partly">Partly</span></td><td>It makes cash, but debt ($3.8B) is large compared with its cash flow.</td></tr><tr><td>Growing</td><td><span class="ck ck-no">No</span></td><td>Sales fell 2% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-yes">Yes</span></td><td>Our base-case value ($49.82) is close to or above the price ($25.10).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 2/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Q1 fiscal 2027 revenue near $3.15 billion in the next report; the debt red flag in the latest quarterly filing; Q1 fiscal 2027 results (Feb 3, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 3 of 5 checks are a clear yes. It has real strengths, but at least one important question is open.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="APP"><h2>AppLovin Corporation <span class="sym">APP</span></h2><p class="theme">Ad tech</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Very profitable AI-driven mobile advertising platform; revenue up 55% in Q3 2026, but the stock is about 36% below where it started the year after big swings.</p>
+<h3>What it does</h3>
+<p>AppLovin runs an advertising platform. When a mobile game or online shop wants new customers, AppLovin&#x27;s AI decides which ad to show to which person inside other apps.</p>
+<h3>How it makes money</h3>
+<p>Advertisers pay for results (such as installs or purchases), and AppLovin keeps a share of that ad spending.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Advertising: AXON-powered ad buying for app, game and consumer advertisers (nearly all revenue)</li>
+<li>MAX mediation and exchange fees</li>
+</ul>
+<h3>Why investors care</h3>
+<p>It is one of the most profitable fast-growing companies in the market, and it is expanding from games into e-commerce ads. A bigger trend behind it: AI-based ad targeting is replacing older methods.</p>
+<h3>What could go right</h3>
+<p>Non-gaming advertisers scale quickly and growth stays above 40% into 2027, with cash flow funding big buybacks.</p>
+<ul>
+<li>Next-generation AXON models</li>
+<li>Self-serve ad platform for e-commerce and non-gaming advertisers</li>
+<li>Buybacks from very strong cash flow</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Regulatory action or a platform policy change disrupts targeting, and growth and the multiple both fall.</p>
+<ul>
+<li>Short-seller and regulatory scrutiny of its data practices</li>
+<li>Dependence on mobile gaming advertisers</li>
+<li>Platform rules from Apple and Google</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 89%:</b> out of every $100 of sales, about $89 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 78%:</b> after also paying for staff, research and offices, about $78 of every $100 of sales is profit.</li>
+<li><b>Free cash flow $4.9B</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $7.6B over the last four quarters. In the latest quarter, sales grew 55% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is very fast growth. Ask whether it can last, because fast growth often slows.</p>
+<p>Our base-case forecast assumes growth of 30% next year and 12% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $3.2B. Debt: $3.5B.</p>
+<p>It owes more than it holds in cash. Its debt equals about 0.7 years of free cash flow; under 3 years is usually comfortable, so this is manageable.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $433, so the whole company is valued at about $143.1B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 29:</b> you pay about $29 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is above average. Investors usually pay more only when they expect strong growth, or when today&#x27;s profit is temporarily low.</li>
+<li><b>Compared with similar companies (fair):</b> AppLovin is expensive on sales (EV/revenue about 19x vs 7x) but its margins are extraordinary (78% operating vs 25% peer median). On profit-based measures it is close to fair: P/E 28x vs 21x, run-rate P/E 25x vs 44x, and price/free cash flow 29x vs 48x (Alphabet, Meta, Unity, The Trade Desk). Growth (about 55%) is above all peers.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $330 per share, -24% versus the price. The range runs from $134 (bear) to $543 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Short-seller and regulatory scrutiny of its data practices</li>
+<li>Dependence on mobile gaming advertisers</li>
+<li>Platform rules from Apple and Google</li>
+</ol>
+<p>Red flag from our forensic review (legal, severity 4/5): A securities class action was filed Sep 16, 2026 against AppLovin, its CEO and CFO (class period Feb 12 to Aug 5, 2026). An SEC inquiry into data-collection practices, prompted by a whistleblower and short-seller reports, was closed with no recommended action according to the CFO.</p>
+<p>Biggest competitive threat: Regulatory or legal action over data practices (class action, prior SEC inquiry).</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-partly">Partly</span></td><td>&#x27;It sells ads&#x27; is simple, but how its AI picks ads is a black box, and critics question its data practices.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-yes">Yes</span></td><td>It makes cash ($4.9B free cash flow) and its debt is manageable.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 55% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-partly">Partly</span></td><td>Our base-case value ($330) is below the price ($433), so the market expects more than our base case.</td></tr><tr><td>Risks understood</td><td><span class="ck ck-partly">Partly</span></td><td>Some red flags (forensic score 5/10). Read the top risk carefully.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Q4 2026 revenue against the guide in the next report; the legal red flag in the latest quarterly filing; SEC probe into data-collection practices (still active as of Feb 2026) (2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 2 of 5 checks are a clear yes. It has real strengths, but at least one important question is open.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="NAUT"><h2>Nautilus Biotechnology, Inc. <span class="sym">NAUT</span></h2><p class="theme">Life science tools</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Pre-revenue proteomics platform developer; its Voyager platform launch has slipped to 2027.</p>
+<h3>What it does</h3>
+<p>Nautilus Biotechnology is building a machine, called Voyager, that can count and identify proteins in a sample in great detail. Proteins do most of the work in our cells, so this could help find new drugs and diseases.</p>
+<h3>How it makes money</h3>
+<p>It has no meaningful sales yet. It plans to sell Voyager instruments and then the supplies each machine uses.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>No meaningful revenue yet</li>
+<li>Planned: fee-for-service projects, then instrument sales and recurring consumables</li>
+</ul>
+<h3>Why investors care</h3>
+<p>Measuring proteins is much harder than reading DNA. A tool that does it well could become a standard lab instrument. A bigger trend behind it: Proteomics (studying all proteins) is the next big frontier after genomics.</p>
+<h3>What could go right</h3>
+<p>Voyager launches in early 2027 with strong data that wins pharma customers and a partner.</p>
+<ul>
+<li>Successful Voyager launch with early-access customers</li>
+<li>Tau and AKT1 proteoform assays (planned by mid-2027)</li>
+<li>Partnerships with pharma</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Further delays or weak performance data, forcing heavy dilution.</p>
+<ul>
+<li>Launch delays have already happened</li>
+<li>Funding: a raise is likely before the business can sustain itself</li>
+<li>Customer adoption risk for a new technology</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<p>Not yet. It has almost no sales, so there are no profits to measure. It is spending investors&#x27; money to build its product: it used about $55M of cash in the last four quarters.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>There are no real sales to grow yet. Future growth depends on this first: Successful Voyager launch with early-access customers.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $87M. Debt: $27M.</p>
+<p>It has more cash than debt, which helps. But it is losing money, so that cash pile shrinks every quarter.</p>
+<p>It burns about $55M a year. At that pace its cash would last about 1.6 years. It will probably need to raise money, either by borrowing or by selling new shares. New shares shrink each existing owner&#x27;s slice of the company (called dilution).</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $2.38, so the whole company is valued at about $301M.</p>
+<ul>
+<li><b>Compared with similar companies (not meaningful):</b> No revenue yet; value depends on the delayed Voyager launch.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. For this company, the base case gives almost no value, because it must grow a lot before it produces cash. The bull case is $5.93. The price depends on the optimistic future arriving.</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Launch delays have already happened</li>
+<li>Funding: a raise is likely before the business can sustain itself</li>
+<li>Customer adoption risk for a new technology</li>
+</ol>
+<p>Red flag from our forensic review (cash flow, severity 4/5): Free cash flow was -$55.1M over the last 12 months against $86.6M of cash and short-term investments (about 1.6 years at this burn rate).</p>
+<p>Biggest competitive threat: Launch delays and funding.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-no">No</span></td><td>The science is advanced, and the product is not on sale yet, so there is little to judge.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-no">No</span></td><td>It burns cash ($55M a year) and its cash covers only about 1.6 years at that pace.</td></tr><tr><td>Growing</td><td><span class="ck ck-early">Early</span></td><td>No meaningful sales yet; growth is still a promise.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-no">No</span></td><td>Our cash-flow model gives almost no value today; the price depends on a big future.</td></tr><tr><td>Risks understood</td><td><span class="ck ck-partly">Partly</span></td><td>Some red flags (forensic score 5/10). Read the top risk carefully.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Voyager commercial launch date in the next report; the cash flow red flag in the latest quarterly filing; Q4 2026 results (Feb 25, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 0 of 5 checks are a clear yes. This is an advanced, high-risk stock. Study it only after you understand simpler companies.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="P"><h2>Everpure, Inc. <span class="sym">P</span></h2><p class="theme">Data storage</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Formerly Pure Storage, rebranded Everpure in 2026: all-flash storage company growing about 38% with a second top-five hyperscaler win.</p>
+<h3>What it does</h3>
+<p>Everpure (Pure Storage until its 2026 name change) makes fast data storage systems built only on flash memory, like a giant, very fast version of the SSD in a laptop.</p>
+<h3>How it makes money</h3>
+<p>It sells storage hardware and, increasingly, subscriptions that include upgrades. Large cloud companies are now big customers.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Product: FlashArray and FlashBlade storage systems</li>
+<li>Subscription services: Evergreen, Pure as-a-Service, Portworx</li>
+<li>Hyperscaler DirectFlash licensing and supply deals</li>
+</ul>
+<h3>Why investors care</h3>
+<p>AI needs huge amounts of fast storage, and Everpure has won deals with top hyperscalers (the largest cloud companies). A bigger trend behind it: AI training and inference need large amounts of fast storage.</p>
+<h3>What could go right</h3>
+<p>Hyperscaler business scales faster than expected while enterprise subscriptions grow, lifting margins.</p>
+<ul>
+<li>Hyperscaler deals ramping into 2027-28</li>
+<li>Subscription growth</li>
+<li>AI data management software</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Hyperscaler orders slip and enterprise demand softens, compressing the multiple.</p>
+<ul>
+<li>Hyperscaler deals can be lumpy and margin-dilutive</li>
+<li>Competition from Dell, NetApp and VAST</li>
+<li>NAND flash price swings</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 70%:</b> out of every $100 of sales, about $70 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 5%:</b> after also paying for staff, research and offices, about $5 of every $100 of sales is profit.</li>
+<li><b>Free cash flow $128M</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash. Margins are thin, though, so small cost changes matter.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $4.3B over the last four quarters. In the latest quarter, sales grew 38% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is healthy growth. Many large companies grow less than 10% a year.</p>
+<p>Our base-case forecast assumes growth of 22% next year and 12% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $1.0B. Debt: $225M.</p>
+<p>It has more cash than debt, like a household with more savings than loans. That is a strong position.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $109, so the whole company is valued at about $35.7B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 141:</b> you pay about $141 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is above average. Investors usually pay more only when they expect strong growth, or when today&#x27;s profit is temporarily low.</li>
+<li><b>Compared with similar companies (expensive):</b> On GAAP numbers Everpure looks very expensive (P/E about 140x, EV/EBITDA about 90x) versus NetApp, Dell, HPE and IBM (13x to 23x), because heavy stock compensation and investment depress reported profit. EV/revenue of 8x is nearly triple peers, justified only partly by faster growth (about 38%) and a NetApp-like 70% gross margin.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $24.75 per share, -77% versus the price. The range runs from $6.85 (bear) to $53.31 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Hyperscaler deals can be lumpy and margin-dilutive</li>
+<li>Competition from Dell, NetApp and VAST</li>
+<li>NAND flash price swings</li>
+</ol>
+<p>Red flag from our forensic review (revenue quality, severity 3/5): Receivables are growing faster than sales: days sales outstanding (DSO) rose from 56 days (2025-07-31) to 79 days (2026-07-31).</p>
+<p>Biggest competitive threat: Dell, NetApp and HPE bundle storage with servers.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-yes">Yes</span></td><td>Companies store data, and Everpure sells the boxes and subscriptions that hold it.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-yes">Yes</span></td><td>It makes cash ($128M free cash flow) and its debt is manageable.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 38% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-no">No</span></td><td>Our base-case value ($24.75) is less than half the price ($109).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 2/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Q3 fiscal 2027 results in the next report; the revenue quality red flag in the latest quarterly filing; Q4 fiscal 2027 and fiscal 2028 guidance (Feb 24, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 4 of 5 checks are a clear yes. This is a solid company to study first.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="QUCY"><h2>Quantum Cyber N.V. <span class="sym">QUCY</span></h2><p class="theme">Micro-cap: quantum, cyber and defense</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Tiny company (about $70 million market value) that changed its name and strategy in 2026; public information is thin and inconsistent.</p>
+<h3>What it does</h3>
+<p>Quantum Cyber is a very small company that changed its name and business plan in 2026 and now describes itself as working on quantum, cybersecurity and defense technology. Public information about it is thin and sometimes inconsistent.</p>
+<h3>How it makes money</h3>
+<p>Its revenue is tiny, and it is not clear which products will bring in money.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Small legacy revenue (Yahoo shows about $2 million TTM)</li>
+<li>Planned: drones, defense and cyber/quantum products (company statements, not yet material)</li>
+</ul>
+<h3>Why investors care</h3>
+<p>Its story touches popular themes, which can move the share price quickly in either direction. A bigger trend behind it: Investor enthusiasm for quantum and drone stocks in 2025-26.</p>
+<h3>What could go right</h3>
+<p>A real defense or drone contract materializes and the company funds it without crushing dilution.</p>
+<ul>
+<li>Evidence of real contracts or revenue from the new strategy</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Cash runs out, heavy dilution or reverse split, possible delisting notice.</p>
+<ul>
+<li>Very high dilution risk given low cash and ongoing losses</li>
+<li>Strategy pivot with unproven execution</li>
+<li>Short-seller allegations</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Operating margin:</b> its running costs are several times its sales, so it is far from making a profit.</li>
+<li><b>Free cash flow −$17M</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Negative means it needs savings or outside money to keep going.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Not yet profitable. Watch whether losses shrink each quarter.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $2M over the last four quarters. In the last fiscal year, sales fell 40%.</p>
+<p><b>Teacher&#x27;s note:</b> the base is small, so big percentages are easy. Focus on whether sales reach real scale.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $5M. Debt: almost none.</p>
+<p>It has more cash than debt, which helps. But it is losing money, so that cash pile shrinks every quarter.</p>
+<p>It burns about $17M a year. At that pace its cash would last about 0.3 years. It will probably need to raise money, either by borrowing or by selling new shares. New shares shrink each existing owner&#x27;s slice of the company (called dilution).</p>
+<p>Dilution check: Short seller White Diamond Research alleges the CEO invested about $6M for convertible equity representing about 477M shares and calls the stock a vehicle for insider sales; the company calls the report &quot;materially misleading&quot;. The CEO became the controlling shareholder via a private placement and has pledged an $8M unsecured funding commitment.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $0.80, so the whole company is valued at about $66M.</p>
+<ul>
+<li><b>No P/E:</b> it has no profit, so we use price to sales instead. At about 43.8, you pay $43.8 for each $1 of yearly sales. That is a high price for a company without profits.</li>
+<li><b>Compared with similar companies (not meaningful):</b> Tiny revenue, large losses and control weaknesses; multiples don&#x27;t apply.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. For this company, the base case gives almost no value, because it must grow a lot before it produces cash. The bull case is $0.78. The price depends on the optimistic future arriving.</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Very high dilution risk given low cash and ongoing losses</li>
+<li>Strategy pivot with unproven execution</li>
+<li>Short-seller allegations</li>
+</ol>
+<p>Red flag from our forensic review (cash flow, severity 5/5): Free cash flow was -$17.1M over the last 12 months against $5.0M of cash and short-term investments (about 0.3 years at this burn rate).</p>
+<p>Biggest competitive threat: Funding and dilution.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-no">No</span></td><td>Even professional analysts find it hard to tell what the company actually sells.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-no">No</span></td><td>It burns cash ($17M a year) and its cash covers only about 0.3 years at that pace.</td></tr><tr><td>Growing</td><td><span class="ck ck-early">Early</span></td><td>Sales grew -40%, but from a very small base ($2M a year).</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-no">No</span></td><td>Our cash-flow model gives almost no value today; the price depends on a big future.</td></tr><tr><td>Risks understood</td><td><span class="ck ck-no">No</span></td><td>Many red flags (forensic score 8/10). Study these before anything else.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Latest 6-K or 10-Q cash balance and share count in the next report; the cash flow red flag in the latest quarterly filing; Nasdaq listing compliance (share price under $1) (2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 0 of 5 checks are a clear yes. This is an advanced, high-risk stock. Study it only after you understand simpler companies.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="LEU"><h2>Centrus Energy Corp. <span class="sym">LEU</span></h2><p class="theme">Nuclear fuel</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>US uranium enrichment company with a $7 billion backlog; shares are down about 68% this year amid uncertainty over government HALEU funding.</p>
+<h3>What it does</h3>
+<p>Centrus Energy supplies enriched uranium, the fuel for nuclear power plants. It is also building American centrifuge capacity to make HALEU, a richer fuel that new small reactors will need.</p>
+<h3>How it makes money</h3>
+<p>It sells nuclear fuel under long contracts with utilities and earns money from US government contracts to build and run its enrichment plant.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>LEU segment: selling separative work units (SWU) and uranium to utilities</li>
+<li>Technical Solutions: engineering and the DOE HALEU operations contract</li>
+</ul>
+<h3>Why investors care</h3>
+<p>The US wants its own nuclear fuel supply instead of relying on Russia, and Centrus is the only US-owned company in this business. A bigger trend behind it: Nuclear power revival, including data center deals and new reactor designs.</p>
+<h3>What could go right</h3>
+<p>Government and private funding arrive for a full-scale centrifuge plant, turning the backlog into a long growth runway.</p>
+<ul>
+<li>Funding and contracts for a large US enrichment build-out</li>
+<li>Long-term LEU and HALEU contracts with utilities and reactor developers</li>
+<li>Policy support for domestic fuel supply</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>No HALEU funding, Russian supply disruptions and expensive financing for expansion.</p>
+<ul>
+<li>Loss of DOE HALEU funding</li>
+<li>Reliance on Russian supply during the transition</li>
+<li>Huge capital needs to build enrichment capacity</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 23%:</b> out of every $100 of sales, about $23 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin -1%:</b> after also paying for staff, research and offices, it loses about $1 for every $100 of sales.</li>
+<li><b>Free cash flow −$296M</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Negative means it needs savings or outside money to keep going.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Its main business loses a little money. Net profit is positive only because of items outside its main business (such as interest on its cash), and it is spending heavily.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $454M over the last four quarters. In the latest quarter, sales fell 26% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> shrinking sales are a warning sign, unless the company can show it is temporary.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $2.2B. Debt: $1.2B.</p>
+<p>It has more cash than debt, which helps. But it is losing money, so that cash pile shrinks every quarter.</p>
+<p>It burns about $296M a year. At that pace its cash would last about 7.6 years, which gives it time.</p>
+<p>Dilution check: Issued about $650M to $700M of convertible notes due 2032 in December 2025, which can convert into shares.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $72.39, so the whole company is valued at about $1.5B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 19:</b> you pay about $19 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is about average.</li>
+<li><b>Compared with similar companies (cheap):</b> On trailing numbers Centrus looks cheap (P/E 19x, EV/EBITDA about 5x) versus Cameco and BWX Technologies (66x and 39x medians), but its profit is lumpy (boosted by a one-time warrant gain) and revenue fell. The market values its HALEU and enrichment expansion option, which current earnings don&#x27;t capture.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $108 per share, +49% versus the price. The range runs from $34.34 (bear) to $248 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Loss of DOE HALEU funding</li>
+<li>Reliance on Russian supply during the transition</li>
+<li>Huge capital needs to build enrichment capacity</li>
+</ol>
+<p>Red flag from our forensic review (margins, severity 4/5): Negative gross margin (-19% in the quarter to 2026-09-30).</p>
+<p>Biggest competitive threat: Dependence on DOE funding decisions.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-partly">Partly</span></td><td>Selling nuclear fuel is understandable, but government funding decisions and contract details drive the results.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-partly">Partly</span></td><td>It burns cash ($296M a year) but has about 8 years of cash at that pace.</td></tr><tr><td>Growing</td><td><span class="ck ck-no">No</span></td><td>Sales fell 26% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-yes">Yes</span></td><td>Our base-case value ($108) is close to or above the price ($72.39).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-no">No</span></td><td>Many red flags (forensic score 7/10). Study these before anything else.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: FY2027 DOE budget outcome in the next report; the margins red flag in the latest quarterly filing; Executing the $900M DOE HALEU task order (total value up to about $1.07B); first new commercial capacity by 2029 (2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 1 of 5 checks are a clear yes. This is an advanced, high-risk stock. Study it only after you understand simpler companies.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="ZETA"><h2>Zeta Global Holdings Corp. <span class="sym">ZETA</span></h2><p class="theme">Marketing software</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>AI marketing platform with 21 straight beat-and-raise quarters; revenue up 46% in Q3 2026, helped by acquisitions.</p>
+<h3>What it does</h3>
+<p>Zeta Global sells marketing software. It uses data about hundreds of millions of US consumers to help brands send the right emails, texts and online ads to the right people.</p>
+<h3>How it makes money</h3>
+<p>Companies pay subscription and usage fees to use its platform for their marketing campaigns.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Direct platform revenue from enterprise brands</li>
+<li>Integrated platform revenue via other ad and data channels</li>
+<li>Acquired businesses (for example Marigold) and political campaign spending in election years</li>
+</ul>
+<h3>Why investors care</h3>
+<p>It has beaten its own forecasts for many quarters in a row, and AI tools could make its software more valuable. A bigger trend behind it: Marketers shifting budgets to first-party data and AI-driven targeting.</p>
+<h3>What could go right</h3>
+<p>Organic growth stays near 30% with expanding free cash flow, and the market values it like premium SaaS.</p>
+<ul>
+<li>Athena AI agent adoption</li>
+<li>Cross-selling into acquired customer bases</li>
+<li>Margin expansion toward its Rule of 40-plus goals</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>A macro ad-spending slowdown or privacy rules hit usage revenue, and the multiple contracts.</p>
+<ul>
+<li>Acquisitions flatter headline growth</li>
+<li>Data privacy regulation</li>
+<li>Concentration in large enterprise customers</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 60%:</b> out of every $100 of sales, about $60 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 5%:</b> after also paying for staff, research and offices, about $5 of every $100 of sales is profit.</li>
+<li><b>Free cash flow $236M</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash. Margins are thin, though, so small cost changes matter.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $1.7B over the last four quarters. In the latest quarter, sales grew 46% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is healthy growth. Many large companies grow less than 10% a year.</p>
+<p>Our base-case forecast assumes growth of 22% next year and 12% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $340M. Debt: $244M.</p>
+<p>It has more cash than debt, like a household with more savings than loans. That is a strong position.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $34.59, so the whole company is valued at about $8.4B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 211:</b> you pay about $211 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is above average. Investors usually pay more only when they expect strong growth, or when today&#x27;s profit is temporarily low.</li>
+<li><b>Compared with similar companies (expensive):</b> On GAAP numbers Zeta is very expensive (P/E about 210x, EV/EBITDA about 47x) versus Salesforce, Adobe, Braze and The Trade Desk (EV/EBITDA median about 9x), because stock compensation absorbs most profit. On adjusted earnings it trades nearer 28x forward (Koala Gains, Oct 2026). It is growing faster (about 46%) than peers.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $17.26 per share, -50% versus the price. The range runs from $6.93 (bear) to $30.65 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Acquisitions flatter headline growth</li>
+<li>Data privacy regulation</li>
+<li>Concentration in large enterprise customers</li>
+</ol>
+<p>Biggest competitive threat: Salesforce and Adobe bundles.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-partly">Partly</span></td><td>&#x27;Marketing software&#x27; is clear, but some of its growth comes from buying other companies, which makes the numbers harder to read.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-yes">Yes</span></td><td>It makes cash ($236M free cash flow) and its debt is manageable.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 46% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-no">No</span></td><td>Our base-case value ($17.26) is less than half the price ($34.59).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 1/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Organic growth excluding acquisitions in the next report; Q4 2026 and 2027 guidance (Feb 24, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 3 of 5 checks are a clear yes. It has real strengths, but at least one important question is open.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="OSCR"><h2>Oscar Health, Inc. <span class="sym">OSCR</span></h2><p class="theme">Health insurance</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Tech-focused ACA health insurer having its most profitable year, with a medical loss ratio of 84% in Q3 2026.</p>
+<h3>What it does</h3>
+<p>Oscar Health is a health insurance company. Most of its members buy individual plans on the government&#x27;s Affordable Care Act (ACA) marketplace.</p>
+<h3>How it makes money</h3>
+<p>Members pay monthly premiums (partly subsidized by the government). Oscar keeps what is left after paying doctors&#x27; and hospitals&#x27; bills and its own running costs.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Premiums from ACA marketplace members (the large majority)</li>
+<li>Small ICHRA business</li>
+<li>Technology services</li>
+</ul>
+<h3>Why investors care</h3>
+<p>It is having its most profitable year ever, and it uses technology to keep costs lower than older insurers. A bigger trend behind it: Enhanced ACA subsidies and their renewal are a major policy swing factor for enrollment.</p>
+<h3>What could go right</h3>
+<p>Enrollment holds despite policy changes, MLR stays near 81%, and earnings grow in 2027.</p>
+<ul>
+<li>2027 premium increases of about 14%</li>
+<li>Admin cost efficiency from technology</li>
+<li>ICHRA growth</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Subsidy changes shrink the ACA market and sicker members remain, pushing MLR back toward 88%.</p>
+<ul>
+<li>ACA subsidy policy changes could cut enrollment</li>
+<li>Risk adjustment estimates can reverse</li>
+<li>Medical cost spikes</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Net margin 5%:</b> after every cost, interest and tax, about $5 of every $100 of revenue is profit. (For insurers and banks, gross and operating margins are not reported the usual way.)</li>
+<li><b>Free cash flow $4.1B</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash. Margins are thin, though, so small cost changes matter.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $17.5B over the last four quarters. In the latest quarter, sales grew 72% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is very fast growth. Ask whether it can last, because fast growth often slows.</p>
+<p>Our base-case forecast assumes growth of 3% next year and 6% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $7.5B. Debt: $432M.</p>
+<p>It has more cash than debt, like a household with more savings than loans. That is a strong position.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $23.63, so the whole company is valued at about $7.3B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 8:</b> you pay about $8 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is cheaper than usual.</li>
+<li><b>Compared with similar companies (cheap):</b> Oscar trades at about 8x P/E, well below UnitedHealth, Elevance, Centene and Molina (P/E median about 19x), with much faster revenue growth (about 72%). Policy risk (ACA subsidies) is the reason for the discount.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $27.31 per share, +16% versus the price. The range runs from $7.73 (bear) to $52.43 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>ACA subsidy policy changes could cut enrollment</li>
+<li>Risk adjustment estimates can reverse</li>
+<li>Medical cost spikes</li>
+</ol>
+<p>Red flag from our forensic review (customer concentration, severity 3/5): Revenue depends on the ACA individual market and federal subsidies; risk-adjustment transfers are a large, estimate-driven accrual.</p>
+<p>Biggest competitive threat: ACA subsidy policy.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-partly">Partly</span></td><td>Insurance is simple in idea, but profits depend on government subsidies and rules that change every year.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-yes">Yes</span></td><td>It makes cash ($4.1B free cash flow) and its debt is manageable.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 72% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-yes">Yes</span></td><td>Our base-case value ($27.31) is close to or above the price ($23.63).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 2/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: 2027 ACA open-enrollment numbers in the next report; the customer concentration red flag in the latest quarterly filing; Congress debate on ACA premium tax credits (2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 4 of 5 checks are a clear yes. This is a solid company to study first.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="MRVL"><h2>Marvell Technology, Inc. <span class="sym">MRVL</span></h2><p class="theme">AI semiconductors</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Data center chip company (custom AI chips, optical and networking) with revenue up 52%, a fiscal 2028 outlook above $22 billion, and a proposed all-stock deal for Lumentum.</p>
+<h3>What it does</h3>
+<p>Marvell designs computer chips for data centers: custom AI chips for large cloud companies, chips that send data over fiber-optic cables, and networking chips. Other companies manufacture the chips for it.</p>
+<h3>How it makes money</h3>
+<p>It sells chips to cloud companies, network equipment makers and car makers, and gets paid to design custom chips.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Data center: optical DSPs, custom XPUs, switching, storage controllers (about 84%)</li>
+<li>Enterprise networking, carrier, consumer and automotive/industrial (the rest)</li>
+</ul>
+<h3>Why investors care</h3>
+<p>Cloud giants want their own custom AI chips and faster connections between them, and Marvell is one of the few companies that can design both. A bigger trend behind it: AI clusters need more and faster optical links (800G to 1.6T).</p>
+<h3>What could go right</h3>
+<p>The fiscal 2028 outlook is beaten, custom silicon triples as planned, and the Lumentum deal creates an optical leader.</p>
+<ul>
+<li>1.6T optical ramp</li>
+<li>Custom XPU programs including a new Tier 1 customer</li>
+<li>Lumentum combination adding lasers and optical modules</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>A hyperscaler shifts programs to Broadcom or in-house teams, and the deal dilutes shareholders while the integration distracts.</p>
+<ul>
+<li>Customer concentration (a few hyperscalers)</li>
+<li>Integration and dilution from a very large all-stock deal</li>
+<li>Custom silicon programs can be won or lost per generation</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 52%:</b> out of every $100 of sales, about $52 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 17%:</b> after also paying for staff, research and offices, about $17 of every $100 of sales is profit.</li>
+<li><b>Free cash flow $1.7B</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $9.5B over the last four quarters. In the latest quarter, sales grew 37% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is healthy growth. Many large companies grow less than 10% a year.</p>
+<p>Our base-case forecast assumes growth of 30% next year and 12% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $3.9B. Debt: $5.3B.</p>
+<p>It owes more than it holds in cash. Its debt equals about 3.1 years of free cash flow; under 3 years is usually comfortable, so this is on the heavy side.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $156, so the whole company is valued at about $132.5B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 50:</b> you pay about $50 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is above average. Investors usually pay more only when they expect strong growth, or when today&#x27;s profit is temporarily low.</li>
+<li><b>Compared with similar companies (fair):</b> Marvell trades below peers on EV/revenue (14x vs 17x) and EV/EBITDA (28x vs 46x: Broadcom, Credo, Astera Labs, AMD), and in line on P/E (50x vs 57x), but its margins (17% operating) are far lower than Broadcom (49%). Run-rate P/E (about 108x) is high because the latest quarter had charges.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $65.11 per share, -58% versus the price. The range runs from $24.50 (bear) to $119 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Customer concentration (a few hyperscalers)</li>
+<li>Integration and dilution from a very large all-stock deal</li>
+<li>Custom silicon programs can be won or lost per generation</li>
+</ol>
+<p>Red flag from our forensic review (insider activity, severity 3/5): Insiders sold about $632M of shares in three months (TipRanks data); the outgoing CFO filed to sell close to half his holding; the CEO&#x27;s sales were under a plan.</p>
+<p>Biggest competitive threat: Broadcom&#x27;s larger share and scale.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-partly">Partly</span></td><td>&#x27;It sells data center chips&#x27; is clear, but its revenue depends on a few big customers&#x27; secret plans.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-partly">Partly</span></td><td>It makes cash, but debt ($5.3B) is large compared with its cash flow.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 37% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-no">No</span></td><td>Our base-case value ($65.11) is less than half the price ($156).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 2/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Q4 fiscal 2027 against the $3.9 billion guide in the next report; the insider activity red flag in the latest quarterly filing; Q4 fiscal 2027 results (Mar 4, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 2 of 5 checks are a clear yes. It has real strengths, but at least one important question is open.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="LMT"><h2>Lockheed Martin Corporation <span class="sym">LMT</span></h2><p class="theme">Defense</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>World&#x27;s largest defense contractor with a record $292 billion backlog; F-35 contract funding for later lots is unresolved.</p>
+<h3>What it does</h3>
+<p>Lockheed Martin is the world&#x27;s largest defense company. It builds F-35 fighter jets, missiles (such as PAC-3 for air defense), Black Hawk helicopters and space systems.</p>
+<h3>How it makes money</h3>
+<p>Most of its money comes from the US government, plus allied countries, through long contracts.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Aeronautics: F-35 and other aircraft (largest segment)</li>
+<li>Missiles and Fire Control: interceptors, precision strike</li>
+<li>Rotary and Mission Systems: Sikorsky, radars, naval systems</li>
+<li>Space: satellites, missile defense, NASA</li>
+</ul>
+<h3>Why investors care</h3>
+<p>Defense budgets are rising worldwide, and its record backlog of signed orders gives it years of work. A bigger trend behind it: Higher defense budgets in the US and Europe.</p>
+<h3>What could go right</h3>
+<p>Missile demand and backlog conversion drive mid-to-high single-digit growth while F-35 terms are settled favourably.</p>
+<ul>
+<li>Missile production ramps</li>
+<li>Golden Dome and other missile-defense programs</li>
+<li>International F-35 and munitions demand</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>F-35 funding gaps and new program charges cut earnings and cash flow.</p>
+<ul>
+<li>F-35 contract funding and fixed-price program losses</li>
+<li>US budget and continuing-resolution delays</li>
+<li>Program charges have hit results in past years</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 12%:</b> out of every $100 of sales, about $12 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 12%:</b> after also paying for staff, research and offices, about $12 of every $100 of sales is profit.</li>
+<li><b>Free cash flow $8.4B</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $79.1B over the last four quarters. In the latest quarter, sales grew 11% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is slow to moderate growth. The stock then depends more on profits and dividends than on expansion.</p>
+<p>Our base-case forecast assumes growth of 4% next year and 4% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $6.0B. Debt: $20.5B.</p>
+<p>It owes more than it holds in cash. Its debt equals about 2.4 years of free cash flow; under 3 years is usually comfortable, so this is manageable.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $607, so the whole company is valued at about $140.4B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 22:</b> you pay about $22 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is about average.</li>
+<li><b>Compared with similar companies (fair):</b> Lockheed trades slightly below RTX, Northrop, General Dynamics and L3Harris on every measure (P/E 22x vs 23x, EV/EBITDA 14x vs 16x, price/free cash flow 17x vs 19x), with similar margins and growth. The small discount reflects F-35 program charges and fixed-price risk.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $655 per share, +8% versus the price. The range runs from $337 (bear) to $1,192 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>F-35 contract funding and fixed-price program losses</li>
+<li>US budget and continuing-resolution delays</li>
+<li>Program charges have hit results in past years</li>
+</ol>
+<p>Biggest competitive threat: Fixed-price program charges.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-yes">Yes</span></td><td>It builds weapons and aircraft for governments under long contracts.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-yes">Yes</span></td><td>It makes cash ($8.4B free cash flow) and its debt is manageable.</td></tr><tr><td>Growing</td><td><span class="ck ck-partly">Partly</span></td><td>Sales grew 11%: steady but not fast.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-yes">Yes</span></td><td>Our base-case value ($655) is close to or above the price ($607).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 1/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: F-35 Lot 20+ contract settlement in the next report; F-35 multiyear production contract (10-year framework; formal award needs multiyear authority and funding) (2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 4 of 5 checks are a clear yes. This is a solid company to study first.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="SLS"><h2>SELLAS Life Sciences Group, Inc. <span class="sym">SLS</span></h2><p class="theme">Cancer vaccine biotech</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Small biotech whose leukemia vaccine galinpepimut-S met its Phase 3 survival goal in November 2026; the stock is up about 600% in a year.</p>
+<h3>What it does</h3>
+<p>SELLAS Life Sciences is a small biotech company. Its lead product, galinpepimut-S, is a vaccine that trains the immune system to fight a blood cancer called AML. It met its main survival goal in a large Phase 3 trial in November 2026.</p>
+<h3>How it makes money</h3>
+<p>It has no product sales yet. It needs FDA approval, then either sells the drug itself or partners with a bigger company.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>No product revenue</li>
+<li>Future: GPS sales if approved, or licensing deals</li>
+</ul>
+<h3>Why investors care</h3>
+<p>A positive Phase 3 result is rare. If the FDA approves the drug, the company could start earning real revenue. A bigger trend behind it: AML maintenance therapy is an unmet need for patients after a second remission.</p>
+<h3>What could go right</h3>
+<p>The FDA accepts the BLA with priority review, approval comes in 2027, and a larger partner commercializes GPS.</p>
+<ul>
+<li>BLA submission and FDA acceptance</li>
+<li>Partnership or acquisition interest</li>
+<li>Full data presentation at a medical meeting</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>The FDA requires another trial or questions the data, and the valuation falls back sharply.</p>
+<ul>
+<li>A small trial (126 patients) with p=0.035 may face FDA scrutiny</li>
+<li>Commercial launch costs and execution for a small company</li>
+<li>Likely equity raise to fund launch</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<p>Not yet. It has almost no sales, so there are no profits to measure. It is spending investors&#x27; money to build its product: it used about $27M of cash in the last four quarters.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>There are no real sales to grow yet. Future growth depends on this first: BLA submission and FDA acceptance.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $135M. Debt: $1M.</p>
+<p>It has more cash than debt, which helps. But it is losing money, so that cash pile shrinks every quarter.</p>
+<p>It burns about $27M a year. At that pace its cash would last about 4.9 years, which gives it time.</p>
+<p>Dilution check: Shares outstanding rose 63% in about a year (to 204 million as of 2026-09-30).</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $14.48, so the whole company is valued at about $2.9B.</p>
+<ul>
+<li><b>Compared with similar companies (not meaningful):</b> No revenue; value rests on approval of galinpepimut-S.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $1.53 per share, -89% versus the price. The range runs from $0.13 (bear) to $7.08 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>A small trial (126 patients) with p=0.035 may face FDA scrutiny</li>
+<li>Commercial launch costs and execution for a small company</li>
+<li>Likely equity raise to fund launch</li>
+</ol>
+<p>Red flag from our forensic review (dilution, severity 4/5): Shares outstanding rose 63% in about a year (to 204 million as of 2026-09-30).</p>
+<p>Biggest competitive threat: Regulatory review outcome.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-partly">Partly</span></td><td>One drug, one decision. That is easy to follow, but the result is all-or-nothing.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-partly">Partly</span></td><td>It burns cash ($27M a year) but has about 5 years of cash at that pace.</td></tr><tr><td>Growing</td><td><span class="ck ck-early">Early</span></td><td>No meaningful sales yet; growth is still a promise.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-no">No</span></td><td>Our base-case value ($1.53) is less than half the price ($14.48).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-partly">Partly</span></td><td>Some red flags (forensic score 5/10). Read the top risk carefully.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: FDA meeting outcome in the next report; the dilution red flag in the latest quarterly filing; BLA submission for GPS (first half of 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 0 of 5 checks are a clear yes. This is an advanced, high-risk stock. Study it only after you understand simpler companies.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="NVTS"><h2>Navitas Semiconductor Corporation <span class="sym">NVTS</span></h2><p class="theme">Power semiconductors</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Gallium nitride and silicon carbide power chip maker pivoting to AI data center power; small revenue, large losses, about $530 million of cash.</p>
+<h3>What it does</h3>
+<p>Navitas Semiconductor makes power chips from newer materials (gallium nitride and silicon carbide) that waste less energy than normal silicon chips. They are used in fast phone chargers and, increasingly, in AI data center power supplies.</p>
+<h3>How it makes money</h3>
+<p>It sells chips to companies that make chargers, power supplies, electric vehicles and solar equipment.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>AI data center and grid infrastructure (expected above 40% of revenue)</li>
+<li>Mobile and consumer fast chargers</li>
+<li>Industrial, solar, EV</li>
+</ul>
+<h3>Why investors care</h3>
+<p>AI data centers are moving to higher-voltage power systems where Navitas&#x27;s chips could save energy. A bigger trend behind it: AI racks moving to 800V DC power architecture to cut losses.</p>
+<h3>What could go right</h3>
+<p>800V architecture adoption ramps in 2027-28 and Navitas wins meaningful share, so revenue grows severalfold.</p>
+<ul>
+<li>800V AI data center design wins turning into volume</li>
+<li>US-made GaN supply</li>
+<li>Grid and energy infrastructure products</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Larger rivals win the 800V sockets, and the company keeps burning cash with little growth.</p>
+<ul>
+<li>Revenue is tiny relative to valuation</li>
+<li>Design wins may take years to ramp</li>
+<li>Big competitors with far more scale</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 39%:</b> out of every $100 of sales, about $39 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin:</b> its running costs are several times its sales, so it is far from making a profit.</li>
+<li><b>Free cash flow −$76M</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Negative means it needs savings or outside money to keep going.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Not yet profitable. Watch whether losses shrink each quarter.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $40M over the last four quarters. In the latest quarter, sales grew 38% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> the base is small, so big percentages are easy. Focus on whether sales reach real scale.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $531M. Debt: $7M.</p>
+<p>It has more cash than debt, which helps. But it is losing money, so that cash pile shrinks every quarter.</p>
+<p>It burns about $76M a year. At that pace its cash would last about 7.0 years, which gives it time.</p>
+<p>Dilution check: Stock-based compensation is 88% of revenue ($35.7M TTM).</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $6.96, so the whole company is valued at about $1.7B.</p>
+<ul>
+<li><b>No P/E:</b> it has no profit, so we use price to sales instead. At about 43.2, you pay $43.2 for each $1 of yearly sales. That is a high price for a company without profits.</li>
+<li><b>Compared with similar companies (expensive):</b> EV/revenue of about 30x is roughly eight times Infineon, onsemi and Power Integrations (about 4x). Revenue roughly halved in 2025 (from $83M to $46M) and is only now recovering (+38% year on year in the September quarter, from a low base), while operating losses are larger than revenue. The price reflects hopes for AI data center power chips, not current results.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $2.12 per share, -70% versus the price. The range runs from $0.43 (bear) to $4.77 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Revenue is tiny relative to valuation</li>
+<li>Design wins may take years to ramp</li>
+<li>Big competitors with far more scale</li>
+</ol>
+<p>Red flag from our forensic review (dilution, severity 4/5): Stock-based compensation is 88% of revenue ($35.7M TTM).</p>
+<p>Biggest competitive threat: Infineon, onsemi, TI and Innoscience have far more scale.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-partly">Partly</span></td><td>&#x27;Better, more efficient power chips&#x27; is simple, but revenue is small and the company is changing which markets it targets.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-partly">Partly</span></td><td>It burns cash ($76M a year) but has about 7 years of cash at that pace.</td></tr><tr><td>Growing</td><td><span class="ck ck-early">Early</span></td><td>Sales grew 38%, but from a very small base ($40M a year).</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-no">No</span></td><td>Our base-case value ($2.12) is less than half the price ($6.96).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-partly">Partly</span></td><td>Some red flags (forensic score 5/10). Read the top risk carefully.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: AI infrastructure revenue share in the next report; the dilution red flag in the latest quarterly filing; Q4 2026 results (Feb 25, 2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 0 of 5 checks are a clear yes. This is an advanced, high-risk stock. Study it only after you understand simpler companies.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="ALB"><h2>Albemarle Corporation <span class="sym">ALB</span></h2><p class="theme">Lithium</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>World&#x27;s largest lithium producer; Q3 2026 profit jumped as lithium prices roughly doubled, though the stock is down about 39% over the year.</p>
+<h3>What it does</h3>
+<p>Albemarle is the world&#x27;s largest lithium producer. Lithium is a key metal in rechargeable batteries for electric cars and power storage. It also makes bromine chemicals and refining catalysts.</p>
+<h3>How it makes money</h3>
+<p>It mines and processes lithium and sells it to battery makers. Its profit rises and falls with the lithium price.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Energy Storage: battery-grade lithium (largest)</li>
+<li>Specialties: bromine and lithium specialties</li>
+<li>Ketjen: refining catalysts</li>
+</ul>
+<h3>Why investors care</h3>
+<p>If electric cars and grid batteries keep growing, the world needs much more lithium. A bigger trend behind it: Lithium prices crashed in 2023-24, then recovered in 2026.</p>
+<h3>What could go right</h3>
+<p>Lithium prices rise toward $30/kg and Albemarle earns far more with low capex.</p>
+<ul>
+<li>Lithium price level</li>
+<li>Volume growth from existing projects</li>
+<li>Cost cuts and lower capex</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Prices fall back toward $10/kg and earnings collapse again.</p>
+<ul>
+<li>Lithium price volatility</li>
+<li>EV demand slowdowns</li>
+<li>Chinese supply</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 26%:</b> out of every $100 of sales, about $26 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 16%:</b> after also paying for staff, research and offices, about $16 of every $100 of sales is profit.</li>
+<li><b>Free cash flow $1.4B</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $6.2B over the last four quarters. In the latest quarter, sales grew 19% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is healthy growth. Many large companies grow less than 10% a year.</p>
+<p>Our base-case forecast assumes growth of 5% next year and 4% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $1.8B. Debt: $1.9B.</p>
+<p>It owes more than it holds in cash. Its debt equals about 1.3 years of free cash flow; under 3 years is usually comfortable, so this is manageable.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $80.57, so the whole company is valued at about $9.2B.</p>
+<ul>
+<li><b>P/E (price to earnings) about 18:</b> you pay about $18 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is about average.</li>
+<li><b>Compared with similar companies (fair):</b> Albemarle trades near peers on EV/EBITDA (5.6x vs 5.1x) and below on price/free cash flow (6x vs 16x), but its P/E (18x) is above SQM, Ganfeng and Mineral Resources because its margins are lower. Lithium stocks swing with prices, so trailing multiples mislead.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $111 per share, +37% versus the price. The range runs from $39.47 (bear) to $282 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Lithium price volatility</li>
+<li>EV demand slowdowns</li>
+<li>Chinese supply</li>
+</ol>
+<p>Red flag from our forensic review (margins, severity 3/5): Gross margin fell from about 34% to 19% quarter over quarter, and the company guided Q4 lower (from the call review).</p>
+<p>Biggest competitive threat: Lithium price volatility and Chinese supply.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-yes">Yes</span></td><td>It digs up a metal and sells it, much like a mining company.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-yes">Yes</span></td><td>It makes cash ($1.4B free cash flow) and its debt is manageable.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 19% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-yes">Yes</span></td><td>Our base-case value ($111) is close to or above the price ($80.57).</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 2/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: Lithium carbonate prices in the next report; the margins red flag in the latest quarterly filing; Lithium carbonate prices (monthly) (2027).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 5 of 5 checks are a clear yes. This is a solid company to study first.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section><section class="stock" id="LLY"><h2>Eli Lilly and Company <span class="sym">LLY</span></h2><p class="theme">Pharma: obesity and diabetes</p><p>A beginner&#x27;s guide written like a lesson from a patient teacher. It uses the numbers in our research notes and explains each one in plain words. It is not a recommendation to buy or sell.</p>
+<h3>In one sentence</h3>
+<p>Largest pharma company by value; Q3 2026 revenue rose 39% on Mounjaro and Zepbound and 2026 guidance was raised to $91 to $92 billion.</p>
+<h3>What it does</h3>
+<p>Eli Lilly is a large drug company. Its best-known products are Mounjaro and Zepbound, injections for diabetes and weight loss. It also sells medicines for Alzheimer&#x27;s disease, cancer and immune diseases, and now a weight-loss pill.</p>
+<h3>How it makes money</h3>
+<p>It sells prescription medicines to patients through doctors, pharmacies and insurers around the world.</p>
+<p>Main sources of revenue:</p>
+<ul>
+<li>Mounjaro: $10.7 billion in Q3 2026, up 65%</li>
+<li>Zepbound: about $5.35 billion in Q3 2026, up 49%</li>
+<li>Other: Verzenio, Taltz, Jardiance (with Boehringer), Kisunla and others</li>
+</ul>
+<h3>Why investors care</h3>
+<p>Weight-loss drugs are one of the biggest new medicine markets ever, and Lilly is the leader. A bigger trend behind it: Obesity drug market growing very fast, with oral pills arriving.</p>
+<h3>What could go right</h3>
+<p>Obesity volumes keep compounding and oral drugs open new markets, with EPS growing more than 30% a year.</p>
+<ul>
+<li>Continued tirzepatide volume growth</li>
+<li>Oral obesity pill launches</li>
+<li>New uses and international expansion</li>
+</ul>
+<h3>What could go wrong</h3>
+<p>Price erosion and competition slow growth sharply, and the premium multiple compresses.</p>
+<ul>
+<li>Falling prices per patient (-15% in Q3)</li>
+<li>Competition from Novo Nordisk and new entrants</li>
+<li>Political pressure on drug pricing</li>
+</ul>
+<h3>Profitability: does it make money?</h3>
+<ul>
+<li><b>Gross margin 84%:</b> out of every $100 of sales, about $84 is left after paying the direct cost of making what it sells.</li>
+<li><b>Operating margin 51%:</b> after also paying for staff, research and offices, about $51 of every $100 of sales is profit.</li>
+<li><b>Free cash flow $11.7B</b> over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.</li>
+</ul>
+<p><b>Teacher&#x27;s note:</b> Yes, it makes a profit and real cash.</p>
+<h3>Growth: is it getting bigger?</h3>
+<p>Sales were $86.5B over the last four quarters. In the latest quarter, sales grew 39% compared with the same quarter a year earlier.</p>
+<p><b>Teacher&#x27;s note:</b> that is healthy growth. Many large companies grow less than 10% a year.</p>
+<p>Our base-case forecast assumes growth of 20% next year and 6% by year 5.</p>
+<h3>Debt and cash: how safe is it?</h3>
+<p>Cash and short-term investments: $4.9B. Debt: $49.5B.</p>
+<p>It owes more than it holds in cash. Its debt equals about 4.2 years of free cash flow; under 3 years is usually comfortable, so this is on the heavy side.</p>
+<h3>Valuation: is the price fair?</h3>
+<p>The share price is about $1,369, so the whole company is valued at about $1.2T.</p>
+<ul>
+<li><b>P/E (price to earnings) about 44:</b> you pay about $44 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is above average. Investors usually pay more only when they expect strong growth, or when today&#x27;s profit is temporarily low.</li>
+<li><b>Compared with similar companies (expensive):</b> Lilly trades at about 44x P/E, 27x EV/EBITDA and 104x price/free cash flow (heavy manufacturing capex), far above Novo Nordisk, Amgen, AstraZeneca and Pfizer (P/E median about 26x). Consensus forward P/E was about 35x in August. The premium reflects much faster growth (about 39% vs 6%) and the best margins in the group.</li>
+<li><b>Our cash-flow model (DCF):</b> a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $1,089 per share, -20% versus the price. The range runs from $421 (bear) to $2,328 (bull).</li>
+</ul>
+<h3>Top risks</h3>
+<ol>
+<li>Falling prices per patient (-15% in Q3)</li>
+<li>Competition from Novo Nordisk and new entrants</li>
+<li>Political pressure on drug pricing</li>
+</ol>
+<p>Biggest competitive threat: Price cuts and government pricing deals.</p>
+<h3>Beginner checklist</h3>
+<div class="scroll tbl"><table class="stack"><thead><tr><th>Question</th><th>Answer</th><th>Why</th></tr></thead><tbody><tr><td>Easy to understand</td><td><span class="ck ck-yes">Yes</span></td><td>It invents medicines and sells them, and the main products are household names.</td></tr><tr><td>Financially strong</td><td><span class="ck ck-partly">Partly</span></td><td>It makes cash, but debt ($49.5B) is large compared with its cash flow.</td></tr><tr><td>Growing</td><td><span class="ck ck-yes">Yes</span></td><td>Sales grew 39% in the latest quarter versus a year earlier.</td></tr><tr><td>Reasonably valued</td><td><span class="ck ck-partly">Partly</span></td><td>Our base-case value ($1,089) is below the price ($1,369), so the market expects more than our base case.</td></tr><tr><td>Risks understood</td><td><span class="ck ck-yes">Yes</span></td><td>Few red flags (forensic score 1/10). Learn the three risks above.</td></tr><tr><td>Needs more research</td><td><span class="ck ck-yes">Yes</span></td><td>Check: 2027 guidance in the next report; FDA approved Foundayo (orforglipron) for type 2 diabetes, adding to its April 2026 obesity approval (Dec 11, 2026).</td></tr></tbody></table></div>
+<p><b>Teacher&#x27;s summary:</b> 3 of 5 checks are a clear yes. It has real strengths, but at least one important question is open.</p>
+<h3>Words used here</h3>
+<ul>
+<li><b>Margin:</b> the share of each $100 of sales the company keeps at a given step.</li>
+<li><b>Free cash flow:</b> cash left after running the business and buying equipment.</li>
+<li><b>P/E:</b> share price divided by profit per share.</li>
+<li><b>DCF:</b> a model that turns forecast future cash into a value today.</li>
+<li><b>Dilution:</b> when a company issues new shares, so each existing share owns a smaller slice.</li>
+</ul>
+<p>Not a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.</p><p class="top"><a href="#top">Back to top</a></p></section>
+
+<footer><p><b>Method and limits.</b> Numbers come from company filings via Yahoo Finance's fundamentals data (last four reported quarters, as of mid-December 2026) and from our research notes, peer valuation, DCF scenarios, forensic and moat reviews. "Easy to understand" is our judgment. The other checks use simple fixed rules, so read the reasons, not just the badges. Not a recommendation to buy or sell. Educational research only.</p></footer></main></body></html>
