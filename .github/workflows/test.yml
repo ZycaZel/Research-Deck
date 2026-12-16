@@ -1,0 +1,27 @@
+name: Site tests
+
+# Builds the site and opens every page on desktop and phone (tests/smoke.cjs).
+# A failure here means a page broke; GitHub emails you about failed runs.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build the site (saved prices)
+        run: SKIP_PRICES=1 bash scripts/build-site.sh
+      - name: Install a browser for testing
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+      - name: Open every page on desktop and phone
+        run: node tests/smoke.cjs

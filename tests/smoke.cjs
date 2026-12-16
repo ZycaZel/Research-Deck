@@ -1,0 +1,76 @@
+// Smoke test for the built site in _site/: every page loads on desktop and phone
+// with no script errors, no sideways scrolling and its main content present.
+// Run after `SKIP_PRICES=1 bash scripts/build-site.sh`:  node tests/smoke.cjs
+const http = require('node:http');
+const fs = require('node:fs');
+const path = require('node:path');
+const { chromium, devices } = require('playwright');
+
+const ROOT = path.join(__dirname, '..', '_site');
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.txt': 'text/plain' };
+const fail = [];
+const check = (ok, msg) => { if (!ok) fail.push(msg); };
+
+// ---- data files parse and look sane
+const j = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
+try {
+  const idx = j('index.json');
+  check(idx.tickers.length > 50 && idx.notes.length > 500, 'data/index.json has too few tickers or notes');
+  const scores = j('scores.json');
+  check(Object.keys(scores.rows).length >= 100, 'data/scores.json has too few rows');
+  const th = j('theses.json');
+  for (const [s, t] of Object.entries(th.theses)) check(t.checks.every((c) => ['confirmed', 'on track', 'mixed', 'broken', 'open'].includes(c.status)), `theses.json ${s}: unknown status`);
+  j('catalysts.json'); j('latest-prices.json');
+} catch (e) { fail.push('data file error: ' + e.message); }
+
+// ---- tiny static server with the same clean-URL behaviour as Cloudflare
+const server = http.createServer((req, res) => {
+  let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  let f = path.join(ROOT, p);
+  if (p.endsWith('/')) f = path.join(f, 'index.html');
+  if (!fs.existsSync(f) && fs.existsSync(f + '.html')) f += '.html';
+  if (!f.startsWith(ROOT) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); return res.end('not found'); }
+  res.writeHead(200, { 'content-type': TYPES[path.extname(f)] || 'application/octet-stream' });
+  fs.createReadStream(f).pipe(res);
+});
+
+(async () => {
+  await new Promise((r) => server.listen(0, r));
+  const base = `http://localhost:${server.address().port}`;
+  const idx = j('index.json');
+  const note = idx.notes.find((n) => n.id.endsWith('-research-2026-12')) || idx.notes[0];
+  const reports = fs.readdirSync(path.join(ROOT, 'reports')).filter((f) => f.endsWith('.html'));
+  const pages = [
+    ['/', 'home', '#view'], ['/#VRT', 'ticker VRT', '#fvbox'], ['/#MOG-A', 'ticker MOG-A', '#fvbox'], ['/#QMCO', 'ticker QMCO', '#fvbox'],
+    ['/#n-' + note.id, 'note', '#view'],
+    ...reports.map((f) => ['/reports/' + f, 'report ' + f, 'main, body']),
+  ];
+  const browser = await chromium.launch();
+  for (const [vp, opts] of [['desktop', { viewport: { width: 1280, height: 900 } }], ['phone', devices['iPhone 12']]]) {
+    const ctx = await browser.newContext(opts);
+    for (const [url, name, sel] of pages) {
+      const page = await ctx.newPage();
+      const errs = [];
+      page.on('pageerror', (e) => errs.push(e.message));
+      page.on('response', (r) => { if (r.status() >= 400 && r.url().startsWith(base) && !/\/data\/prices\//.test(r.url())) errs.push(`${r.status()} ${r.url().slice(base.length)}`); });
+      try {
+        await page.goto(base + url, { waitUntil: 'load', timeout: 30000 });
+        await page.waitForTimeout(url.includes('#') ? 2500 : 1200);
+        const r = await page.evaluate((s) => {
+          const el = document.querySelector(s);
+          return { ov: document.documentElement.scrollWidth - window.innerWidth, text: el ? el.innerText.trim().length : -1, hidden: el ? el.hidden : null };
+        }, sel);
+        check(!errs.length, `${vp} ${name}: ${errs.join(' | ')}`);
+        check(r.ov <= 2, `${vp} ${name}: page scrolls sideways by ${r.ov}px`);
+        check(r.text > 40 && r.hidden !== true, `${vp} ${name}: ${sel} is missing or empty`);
+      } catch (e) { fail.push(`${vp} ${name}: ${e.message}`); }
+      await page.close();
+    }
+    await ctx.close();
+  }
+  await browser.close();
+  server.close();
+  console.log(`${pages.length} pages × 2 viewports checked.`);
+  if (fail.length) { console.error('FAILED:\n- ' + fail.join('\n- ')); process.exit(1); }
+  console.log('All good.');
+})();

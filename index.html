@@ -84,7 +84,7 @@ nav button:hover{border-color:#fff;background:rgba(255,255,255,.1)}
 .fvh{font-size:14px;margin-bottom:10px}.fvbar{position:relative;height:10px;background:#eef0f5;border-radius:6px;margin:4px 6px}
 .fvz{position:absolute;top:0;bottom:0;background:#d9ddfb;border-radius:6px}.fvbar i{position:absolute;top:-3px;width:2px;height:16px;background:#8a90a6}.fvbar i.b{background:#2433c8;width:3px}
 .fvbar em{position:absolute;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#111;border:2px solid #fff;box-shadow:0 0 0 1px #111}
-.thl{font-size:14px;margin:4px 0 12px}.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
+.thl{font-size:14px;margin:4px 0 12px}.fresh{background:#fff6e0;border:1px solid #f0d48a;border-radius:8px;padding:8px 12px;font-size:14px;margin:8px 0}ul.fil{margin:4px 0 12px;padding-left:18px;font-size:14px}ul.fil li{margin:3px 0}.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
 .figs em.muted{display:block;font-style:normal;font-size:12px;font-weight:400;max-width:220px}.figs a.muted{display:block;font-size:12px}
 .lead{font:500 clamp(20px,2.4vw,24px)/1.4 Spectral,'Noto Serif Thai',Georgia,serif;max-width:46ch;margin:8px 0 24px}
 .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-bottom:36px}
@@ -329,7 +329,8 @@ function tickerView(v,id){
 }
 
 /* ---------- research scores, fair value and ZycaScan setup ---------- */
-let SC=null,SCAN=null,LP=null,TH=null;
+let SC=null,SCAN=null,LP=null,TH=null,LIVE=null,FIL=null;
+const ZS='https://raw.githubusercontent.com/ZycaZel/ZycaScan/main/data/';
 const once=(u)=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
 async function fillScores(id,sym){
  const box=$('#fvbox');if(!box)return;
@@ -351,6 +352,20 @@ async function fillScores(id,sym){
  const dv=r.debate?`${esc(r.debate[0])} ${r.debate[1]}–${r.debate[2]}`:null;
  box.innerHTML=`<h3>Research scores <a class="muted" href="reports/scorecard.html">all stocks →</a></h3>${fv}<div class="figs">${chip('Peers',r.val?esc(r.val):null)}${chip('Moat',r.moat!=null?r.moat+'/5':null)}${chip('Red flags',r.flags!=null?r.flags+'/10':null)}${chip('Leadership',r.lead!=null?r.lead+'/5':null)}${chip('Debate',dv)}${chip('Beginner checklist',r.yes+'/5')}${r.next?chip('Next big event',esc(r.next.when)+'<em class="muted">'+esc(r.next.title)+'</em>'):''}<span id="scanchip"></span></div>`;
  box.hidden=false;
+ if(LIVE===null)LIVE=await once(ZS+'research/live.json')||{};
+ if(FIL===null)FIL=await once(ZS+'research/filings.json')||{};
+ const lv=LIVE.rows?.[k];
+ if(lv&&!lv.etf&&$('#fvbox')===box){
+  const B=x=>x==null?'–':(Math.abs(x)>=1e9?(x<0?'−':'')+'$'+(Math.abs(x)/1e9).toFixed(1)+'B':(x<0?'−':'')+'$'+Math.round(Math.abs(x)/1e6)+'M');
+  const P=x=>x==null?'–':Math.round(x*100)+'%';
+  const fdy=d=>d&&d.length==10?fd(d)+', '+d.slice(0,4):fd(d);let warn='';
+  if(lv.fresh==='new results')warn=`<p class="fresh">⚠️ <b>New results since this research.</b> ${esc(sym)} reported the quarter to ${esc(fdy(lv.q))}; our reports used ${esc(fdy(lv.research_q))}. Our written research and scores are from Dec 2026; the "Latest numbers" section below is current.</p>`;
+  else if(lv.fresh==='results announced')warn=`<p class="fresh">⚠️ <b>Results announced on ${esc(fdy(lv.passed[lv.passed.length-1]))}.</b> Our research predates them; "Latest numbers" updates once the quarter is filed.</p>`;
+  const ch=lv.changed&&lv.changed.length?` <span class="muted">(was ${lv.yes_research}/5 in our research)</span>`:'';
+  if(warn)box.insertAdjacentHTML('afterbegin',warn);
+  box.insertAdjacentHTML('beforeend',`<h3>Latest numbers <span class="muted" style="font-weight:400;font-size:13px">${lv.q?'quarter to '+esc(fdy(lv.q))+' · ':''}checked ${esc(fd(lv.checked))}</span></h3><div class="figs"><span>Revenue (${lv.basis==='FY'?'last year':'4 quarters'})<strong>${B(lv.rev)}</strong></span><span>Growth<strong>${lv.g==null?'–':(lv.g>=0?'+':'')+P(lv.g)}</strong></span><span>Operating margin<strong>${P(lv.om)}</strong></span><span>Free cash flow<strong>${B(lv.fcf)}</strong></span><span>Cash / debt<strong>${B(lv.cash)} / ${B(lv.debt)}</strong></span><span>Checklist today<strong>${lv.yes}/5${ch}</strong></span></div>`)}
+ const fl=(FIL.rows?.[k]||[]).slice(0,6);
+ if(fl.length&&$('#fvbox')===box)box.insertAdjacentHTML('beforeend',`<h3>Recent SEC filings</h3><ul class="fil">${fl.map(f=>`<li>${f.flag==='high'?'⚠️ ':''}<b>${esc(fd(f.date))}</b> · ${esc(f.form)}${f.labels&&f.labels.length?': '+esc(f.labels.join('; ')):''} <a href="${esc(f.url)}" target="_blank" rel="noopener">open</a></li>`).join('')}</ul>`);
  if(TH===null)TH=await once('data/theses.json')||{};
  const th=TH.theses?.[k];
  if(th&&$('#fvbox')===box){const c={};th.checks.forEach(x=>c[x.status]=(c[x.status]||0)+1);const s=['confirmed','on track','mixed','broken','open'].filter(x=>c[x]).map(x=>c[x]+' '+x).join(' · ');

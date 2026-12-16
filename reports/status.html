@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Status</title>
+<meta name="claude:search" content="Status of the automatic data jobs behind Research Deck and ZycaScan: prices, chart scan, breakout alerts, numbers refresh, SEC filing watch and daily digest, with when each last ran and whether it is on time.">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--mute:#5a5f73;--blue:#2433c8}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:#fff}
+header{background:var(--blue);color:#fff;padding:36px 0 30px}header a{color:#fff}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}h1{font:600 44px/1.1 Spectral,Georgia,serif;margin:6px 0 10px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;margin:20px 0}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e6e8ee;vertical-align:top}
+th{border-bottom:2px solid var(--ink);font-weight:600}.st{display:inline-block;font:600 12px Inter,sans-serif;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.ok{background:var(--blue);color:#fff}.late{background:#4a4f63;color:#fff}.na{border:1px dashed #a9b1c8;color:var(--mute)}.tiny{font-size:12.5px;color:var(--mute)}
+.sum{font-size:18px;margin:22px 0 0}
+@media(max-width:640px){thead{display:none}tr{display:block;border:1px solid #e6e8ee;border-radius:10px;margin:10px 0;padding:6px 12px}td{display:block;border:0;padding:4px 0}td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mute)}h1{font-size:36px}}
+</style></head>
+<body><header><div class="wrap"><p style="margin:0 0 6px"><a href="./">← Reports</a></p><h1>Status</h1><p>When each automatic job last ran and whether it is on time. A job is late when its data is older than the last completed trading day. Market holidays can show as late.</p></div></header>
+<main class="wrap"><p class="sum" id="sum">Checking…</p>
+<table><thead><tr><th>Job</th><th>Last data</th><th>Status</th><th>What it does</th></tr></thead><tbody id="tb"></tbody></table>
+<p class="tiny">Research Deck prices update each weekday about 22:20 UTC. ZycaScan's scan runs after the close, the breakout check every 5 minutes in the session, and the numbers refresh, SEC filing watch and digest at about 23:10 UTC. If a job stays late, open its GitHub Actions tab (links in the table).</p></main>
+<script>
+const ZS='https://raw.githubusercontent.com/ZycaZel/ZycaScan/main/data/';
+const get=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// latest completed New York session (weekdays only; NYSE holidays are not modelled here)
+function lastSession(){const ny=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}));let d=new Date(ny);
+ const done=ny.getHours()*60+ny.getMinutes()>=16*60+15;if(!(done&&d.getDay()>0&&d.getDay()<6)){do{d.setDate(d.getDate()-1)}while(d.getDay()==0||d.getDay()==6)}
+ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function todayNY(){const ny=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}));return ny.getFullYear()+'-'+String(ny.getMonth()+1).padStart(2,'0')+'-'+String(ny.getDate()).padStart(2,'0')}
+(async()=>{
+ const want=lastSession();
+ const [lp,scan,alerts,dig,live,fil,scores,theses]=await Promise.all([get('../data/latest-prices.json'),get(ZS+'latest.json'),get(ZS+'alerts/today.json'),get(ZS+'alerts/research_last.json'),get(ZS+'research/live.json'),get(ZS+'research/filings.json'),get('../data/scores.json'),get('../data/theses.json')]);
+ const pd=lp?Object.values(lp).map(x=>x[0]).sort().pop():null;
+ const A='https://github.com/ZycaZel/';
+ const rows=[
+  ['Prices (Research Deck)',pd,pd&&pd>=want,'Daily closing prices for every stock; feeds charts, scorecard and fair-value bars.',A+'Research-Deck/actions'],
+  ['Chart scan (ZycaScan)',scan&&scan.as_of,scan&&scan.as_of>=want,'Nightly scan of every US stock for chart setups.',A+'ZycaScan/actions'],
+  ['Breakout alerts (ZycaScan)',alerts&&alerts.date,null,'Every 5 minutes in the session; this date only changes when a breakout fires.',A+'ZycaScan/actions'],
+  ['Numbers refresh',live&&live.asof,live&&live.asof>=want,'Latest quarterly numbers, recalculated checklist and out-of-date flags'+(live&&live.failed&&live.failed.length?` (failed: ${live.failed.join(', ')})`:'')+'.',A+'ZycaScan/actions'],
+  ['SEC filing watch',fil&&fil.asof,fil?fil.asof>=want:null,fil?'New 8-K, 10-Q, 10-K and other filings from SEC EDGAR.':'Waiting for the SEC_CONTACT secret in ZycaScan (see its README).',A+'ZycaScan/actions'],
+  ['Daily digest to Discord',dig&&dig.date,dig&&dig.date>=want,'Events, fair-value crossings, your price levels, filings, out-of-date research, thesis checkpoints and health warnings.',A+'ZycaScan/actions'],
+  ['Research reports',scores&&scores.asof,null,'Written research and scores; refreshed together with Claude, not automatically.',''],
+  ['Thesis tracker',theses&&theses.asof,null,'Checkpoint statuses; reviewed with each research refresh.',''],
+ ];
+ let late=0;
+ document.getElementById('tb').innerHTML=rows.map(([n,d,ok,w,u])=>{const st=d==null?'<span class="st na">no data yet</span>':ok===null?'<span class="st na">info</span>':ok?'<span class="st ok">on time</span>':(late++,'<span class="st late">late</span>');
+  return `<tr><td data-l="Job"><b>${esc(n)}</b>${u?`<div class="tiny"><a href="${u}" target="_blank" rel="noopener">GitHub Actions</a></div>`:''}</td><td data-l="Last data">${esc(d||'–')}</td><td data-l="Status">${st}</td><td data-l="What it does" class="tiny">${w}</td></tr>`}).join('');
+ document.getElementById('sum').innerHTML=late?`<b>${late} job${late>1?'s are':' is'} late.</b> Expected data from ${esc(want)}.`:`<b>Everything is on time</b> (latest completed trading day ${esc(want)}).`;
+})();
+</script></body></html>
