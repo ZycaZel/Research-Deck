@@ -2688,10 +2688,10 @@
    "sym": "NUAI",
    "name": "New Era Energy & Digital, Inc.",
    "sector": "AI data center development",
-   "stance": "",
-   "conviction": 0,
+   "stance": "bull",
+   "conviction": 3,
    "target": "",
-   "one": "Pre-revenue developer of a Texas data center campus that signed a 20-year gas power deal with Vistra in September 2026.",
+   "one": "Developer of a Texas AI data center campus with 207 MW of contracted Vistra power on land it owns; waiting on a binding hyperscaler lease.",
    "bull": [
     "Signing an anchor tenant",
     "Financing construction",
@@ -2710,7 +2710,7 @@
    ],
    "buy": 0,
    "stop": 0,
-   "updated": "2026-12-14"
+   "updated": "2026-12-16"
   },
   {
    "id": "NUVB",
@@ -36268,6 +36268,31 @@
      "sym": "BAC",
      "t": "Beginner checklist: 2 of 5 clear yes",
      "tTh": "เช็กลิสต์มือใหม่: ผ่านชัดเจน 2 จาก 5 ข้อ"
+    }
+   ],
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "nuai-powered-land-thesis",
+   "title": "New Era Energy & Digital: powered land in the Permian (Dec 2026)",
+   "date": "2026-12-16",
+   "author": "Own research (Dec 16, 2026), rewritten by Claude",
+   "source": "https://finviz.com/news/411345/new-era-energy-digital-announces-64-million-private-placement-of-common-stock",
+   "summary": "Research from Dec 16, 2026, after the pullback to $4.36: New Era controls something few AI data center developers have, contracted power on land it owns. The case rests on its Ector County, Texas campus, a 20-year 207 MW power contract with Vistra, a strong cash position and financing that unlocks once a tenant signs. The hyperscaler lease is still the missing piece.",
+   "summaryTh": "งานวิจัยวันที่ 16 ธ.ค. 2026 หลังราคาย่อลงมาที่ $4.36: New Era มีสิ่งที่ผู้พัฒนาดาต้าเซ็นเตอร์ AI น้อยรายมี คือไฟฟ้าตามสัญญาบนที่ดินของตัวเอง แนวคิดนี้อยู่บนพื้นที่ใน Ector County รัฐเท็กซัส สัญญาไฟฟ้า 20 ปี 207 เมกะวัตต์กับ Vistra เงินสดที่แข็งแรง และวงเงินที่ใช้ได้เมื่อมีผู้เช่า สิ่งที่ยังขาดคือสัญญาเช่ากับไฮเปอร์สเกลเลอร์",
+   "body": "## Why revisit it now (Dec 16, 2026)\nAfter the pullback to **$4.36**, it is worth going back to what actually sits behind the share price: physical assets in **Ector County, Texas** that give New Era an early lead in **powered land**, the scarcest ingredient for AI data centers.\n\n## What the company already controls\n- **Land:** **493 acres owned** in Ector County, plus **another 99 acres under contract**, with the campus planned to grow to about **1.4 gigawatts** of capacity.\n- **Power:** a **20-year power purchase agreement** with Vistra's **Luminant** affiliate for **207 megawatts**, supplied directly from Vistra's neighbouring **1,180 MW Odessa gas plant**. First power is targeted for **late 2027** (the September 2026 announcement said Q3 2027).\n- **Cash:** about **$187 million** after a **$64 million private placement**, enough to keep preparing the site while **Phase 1 lease talks with a hyperscaler** continue.\n- **Financing in reserve:** up to **$200 million of project-level financing** that can be used once the first hyperscaler lease is signed.\n\n## What still has to happen\nThe tenant talks must turn into a **binding Phase 1 and Phase 2 lease**. Until that happens, the stock will keep swinging sharply on every headline.\n\n## Why the setup looks asymmetric\nAt roughly **$600 million** of market value, the price buys **207 MW of contracted Permian power** plus a large cash cushion. A signed lease could make the powered land worth far more; without one, the cash and land soften the downside, though not completely, because spending continues and more shares could be sold.\n\n## Fact check (Dec 16, 2026)\n- **Confirmed:** the **$64M placement** (announced Oct 29, 2026: 23.3 million shares at $2.75, with about $36M used to repay the Macquarie term loan) [1]; the **207 MW, 20-year Luminant agreement**, with power expected in Q3 2027 [2]; the **$200M** is a Macquarie facility available **after** a lease is signed, not cash in hand [1].\n- **Market value:** about 117 million shares at Sep 30 plus 23.3 million new shares is roughly 141 million shares; at $4.36 that is about **$615 million**, in line with \"roughly $600 million\".\n- **Not confirmed:** **$187 million of cash**. Cash was about $118 million on Sep 30; adding the placement and subtracting the loan repayment gives roughly **$140 to $145 million** before fourth-quarter spending, unless there were other inflows. The next quarterly report will show the real figure.\n- **Acreage:** some news coverage cites 438 acres for the campus; company materials and our earlier research cite 493. The 99 acres under contract could not be confirmed.\n- **Risk to keep in mind:** Vistra said on its Q3 2026 call that Texas had paused some data center permitting.\n\n## Sources\n- [1] New Era Energy & Digital announces $64 million private placement (Finviz), 2026-10-29: https://finviz.com/news/411345/new-era-energy-digital-announces-64-million-private-placement-of-common-stock\n- [2] New Era Energy & Digital secures 20-year 207 MW PPA with Vistra (Finviz), 2026-09-21: https://finviz.com/news/393731/new-era-energy-digital-secures-20-year-207-mw-ppa-with-vistra",
+   "bodyTh": "## ทำไมต้องกลับมาดูตอนนี้ (16 ธ.ค. 2026)\nหลังราคาย่อลงมาที่ **$4.36** ควรย้อนกลับไปดูว่าอะไรอยู่เบื้องหลังราคาหุ้นจริง ๆ คือสินทรัพย์ที่จับต้องได้ใน **Ector County รัฐเท็กซัส** ซึ่งทำให้ New Era ได้เปรียบตั้งแต่ต้นในเรื่อง **ที่ดินที่มีไฟฟ้าพร้อมใช้ (powered land)** ซึ่งเป็นสิ่งที่หายากที่สุดสำหรับดาต้าเซ็นเตอร์ AI\n\n## สิ่งที่บริษัทถืออยู่แล้ว\n- **ที่ดิน:** **เป็นเจ้าของ 493 เอเคอร์** ใน Ector County และ **อีก 99 เอเคอร์อยู่ระหว่างสัญญาซื้อ** วางแผนขยายเป็นกำลังรวมประมาณ **1.4 กิกะวัตต์**\n- **ไฟฟ้า:** **สัญญาซื้อไฟฟ้า 20 ปี** กับ **Luminant** ในเครือ Vistra จำนวน **207 เมกะวัตต์** ส่งตรงจาก **โรงไฟฟ้าก๊าซ Odessa ขนาด 1,180 เมกะวัตต์** ของ Vistra ที่อยู่ติดกัน เป้าหมายจ่ายไฟครั้งแรก **ปลายปี 2027** (ประกาศเดือนกันยายน 2026 ระบุไตรมาส 3 ปี 2027)\n- **เงินสด:** ประมาณ **$187 ล้าน** หลัง **ขายหุ้นเฉพาะเจาะจง $64 ล้าน** เพียงพอที่จะเตรียมพื้นที่ต่อไประหว่างเจรจา **สัญญาเช่าเฟส 1 กับไฮเปอร์สเกลเลอร์**\n- **เงินทุนสำรอง:** **วงเงินระดับโครงการสูงสุด $200 ล้าน** ที่ใช้ได้เมื่อเซ็นสัญญาเช่ากับไฮเปอร์สเกลเลอร์รายแรก\n\n## สิ่งที่ยังต้องเกิดขึ้น\nการเจรจากับผู้เช่าต้องกลายเป็น **สัญญาเช่าเฟส 1 และเฟส 2 ที่มีผลผูกพัน** จนกว่าจะถึงตอนนั้น หุ้นจะยังแกว่งแรงตามทุกข่าว\n\n## ทำไมความเสี่ยงกับผลตอบแทนดูไม่สมมาตร\nที่มูลค่าตลาดราว **$600 ล้าน** ราคานี้ได้ **ไฟฟ้าตามสัญญา 207 เมกะวัตต์ในแอ่ง Permian** พร้อมเงินสดก้อนใหญ่ ถ้าเซ็นสัญญาเช่าได้ ที่ดินที่มีไฟฟ้าอาจมีมูลค่าสูงกว่านี้มาก ถ้าไม่ได้ เงินสดและที่ดินช่วยลดความเสียหายได้บ้าง แต่ไม่ทั้งหมด เพราะยังต้องใช้เงินต่อและอาจขายหุ้นเพิ่ม\n\n## ผลการตรวจสอบข้อมูล (16 ธ.ค. 2026)\n- **ยืนยันแล้ว:** **การขายหุ้น $64 ล้าน** (ประกาศ 29 ต.ค. 2026: 23.3 ล้านหุ้น ราคา $2.75 ใช้ราว $36 ล้านชำระเงินกู้ Macquarie) [1] **สัญญาไฟฟ้า 207 เมกะวัตต์ 20 ปีกับ Luminant** จ่ายไฟไตรมาส 3 ปี 2027 [2] และ **$200 ล้าน** เป็นวงเงินของ Macquarie ที่ใช้ได้ **หลัง** เซ็นสัญญาเช่า ไม่ใช่เงินสดในมือ [1]\n- **มูลค่าตลาด:** หุ้นราว 117 ล้านหุ้น ณ 30 ก.ย. บวกหุ้นใหม่ 23.3 ล้าน ประมาณ 141 ล้านหุ้น ที่ $4.36 เท่ากับราว **$615 ล้าน** ตรงกับ \"ราว $600 ล้าน\"\n- **ยังไม่ยืนยัน:** **เงินสด $187 ล้าน** ณ 30 ก.ย. มีเงินสดราว $118 ล้าน บวกเงินจากการขายหุ้นและหักการชำระเงินกู้ จะได้ราว **$140 ถึง $145 ล้าน** ก่อนค่าใช้จ่ายไตรมาส 4 เว้นแต่มีเงินเข้าทางอื่น รายงานไตรมาสถัดไปจะบอกตัวเลขจริง\n- **พื้นที่:** ข่าวบางแหล่งระบุ 438 เอเคอร์ ขณะที่เอกสารบริษัทและงานวิจัยก่อนหน้าของเราระบุ 493 ส่วน 99 เอเคอร์ที่อยู่ระหว่างสัญญายังยืนยันไม่ได้\n- **ความเสี่ยงที่ควรจำ:** Vistra กล่าวในการประชุมไตรมาส 3 ปี 2026 ว่าเท็กซัสระงับการอนุญาตดาต้าเซ็นเตอร์บางส่วน\n\n## แหล่งข้อมูล\n- [1] New Era Energy & Digital announces $64 million private placement (Finviz), 2026-10-29: https://finviz.com/news/411345/new-era-energy-digital-announces-64-million-private-placement-of-common-stock\n- [2] New Era Energy & Digital secures 20-year 207 MW PPA with Vistra (Finviz), 2026-09-21: https://finviz.com/news/393731/new-era-energy-digital-secures-20-year-207-mw-ppa-with-vistra",
+   "tickers": [
+    "NUAI"
+   ],
+   "sectors": [
+    "AI data center development"
+   ],
+   "takes": [
+    {
+     "sym": "NUAI",
+     "t": "Contracted Permian power and a large cash cushion at about $600M market value; a binding hyperscaler lease is the catalyst",
+     "tTh": "ไฟฟ้าตามสัญญาในแอ่ง Permian และเงินสดก้อนใหญ่ ที่มูลค่าตลาดราว $600 ล้าน ตัวเร่งคือสัญญาเช่ากับไฮเปอร์สเกลเลอร์ที่มีผลผูกพัน"
     }
    ],
    "updated": "2026-12-16"

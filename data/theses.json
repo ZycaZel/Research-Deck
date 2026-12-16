@@ -5,8 +5,8 @@
 "name": "Iambic Therapeutics, Inc.",
 "title": "AI drug design with the fastest lab loop (\"the checker\")",
 "since": "2026-12-15",
-"price_then": 20.61,
-"price_then_date": "2026-12-15",
+"price_then": 21.09,
+"price_then_date": "2026-12-14",
 "notes": [
 {
 "id": "iam-the-checker-thesis",
@@ -314,8 +314,8 @@
 "name": "Quantum Corporation",
 "title": "Air-gapped tape as quantum-safe storage",
 "since": "2026-12-16",
-"price_then": 15.31,
-"price_then_date": "2026-12-15",
+"price_then": 15.28,
+"price_then_date": "2026-12-14",
 "notes": [
 {
 "id": "qmco-quantum-safe-tape-thesis",
@@ -392,6 +392,56 @@
 "status": "open",
 "detail": "Q4 2026 results and 2027 outlook.",
 "when": "2027-02-05",
+"src": ""
+}
+]
+},
+"NUAI": {
+"name": "New Era Energy & Digital, Inc.",
+"title": "Powered land in the Permian",
+"since": "2026-12-16",
+"price_then": 4.36,
+"price_then_date": "2026-12-14",
+"notes": [
+{
+"id": "nuai-powered-land-thesis",
+"title": "New Era Energy & Digital: powered land in the Permian (Dec 2026)"
+}
+],
+"checks": [
+{
+"what": "Owns land with contracted power",
+"status": "confirmed",
+"detail": "493 acres in Ector County; 20-year, 207 MW agreement with Vistra's Luminant signed Sep 21, 2026.",
+"when": "2026-09-21",
+"src": ""
+},
+{
+"what": "Cash to keep going without a tenant",
+"status": "on track",
+"detail": "$64M placement closed Oct 30, 2026; about $36M repaid debt. Check the real cash figure in the next quarterly report.",
+"when": "2027-03",
+"src": ""
+},
+{
+"what": "Binding Phase 1 hyperscaler lease",
+"status": "open",
+"detail": "Lease talks under way; no signed tenant yet.",
+"when": "2027",
+"src": ""
+},
+{
+"what": "Project financing after the lease",
+"status": "open",
+"detail": "Up to $200M from Macquarie, available once a lease is signed.",
+"when": "2027",
+"src": ""
+},
+{
+"what": "First power from Vistra's Odessa plant",
+"status": "open",
+"detail": "Targeted for Q3 to late 2027.",
+"when": "2027-Q3",
 "src": ""
 }
 ]
