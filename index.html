@@ -80,6 +80,12 @@ nav button:hover{border-color:#fff;background:rgba(255,255,255,.1)}
 .bull{color:var(--bull)}.bear{color:var(--bear)}.watch{color:var(--watch)}.neutral{color:var(--mute)}
 .figs{display:flex;flex-wrap:wrap;gap:8px 32px;padding:16px 0;color:var(--mute);font-size:14px}
 .figs strong{display:block;color:var(--ink);font-size:17px;font-weight:600}
+.fvbox{border:1px solid var(--line,#e3e5ec);border-radius:12px;padding:14px 16px 4px;margin:0 0 20px}.fvbox h3{margin:0 0 8px;font-size:15px}.fvbox h3 a{font-weight:400;font-size:13px;margin-left:8px}
+.fvh{font-size:14px;margin-bottom:10px}.fvbar{position:relative;height:10px;background:#eef0f5;border-radius:6px;margin:4px 6px}
+.fvz{position:absolute;top:0;bottom:0;background:#d9ddfb;border-radius:6px}.fvbar i{position:absolute;top:-3px;width:2px;height:16px;background:#8a90a6}.fvbar i.b{background:#2433c8;width:3px}
+.fvbar em{position:absolute;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#111;border:2px solid #fff;box-shadow:0 0 0 1px #111}
+.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
+.figs em.muted{display:block;font-style:normal;font-size:12px;font-weight:400;max-width:220px}.figs a.muted{display:block;font-size:12px}
 .lead{font:500 clamp(20px,2.4vw,24px)/1.4 Spectral,'Noto Serif Thai',Georgia,serif;max-width:46ch;margin:8px 0 24px}
 .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-bottom:36px}
 .case{background:var(--soft);border-radius:12px;padding:16px 18px}
@@ -257,7 +263,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const SYM=s=>String(s||'').trim().toUpperCase().replace(/^\$/,'').replace(/[^A-Z0-9.]/g,'');
+const SYM=s=>String(s||'').trim().toUpperCase().replace(/^\$/,'').replace(/[^A-Z0-9.\-]/g,'');
 const tid=s=>SYM(s).replace(/\./g,'-');
 const slug=s=>String(s||'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const lines=s=>String(s||'').split('\n').map(x=>x.replace(/^\s*[-*•]\s*/,'').trim()).filter(Boolean);
@@ -270,6 +276,7 @@ const safeUrl=u=>/^https:\/\//i.test(u||'')?u:'';
 const inl=s=>s.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(https:\/\/[^\s<)]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/\$([A-Z]{1,5}(?:\.[A-Z])?)\b/g,(m,t)=>`<a href="#${t.replace('.','-')}">$${t}</a>`);
 const md=t=>{let o='',ul=false,tb=null;const endT=()=>{if(tb){o+='<div class="scroll"><table class="stack"><thead><tr>'+tb[0].map(c=>'<th>'+inl(c)+'</th>').join('')+'</tr></thead><tbody>'+tb.slice(1).map(r=>'<tr>'+r.map(c=>'<td>'+inl(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';tb=null}};for(const l of esc(t).split('\n')){if(/^\s*\|/.test(l)){if(ul){o+='</ul>';ul=false}const cells=l.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim());if(cells.every(c=>/^:?-{2,}:?$/.test(c)))continue;(tb=tb||[]).push(cells);continue}endT();const b=l.match(/^\s*[-*•]\s+(.*)/);if(b){if(!ul){o+='<ul>';ul=true}o+='<li>'+inl(b[1])+'</li>';continue}if(ul){o+='</ul>';ul=false}if(/^#{1,4}\s/.test(l))o+='<h4>'+inl(l.replace(/^#+\s/,''))+'</h4>';else if(l.trim())o+='<p>'+inl(l)+'</p>'}endT();return o+(ul?'</ul>':'')};
 
+const STATIC=!!document.querySelector('meta[name="static-host"]');
 let remote=false,T=new Map(),N=new Map(),got={t:false,n:false},failed=false;
 let pw='';try{pw=localStorage.getItem('rd-pw')||''}catch{}
 const toast=m=>{const e=$('#toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),3200)};
@@ -314,10 +321,39 @@ function tickerView(v,id){
  v.innerHTML=`<p class="crumb"><a href="#">Library</a>${sec?` / <a href="#s-${esc(slug(sec))}">${esc(sec)}</a>`:''}</p>
  <div class="th"><div class="sym">${esc(sym)}</div><div class="who"><div>${esc(t?.name||'')}</div>${sec?`<a href="#s-${esc(slug(sec))}">${esc(sec)}</a>`:''}</div>${pill(t?.stance)}</div>
  <section class="cbox" id="cbox"></section>
+ <section class="fvbox" id="fvbox" hidden></section>
  ${t?`<div class="figs">${t.conviction?`<span>Conviction<strong>${'●'.repeat(t.conviction)}${'○'.repeat(5-t.conviction)}</strong></span>`:''}${t.target?`<span>Price target<strong>${esc(t.target)}</strong></span>`:''}${t.buy?`<span>Buy at or below<strong>${esc(usd(t.buy))}</strong></span>`:''}${t.stop?`<span>Stop loss<strong>${esc(usd(t.stop))}</strong></span>`:''}<span>Notes<strong>${ns.length}</strong></span>${t.updated?`<span>Profile updated<strong>${esc(fdate(t.updated))}</strong></span>`:''}</div>${t.one?`<p class="lead">${esc(t.one)}</p>`:''}${cases?`<div class="cases">${cases}</div>`:''}`:`<p class="muted" style="margin:0 0 28px">${ns.length?'Mentioned in your notes; no profile yet.':'No research on '+esc(sym)+' yet. Add a profile or write a note.'}</p>`}
  <h2>Research on ${esc(sym)}</h2><div class="notes">${ns.map(n=>nrow(n,id)).join('')||'<p class="muted">No notes mention this ticker yet.</p>'}</div>
  <div class="act"><button class="pri" data-a="note" data-s="${esc(sym)}">Write a note on ${esc(sym)}</button><button data-a="tick" data-s="${esc(sym)}">${t?'Edit profile':'Add profile'}</button></div>`;
- watchPrices(id);drawChart();
+ watchPrices(id);drawChart();fillScores(id,sym);
+}
+
+/* ---------- research scores, fair value and ZycaScan setup ---------- */
+let SC=null,SCAN=null,LP=null;
+const once=(u)=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
+async function fillScores(id,sym){
+ const box=$('#fvbox');if(!box)return;
+ if(SC===null)SC=await once('data/scores.json')||{};
+ if(LP===null)LP=await once('data/latest-prices.json')||{};
+ const k=String(sym||'').trim().toUpperCase().replace(/\./g,'-'),r=SC.rows?.[k];if(!r||$('#fvbox')!==box)return;
+ const lp=LP[k],price=lp?lp[1]:r.price,pd=lp?lp[0]:r.asof;
+ const m=x=>x==null?'–':(x>=100?'$'+Math.round(x).toLocaleString('en-US'):'$'+(+x).toFixed(2));
+ const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],fd=d=>d&&d.length==10?MN[+d.slice(5,7)-1]+' '+(+d.slice(8)):(d||'');
+ let fv='';
+ if(r.dcf&&price){const d=r.dcf,g=d.base/price-1;
+  const where=price<d.bear?'below our bear value':price<d.base?'between our bear and base values':price<d.bull?'between our base and bull values':'above our bull value';
+  const pos=Math.max(0,Math.min(100,(price-Math.min(d.bear,price))/((Math.max(d.bull,price)-Math.min(d.bear,price))||1)*100));
+  const sc=v=>Math.max(0,Math.min(100,(v-Math.min(d.bear,price))/((Math.max(d.bull,price)-Math.min(d.bear,price))||1)*100));
+  fv=`<div class="fv"><div class="fvh"><b>Price ${m(price)}</b> <span class="muted">(${esc(fd(pd))})</span> · ${esc(where)} · our base value is <b>${Math.abs(Math.round(g*100))}% ${g>=0?'above':'below'}</b> the price</div>
+  <div class="fvbar" role="img" aria-label="Price ${m(price)} against DCF bear ${m(d.bear)}, base ${m(d.base)} and bull ${m(d.bull)}"><span class="fvz" style="left:${sc(d.bear)}%;width:${sc(d.bull)-sc(d.bear)}%"></span><i style="left:${sc(d.bear)}%"></i><i style="left:${sc(d.base)}%" class="b"></i><i style="left:${sc(d.bull)}%"></i><em style="left:${pos}%"></em></div>
+  <div class="fvl"><span>Bear ${m(d.bear)}</span><span>Base ${m(d.base)}</span><span>Bull ${m(d.bull)}</span></div></div>`}
+ const chip=(l,v)=>v==null||v===''?'':`<span>${l}<strong>${v}</strong></span>`;
+ const dv=r.debate?`${esc(r.debate[0])} ${r.debate[1]}–${r.debate[2]}`:null;
+ box.innerHTML=`<h3>Research scores <a class="muted" href="reports/scorecard.html">all stocks →</a></h3>${fv}<div class="figs">${chip('Peers',r.val?esc(r.val):null)}${chip('Moat',r.moat!=null?r.moat+'/5':null)}${chip('Red flags',r.flags!=null?r.flags+'/10':null)}${chip('Leadership',r.lead!=null?r.lead+'/5':null)}${chip('Debate',dv)}${chip('Beginner checklist',r.yes+'/5')}${r.next?chip('Next big event',esc(r.next.when)+'<em class="muted">'+esc(r.next.title)+'</em>'):''}<span id="scanchip"></span></div>`;
+ box.hidden=false;
+ if(SCAN===null)SCAN=await once('https://raw.githubusercontent.com/ZycaZel/ZycaScan/main/data/latest.json')||{};
+ const h=(SCAN.hits||[]).find(x=>x.s===k),c=$('#scanchip');
+ if(c&&SCAN.as_of)c.outerHTML=`<span>Chart scan (${esc(fd(SCAN.as_of))})<strong>${h?esc((h.set||[]).map(x=>x.replace(/_/g,' ').replace('20d','20-day')).join(', ')):'no setup'}</strong><a class="muted" href="https://zycazel.github.io/ZycaScan/explorer.html" target="_blank" rel="noopener">ZycaScan →</a></span>`;
 }
 
 /* ---------- prices, chart, signals ---------- */
@@ -329,7 +365,7 @@ const unwatch=()=>{if(typeof pSub==='function')pSub();pSub=null;pId=null};
 const fileCache=new Map();
 async function fileP(id){if(fileCache.has(id))return fileCache.get(id);let r=null;try{const x=await fetch('data/prices/'+encodeURIComponent(id)+'.json');if(x.ok){const j=await x.json();if(Array.isArray(j?.d)&&j.d.length)r=j}}catch{}fileCache.set(id,r);return r}
 const liveCache=new Map();
-async function liveP(id){if(liveCache.has(id))return liveCache.get(id);let r=null;try{const x=await fetch('api/prices?sym='+encodeURIComponent(id));if(x.ok){const j=await x.json();if(Array.isArray(j?.d)&&j.d.length)r=j}}catch{}liveCache.set(id,r);return r}
+async function liveP(id){if(liveCache.has(id))return liveCache.get(id);let r=null;if(!STATIC)try{const x=await fetch('api/prices?sym='+encodeURIComponent(id));if(x.ok){const j=await x.json();if(Array.isArray(j?.d)&&j.d.length)r=j}}catch{}liveCache.set(id,r);return r}
 async function savedP(id){if(!remote)return null;try{const x=await fetch('api/library?coll=prices&id='+encodeURIComponent(id));if(x.ok){const j=await x.json();if(Array.isArray(j?.d)&&j.d.length)return j}}catch{}return null}
 function watchPrices(id){
  if(pId===id)return;unwatch();pId=id;
@@ -561,7 +597,7 @@ async function start(){
  let lib=null,rem=null;
  try{const r=await fetch('data/index.json');if(r.ok)lib=await r.json()}catch{}
  if(!lib){try{const r=await fetch('data/library.json');if(r.ok)lib=await r.json()}catch{}}
- try{const r=await fetch('api/library');if(r.ok){rem=await r.json();remote=!!rem?.configured}}catch{}
+ if(!STATIC)try{const r=await fetch('api/library');if(r.ok){rem=await r.json();remote=!!rem?.configured}}catch{}
  const merge=(base,over)=>{const m=new Map();for(const x of base||[])if(x?.id)m.set(x.id,x);for(const [id,x] of Object.entries(over||{})){if(x?.deleted)m.delete(id);else m.set(id,{...x,id})}return m};
  const tk=merge((lib?.tickers||[]).filter(t=>t?.sym).map(t=>({...t,id:tid(t.sym)})),rem?.tickers);
  T=new Map([...tk.values()].map(x=>{const sym=x.sym||x.id;return [tid(sym),{...x,sym,id:tid(sym)}]}));
