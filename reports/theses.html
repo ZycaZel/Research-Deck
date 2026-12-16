@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thesis tracker</title>
+<meta name="claude:search" content="Thesis tracker for each stock with a bullish stance: the checkpoints that would confirm or break each investment thesis, with status (confirmed, on track, mixed, broken, open), dates and price since the thesis was written.">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#5d6170,#a3a6b8);--line:light-dark(#e3e5ec,#262838);--soft:light-dark(#f4f5f9,#161827);--acc:light-dark(#1d2bd8,#8f99ff);--up:light-dark(#137a3a,#5fd38b);--dn:light-dark(#c0262d,#ff7b80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:980px;margin:0 auto;padding:0 max(5vw,16px)}
+header{background:var(--acc);color:light-dark(#fff,#0d0e18);padding:clamp(28px,5vw,56px) 0}
+header h1{font:500 clamp(34px,6vw,52px)/1.05 Spectral,Georgia,serif;margin:0 0 10px}
+header p{margin:0;max-width:62ch;opacity:.92}
+h2{font:500 clamp(26px,3.6vw,34px)/1.1 Spectral,Georgia,serif;margin:0 0 6px}
+h3{font:600 17px Inter,sans-serif;margin:26px 0 6px}
+a{color:var(--acc)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:28px 0}
+.kpis div{background:var(--soft);border-radius:12px;padding:14px 16px}.kpis b{display:block;font:600 26px Spectral,Georgia,serif}.kpis span{font-size:14px;color:var(--mute)}
+.find{font:500 clamp(19px,2.3vw,22px)/1.45 Spectral,Georgia,serif;max-width:60ch}
+.bars{margin:10px 0 8px}.bar{display:grid;grid-template-columns:4.4em minmax(0,1fr) 3.4em 3.6em;gap:10px;align-items:center;padding:3px 0;font-size:14px}
+.track{background:var(--soft);border-radius:4px;height:14px}.track i{display:block;height:100%;border-radius:4px}
+i.up{background:var(--up)}i.dn{background:var(--dn)}.up{color:var(--up)}.dn{color:var(--dn)}.v,.pl{text-align:right;font-variant-numeric:tabular-nums}
+.t a{color:var(--ink);font-weight:600;text-decoration:none}
+.note{font-size:14px;color:var(--mute)}
+.scroll{display:flex;gap:6px;overflow-x:auto;padding:12px 0;border-block:1px solid var(--line);margin:24px 0}
+.scroll a{flex:none;text-decoration:none;font:600 13px Inter;padding:6px 9px;border-radius:6px;background:var(--soft);color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--mute);font-weight:500}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.stock{border-top:2px solid var(--ink);padding:30px 0 10px;margin-top:30px}
+.sym{font:600 15px Inter;color:var(--mute);vertical-align:middle}
+.theme{margin:0;color:var(--acc);font-weight:500;font-size:14px}
+.lead{font:500 19px/1.45 Spectral,Georgia,serif;margin:10px 0 14px;max-width:62ch}
+.pos{background:light-dark(#eef0ff,#191c3a);border-radius:10px;padding:12px 14px;font-size:15px;margin:0 0 6px}
+.stock p,.stock li{max-width:70ch}.stock ul{padding-left:20px;margin:4px 0}.stock li{margin:3px 0}
+.stock li a,.stock p a{overflow-wrap:anywhere}
+.top{font-size:14px}footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td.n{text-align:start}}
+
+.big5{padding-left:22px;margin:10px 0 24px}.big5 li{margin:8px 0;max-width:75ch;font-size:17px}
+.stock td{vertical-align:top}a{overflow-wrap:anywhere}
+
+.th-card{border:1px solid #e3e5ec;border-radius:14px;padding:18px 20px;margin:18px 0}
+.th-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline}
+.th-head h2{margin:0;font-size:24px}.th-head h2 .sym{font:600 14px Inter,sans-serif;color:#5a5f73;margin-left:8px}
+.th-px{font-size:14px;color:#5a5f73}.th-px b{color:#111}
+.th-bar{display:flex;height:8px;border-radius:6px;overflow:hidden;margin:12px 0 4px;background:#eef0f5}
+.th-bar span{display:block}.th-legend{font-size:12.5px;color:#5a5f73;margin-bottom:8px}
+ul.ck{list-style:none;padding:0;margin:8px 0}ul.ck li{display:grid;grid-template-columns:110px 1fr;gap:10px;padding:9px 0;border-top:1px solid #eef0f5}
+ul.ck li b{display:block}ul.ck .d{font-size:13px;color:#4a4f63}ul.ck .w{font-size:12px;color:#7a7f93}
+.st{display:inline-block;font:600 12px Inter,sans-serif;padding:3px 9px;border-radius:99px;text-align:center;align-self:start}
+.st-confirmed{background:#2433c8;color:#fff}.st-on{border:1px solid #2433c8;color:#2433c8}.st-mixed{background:#e9ebf8;color:#2433c8}.st-broken{background:#4a4f63;color:#fff}.st-open{border:1px dashed #a9b1c8;color:#4a4f63}
+.th-notes{font-size:13px;margin-top:6px}.sum{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+@media(max-width:600px){ul.ck li{grid-template-columns:1fr;gap:4px}}
+</style></head>
+<body id="top"><header><div class="wrap"><p style="margin:0 0 6px"><a href="./" style="color:inherit">← Reports</a></p><h1>Thesis tracker</h1><p>Every stock with a bullish stance, the checkpoints that would prove or break the thesis, and where each one stands. Updated as new results and news come in. Educational, not a recommendation to buy or sell.</p></div></header>
+<main class="wrap"><div class="sum" id="sum"></div>
+<p class="muted" style="font-size:14px"><b>Confirmed:</b> evidence is in. <b>On track:</b> early signs support it. <b>Mixed:</b> partly true or delayed. <b>Broken:</b> the evidence went against it. <b>Open:</b> not yet tested. The price change is from the close on the date the first note was written to the latest daily close.</p>
+<div id="cards"></div>
+<footer><p>Checkpoints come from your research notes and our reports (earnings calls, catalysts, forensic and valuation). Statuses are our reading of public information as of Dec 16, 2026. Not investment advice.</p></footer></main>
+<script>
+const PUB=true,EMB=null,EMBP=null,COL={"confirmed": "#2433c8", "on track": "#8b94e8", "mixed": "#c9cdf3", "broken": "#4a4f63", "open": "#dfe2ea"};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function fd(d){d=String(d||'');if(/^\d{4}-\d{2}-\d{2}$/.test(d))return MN[+d.slice(5,7)-1]+' '+(+d.slice(8))+', '+d.slice(0,4);if(/^\d{4}-\d{2}$/.test(d))return MN[+d.slice(5,7)-1]+' '+d.slice(0,4);if(/^\d{4}-Q\d$/.test(d))return d.slice(5)+' '+d.slice(0,4);if(/^\d{4}-H\d$/.test(d))return (d[6]=='1'?'First':'Second')+' half of '+d.slice(0,4);return d}
+const px=v=>v==null?'–':(v>=100?'$'+v.toFixed(0):'$'+v.toFixed(2));
+const cls=s=>'st-'+(s=='on track'?'on':s);
+function draw(T,P){
+ const order=['confirmed','on track','mixed','broken','open'];let tot={};
+ const cards=Object.entries(T.theses).map(([s,t])=>{
+  const c={};t.checks.forEach(x=>{c[x.status]=(c[x.status]||0)+1;tot[x.status]=(tot[x.status]||0)+1});
+  const now=P[s];const ch=(now&&t.price_then)?now[1]/t.price_then-1:null;
+  const bar=order.filter(k=>c[k]).map(k=>`<span style="width:${c[k]/t.checks.length*100}%;background:${COL[k]}" title="${k}: ${c[k]}"></span>`).join('');
+  const leg=order.filter(k=>c[k]).map(k=>`${c[k]} ${k}`).join(' · ');
+  const li=t.checks.map(x=>`<li><span class="st ${cls(x.status)}">${esc(x.status)}</span><div><b>${esc(x.what)}</b><div class="d">${esc(x.detail)}</div>${x.when?`<div class="w">${x.status=='open'||x.status=='on track'?'Expected':'As of'} ${esc(fd(x.when))}</div>`:''}</div></li>`).join('');
+  const nl=t.notes.map(n=>PUB?`<a href="../#n-${encodeURIComponent(n.id)}">${esc(n.title)}</a>`:esc(n.title)).join('<br>');
+  return `<section class="th-card" id="${esc(s)}"><div class="th-head"><h2>${esc(t.name)}<span class="sym">${esc(s)}</span></h2><div class="th-px">Since ${esc(fd(t.since))}: ${px(t.price_then)} → <b>${px(now&&now[1])}</b>${ch!=null?` (<b>${ch>=0?'+':''}${(ch*100).toFixed(0)}%</b>)`:''}${now?` · ${esc(fd(now[0]))}`:''}</div></div>
+  <p style="margin:6px 0 0"><b>Thesis:</b> ${esc(t.title)}</p><div class="th-bar">${bar}</div><div class="th-legend">${leg}</div><ul class="ck">${li}</ul><div class="th-notes"><b>Notes:</b><br>${nl}</div></section>`}).join('');
+ document.getElementById('cards').innerHTML=cards;
+ document.getElementById('sum').innerHTML=order.filter(k=>tot[k]).map(k=>`<span class="st ${cls(k)}">${tot[k]} ${k}</span>`).join('');
+}
+if(EMB)draw(EMB,EMBP);else Promise.all([fetch('../data/theses.json').then(r=>r.json()),fetch('../data/latest-prices.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([T,P])=>draw(T,P)).catch(()=>{document.getElementById('cards').innerHTML='<p>The tracker could not load. Reload the page.</p>'});
+</script></body></html>

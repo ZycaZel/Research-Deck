@@ -84,7 +84,7 @@ nav button:hover{border-color:#fff;background:rgba(255,255,255,.1)}
 .fvh{font-size:14px;margin-bottom:10px}.fvbar{position:relative;height:10px;background:#eef0f5;border-radius:6px;margin:4px 6px}
 .fvz{position:absolute;top:0;bottom:0;background:#d9ddfb;border-radius:6px}.fvbar i{position:absolute;top:-3px;width:2px;height:16px;background:#8a90a6}.fvbar i.b{background:#2433c8;width:3px}
 .fvbar em{position:absolute;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#111;border:2px solid #fff;box-shadow:0 0 0 1px #111}
-.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
+.thl{font-size:14px;margin:4px 0 12px}.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
 .figs em.muted{display:block;font-style:normal;font-size:12px;font-weight:400;max-width:220px}.figs a.muted{display:block;font-size:12px}
 .lead{font:500 clamp(20px,2.4vw,24px)/1.4 Spectral,'Noto Serif Thai',Georgia,serif;max-width:46ch;margin:8px 0 24px}
 .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-bottom:36px}
@@ -329,7 +329,7 @@ function tickerView(v,id){
 }
 
 /* ---------- research scores, fair value and ZycaScan setup ---------- */
-let SC=null,SCAN=null,LP=null;
+let SC=null,SCAN=null,LP=null,TH=null;
 const once=(u)=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
 async function fillScores(id,sym){
  const box=$('#fvbox');if(!box)return;
@@ -351,6 +351,10 @@ async function fillScores(id,sym){
  const dv=r.debate?`${esc(r.debate[0])} ${r.debate[1]}–${r.debate[2]}`:null;
  box.innerHTML=`<h3>Research scores <a class="muted" href="reports/scorecard.html">all stocks →</a></h3>${fv}<div class="figs">${chip('Peers',r.val?esc(r.val):null)}${chip('Moat',r.moat!=null?r.moat+'/5':null)}${chip('Red flags',r.flags!=null?r.flags+'/10':null)}${chip('Leadership',r.lead!=null?r.lead+'/5':null)}${chip('Debate',dv)}${chip('Beginner checklist',r.yes+'/5')}${r.next?chip('Next big event',esc(r.next.when)+'<em class="muted">'+esc(r.next.title)+'</em>'):''}<span id="scanchip"></span></div>`;
  box.hidden=false;
+ if(TH===null)TH=await once('data/theses.json')||{};
+ const th=TH.theses?.[k];
+ if(th&&$('#fvbox')===box){const c={};th.checks.forEach(x=>c[x.status]=(c[x.status]||0)+1);const s=['confirmed','on track','mixed','broken','open'].filter(x=>c[x]).map(x=>c[x]+' '+x).join(' · ');
+  box.insertAdjacentHTML('beforeend',`<p class="thl"><b>Thesis tracker:</b> ${esc(th.title)} · ${esc(s)} <a href="reports/theses.html#${encodeURIComponent(k)}">see checkpoints →</a></p>`)}
  if(SCAN===null)SCAN=await once('https://raw.githubusercontent.com/ZycaZel/ZycaScan/main/data/latest.json')||{};
  const h=(SCAN.hits||[]).find(x=>x.s===k),c=$('#scanchip');
  if(c&&SCAN.as_of)c.outerHTML=`<span>Chart scan (${esc(fd(SCAN.as_of))})<strong>${h?esc((h.set||[]).map(x=>x.replace(/_/g,' ').replace('20d','20-day')).join(', ')):'no setup'}</strong><a class="muted" href="https://zycazel.github.io/ZycaScan/explorer.html" target="_blank" rel="noopener">ZycaScan →</a></span>`;

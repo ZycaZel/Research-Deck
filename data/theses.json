@@ -1,0 +1,400 @@
+{
+"asof": "2026-12-16",
+"theses": {
+"IAM": {
+"name": "Iambic Therapeutics, Inc.",
+"title": "AI drug design with the fastest lab loop (\"the checker\")",
+"since": "2026-12-15",
+"price_then": 20.61,
+"price_then_date": "2026-12-15",
+"notes": [
+{
+"id": "iam-the-checker-thesis",
+"title": "Iambic's real edge may be the lab, not the AI: the \"checker\" thesis"
+},
+{
+"id": "iam-lab-loop-and-iam217",
+"title": "Iambic: a 20–30× faster lab test, and its second drug enters trials"
+},
+{
+"id": "iam-neuralplexer3-vs-alphafold3",
+"title": "NeuralPLexer3 vs AlphaFold 3, and the Iambic–Isomorphic valuation gap"
+}
+],
+"checks": [
+{
+"what": "Peer-reviewed proof of the faster lab test",
+"status": "confirmed",
+"detail": "May 2026 paper: liver-stability test 20–30× faster with acoustic ejection mass spectrometry.",
+"when": "2026-05",
+"src": ""
+},
+{
+"what": "AI model beats AlphaFold 3 in a published benchmark",
+"status": "confirmed",
+"detail": "NeuralPLexer3 paper accepted at NeurIPS 2025: 78.6% vs 73.3% valid poses, about 14× cheaper.",
+"when": "2025-12",
+"src": ""
+},
+{
+"what": "Second drug (IAM217) enters the clinic",
+"status": "on track",
+"detail": "Phase 1/2 trial registered (NCT07972458); first patient dosed expected in Q1 2027.",
+"when": "2027-Q1",
+"src": ""
+},
+{
+"what": "IAM1363 (HER2) shows efficacy in patients",
+"status": "open",
+"detail": "Phase 1/1b data expected around mid-2027, possibly at ASCO.",
+"when": "2027-06",
+"src": ""
+},
+{
+"what": "New pharma or AI-lab partnership",
+"status": "open",
+"detail": "AI labs are seeking private biotech data; no Iambic deal announced yet.",
+"when": "2027",
+"src": ""
+},
+{
+"what": "IPO lock-up passes without a big sell-off",
+"status": "open",
+"detail": "About 180 days after the Oct 15, 2026 listing.",
+"when": "2027-04-13",
+"src": ""
+}
+]
+},
+"NAUT": {
+"name": "Nautilus Biotechnology, Inc.",
+"title": "Proteoform measurement at single-molecule scale (Voyager)",
+"since": "2026-10-23",
+"price_then": 3.24,
+"price_then_date": "2026-10-23",
+"notes": [
+{
+"id": "naut-proteoform-thesis",
+"title": "Why Nautilus could matter more as AI designs proteins: the proteoform thesis"
+},
+{
+"id": "naut-why-proteoforms-matter",
+"title": "Why proteoforms matter, and Nautilus' Nature Methods breakthrough (Oct 2026)"
+},
+{
+"id": "naut-float-and-short-squeeze",
+"title": "Nautilus: small float and short-squeeze thesis (Oct 2026, updated Dec 15)"
+}
+],
+"checks": [
+{
+"what": "Peer-reviewed proof of the technology",
+"status": "confirmed",
+"detail": "Nature Methods paper on tau proteoforms (announced Sep 4, 2026): detects versions at 0.1%.",
+"when": "2026-09-04",
+"src": ""
+},
+{
+"what": "Voyager launches on time",
+"status": "mixed",
+"detail": "The launch already slipped from late 2026; preorders now planned for early 2027.",
+"when": "2027-Q1",
+"src": ""
+},
+{
+"what": "First instruments ship with tau and AKT1 assays",
+"status": "open",
+"detail": "Planned for mid-2027.",
+"when": "2027-06",
+"src": ""
+},
+{
+"what": "Short-squeeze setup (short about 20% of float)",
+"status": "broken",
+"detail": "Latest data: short interest about 7% of the standard float and about 1 day to cover, so squeeze pressure is moderate.",
+"when": "2026-12-15",
+"src": ""
+},
+{
+"what": "Funding without heavy dilution",
+"status": "open",
+"detail": "Cash covers about 1.6 years of spending; a raise is likely before sales scale.",
+"when": "2027",
+"src": ""
+}
+]
+},
+"CRDO": {
+"name": "Credo Technology Group Holding Ltd",
+"title": "Still the AEC leader, with optics as the next leg",
+"since": "2026-10-24",
+"price_then": 147.29,
+"price_then_date": "2026-10-23",
+"notes": [
+{
+"id": "crdo-aec-competition-thesis",
+"title": "Credo after MaxLinear's 1.6T AEC entry: still the leader, and optics is the next leg (Oct 2026, updated Dec 15)"
+}
+],
+"checks": [
+{
+"what": "Keeps AEC leadership after MaxLinear entered",
+"status": "confirmed",
+"detail": "Dec 1 results: revenue about $540M (about 2× a year earlier), above guidance; next quarter guided to $645–655M.",
+"when": "2026-12-01",
+"src": ""
+},
+{
+"what": "Optical products grow more than 10× in fiscal 2027",
+"status": "on track",
+"detail": "Management guidance; ZeroFlap optics targeted at billion-dollar scale by fiscal Q4 2027.",
+"when": "2027-06",
+"src": ""
+},
+{
+"what": "Gross margin holds",
+"status": "mixed",
+"detail": "67.6% non-GAAP, guided to about 66% as lower-margin optics grow.",
+"when": "2027-03-03",
+"src": ""
+},
+{
+"what": "Move to 1.6T cables",
+"status": "open",
+"detail": "Expected late fiscal 2027.",
+"when": "2027-H2",
+"src": ""
+}
+]
+},
+"PENG": {
+"name": "Penguin Solutions, Inc.",
+"title": "AI memory bottleneck (BofA's Buy case)",
+"since": "2026-10-23",
+"price_then": 53.41,
+"price_then_date": "2026-10-23",
+"notes": [
+{
+"id": "peng-bofa-ai-memory-thesis",
+"title": "Penguin Solutions: BofA's AI-and-memory Buy case (Oct 2026, updated Dec 15)"
+}
+],
+"checks": [
+{
+"what": "BofA's Buy rating and $100 target are real",
+"status": "confirmed",
+"detail": "BofA started coverage Oct 9, 2026; Rosenblatt also $100. Barclays is Underweight with a $60 target.",
+"when": "2026-10-09",
+"src": ""
+},
+{
+"what": "AI demand drives strong growth",
+"status": "confirmed",
+"detail": "Q4 fiscal 2026 revenue about $567M (+68%); fiscal 2027 guided to about 40% growth.",
+"when": "2026-10",
+"src": ""
+},
+{
+"what": "Details from the original research (78% AI sales, 141% growth, Tier-1 bank)",
+"status": "open",
+"detail": "Not found in public summaries; check the next results.",
+"when": "2027-01-06",
+"src": ""
+},
+{
+"what": "Q1 fiscal 2027 results confirm the trend",
+"status": "open",
+"detail": "Next report.",
+"when": "2027-01-06",
+"src": ""
+}
+]
+},
+"FPS": {
+"name": "Forgent Power Solutions, Inc.",
+"title": "A pure play on power equipment for AI data centers",
+"since": "2026-10-21",
+"price_then": 31.76,
+"price_then_date": "2026-10-21",
+"notes": [
+{
+"id": "fps-ai-power-thesis",
+"title": "Forgent: a pure play on power for AI data centers (Oct 2026, updated Dec 15)"
+}
+],
+"checks": [
+{
+"what": "Backlog turns into fast growth",
+"status": "confirmed",
+"detail": "Q1 fiscal 2027 revenue about $479M (+69%); guidance raised; backlog covers the new revenue guide.",
+"when": "2026-11-12",
+"src": ""
+},
+{
+"what": "Cash flow covers capital spending",
+"status": "confirmed",
+"detail": "Operating cash flow $136M in the quarter, helped by customer deposits.",
+"when": "2026-11-12",
+"src": ""
+},
+{
+"what": "Margins hold",
+"status": "mixed",
+"detail": "Gross margin 33.1% (from 36.1%); operating margin 16.5% (from 19.9%).",
+"when": "2026-11-12",
+"src": ""
+},
+{
+"what": "$28–30 support holds",
+"status": "broken",
+"detail": "Closed about $21.20 on Dec 14, below the support zone the original research watched.",
+"when": "2026-12-14",
+"src": ""
+},
+{
+"what": "Selling by the controlling owner slows",
+"status": "open",
+"detail": "Further secondary offerings are possible.",
+"when": "2027",
+"src": ""
+}
+]
+},
+"VICR": {
+"name": "Vicor Corporation",
+"title": "VPD licensing and patent enforcement (ITC case)",
+"since": "2026-10-16",
+"price_then": 191.5,
+"price_then_date": "2026-10-16",
+"notes": [
+{
+"id": "vicr-licensing-itc-thesis",
+"title": "Vicor: licences, two guidance raises and an ITC case, sold off by the market (Oct 2026, updated Dec 15)"
+}
+],
+"checks": [
+{
+"what": "First VPD licence lifts results",
+"status": "confirmed",
+"detail": "Q3 revenue $197.1M, up 79% a year; guidance raised twice on royalties.",
+"when": "2026-10",
+"src": ""
+},
+{
+"what": "ITC opens an investigation",
+"status": "confirmed",
+"detail": "Oct 9, 2026: nine respondents, including Delta, Infineon, Monolithic Power and Foxconn.",
+"when": "2026-10-09",
+"src": ""
+},
+{
+"what": "More VPD licences signed",
+"status": "open",
+"detail": "Royalty rates rise as the ITC case advances.",
+"when": "2027",
+"src": ""
+},
+{
+"what": "ITC initial determination",
+"status": "open",
+"detail": "Final initial determination targeted around May 20, 2027.",
+"when": "2027-05-20",
+"src": ""
+},
+{
+"what": "Fab-2 ramps",
+"status": "open",
+"detail": "Equipment arrives Q2 2027.",
+"when": "2027-Q2",
+"src": ""
+}
+]
+},
+"QMCO": {
+"name": "Quantum Corporation",
+"title": "Air-gapped tape as quantum-safe storage",
+"since": "2026-12-16",
+"price_then": 15.31,
+"price_then_date": "2026-12-15",
+"notes": [
+{
+"id": "qmco-quantum-safe-tape-thesis",
+"title": "Quantum: air-gapped tape as quantum-safe storage (Dec 2026)"
+}
+],
+"checks": [
+{
+"what": "Air gap plus AES-256 protects long-term archives",
+"status": "confirmed",
+"detail": "AES-256 is considered quantum-resistant; Scalar libraries keep offline copies (Active Vault, Ransom Block).",
+"when": "2026-12-16",
+"src": ""
+},
+{
+"what": "Post-quantum (ML-KEM) key management announced",
+"status": "open",
+"detail": "No announcement found yet; IBM showed quantum-safe tape in 2019.",
+"when": "2027",
+"src": ""
+},
+{
+"what": "Government or defense orders citing quantum-safe archiving",
+"status": "open",
+"detail": "Watch order announcements.",
+"when": "2027",
+"src": ""
+},
+{
+"what": "Tape revenue and backlog keep growing",
+"status": "open",
+"detail": "Fiscal Q3 2027 guide: revenue $91M plus or minus $2M.",
+"when": "2027-02-09",
+"src": ""
+}
+]
+},
+"SILC": {
+"name": "Silicom",
+"title": "Post-quantum hardware refresh cycle",
+"since": "2026-12-14",
+"price_then": 43.4,
+"price_then_date": "2026-12-14",
+"notes": [
+{
+"id": "pqc-hardware-cycle",
+"title": "What happens when software alone is no longer enough?"
+}
+],
+"checks": [
+{
+"what": "Governments push the move to post-quantum encryption",
+"status": "confirmed",
+"detail": "Dec 2, 2026: the NSA told national security system operators to speed up the PQC transition.",
+"when": "2026-12-02",
+"src": ""
+},
+{
+"what": "Silicom sales grow",
+"status": "confirmed",
+"detail": "Revenue up 71% in Q3 2026; new crypto accelerator card for the post-quantum transition.",
+"when": "2026-11",
+"src": ""
+},
+{
+"what": "Post-quantum card wins production orders",
+"status": "open",
+"detail": "Design wins entering production in 2027.",
+"when": "2027",
+"src": ""
+},
+{
+"what": "2027 outlook supports the cycle",
+"status": "open",
+"detail": "Q4 2026 results and 2027 outlook.",
+"when": "2027-02-05",
+"src": ""
+}
+]
+}
+}
+}
