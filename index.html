@@ -90,7 +90,7 @@ nav button:hover{border-color:#fff;background:rgba(255,255,255,.1)}
 .fvh{font-size:14px;margin-bottom:10px}.fvbar{position:relative;height:10px;background:#eef0f5;border-radius:6px;margin:4px 6px}
 .fvz{position:absolute;top:0;bottom:0;background:#d9ddfb;border-radius:6px}.fvbar i{position:absolute;top:-3px;width:2px;height:16px;background:#8a90a6}.fvbar i.b{background:#2433c8;width:3px}
 .fvbar em{position:absolute;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#111;border:2px solid #fff;box-shadow:0 0 0 1px #111}
-.thl{font-size:14px;margin:4px 0 12px}.srch{display:block;padding:14px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.srch:hover b{text-decoration:underline}.srch p{margin:4px 0 0;font-size:14px;color:var(--mute)}.srch mark{background:#fff2a8;color:#111;border-radius:2px}table.er{border-collapse:collapse;font-size:13.5px;margin:4px 0 12px}table.er th,table.er td{padding:5px 10px 5px 0;text-align:left;border-bottom:1px solid var(--line)}.linkish{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}.fresh{background:#fff6e0;border:1px solid #f0d48a;border-radius:8px;padding:8px 12px;font-size:14px;margin:8px 0}ul.fil{margin:4px 0 12px;padding-left:18px;font-size:14px}ul.fil li{margin:3px 0}.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
+.thl{font-size:14px;margin:4px 0 12px}.srch{display:block;padding:14px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.srch:hover b{text-decoration:underline}.srch p{margin:4px 0 0;font-size:14px;color:var(--mute)}.srch mark{background:#fff2a8;color:#111;border-radius:2px}table.er{border-collapse:collapse;font-size:13.5px;margin:4px 0 12px}table.er th,table.er td{padding:5px 10px 5px 0;text-align:left;border-bottom:1px solid var(--line)}.pick{border:1px solid var(--line);border-left:4px solid #2433c8;border-radius:12px;padding:12px 16px;margin:0 0 24px}.linkish{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}.fresh{background:#fff6e0;border:1px solid #f0d48a;border-radius:8px;padding:8px 12px;font-size:14px;margin:8px 0}ul.fil{margin:4px 0 12px;padding-left:18px;font-size:14px}ul.fil li{margin:3px 0}.fvl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin:6px 0 4px}
 .figs em.muted{display:block;font-style:normal;font-size:12px;font-weight:400;max-width:220px}.figs a.muted{display:block;font-size:12px}
 .lead{font:500 clamp(20px,2.4vw,24px)/1.4 Spectral,'Noto Serif Thai',Georgia,serif;max-width:46ch;margin:8px 0 24px}
 .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-bottom:36px}
@@ -316,7 +316,19 @@ function home(v){
  const secs=sectors(),syms=allSyms();
  const bySec=new Map();for(const [id,s] of syms){const t=T.get(id);const k=t?.sector?slug(t.sector):'';if(!bySec.has(k))bySec.set(k,[]);bySec.get(k).push([id,s])}
  const cov=[...bySec].sort((a,b)=>(a[0]?0:1)-(b[0]?0:1)||String(secs.get(a[0])).localeCompare(String(secs.get(b[0])))).map(([k,arr])=>`<h3>${k?`<a href="#s-${esc(k)}">${esc(secs.get(k))}</a>`:'No sector yet'}</h3>${arr.sort((a,b)=>a[1].localeCompare(b[1])).map(([id,s])=>{const t=T.get(id);return trow(id,s,t?.stance,t?.name||t?.one||'')}).join('')}`).join('');
- v.innerHTML=`<div class="grid2"><section><h2>Latest research</h2><div class="notes">${ns.map(n=>nrow(n)).join('')||'<p class="muted">No notes yet.</p>'}</div></section><section class="cov"><h2>Coverage</h2>${cov}</section></div>`;
+ setTimeout(()=>fillPick(v),0);
+ v.innerHTML=`<div id="pickbox"></div><div class="grid2"><section><h2>Latest research</h2><div class="notes">${ns.map(n=>nrow(n)).join('')||'<p class="muted">No notes yet.</p>'}</div></section><section class="cov"><h2>Coverage</h2>${cov}</section></div>`;
+}
+
+/* ---------- daily shortlist pick on the home page ---------- */
+let SL=null;
+async function fillPick(v){
+ if(SL===null)SL=await once('data/shortlist.json')||{};
+ const box=$('#pickbox');if(!box||!(SL.picks||[]).length)return;
+ const p=SL.picks.slice().sort((a,b)=>b.date.localeCompare(a.date))[0];
+ if(LP===null)LP=await once('data/latest-prices.json')||{};
+ const now=LP[p.sym],c=now?now[1]/p.price-1:null;
+ box.innerHTML=`<section class="pick"><div class="muted" style="font-size:13px">Latest shortlist pick · ${esc(fdate(p.date))} · by ${esc(p.credit||'Nattawut & Claude')}</div><h2 style="margin:4px 0"><a href="#${esc(p.sym)}">${esc(p.name)}</a> <span class="muted" style="font-size:15px">${esc(p.sym)}</span></h2><p style="margin:4px 0">${esc(p.one)}</p><p class="muted" style="margin:4px 0;font-size:14px">Picked at $${p.price.toFixed(2)}${now?` · now $${now[1].toFixed(2)} (${c>=0?'+':''}${(c*100).toFixed(1)}%)`:''} · <a href="#n-${esc(p.note)}">Read our research</a> · <a href="reports/shortlist.html">All picks (${SL.picks.length})</a></p></section>`;
 }
 
 /* ---------- full-text search ---------- */
@@ -676,7 +688,7 @@ if('serviceWorker' in navigator&&location.protocol!=='file:'){
  document.addEventListener('click',async e=>{if(e.target?.id!=='offline')return;
   const m=document.getElementById('offmsg');m.textContent='Preparing…';
   try{const idx=await (await fetch('data/index.json')).json();
-   const rep=['index','scorecard','theses','status','earnings-reactions','research-report','earnings-call-review','forensic-red-flags','moat-analysis','valuation-comps','dcf-scenarios','catalyst-calendar','leadership','committee-debate','beginner-guide'].map(r=>'reports/'+r+'.html');
+   const rep=['index','scorecard','theses','status','earnings-reactions','shortlist','research-report','earnings-call-review','forensic-red-flags','moat-analysis','valuation-comps','dcf-scenarios','catalyst-calendar','leadership','committee-debate','beginner-guide'].map(r=>'reports/'+r+'.html');
    const urls=[...idx.notes.map(n=>'data/notes/'+encodeURIComponent(n.id)+'.json'),...rep,...[...new Set(idx.tickers.map(t=>String(t.sym).toUpperCase().replace(/\./g,'-')))].map(s=>'data/prices/'+encodeURIComponent(s)+'.json')];
    const reg=await navigator.serviceWorker.ready;reg.active.postMessage({type:'save-all',urls});}catch{m.textContent='Could not prepare the offline copy. Try again online.'}});
 }
