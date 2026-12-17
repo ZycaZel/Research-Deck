@@ -1,5 +1,5 @@
 {
-"asof": "2026-12-16",
+"asof": "2026-12-17",
 "theses": {
 "IAM": {
 "name": "Iambic Therapeutics, Inc.",
@@ -442,6 +442,63 @@
 "status": "open",
 "detail": "Targeted for Q3 to late 2027.",
 "when": "2027-Q3",
+"src": ""
+}
+]
+},
+"VELO": {
+"name": "Velo3D, Inc.",
+"title": "Printing the metal parts behind rockets and defense",
+"since": "2026-12-17",
+"price_then": 2.73,
+"price_then_date": "2026-12-14",
+"notes": [
+{
+"id": "velo-printed-parts-thesis",
+"title": "Velo3D: printing the metal parts behind rockets and defense (Dec 2026)"
+}
+],
+"checks": [
+{
+"what": "Revenue growth with better margins",
+"status": "confirmed",
+"detail": "Q3 2026: revenue $20.5M (+50%), gross margin 26.5% vs 3.2% a year earlier.",
+"when": "2026-11-10",
+"src": ""
+},
+{
+"what": "Cash lasts until profits arrive",
+"status": "on track",
+"detail": "$75.7M cash and only a ~$7.4M equipment loan at Sep 30; going-concern doubt removed. Check year-end cash.",
+"when": "2027-03",
+"src": ""
+},
+{
+"what": "Gross margin above 30%",
+"status": "open",
+"detail": "The 2H 2026 target was dropped; management expects Q4 to improve.",
+"when": "2027-03",
+"src": ""
+},
+{
+"what": "Production contracts, not just prototypes",
+"status": "open",
+"detail": "Q3 bookings $28.9M, backlog $40.1M; watch for multi-year production orders from SpaceX or defense.",
+"when": "2027",
+"src": ""
+},
+{
+"what": "Forge 1 fills up",
+"status": "open",
+"detail": "Opened July 2026 for 40+ systems; most new capital spending moved into 2027.",
+"when": "2027",
+"src": ""
+},
+{
+"what": "Positive EBITDA and operating cash flow",
+"status": "open",
+"detail": "Now expected in 2028, pushed out from 2H 2026.",
+"when": "2028",
 "src": ""
 }
 ]
