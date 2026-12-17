@@ -994,6 +994,35 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "CARR",
+   "sym": "CARR",
+   "name": "Carrier Global Corporation",
+   "sector": "Cooling for AI data centers",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "One of the world's largest heating, air-conditioning and refrigeration makers, now winning big AI data center cooling orders, with the stock near a 52-week low after a $3.1 billion write-down of its European heat pump business.",
+   "bull": [
+    "Data center cooling orders (up about 300% in Q3 2026; over $3 billion year to date)",
+    "Recovery in US residential air conditioning and heat pumps",
+    "Aftermarket service and share buybacks"
+   ],
+   "bear": [
+    "Weak European heat pump market (the $3.1 billion goodwill write-down)",
+    "Housing and interest-rate cycle in US residential HVAC",
+    "Tariffs and input costs; about $12 billion of debt"
+   ],
+   "watch": [
+    "Q4 2026 results and 2027 outlook (early February 2027, estimated)",
+    "Data center orders and the conversion of the hyperscale agreement",
+    "European heat pump demand and margins"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "shortlist": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
    "id": "CBRS",
    "sym": "CBRS",
    "name": "Cerebras Systems Inc.",
@@ -36318,6 +36347,31 @@
      "sym": "VELO",
      "t": "Priced near 0.6x book and 1.25x sales while SpaceX and defense demand grows; profits now pushed to 2028, so execution and cash are the test",
      "tTh": "ราคาราว 0.6 เท่าของมูลค่าทางบัญชีและ 1.25 เท่าของยอดขาย ขณะที่ความต้องการจาก SpaceX และกลาโหมโตขึ้น แต่กำไรถูกเลื่อนไปปี 2028 การทำงานจริงและเงินสดจึงเป็นบททดสอบ"
+    }
+   ],
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "carr-shortlist-2026-12-17",
+   "title": "Carrier Global Corporation (CARR): daily shortlist pick",
+   "date": "2026-12-17",
+   "author": "Pick by Zyca",
+   "source": "https://www.morningstar.com/news/pr-newswire/20261029ne84167/carrier-reports-third-quarter-2026-results",
+   "summary": "One of the world's largest heating, air-conditioning and refrigeration makers, now winning big AI data center cooling orders, with the stock near a 52-week low after a $3.1 billion write-down of its European heat pump business.",
+   "summaryTh": "หนึ่งในผู้ผลิตระบบทำความร้อน เครื่องปรับอากาศ และระบบทำความเย็นรายใหญ่ที่สุดของโลก ตอนนี้ได้คำสั่งซื้อระบบระบายความร้อนสำหรับดาต้าเซ็นเตอร์ AI จำนวนมาก แต่ราคาหุ้นอยู่ใกล้จุดต่ำสุดในรอบ 52 สัปดาห์ หลังตัดลดมูลค่าธุรกิจปั๊มความร้อนในยุโรป 3,100 ล้านดอลลาร์",
+   "body": "Daily shortlist pick by Zyca. Educational, not a recommendation to buy or sell.\n## Why we picked it\nCarrier competes with AAON and Modine, which you follow, in cooling equipment for data centers and buildings. Its data center orders rose about 300% in Q3 2026 and it signed a hyperscale cooling agreement worth more than $3 billion, yet the stock has slid to about $49, near its 52-week low and roughly 35% below its high.\n## At a glance (numbers)\n- Price $49.09 (2026-12-17); 52-week range $49.28 to $76.00; 1-year change -6%\n- Market value $40.2B\n- Revenue, last 4 quarters $22.8B; latest quarter +12% versus a year earlier\n- Operating margin 8%; free cash flow $2.4B\n- Cash $1.4B; debt $11.9B\n## What it does\nCarrier makes the equipment that heats and cools homes, offices, factories and data centers: air conditioners, heat pumps, large chillers, air handlers and controls, plus refrigeration for trucks and shops. It was spun out of United Technologies in 2020 and later bought Viessmann, a German heating company, to grow in European heat pumps.\n## How it makes money\nIt sells equipment through dealers and directly to building owners and contractors, then earns higher-margin money from parts, service contracts and controls for years after installation (the aftermarket). Data center customers increasingly sign multi-year agreements with minimum volumes, which makes part of the revenue more predictable.\n## Why investors care\nEvery AI data center needs huge amounts of cooling: the chips run hot, and cooling can use a large share of a site's power. Carrier delivered more than $550 million of data center sales in Q3 2026, and year-to-date data center orders passed $3 billion, so it has become one of the larger ways to follow AI buildings beyond chips and power.\n## What could go right\nData center orders keep growing and the $3 billion-plus hyperscale agreement converts into sales through 2027-2028, the US home air-conditioning market keeps recovering, Europe stabilises after the write-down, and buybacks lift earnings per share.\n- Data center cooling orders (up about 300% in Q3 2026; over $3 billion year to date)\n- Recovery in US residential air conditioning and heat pumps\n- Aftermarket service and share buybacks\n## What could go wrong\nEuropean heat pump demand stays weak, US housing and replacement demand soften again, tariffs and costs squeeze margins, and data center orders prove lumpy once the first wave of projects is built.\n- Weak European heat pump market (the $3.1 billion goodwill write-down)\n- Housing and interest-rate cycle in US residential HVAC\n- Tariffs and input costs; about $12 billion of debt\n## Valuation\nAt about $49 the stock trades at roughly 17 times the company's 2026 adjusted earnings guidance of $2.85 to $2.90 a share, below where it traded earlier in the year. Reported (GAAP) profit is negative this year because of the one-off, non-cash $3.1 billion European impairment, so the adjusted figure and free cash flow are the better guides; check them against the 2027 outlook.\n## Coming up\n- **2027-02:** Q4 2026 results and 2027 outlook (date estimated from last year's February report)\n## Our take\nWorth a deeper look. It offers exposure to AI data center cooling at a valuation that prices in a lot of worry about Europe and housing. The questions to study are how much of the $3 billion hyperscale agreement is firm (minimum volumes), whether Europe has bottomed, and what 2027 guidance says in February.\n## What to watch\n- Q4 2026 results and 2027 outlook (early February 2027, estimated)\n- Data center orders and the conversion of the hyperscale agreement\n- European heat pump demand and margins\n## Sources\n- [1] Carrier reports third quarter 2026 results (PR Newswire via Morningstar), 2026-10-29: https://www.morningstar.com/news/pr-newswire/20261029ne84167/carrier-reports-third-quarter-2026-results\n- [2] Carrier Q3 2026 earnings call, corrected transcript (company), 2026-10-29: https://s205.q4cdn.com/164393362/files/content_files/2026-10-29-CARR-Q3-2026-Earnings-Call-CORRECTED-TRANSCRIPT.pdf\n- [3] Carrier Global Q3 2026 sales top estimates, guides for strong full-year sales (StockStory), 2026-10: https://stockstory.org/us/stocks/nyse/carr/news/earnings/carrier-globals-nysecarr-q3-2026-sales-top-estimates-guides-for-strong-full-year-sales\n- [4] Carrier Q3 earnings: Americas growth offsets $3.1 billion European impairment (Panabee), 2026-10: https://www.panabee.com/news/carrier-earnings-q3-2026-report\n- [5] Carrier reports 2025 results and announces 2026 outlook (company), 2026-02: https://ir.carrier.com/news/news-details/2026/Carrier-Reports-2025-Results-and-Announces-2026-Outlook/default.aspx\nNumbers from Yahoo Finance (free, unofficial) on 2026-12-17. Not investment advice.",
+   "bodyTh": "หุ้นคัดเลือกประจำวันโดย Zyca เพื่อการศึกษา ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## ทำไมเราเลือกตัวนี้\nCarrier เป็นคู่แข่งของ AAON และ Modine ที่คุณติดตามอยู่ ในตลาดอุปกรณ์ระบายความร้อนสำหรับดาต้าเซ็นเตอร์และอาคาร คำสั่งซื้อจากดาต้าเซ็นเตอร์ไตรมาส 3 ปี 2026 เพิ่มขึ้นราว 300% และบริษัทเซ็นสัญญากับลูกค้าไฮเปอร์สเกลมูลค่ากว่า 3,000 ล้านดอลลาร์ แต่ราคาหุ้นลงมาอยู่ราว $49 ใกล้จุดต่ำสุดในรอบ 52 สัปดาห์ และต่ำกว่าจุดสูงสุดราว 35%\n## ภาพรวม (ตัวเลข)\n- ราคา $49.09 (2026-12-17) ช่วง 52 สัปดาห์ $49.28 ถึง $76.00 เปลี่ยนแปลง 1 ปี -6%\n- มูลค่าตลาด $40.2B\n- รายได้ 4 ไตรมาสล่าสุด $22.8B; ไตรมาสล่าสุดโต +12% เทียบปีก่อน\n- อัตรากำไรจากการดำเนินงาน 8%; กระแสเงินสดอิสระ $2.4B\n- เงินสด $1.4B; หนี้ $11.9B\n## บริษัททำอะไร\nCarrier ผลิตอุปกรณ์ทำความร้อนและความเย็นให้บ้าน สำนักงาน โรงงาน และดาต้าเซ็นเตอร์ ได้แก่ เครื่องปรับอากาศ ปั๊มความร้อน เครื่องทำน้ำเย็นขนาดใหญ่ (chiller) เครื่องส่งลมเย็น และระบบควบคุม รวมถึงระบบทำความเย็นสำหรับรถขนส่งและร้านค้า บริษัทแยกตัวออกจาก United Technologies ในปี 2020 และต่อมาซื้อ Viessmann บริษัทระบบทำความร้อนของเยอรมนี เพื่อขยายตลาดปั๊มความร้อนในยุโรป\n## หาเงินอย่างไร\nบริษัทขายอุปกรณ์ผ่านตัวแทนจำหน่าย และขายตรงให้เจ้าของอาคารและผู้รับเหมา จากนั้นมีรายได้ที่มาร์จิ้นสูงกว่าจากอะไหล่ สัญญาบริการ และระบบควบคุมไปอีกหลายปีหลังติดตั้ง (ธุรกิจหลังการขาย) ลูกค้าดาต้าเซ็นเตอร์เริ่มเซ็นสัญญาหลายปีที่มีปริมาณขั้นต่ำมากขึ้น ทำให้รายได้บางส่วนคาดการณ์ได้ง่ายขึ้น\n## ทำไมนักลงทุนสนใจ\nดาต้าเซ็นเตอร์ AI ทุกแห่งต้องใช้ระบบระบายความร้อนจำนวนมาก เพราะชิปร้อนมาก และการระบายความร้อนกินไฟฟ้าสัดส่วนสูงของทั้งไซต์ Carrier มียอดขายดาต้าเซ็นเตอร์กว่า 550 ล้านดอลลาร์ในไตรมาส 3 ปี 2026 และคำสั่งซื้อดาต้าเซ็นเตอร์ตั้งแต่ต้นปีเกิน 3,000 ล้านดอลลาร์ จึงกลายเป็นอีกทางหนึ่งในการติดตามกระแสอาคาร AI นอกเหนือจากชิปและพลังงาน\n## อะไรที่อาจไปได้ดี\nคำสั่งซื้อดาต้าเซ็นเตอร์โตต่อ สัญญาไฮเปอร์สเกลมูลค่ากว่า 3,000 ล้านดอลลาร์กลายเป็นยอดขายในปี 2027-2028 ตลาดเครื่องปรับอากาศบ้านในสหรัฐฯ ฟื้นตัวต่อ ยุโรปทรงตัวหลังการตัดลดมูลค่า และการซื้อหุ้นคืนช่วยเพิ่มกำไรต่อหุ้น\n- คำสั่งซื้อระบบระบายความร้อนดาต้าเซ็นเตอร์ (เพิ่มราว 300% ในไตรมาส 3 ปี 2026 และเกิน 3,000 ล้านดอลลาร์ตั้งแต่ต้นปี)\n- การฟื้นตัวของเครื่องปรับอากาศและปั๊มความร้อนสำหรับบ้านในสหรัฐฯ\n- ธุรกิจบริการหลังการขายและการซื้อหุ้นคืน\n## อะไรที่อาจผิดพลาด\nความต้องการปั๊มความร้อนในยุโรปยังอ่อนแอ ตลาดบ้านและการเปลี่ยนเครื่องในสหรัฐฯ ชะลอลงอีก ภาษีนำเข้าและต้นทุนกดมาร์จิ้น และคำสั่งซื้อดาต้าเซ็นเตอร์ไม่สม่ำเสมอเมื่อโครงการรอบแรกสร้างเสร็จ\n- ตลาดปั๊มความร้อนในยุโรปอ่อนแอ (การตัดลดค่าความนิยม 3,100 ล้านดอลลาร์)\n- วัฏจักรตลาดบ้านและอัตราดอกเบี้ยที่กระทบธุรกิจ HVAC สำหรับบ้านในสหรัฐฯ\n- ภาษีนำเข้าและต้นทุนวัตถุดิบ รวมถึงหนี้ราว 12,000 ล้านดอลลาร์\n## มูลค่า\nที่ราคาราว $49 หุ้นซื้อขายราว 17 เท่าของกำไรต่อหุ้นปรับปรุงที่บริษัทคาดสำหรับปี 2026 ($2.85 ถึง $2.90) ต่ำกว่าช่วงต้นปี กำไรตามมาตรฐานบัญชี (GAAP) ปีนี้ติดลบเพราะการตัดลดมูลค่าธุรกิจยุโรป 3,100 ล้านดอลลาร์ ซึ่งเป็นรายการครั้งเดียวและไม่ใช่เงินสด จึงควรดูกำไรปรับปรุงและกระแสเงินสดอิสระแทน และเทียบกับแนวโน้มปี 2027\n## เหตุการณ์ที่กำลังจะมา\n- **2027-02:** ผลประกอบการไตรมาส 4 ปี 2026 และแนวโน้มปี 2027 (วันที่ประมาณจากรายงานเดือนกุมภาพันธ์ของปีก่อน)\n## มุมมองของเรา\nน่าศึกษาเพิ่มเติม หุ้นตัวนี้ให้โอกาสติดตามธุรกิจระบายความร้อนดาต้าเซ็นเตอร์ AI ที่ราคาซึ่งสะท้อนความกังวลเรื่องยุโรปและตลาดบ้านไปมากแล้ว คำถามที่ต้องศึกษาคือ สัญญาไฮเปอร์สเกล 3,000 ล้านดอลลาร์มีส่วนที่ผูกพันแน่นอน (ปริมาณขั้นต่ำ) มากแค่ไหน ยุโรปถึงจุดต่ำสุดแล้วหรือยัง และแนวโน้มปี 2027 ในเดือนกุมภาพันธ์จะเป็นอย่างไร\n## สิ่งที่ต้องติดตาม\n- ผลประกอบการไตรมาส 4 ปี 2026 และแนวโน้มปี 2027 (ต้นเดือนกุมภาพันธ์ 2027 โดยประมาณ)\n- คำสั่งซื้อดาต้าเซ็นเตอร์และการเปลี่ยนสัญญาไฮเปอร์สเกลเป็นยอดขาย\n- ความต้องการปั๊มความร้อนและมาร์จิ้นในยุโรป\n## แหล่งข้อมูล\n- [1] Carrier reports third quarter 2026 results (PR Newswire via Morningstar), 2026-10-29: https://www.morningstar.com/news/pr-newswire/20261029ne84167/carrier-reports-third-quarter-2026-results\n- [2] Carrier Q3 2026 earnings call, corrected transcript (company), 2026-10-29: https://s205.q4cdn.com/164393362/files/content_files/2026-10-29-CARR-Q3-2026-Earnings-Call-CORRECTED-TRANSCRIPT.pdf\n- [3] Carrier Global Q3 2026 sales top estimates, guides for strong full-year sales (StockStory), 2026-10: https://stockstory.org/us/stocks/nyse/carr/news/earnings/carrier-globals-nysecarr-q3-2026-sales-top-estimates-guides-for-strong-full-year-sales\n- [4] Carrier Q3 earnings: Americas growth offsets $3.1 billion European impairment (Panabee), 2026-10: https://www.panabee.com/news/carrier-earnings-q3-2026-report\n- [5] Carrier reports 2025 results and announces 2026 outlook (company), 2026-02: https://ir.carrier.com/news/news-details/2026/Carrier-Reports-2025-Results-and-Announces-2026-Outlook/default.aspx\nตัวเลขจาก Yahoo Finance (ฟรี ไม่เป็นทางการ) วันที่ 2026-12-17 ไม่ใช่คำแนะนำการลงทุน",
+   "tickers": [
+    "CARR"
+   ],
+   "sectors": [
+    "Cooling for AI data centers"
+   ],
+   "takes": [
+    {
+     "sym": "CARR",
+     "t": "Shortlist pick: One of the world's largest heating, air-conditioning and refrigeration makers, now winning big AI data center cooling orders, with the stock near a 52-week low after a $3.1 billion write-down of its European heat pump business.",
+     "tTh": "หุ้นคัดเลือก: หนึ่งในผู้ผลิตระบบทำความร้อน เครื่องปรับอากาศ และระบบทำความเย็นรายใหญ่ที่สุดของโลก ตอนนี้ได้คำสั่งซื้อระบบระบายความร้อนสำหรับดาต้าเซ็นเตอร์ AI จำนวนมาก แต่ราคาหุ้นอยู่ใกล้จุดต่ำสุดในรอบ 52 สัปดาห์ หลังตัดลดมูลค่าธุรกิจปั๊มความร้อนในยุโรป 3,100 ล้านดอลลาร์"
     }
    ],
    "updated": "2026-12-17"
