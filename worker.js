@@ -5,9 +5,9 @@
 //    with your private-site password: it is checked by asking the research-deck-private Worker
 //    (service binding PRIVATE), so no extra secret is needed here. Each device then gets its own
 //    sign-in token; only a hash of it is stored.
-// 3. On a schedule: starts ZycaScan's GitHub Actions workflows on time (needs the secret
-//    GH_DISPATCH_TOKEN: a fine-grained GitHub token for ZycaZel/ZycaScan with "Actions: Read and
-//    write"), and every 5 minutes during the US session checks your drawing alerts, price plans and
+// 3. On a schedule: starts ZycaScan's GitHub Actions workflows, and Research Deck's own price update,
+//    on time (GitHub's own schedule often runs hours late). Needs the secret GH_DISPATCH_TOKEN: a
+//    fine-grained GitHub token with "Actions: Read and write" for ZycaZel/ZycaScan and ZycaZel/Research-Deck, and every 5 minutes during the US session checks your drawing alerts, price plans and
 //    ZycaScan breakouts, and sends phone notifications and Discord messages.
 import { DurableObject } from 'cloudflare:workers';
 import { b64u, encryptPush, vapidHeader } from './push.js';
@@ -16,15 +16,17 @@ const REPO = 'ZycaZel/ZycaScan';
 // cron expression (UTC, must match wrangler.jsonc) -> workflow files to start
 const JOBS = {
   '*/5 13-21 * * MON-FRI': ['breakouts.yml'],   // every 5 minutes through the New York session
-  '45 21 * * MON-FRI': ['nightly.yml'],          // after the close (summer and winter)
+  '45 21 * * MON-FRI': ['nightly.yml', 'ZycaZel/Research-Deck:pages.yml'],  // after the close: scan, and save closing prices
   '10 23 * * MON-FRI': ['research_alerts.yml'],  // after Research Deck saves closing prices
   '0 13 * * SUN': ['weekly.yml'],                // Sunday recap (8 pm Thailand)
 };
 const ALERT_CRON = '*/5 13-21 * * MON-FRI';
 const BRIEF_CRON = '0 0 * * TUE-SAT';   // 7:00 am Bangkok, after each US trading day
 
-async function dispatch(env, file) {
-  const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${file}/dispatches`, {
+// file is a workflow in ZycaScan, or "owner/repo:file.yml" for another repository
+async function dispatch(env, job) {
+  const [repo, file] = job.includes(':') ? job.split(':') : [REPO, job];
+  const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${file}/dispatches`, {
     method: 'POST',
     headers: {
       authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`,
@@ -35,8 +37,8 @@ async function dispatch(env, file) {
     },
     body: JSON.stringify({ ref: 'main' }),
   });
-  if (r.status !== 204) console.log(`dispatch ${file}: HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
-  else console.log(`dispatch ${file}: started`);
+  if (r.status !== 204) console.log(`dispatch ${job}: HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
+  else console.log(`dispatch ${job}: started`);
 }
 
 // Today's candle for one stock (public, cached 30 seconds so many viewers cost one Yahoo request).
