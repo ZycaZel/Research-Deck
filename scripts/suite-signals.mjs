@@ -9,10 +9,34 @@ const dir = process.argv[2] || 'data';
 const ctx = { window: {}, localStorage: { getItem: () => null, setItem: () => {} }, console };
 vm.createContext(ctx);
 vm.runInContext(await readFile(new URL('../lib/ind.js', import.meta.url), 'utf8'), ctx);
-const calc = ctx.window.RDInd.suiteCalc;
+vm.runInContext(await readFile(new URL('../lib/pivots.js', import.meta.url), 'utf8'), ctx);
+const calc = ctx.window.RDInd.suiteCalc, piv = ctx.window.RDPiv.calc;
+// broad groups for the heatmap, from each stock's sector label (first match wins)
+const GROUPS = [
+  ['Quantum', /quantum/i],
+  ['Healthcare & biotech', /pharma|biotech|medical|life science|health|gene|cancer|oncology|drug|medtech/i],
+  ['AI data centers & cloud', /data center|neocloud|ai cloud|cloud and ai|ai infrastructure|cooling|for ai\b|on-site power for ai|ai networking/i],
+  ['Semiconductors & photonics', /semiconductor|chip|memory|photonic|optical|optics|pqc hardware|packaging|rf components|compound|testing/i],
+  ['Space, defense & aerospace', /space|satellite|defen[cs]e|aerospace|drone|lunar|lidar/i],
+  ['Energy & power', /power|energy|nuclear|uranium|fuel cell|solar|oil|gas|batter|grid|electrical|electricity/i],
+  ['Software & internet', /software|cloud|cyber|ad tech|e-commerce|big tech|consumer tech|data services|ai software|marketing|storage|networking|encryption/i],
+  ['Financials & crypto', /bank|payment|fintech|insurance|conglomerate|crypto|brokerage/i],
+  ['Materials & mining', /rare earth|lithium|copper|mining|mineral|materials|recycling|3d printing|manufacturing/i],
+  ['Consumer & industrial', /retail|beverage|household|home|car rental|electric vehicle|government|water|robot|sensor/i],
+];
+const group = (sec) => (GROUPS.find(([, re]) => re.test(sec || '')) || ['Other'])[0];
+let sectors = {};
+try { for (const t of JSON.parse(await readFile(`${dir}/library.json`, 'utf8')).tickers) sectors[t.sym] = t.sector; } catch {
+  try { for (const t of JSON.parse(await readFile(`${dir}/index.json`, 'utf8')).tickers || []) sectors[t.sym] = t.sector; } catch {} }
 let scores = {};
 try { scores = JSON.parse(await readFile(`${dir}/scores.json`, 'utf8')).rows || {}; } catch {}
 const LOOK = 60;   // trading days of signal history kept per stock
+// pivot zones (lib/pivots.js): resistance and support clusters, and the one the price is sitting on
+function zonesOf(p) {
+  let S; try { S = piv(p); } catch { return {}; }
+  const z = (g) => (g ? { lo: +g.lo.toFixed(4), hi: +g.hi.toFixed(4), lab: g.items.map((x) => ({ y: 'Annual', m: 'Monthly', w: 'Weekly' }[x.t] + ' ' + x.nm)).join(' · ') } : null);
+  return { zres: z(S.res), zsup: z(S.sup), zat: z(S.at) };
+}
 const rows = [], dates = {};
 for (const f of await readdir(`${dir}/prices`)) {
   const sym = f.replace(/\.json$/, '');
@@ -38,6 +62,8 @@ for (const f of await readdir(`${dir}/prices`)) {
     sym, name: scores[sym].name || sym, date: p.d[i], price: r2(p.c[i]), chg: n > 1 ? +(p.c[i] / p.c[i - 1] - 1).toFixed(4) : null,
     state: r.state[i], mom: r.mom[i] == null ? null : +r.mom[i].toFixed(1), trd: r.trd[i] == null ? null : +r.trd[i].toFixed(1),
     ribbon: r2(r.e1[i]), gap: r.e1[i] ? +(p.c[i] / r.e1[i] - 1).toFixed(4) : null, ext: r.ext.includes(i), trigger, events: ev,
+    sector: sectors[sym] || '', group: group(sectors[sym]), spark: p.c.slice(-60).map((x) => r2(x)), sd: p.d[Math.max(0, n - 60)],
+    ...zonesOf(p),
   });
 }
 const date = Object.entries(dates).sort((a, b) => b[1] - a[1])[0]?.[0] || null;

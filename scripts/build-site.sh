@@ -21,3 +21,5 @@ fi
 node scripts/latest-prices.mjs _site/data
 # Trend suite state and signals for every stock (reports/suite.html), from the prices just saved
 node scripts/suite-signals.mjs _site/data || echo "Trend suite signals failed; keeping the saved file."
+node scripts/rules.mjs _site/data || echo "Rule scoreboard failed; keeping the saved file."
+node scripts/insiders.mjs _site/data || echo "Insider data failed; keeping the saved file."

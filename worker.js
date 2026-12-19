@@ -41,6 +41,30 @@ async function dispatch(env, job) {
   else console.log(`dispatch ${job}: started`);
 }
 
+// Latest prices for many stocks at once (public, for the heatmap; cached 60 seconds, open to other origins).
+async function quotes(url, ctx) {
+  const syms = [...new Set((url.searchParams.get('syms') || '').toUpperCase().split(',').map((x) => x.trim()).filter((x) => /^[A-Z0-9][A-Z0-9.\-=^]{0,14}$/.test(x)))].sort().slice(0, 200);
+  const hdr = { 'content-type': 'application/json', 'cache-control': 'public, max-age=60', 'access-control-allow-origin': '*' };
+  if (!syms.length) return new Response(JSON.stringify({ error: 'No tickers.' }), { status: 400, headers: hdr });
+  const key = new Request('https://quotes.cache/' + encodeURIComponent(syms.join(','))), cache = caches.default;
+  const hit = await cache.match(key); if (hit) return hit;
+  const out = {}, chunks = [];
+  for (let i = 0; i < syms.length; i += 20) chunks.push(syms.slice(i, i + 20));
+  await Promise.all(chunks.map(async (c) => {
+    try {
+      const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/spark?symbols=${c.map(encodeURIComponent).join(',')}&range=1d&interval=5m`, { headers: { 'user-agent': 'Mozilla/5.0' } });
+      if (!r.ok) return;
+      for (const [k, v] of Object.entries((await r.json()) || {})) {
+        const cl = (v?.close || []).filter((x) => x != null), ts = v?.timestamp || [];
+        if (cl.length && v.chartPreviousClose) out[k] = { price: cl[cl.length - 1], prev: v.chartPreviousClose, time: (ts[ts.length - 1] || 0) * 1000 };
+      }
+    } catch {}
+  }));
+  const resp = new Response(JSON.stringify({ ok: true, at: Date.now(), quotes: out }), { headers: hdr });
+  if (Object.keys(out).length) ctx.waitUntil(cache.put(key, resp.clone()));
+  return resp;
+}
+
 // Today's candle for one stock (public, cached 30 seconds so many viewers cost one Yahoo request).
 async function live(url, ctx) {
   const sym = (url.searchParams.get('sym') || '').toUpperCase();
@@ -92,6 +116,7 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname === '/api/live') return live(url, ctx);
+    if (url.pathname === '/api/quotes') return quotes(url, ctx);
     if (url.pathname === '/api/intraday') return intraday(url, ctx);
     if (url.pathname.startsWith('/api/')) {
       if (!env.STORE) return json({ error: 'Storage is not set up on this copy of the site.' }, 501);
@@ -105,6 +130,7 @@ export default {
       if (!env.GH_DISPATCH_TOKEN) console.log('GH_DISPATCH_TOKEN is not set; skipping ' + files.join(', '));
       else ctx.waitUntil(Promise.all(files.map((f) => dispatch(env, f))));
     } else console.log(`no workflow for cron "${event.cron}"`);
+    if (event.cron === '45 21 * * MON-FRI' && env.STORE) ctx.waitUntil(store(env).earningsAlerts().then((r) => console.log('earnings: ' + JSON.stringify(r))).catch((e) => console.log('earnings failed: ' + e.message)));
     if (event.cron === BRIEF_CRON && env.STORE) ctx.waitUntil(store(env).signalAlerts().catch((e) => console.log('signals failed: ' + e.message)).then(() => store(env).morningBrief()).then((r) => console.log('brief: ' + JSON.stringify(r).slice(0, 300))).catch((e) => console.log('brief failed: ' + e.message)));
     if (event.cron === ALERT_CRON && env.STORE) ctx.waitUntil(store(env).checkAlerts().then((r) => console.log('alerts: ' + JSON.stringify(r))).catch((e) => console.log('alerts failed: ' + e.message)));
   },
@@ -150,7 +176,7 @@ export class Store extends DurableObject {
   }
   get(k, d = null) { const r = this.sql.exec('SELECT v FROM kv WHERE k=?', k).toArray()[0]; return r ? JSON.parse(r.v) : d; }
   put(k, v) { this.sql.exec('INSERT INTO kv (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', k, JSON.stringify(v)); }
-  settings() { const s = { discord: '', account: null, movePct: 5, ...this.get('settings', {}) }; s.push = { drawings: true, plans: true, breakouts: true, moves: true, fair: true, brief: true, signals: true, ...(s.push || {}) }; return s; }
+  settings() { const s = { discord: '', account: null, movePct: 5, ...this.get('settings', {}) }; s.push = { drawings: true, plans: true, breakouts: true, moves: true, fair: true, brief: true, signals: true, zones: true, earnings: true, insiders: true, ...(s.push || {}) }; return s; }
 
   async vapid() {
     let v = this.get('vapid');
@@ -243,7 +269,7 @@ export class Store extends DurableObject {
         if (d && !/^https:\/\/(discord\.com|discordapp\.com|ptb\.discord\.com|canary\.discord\.com)\/api\/webhooks\/\d+\/[\w-]+$/.test(d)) return json({ error: 'That is not a Discord webhook link (it starts with https://discord.com/api/webhooks/).' }, 400);
         st.discord = d;
       }
-      if (body.push && typeof body.push === 'object') for (const k of ['drawings', 'plans', 'breakouts', 'moves', 'fair', 'brief', 'signals']) if (k in body.push) st.push[k] = !!body.push[k];
+      if (body.push && typeof body.push === 'object') for (const k of ['drawings', 'plans', 'breakouts', 'moves', 'fair', 'brief', 'signals', 'zones', 'earnings', 'insiders']) if (k in body.push) st.push[k] = !!body.push[k];
       if (body.movePct !== undefined) st.movePct = Math.min(Math.max(+body.movePct || 5, 2), 30);
       if (body.account !== undefined) st.account = body.account && typeof body.account === 'object' ? { size: +body.account.size || null, ccy: body.account.ccy === 'THB' ? 'THB' : 'USD', risk: Math.min(Math.max(+body.account.risk || 1, 0.1), 10) } : null;
       this.put('settings', st);
@@ -419,6 +445,23 @@ export class Store extends DurableObject {
     this.put('sigDone', s.date); this.put('sigLast', { date: s.date, buys: buys.map((b) => [b.sym, b.rule, b.ruleName]) });
     return ev.length ? await this.notify(ev) : { sent: 0, none: true };
   }
+  // Results due on the next trading day (catalyst calendar), sent after the close; once per date
+  async earningsAlerts() {
+    if (this.settings().push.earnings === false || !this.sql.exec('SELECT COUNT(*) n FROM subs').one().n) return { skipped: true };
+    const cats = (await this.asset('data/catalysts.json'))?.stocks || {};
+    const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).map((x) => [x.type, x.value]));
+    const d = new Date(Date.UTC(+p.year, +p.month - 1, +p.day)); do d.setUTCDate(d.getUTCDate() + 1); while (d.getUTCDay() === 0 || d.getUTCDay() === 6);
+    const next = d.toISOString().slice(0, 10);
+    if (this.get('earnDone') === next) return { done: next };
+    const list = Object.entries(cats).flatMap(([sym, v]) => (v.events || []).filter((e) => e.type === 'Earnings' && e.when === next).map((e) => ({ sym, e })));
+    this.put('earnDone', next);
+    if (!list.length) return { none: next };
+    const est = (e) => (/estimat/i.test(e.confidence || '') ? ' (date estimated)' : '');
+    const ev = list.length === 1
+      ? { kind: 'earnings', sym: list[0].sym, title: `${list[0].sym} reports results tomorrow`, body: `${list[0].e.title}${est(list[0].e)}. Watch: ${list[0].e.up || 'guidance and margins'}`.slice(0, 220), url: '/#' + list[0].sym, tag: 'er' + next }
+      : { kind: 'earnings', sym: list[0].sym, title: `${list.length} of your stocks report results tomorrow`, body: list.map((x) => x.sym + est(x.e)).join(', '), url: '/#brief', tag: 'er' + next };
+    return { next, n: list.length, ...(await this.notify([ev])) };
+  }
   async asset(path) { try { const r = await this.env.ASSETS.fetch('https://assets.local/' + path); return r.ok ? await r.json() : null; } catch { return null; } }
 
   // Checks every drawing with an alert, every price plan, big daily moves, fair-value levels and today's ZycaScan breakouts.
@@ -486,6 +529,34 @@ export class Store extends DurableObject {
         const key = 'sg:' + w.sym + ':' + w.rule + ':' + day;
         if (q.price >= w.level && !state[key]) { state[key] = { side: 'fired', at: now }; events.push({ kind: 'signals', sym: w.sym, title: `${w.sym} buy signal forming`, body: `${w.ruleName}: now ${fmt(q.price)}, above the ${fmt(w.level)} trigger. Confirmed if it closes above it.`, url: '/#' + w.sym, tag: 'sgf' + w.sym }); }
       }
+    }
+    // Pivot levels: the price moves into a support or resistance zone (levels from several timeframes meet)
+    const suite = (await this.asset('data/suite.json'))?.rows || [];
+    for (const r of suite) {
+      const q = quotes[r.sym]; if (!q) continue;
+      for (const [z, kind] of [[r.zres, 'resistance'], [r.zsup, 'support']]) {
+        if (!z) continue;
+        const inz = q.price >= z.lo * 0.998 && q.price <= z.hi * 1.002, rng = fmt(z.lo) + (z.hi - z.lo > 0.005 ? '–' + fmt(z.hi) : '');
+        cross('pz:' + r.sym + ':' + z.lo.toFixed(2), inz ? 'in' : 'out', inz ? { kind: 'zones', sym: r.sym, title: `${r.sym} reached its ${kind} zone ${rng}`, body: `Now ${fmt(q.price)}. Pivot levels meet here: ${z.lab}.`, url: '/#' + r.sym, tag: 'pz' + r.sym } : null);
+      }
+    }
+    // insider buying in Research Deck stocks, from ZycaAlgo's daily scan of SEC Form 4 filings (once per new scan)
+    if (this.settings().push.insiders !== false) {
+      try {
+        const r = await fetch(`https://raw.githubusercontent.com/ZycaZel/ZycaAlgo/main/data/latest.json?t=${Math.floor(now / 600e3)}`);
+        if (r.ok) {
+          const j = await r.json(), done = this.get('insDone');
+          if (j.date && done !== j.date) {
+            this.put('insDone', j.date);
+            const hits = done ? (j.qualifying_buys || []).filter((b) => scores[b.ticker]) : [];   // the first scan only sets the starting point
+            const by = {}; for (const b of hits) (by[b.ticker] = by[b.ticker] || []).push(b);
+            const usd = (x) => (x >= 1e6 ? '$' + (x / 1e6).toFixed(1) + 'M' : '$' + Math.round(x / 1e3) + 'K');
+            const list = Object.entries(by).map(([t, bs]) => ({ t, total: bs.reduce((a, b) => a + b.total, 0), who: bs[0].insider, role: bs[0].title, n: bs.length, d: bs[0].txn_date }));
+            if (list.length === 1) { const x = list[0]; events.push({ kind: 'insiders', sym: x.t, title: `Insider buying: ${x.t}`, body: `${x.role} ${x.who} bought ${usd(x.total)} on ${x.d}${x.n > 1 ? ` (${x.n} purchases)` : ''}. Open-market buy, not a planned trade (SEC Form 4).`, url: '/reports/insiders.html', tag: 'ins' + x.t } ); }
+            else if (list.length > 1) events.push({ kind: 'insiders', sym: list[0].t, title: `Insider buying in ${list.length} of your stocks`, body: list.map((x) => `${x.t} ${usd(x.total)}`).join(', '), url: '/reports/insiders.html', tag: 'ins' + j.date });
+          }
+        }
+      } catch (e) { console.log('insiders: ' + e.message); }
     }
     // ZycaScan intraday breakouts for stocks in Research Deck
     let breakouts = 0;
