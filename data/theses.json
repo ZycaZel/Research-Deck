@@ -563,6 +563,63 @@
 "src": ""
 }
 ]
+},
+"DGXX": {
+"name": "Digi Power X Inc.",
+"title": "Power sites turned into AI capacity: Cerebras campus plus GPU inference",
+"since": "2026-12-19",
+"price_then": 2.3,
+"price_then_date": "2026-12-18",
+"notes": [
+{
+"id": "dgxx-inference-contract-thesis",
+"title": "Digi Power X: a $171.6M AI inference deal on just 1.6 MW (Dec 2026)"
+}
+],
+"checks": [
+{
+"what": "Signs a large AI anchor tenant",
+"status": "confirmed",
+"detail": "40 MW Cerebras campus in Columbiana, Alabama: about $1.1B over 10 years, up to $2.5B with renewals.",
+"when": "2026-05-05",
+"src": ""
+},
+{
+"what": "Wins high-value inference work with customer funding",
+"status": "confirmed",
+"detail": "Dec 18, 2026: $171.6M five-year contract on 1.6 MW; $45M deposits cover over half of GPU costs.",
+"when": "2026-12-18",
+"src": ""
+},
+{
+"what": "Cerebras Phase 1 (15 MW) ready for service",
+"status": "open",
+"detail": "Targeted for December 2026; full revenue ramp in Q1 2027.",
+"when": "2027-Q1",
+"src": ""
+},
+{
+"what": "$200M project financing closes on fair terms",
+"status": "open",
+"detail": "Targeted to close in December 2026.",
+"when": "2026-12",
+"src": ""
+},
+{
+"what": "Inference contract goes live",
+"status": "open",
+"detail": "Service targeted to start in June 2027.",
+"when": "2027-06",
+"src": ""
+},
+{
+"what": "Revenue reaches the run-rate target",
+"status": "open",
+"detail": "Company target: $250-300M annualized run rate in fiscal 2027.",
+"when": "2027",
+"src": ""
+}
+]
 }
 }
 }
