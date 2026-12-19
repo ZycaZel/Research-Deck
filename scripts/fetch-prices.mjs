@@ -39,7 +39,8 @@ await mkdir(out, { recursive: true });
 let ok = 0, failed = 0;
 for (const s of [...list].filter(Boolean).sort()) {
   try {
-    const data = await getPrices(ysym.get(s) || s);
+    // files use '-' (GLOBAL-BK) but Yahoo wants the exchange suffix after a dot (GLOBAL.BK); share classes keep '-' (BRK-B)
+    const data = await getPrices(ysym.get(s) || s.replace(/-(BK|T|L|HK|TO|AX|SI|KS|NS)$/, '.$1'));
     await writeFile(`${out}/${s}.json`, JSON.stringify(data));
     console.log(`${s}: ${data.d.length} days to ${data.d.at(-1)}, last close ${data.c.at(-1)}`);
     ok++;

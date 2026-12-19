@@ -838,6 +838,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "BEM-BK",
+   "sym": "BEM.BK",
+   "name": "Bangkok Expressway and Metro PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Operates Bangkok expressways and the MRT Blue and Purple metro lines under government concessions.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
+  },
+  {
    "id": "BFLY",
    "sym": "BFLY",
    "name": "Butterfly Network, Inc.",
@@ -1161,6 +1177,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-16"
+  },
+  {
+   "id": "CPALL-BK",
+   "sym": "CPALL.BK",
+   "name": "CP ALL PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Runs the 7-Eleven convenience stores in Thailand and controls CP Axtra (Makro and Lotus's).",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
   },
   {
    "id": "CRDO",
@@ -1599,6 +1631,22 @@
    "updated": "2026-12-16"
   },
   {
+   "id": "GLOBAL-BK",
+   "sym": "GLOBAL.BK",
+   "name": "Siam Global House PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Home-improvement and building-materials retailer (Global House stores) across Thailand; Siam Cement Group is a major shareholder.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
+  },
+  {
    "id": "GLW",
    "sym": "GLW",
    "name": "Corning Incorporated",
@@ -2017,6 +2065,22 @@
    "updated": "2026-12-16"
   },
   {
+   "id": "KCE-BK",
+   "sym": "KCE.BK",
+   "name": "KCE Electronics PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Maker of printed circuit boards, mostly for cars, sold to auto-parts makers worldwide.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
+  },
+  {
    "id": "KEEL",
    "sym": "KEEL",
    "name": "Keel Infrastructure Corp.",
@@ -2359,6 +2423,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "MINT-BK",
+   "sym": "MINT.BK",
+   "name": "Minor International PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Hotels (Anantara, Avani, NH Hotels in Europe), restaurants (The Pizza Company, Swensen's) and lifestyle brands.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
   },
   {
    "id": "MNTS",

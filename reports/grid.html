@@ -32,22 +32,22 @@ footer{color:var(--mute);font-size:13px;margin:10px 0 40px}
 const PUB=/\/reports\//.test(location.pathname),DATA=PUB?'../data/':'https://raw.githubusercontent.com/ZycaZel/Research-Deck/main/data/',APP=PUB?'../':'https://research-deck.zycaresearch.workers.dev/';
 if(!PUB)document.querySelector('.back').href='./';
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const pc=(x,d=1)=>x==null?'–':(x>=0?'+':'')+(x*100).toFixed(d)+'%',usd=x=>x==null?'–':'$'+(x>=1?x.toFixed(2):x.toPrecision(3));
+const pc=(x,d=1)=>x==null?'–':(x>=0?'+':'')+(x*100).toFixed(d)+'%',usd=(x,sy)=>x==null?'–':(/-BK$/.test(sy||'')?'฿':'$')+(x>=1?x.toFixed(2):x.toPrecision(3));
 const LAB={strong:'Strong',fading:'Fading',recovering:'Recovering',weak:'Weak'};
 let J=null,st='';
 const spark=r=>{const a=r.spark||[];if(a.length<2)return'';const lo=Math.min(...a),hi=Math.max(...a),W=200,H=54,X=i=>i/(a.length-1)*W,Y=v=>H-3-(hi>lo?(v-lo)/(hi-lo):.5)*(H-6),up=a[a.length-1]>=a[0],col=up?'#059669':'#e11d48';
  const pts=a.map((v,i)=>X(i).toFixed(1)+','+Y(v).toFixed(1)).join(' ');
  const band=(z,c)=>z&&z.hi>=lo&&z.lo<=hi?`<rect x="0" y="${Y(Math.min(z.hi,hi))}" width="${W}" height="${Math.max(2,Y(Math.max(z.lo,lo))-Y(Math.min(z.hi,hi)))}" fill="${c}" opacity=".18"/>`:'';
  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">${band(r.zres,'#f59e0b')}${band(r.zsup,'#10b981')}<polygon points="0,${H} ${pts} ${W},${H}" fill="${col}" opacity=".08"/><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="1.8" vector-effect="non-scaling-stroke"/></svg>`};
-const zoneTxt=r=>{if(r.zat)return `At zone <b>${usd(r.zat.lo)}–${usd(r.zat.hi)}</b>`;const s=r.zsup?r.zsup.hi/r.price-1:null,t=r.zres?r.zres.lo/r.price-1:null;
- return [t!=null?`Res. <b>${usd(r.zres.lo)}</b> <span class="up">${pc(t,0)}</span>`:'',s!=null?`Sup. <b>${usd(r.zsup.hi)}</b> <span class="dn">${pc(s,0)}</span>`:''].filter(Boolean).join(' · ')||'<span class="muted">No zone nearby</span>'};
+const zoneTxt=r=>{if(r.zat)return `At zone <b>${usd(r.zat.lo,r.sym)}–${usd(r.zat.hi,r.sym)}</b>`;const s=r.zsup?r.zsup.hi/r.price-1:null,t=r.zres?r.zres.lo/r.price-1:null;
+ return [t!=null?`Res. <b>${usd(r.zres.lo,r.sym)}</b> <span class="up">${pc(t,0)}</span>`:'',s!=null?`Sup. <b>${usd(r.zsup.hi,r.sym)}</b> <span class="dn">${pc(s,0)}</span>`:''].filter(Boolean).join(' · ')||'<span class="muted">No zone nearby</span>'};
 function render(){
  const q=document.getElementById('q').value.trim().toLowerCase(),g=document.getElementById('grp').value,so=document.getElementById('sort').value;
  let rows=J.rows.filter(r=>(!st||r.state===st)&&(!g||r.group===g)&&(!q||r.sym.toLowerCase().includes(q)||r.name.toLowerCase().includes(q)));
  const r3=r=>{const a=r.spark||[];return a.length>1?a[a.length-1]/a[0]-1:null};
  const key={sym:r=>r.sym,chg:r=>-(r.chg??-9),r3:r=>-(r3(r)??-9),mom:r=>-(r.mom??-99),sup:r=>r.zsup?1-r.zsup.hi/r.price:9,res:r=>r.zres?r.zres.lo/r.price-1:9}[so];
  rows.sort((a,b)=>{const x=key(a),y=key(b);return typeof x==='string'?x.localeCompare(y):x-y});
- document.getElementById('grid').innerHTML=rows.map(r=>`<a class="card" href="${APP}#${encodeURIComponent(r.sym)}" data-sym="${esc(r.sym)}"><div class="top"><b>${esc(r.sym)}</b><span><span class="px">${usd(r.price)}</span> <span class="${r.chg>=0?'up':'dn'}">${pc(r.chg)}</span></span></div><div class="nm">${esc(r.name)}</div>${spark(r)}<div class="row"><span class="st ${r.state}">${LAB[r.state]}</span><span class="muted">Mom. ${r.mom??'–'} · 60d <span class="${(r3(r)??0)>=0?'up':'dn'}">${pc(r3(r),0)}</span></span></div><div class="zone">${zoneTxt(r)}</div></a>`).join('')||'<p class="muted">No stocks match.</p>';
+ document.getElementById('grid').innerHTML=rows.map(r=>`<a class="card" href="${APP}#${encodeURIComponent(r.sym)}" data-sym="${esc(r.sym)}"><div class="top"><b>${esc(r.sym)}</b><span><span class="px">${usd(r.price,r.sym)}</span> <span class="${r.chg>=0?'up':'dn'}">${pc(r.chg)}</span></span></div><div class="nm">${esc(r.name)}</div>${spark(r)}<div class="row"><span class="st ${r.state}">${LAB[r.state]}</span><span class="muted">Mom. ${r.mom??'–'} · 60d <span class="${(r3(r)??0)>=0?'up':'dn'}">${pc(r3(r),0)}</span></span></div><div class="zone">${zoneTxt(r)}</div></a>`).join('')||'<p class="muted">No stocks match.</p>';
 }
 document.getElementById('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;st=b.dataset.s;for(const x of document.querySelectorAll('#chips button'))x.setAttribute('aria-pressed',x===b);render()};
 for(const id of ['grp','sort'])document.getElementById(id).onchange=render;document.getElementById('q').oninput=render;

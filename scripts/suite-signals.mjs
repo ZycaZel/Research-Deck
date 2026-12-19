@@ -14,6 +14,7 @@ vm.runInContext(await readFile(new URL('../lib/gate.js', import.meta.url), 'utf8
 const calc = ctx.window.RDInd.suiteCalc, piv = ctx.window.RDPiv.calc;
 // broad groups for the heatmap, from each stock's sector label (first match wins)
 const GROUPS = [
+  ['Thailand (SET)', /thailand|\(SET\)/i],
   ['Quantum', /quantum/i],
   ['Healthcare & biotech', /pharma|biotech|medical|life science|health|gene|cancer|oncology|drug|medtech/i],
   ['AI data centers & cloud', /data center|neocloud|ai cloud|cloud and ai|ai infrastructure|cooling|for ai\b|on-site power for ai|ai networking/i],
@@ -27,8 +28,11 @@ const GROUPS = [
 ];
 const group = (sec) => (GROUPS.find(([, re]) => re.test(sec || '')) || ['Other'])[0];
 let sectors = {};
-try { for (const t of JSON.parse(await readFile(`${dir}/library.json`, 'utf8')).tickers) sectors[t.sym] = t.sector; } catch {
-  try { for (const t of JSON.parse(await readFile(`${dir}/index.json`, 'utf8')).tickers || []) sectors[t.sym] = t.sector; } catch {} }
+const libNames = {};
+// stock names and sectors: the full library (repo) or its index (built site)
+for (const f of ['library.json', 'index.json']) {
+  try { const L = JSON.parse(await readFile(`${dir}/${f}`, 'utf8')); for (const t of L.tickers || []) { const id = String(t.sym).replace(/\./g, '-'); sectors[t.sym] = sectors[id] = t.sector; libNames[id] = t.name || t.sym; } break; } catch {}
+}
 let scores = {};
 try { scores = JSON.parse(await readFile(`${dir}/scores.json`, 'utf8')).rows || {}; } catch {}
 const LOOK = 60;   // trading days of signal history kept per stock
@@ -41,7 +45,7 @@ function zonesOf(p) {
 const rows = [], dates = {}, BR = {}, CL = {};   // BR: per date [above the 50-day line, stocks]; CL: closes for the drivers
 for (const f of await readdir(`${dir}/prices`)) {
   const sym = f.replace(/\.json$/, '');
-  if (!scores[sym]) continue;   // only Research Deck stocks
+  if (!scores[sym] && !libNames[sym]) continue;   // only Research Deck stocks (researched, or in the library)
   let p; try { p = JSON.parse(await readFile(`${dir}/prices/${f}`, 'utf8')); } catch { continue; }
   if (!p?.c?.length || p.c.length < 80) continue;
   const n = p.c.length, r = calc(p), i = n - 1, r2 = (x) => (x == null ? null : +x.toFixed(x >= 100 ? 2 : x >= 1 ? 3 : 4));
@@ -62,7 +66,7 @@ for (const f of await readdir(`${dir}/prices`)) {
     if (at(hi) && !at(lo)) { for (let it = 0; it < 30; it++) { const m = (lo + hi) / 2; if (at(m)) hi = m; else lo = m; } trigger = r2(hi); }
   }
   rows.push({
-    sym, name: scores[sym].name || sym, date: p.d[i], price: r2(p.c[i]), chg: n > 1 ? +(p.c[i] / p.c[i - 1] - 1).toFixed(4) : null,
+    sym, name: scores[sym]?.name || libNames[sym] || sym, date: p.d[i], price: r2(p.c[i]), chg: n > 1 ? +(p.c[i] / p.c[i - 1] - 1).toFixed(4) : null,
     state: r.state[i], mom: r.mom[i] == null ? null : +r.mom[i].toFixed(1), trd: r.trd[i] == null ? null : +r.trd[i].toFixed(1),
     ribbon: r2(r.e1[i]), gap: r.e1[i] ? +(p.c[i] / r.e1[i] - 1).toFixed(4) : null, ext: r.ext.includes(i), trigger, events: ev,
     sector: sectors[sym] || '', group: group(sectors[sym]), spark: p.c.slice(-60).map((x) => r2(x)), sd: p.d[Math.max(0, n - 60)],

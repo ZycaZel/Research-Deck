@@ -20,7 +20,7 @@ const JOBS = {
   '10 23 * * MON-FRI': ['research_alerts.yml'],  // after Research Deck saves closing prices
   '0 13 * * SUN': ['weekly.yml'],                // Sunday recap (8 pm Thailand)
 };
-const ALERT_CRON = '*/5 13-21 * * MON-FRI';
+const ALERT_CRON = '*/5 3-9,13-21 * * MON-FRI';   // Bangkok session (Thai stocks) and the US session
 const BRIEF_CRON = '0 0 * * TUE-SAT';   // 7:00 am Bangkok, after each US trading day
 
 // file is a workflow in ZycaScan, or "owner/repo:file.yml" for another repository
@@ -395,6 +395,8 @@ export class Store extends DurableObject {
   async notify(events, opt = {}) {
     if (!events.length) return { sent: 0 };
     const st = this.settings(), vapid = await this.vapid(), subject = st.origin || 'https://research-deck.zycaresearch.workers.dev';
+    // Thai (SET) stocks are priced in baht
+    for (const e of events) if (/[.-]BK$/i.test(e.sym || '')) { e.title = String(e.title).replace(/\$/g, '฿'); e.body = String(e.body || '').replace(/\$/g, '฿'); }
     const want = events.filter((e) => e.kind === 'test' || st.push[e.kind] !== false);
     let sent = 0, failed = 0, removed = 0;
     if (want.length) {
@@ -429,6 +431,9 @@ export class Store extends DurableObject {
   }
 
   async spark(syms) {
+    // saved symbols may use '-' before an exchange suffix (GLOBAL-BK); Yahoo wants a dot (GLOBAL.BK)
+    const ysym = (x) => x.replace(/-(BK|T|L|HK|TO|AX|SI|KS|NS)$/, '.$1'), back = new Map(syms.map((x) => [ysym(x), x]));
+    syms = [...back.keys()];
     const out = {}, chunks = [];
     for (let i = 0; i < syms.length; i += 20) chunks.push(syms.slice(i, i + 20));
     await Promise.all(chunks.map(async (c) => {
@@ -438,7 +443,7 @@ export class Store extends DurableObject {
         const j = await r.json();
         for (const [s, v] of Object.entries(j || {})) {
           const cl = (v?.close || []).filter((x) => x != null), ts = v?.timestamp || [];
-          if (cl.length && v.chartPreviousClose) out[s] = { price: cl[cl.length - 1], prev: v.chartPreviousClose, time: (ts[ts.length - 1] || 0) * 1000 };
+          if (cl.length && v.chartPreviousClose) out[back.get(s) || s] = { price: cl[cl.length - 1], prev: v.chartPreviousClose, time: (ts[ts.length - 1] || 0) * 1000 };
         }
       } catch {}
     }));

@@ -12,5 +12,5 @@
   // Sign-in checks your private-site password by asking the private Worker (no extra secret here).
   "services": [{ "binding": "PRIVATE", "service": "research-deck-private" }],
   // Starts ZycaScan's workflows on time and checks alerts every 5 minutes in the US session and sends the 7 am morning brief (see worker.js). Times are UTC.
-  "triggers": { "crons": ["*/5 13-21 * * MON-FRI", "45 21 * * MON-FRI", "10 23 * * MON-FRI", "0 13 * * SUN", "0 0 * * TUE-SAT"] }
+  "triggers": { "crons": ["*/5 3-9,13-21 * * MON-FRI", "45 21 * * MON-FRI", "10 23 * * MON-FRI", "0 13 * * SUN", "0 0 * * TUE-SAT"] }
 }

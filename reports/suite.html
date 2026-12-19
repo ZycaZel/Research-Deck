@@ -61,7 +61,7 @@ const PUB=/\/reports\//.test(location.pathname),DATA=PUB?'../data/':'https://raw
 if(!PUB)document.querySelector('.back').href='./';
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pct=x=>x==null?'–':(x>=0?'+':'')+(x*100).toFixed(1)+'%';
-const usd=x=>x==null?'–':'$'+(x>=100?x.toFixed(2):x>=1?x.toFixed(2):x.toPrecision(3));
+const usd=(x,sy)=>x==null?'–':(/-BK$/.test(sy||'')?'฿':'$')+(x>=100?x.toFixed(2):x>=1?x.toFixed(2):x.toPrecision(3));
 const fd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'})};
 const SIG={buy:['▲','Green arrow','buy'],sell:['▼','Rose arrow','sell'],tup:['●','Trend up','tup'],tdown:['●','Trend down','tdown'],ext:['○','Overextended','ext'],god:['✦','God candle','god']};
 const STATE={strong:'Strong',fading:'Fading',recovering:'Recovering',weak:'Weak'};
@@ -84,10 +84,10 @@ function render(){
  if(pick[tab]){const list=pick[tab]();
   L.textContent={latest:`Every Trend suite signal ${pw}, newest first.`,buy:`Green arrows ${pw}: momentum turning up from oversold.`,sell:`Rose arrows ${pw}: momentum turning down from overbought.`,turns:`Price crossing its 50-day average ${pw}.`,ext:`Stocks that closed far above their normal range ${pw}.`,god:`God candles ${pw}: a huge green day on heavy volume, closing near the high.`}[tab];
   h=`<thead><tr><th>Date</th><th>Stock</th><th>Signal</th><th class="num">At</th><th class="num">Now</th><th class="num">Since</th><th class="hide-s">State now</th></tr></thead><tbody>`+
-   (list.map(({r,e})=>`<tr><td>${fd(e.date)}</td>${stock(r)}<td>${sig(e.type)}</td><td class="num">${usd(e.price)}</td><td class="num">${usd(r.price)}</td><td class="num ${r.price>=e.price?'up':'dn'}">${e.back?pct(r.price/e.price-1):'–'}</td><td class="hide-s">${st(r)}</td></tr>`).join('')||`<tr><td colspan="7" class="empty">No signals of this kind ${pw}.</td></tr>`)+'</tbody>'}
+   (list.map(({r,e})=>`<tr><td>${fd(e.date)}</td>${stock(r)}<td>${sig(e.type)}</td><td class="num">${usd(e.price,r.sym)}</td><td class="num">${usd(r.price,r.sym)}</td><td class="num ${r.price>=e.price?'up':'dn'}">${e.back?pct(r.price/e.price-1):'–'}</td><td class="hide-s">${st(r)}</td></tr>`).join('')||`<tr><td colspan="7" class="empty">No signals of this kind ${pw}.</td></tr>`)+'</tbody>'}
  else if(tab==='near'){L.textContent='Oversold now (momentum below −20). A close at or above the trigger price would give a green arrow at the next close.';
   h=`<thead><tr><th>Stock</th><th class="num">Price</th><th class="num">Momentum</th><th class="num">Trigger</th><th class="num">Needs</th><th class="hide-s">State</th></tr></thead><tbody>`+
-   (near.map(r=>`<tr>${stock(r)}<td class="num">${usd(r.price)}</td><td class="num dn">${r.mom}</td><td class="num">${usd(r.trigger)}</td><td class="num">${pct(r.trigger/r.price-1)}</td><td class="hide-s">${st(r)}</td></tr>`).join('')||'<tr><td colspan="6" class="empty">No oversold stocks right now.</td></tr>')+'</tbody>'}
+   (near.map(r=>`<tr>${stock(r)}<td class="num">${usd(r.price,r.sym)}</td><td class="num dn">${r.mom}</td><td class="num">${usd(r.trigger,r.sym)}</td><td class="num">${pct(r.trigger/r.price-1)}</td><td class="hide-s">${st(r)}</td></tr>`).join('')||'<tr><td colspan="6" class="empty">No oversold stocks right now.</td></tr>')+'</tbody>'}
  else{L.textContent='Where every stock stands now: candle state, momentum (−45 to +45), trend (price vs the 50-day average) and the gap to the ribbon (34-day average).';
   const ord={strong:0,recovering:1,fading:2,weak:3};const all=[...rows].sort((a,b)=>ord[a.state]-ord[b.state]||(b.mom??-99)-(a.mom??-99));
   h=`<thead><tr><th>Stock</th><th>State</th><th class="num">Momentum</th><th class="num hide-s">Trend</th><th class="num">vs ribbon</th><th class="hide-s">Latest signal</th></tr></thead><tbody>`+
