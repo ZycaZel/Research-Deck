@@ -2,6 +2,8 @@
 
 The rules every page of the app follows. Tokens live at the top of `index.html` (`:root`); the Features
 page (`reports/index.html`, built by the private pipeline's `features.py`) copies the same values.
+The report pages use `reports/rd-theme.css`; the private pipeline's `theme/apply.py` runs after every
+rebuild, links it and rewrites each page's old colours, fonts and corner sizes to these tokens.
 
 ## Direction
 

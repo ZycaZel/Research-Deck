@@ -1,0 +1,40 @@
+/* Research Desk theme for the report pages. Loaded after each page's own styles by theme/apply.py, which
+   also rewrites the page's old colours, fonts and corner sizes to these tokens. Same values as the app
+   (see DESIGN.md in the Research-Deck repo). */
+:root{color-scheme:light dark;
+ --rd-bg:light-dark(#f7f5f0,#12110f);--rd-card:light-dark(#fffdf8,#191816);--rd-soft:light-dark(#efebe2,#1e1d1a);
+ --rd-line:light-dark(#e1dbcf,#2c2a26);--rd-ink:light-dark(#1c1b18,#ece8df);--rd-mute:light-dark(#6c675d,#9d978b);
+ --rd-acc:light-dark(#8c5f14,#d9a957);--rd-on:light-dark(#fffdf8,#12110f);
+ --rd-bull:light-dark(#1b7a45,#4fc489);--rd-bear:light-dark(#b3352c,#ef7a6f);--rd-watch:light-dark(#b45309,#f0a04b);
+ --rd-acc-t:color-mix(in srgb,var(--rd-acc) 14%,transparent);--rd-bull-t:color-mix(in srgb,var(--rd-bull) 15%,transparent);
+ --rd-bear-t:color-mix(in srgb,var(--rd-bear) 15%,transparent);--rd-watch-t:color-mix(in srgb,var(--rd-watch) 16%,transparent);
+ --rd-sans:'IBM Plex Sans','IBM Plex Sans Thai',system-ui,sans-serif;--rd-mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+ --rd-ease:cubic-bezier(.23,1,.32,1);
+ /* the names the pages use for their own colours */
+ --bg:var(--rd-bg);--ink:var(--rd-ink);--mute:var(--rd-mute);--line:var(--rd-line);--soft:var(--rd-soft);
+ --acc:var(--rd-acc);--blue:var(--rd-acc);--up:var(--rd-bull);--dn:var(--rd-bear);--g:var(--rd-bull);--r:var(--rd-bear)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+html body{background:var(--rd-bg)!important;color:var(--rd-ink)!important;font-family:var(--rd-sans)!important;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+/* page header: no coloured band; a quiet title area like the app */
+body>header{background:var(--rd-bg)!important;background-image:none!important;color:var(--rd-ink)!important;border-bottom:1px solid var(--rd-line);padding:20px 0 18px!important;box-shadow:none!important}
+body>header a{color:var(--rd-mute)!important;text-decoration:none;font-size:14px}
+body>header a:hover{color:var(--rd-ink)!important}
+body>header h1{font:600 clamp(26px,3.6vw,34px)/1.15 var(--rd-sans)!important;letter-spacing:-.02em;color:var(--rd-ink)!important;margin:8px 0 6px!important;text-wrap:balance}
+body>header p{color:var(--rd-mute)!important;opacity:1!important;max-width:74ch}
+body>header input,body>header select{background:var(--rd-soft)!important;color:var(--rd-ink)!important;border:1px solid var(--rd-line)!important;border-radius:6px!important}
+h1,h2,h3,h4{font-family:var(--rd-sans)!important;letter-spacing:-.015em;text-wrap:balance}
+main h2,body>section h2{font-weight:600!important;font-size:clamp(20px,2.4vw,24px)!important;line-height:1.2!important}
+main h3{font-weight:600!important}
+p{text-wrap:pretty}
+a{color:var(--rd-acc);text-underline-offset:2px}
+table{font-variant-numeric:tabular-nums}
+th{color:var(--rd-mute)}
+button,input,select,textarea{font-family:var(--rd-sans)}
+button{transition:transform 160ms var(--rd-ease),background-color 150ms ease,border-color 150ms ease,color 150ms ease}
+button:active:not(:disabled){transform:scale(.97)}
+:focus-visible{outline:2px solid var(--rd-acc);outline-offset:2px}
+::selection{background:var(--rd-acc-t)}
+mark{background:var(--rd-watch-t);color:inherit}
+footer{color:var(--rd-mute)!important;border-color:var(--rd-line)!important}
+@media (hover:none){button:hover{border-color:var(--rd-line)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-property:opacity,color,background-color,border-color!important;animation:none!important}button:active{transform:none}}
