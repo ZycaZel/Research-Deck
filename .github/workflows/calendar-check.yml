@@ -1,0 +1,32 @@
+# One-off check (run by hand): which economic-calendar sources the site's jobs can reach, and what they return.
+name: calendar-check
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Try sources
+        run: |
+          cat > check.mjs <<'JS'
+          const UA = { 'user-agent': 'Mozilla/5.0 (research-deck calendar check)' };
+          async function tryIt(name, url, show) {
+            try {
+              const r = await fetch(url, { headers: UA }); const t = await r.text();
+              console.log(`\n=== ${name}: HTTP ${r.status}, ${t.length} bytes`);
+              if (r.ok) console.log(show ? show(t) : t.slice(0, 400));
+            } catch (e) { console.log(`\n=== ${name}: FAILED ${e.message}`); }
+          }
+          await tryIt('Forex Factory feed (this week)', 'https://nfs.faireconomy.media/ff_calendar_thisweek.json', (t) => {
+            const j = JSON.parse(t); const us = j.filter((e) => e.country === 'USD' && e.impact === 'High');
+            return `${j.length} events; keys: ${Object.keys(j[0] || {}).join(', ')}\nUSD high-impact:\n` + us.map((e) => `${e.date} | ${e.title} | forecast ${e.forecast} | previous ${e.previous}${e.actual !== undefined ? ' | actual ' + e.actual : ''}`).join('\n');
+          });
+          await tryIt('Forex Factory feed (next week)', 'https://nfs.faireconomy.media/ff_calendar_nextweek.json', (t) => { const j = JSON.parse(t); return `${j.length} events; USD high: ` + j.filter((e) => e.country === 'USD' && e.impact === 'High').map((e) => e.title + ' ' + e.date.slice(0, 10)).join(', '); });
+          await tryIt('BLS API (CPI and PPI history, no key)', 'https://api.bls.gov/publicAPI/v1/timeseries/data/CUSR0000SA0', (t) => { const j = JSON.parse(t); const d = j.Results?.series?.[0]?.data || []; return `status ${j.status}; ${d.length} months; latest ` + d.slice(0, 3).map((x) => `${x.year}-${x.period} ${x.value}`).join(', '); });
+          await tryIt('BLS release schedule (CPI)', 'https://www.bls.gov/schedule/news_release/cpi.htm', (t) => t.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').match(/Reference Month.{0,400}/)?.[0] || t.slice(0, 200));
+          await tryIt('Fed FOMC calendar', 'https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm', (t) => (t.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').match(/2027 FOMC Meetings.{0,300}/) || t.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').match(/2026 FOMC Meetings.{0,300}/) || [''])[0]);
+          JS
+          node check.mjs
