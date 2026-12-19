@@ -19,3 +19,5 @@ if [ "${SKIP_PRICES:-}" != "1" ]; then
   node scripts/fetch-prices.mjs _site/data/prices || echo "Price refresh failed; keeping saved prices."
 fi
 node scripts/latest-prices.mjs _site/data
+# Trend suite state and signals for every stock (reports/suite.html), from the prices just saved
+node scripts/suite-signals.mjs _site/data || echo "Trend suite signals failed; keeping the saved file."

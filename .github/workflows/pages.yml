@@ -33,10 +33,11 @@ jobs:
           # Small summary (last close per ticker) that ZycaScan's research alerts read from the repo.
           node scripts/latest-prices.mjs data
           node scripts/signals.mjs data || echo "Signals failed."
-          if [ -n "$(git status --porcelain data/prices data/latest-prices.json data/signals.json)" ]; then
+          node scripts/suite-signals.mjs data || echo "Trend suite signals failed."
+          if [ -n "$(git status --porcelain data/prices data/latest-prices.json data/signals.json data/suite.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/prices data/latest-prices.json data/signals.json
+            git add data/prices data/latest-prices.json data/signals.json data/suite.json
             git commit -m "Update prices $(date -u +%Y-%m-%d)"
             git pull --rebase --autostash origin main
             git push origin HEAD:main
