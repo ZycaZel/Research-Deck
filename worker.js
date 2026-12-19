@@ -42,6 +42,18 @@ async function dispatch(env, job) {
 }
 
 // Latest prices for many stocks at once (public, for the heatmap; cached 60 seconds, open to other origins).
+// VIX alert steps. state.side: 'calm' (under 25, or back under 23 after a spike), 'high' (over 25), 'extreme' (over 30).
+// A spike alerts once on the way up through 25 and again through 30; the all-clear comes under 23, so a VIX
+// wobbling around 25 does not send an alert every few minutes.
+function vixStep(prev, v, prevClose, now) {
+  const side = prev?.side || 'calm', f = (x) => x.toFixed(1), was = prevClose > 0 ? ` (${f(prevClose)} at yesterday's close)` : '';
+  const ev = (title, body) => ({ kind: 'fear', sym: 'VIX', title, body, url: '/#markets', tag: 'vix' + now });
+  if (v > 30 && side !== 'extreme') return { state: { side: 'extreme', at: now, peak: Math.max(v, prev?.peak || 0) }, event: ev(`VIX above 30: high fear`, `The VIX is at ${f(v)}${was}. Readings this high came with the sharpest sell-offs of recent years; swings can be big both ways. Check the market weather and your stops. Rule-based alert, not a recommendation.`) };
+  if (v > 25 && side === 'calm') return { state: { side: 'high', at: now, peak: v }, event: ev(`VIX above 25: fear is rising`, `The VIX is at ${f(v)}${was}. Above 25, markets have tended to be choppy and many buy setups fail. Check the market weather and your position sizes. Rule-based alert, not a recommendation.`) };
+  if (v < 23 && side !== 'calm') return { state: { side: 'calm', at: now }, event: ev(`VIX back under 23: fear easing`, `The VIX is at ${f(v)}, down from a peak of ${f(prev?.peak || v)}. Rule-based alert, not a recommendation.`) };
+  return { state: { ...(prev || { side: 'calm', at: now }), side, peak: side === 'calm' ? undefined : Math.max(v, prev?.peak || 0) } };
+}
+
 async function quotes(url, ctx) {
   const syms = [...new Set((url.searchParams.get('syms') || '').toUpperCase().split(',').map((x) => x.trim()).filter((x) => /^\^?[A-Z0-9][A-Z0-9.\-=]{0,14}$/.test(x)))].sort().slice(0, 200);
   const hdr = { 'content-type': 'application/json', 'cache-control': 'public, max-age=60', 'access-control-allow-origin': '*' };
@@ -176,7 +188,7 @@ export class Store extends DurableObject {
   }
   get(k, d = null) { const r = this.sql.exec('SELECT v FROM kv WHERE k=?', k).toArray()[0]; return r ? JSON.parse(r.v) : d; }
   put(k, v) { this.sql.exec('INSERT INTO kv (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', k, JSON.stringify(v)); }
-  settings() { const s = { discord: '', account: null, movePct: 5, ...this.get('settings', {}) }; s.push = { drawings: true, plans: true, breakouts: true, moves: true, fair: true, brief: true, signals: true, zones: true, earnings: true, insiders: true, ...(s.push || {}) }; return s; }
+  settings() { const s = { discord: '', account: null, movePct: 5, ...this.get('settings', {}) }; s.push = { drawings: true, plans: true, breakouts: true, moves: true, fair: true, brief: true, signals: true, zones: true, earnings: true, insiders: true, fear: true, ...(s.push || {}) }; return s; }
 
   async vapid() {
     let v = this.get('vapid');
@@ -269,7 +281,7 @@ export class Store extends DurableObject {
         if (d && !/^https:\/\/(discord\.com|discordapp\.com|ptb\.discord\.com|canary\.discord\.com)\/api\/webhooks\/\d+\/[\w-]+$/.test(d)) return json({ error: 'That is not a Discord webhook link (it starts with https://discord.com/api/webhooks/).' }, 400);
         st.discord = d;
       }
-      if (body.push && typeof body.push === 'object') for (const k of ['drawings', 'plans', 'breakouts', 'moves', 'fair', 'brief', 'signals', 'zones', 'earnings', 'insiders']) if (k in body.push) st.push[k] = !!body.push[k];
+      if (body.push && typeof body.push === 'object') for (const k of ['drawings', 'plans', 'breakouts', 'moves', 'fair', 'brief', 'signals', 'zones', 'earnings', 'insiders', 'fear']) if (k in body.push) st.push[k] = !!body.push[k];
       if (body.movePct !== undefined) st.movePct = Math.min(Math.max(+body.movePct || 5, 2), 30);
       if (body.account !== undefined) st.account = body.account && typeof body.account === 'object' ? { size: +body.account.size || null, ccy: body.account.ccy === 'THB' ? 'THB' : 'USD', risk: Math.min(Math.max(+body.account.risk || 1, 0.1), 10) } : null;
       this.put('settings', st);
@@ -540,6 +552,11 @@ export class Store extends DurableObject {
         cross('pz:' + r.sym + ':' + z.lo.toFixed(2), inz ? 'in' : 'out', inz ? { kind: 'zones', sym: r.sym, title: `${r.sym} reached its ${kind} zone ${rng}`, body: `Now ${fmt(q.price)}. Pivot levels meet here: ${z.lab}.`, url: '/#' + r.sym, tag: 'pz' + r.sym } : null);
       }
     }
+    // fear gauge: the VIX rises above 25, then above 30; an all-clear once it falls back under 23
+    try {
+      const vq = (await this.spark(['^VIX']))['^VIX'];
+      if (vq?.price > 0) { const r = vixStep(state.vix, vq.price, vq.prev, now); state.vix = r.state; if (r.event) events.push(r.event); }
+    } catch (e) { console.log('vix: ' + e.message); }
     // insider buying in Research Deck stocks, from ZycaAlgo's daily scan of SEC Form 4 filings (once per new scan)
     if (this.settings().push.insiders !== false) {
       try {
