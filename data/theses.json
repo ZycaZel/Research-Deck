@@ -1,12 +1,12 @@
 {
-"asof": "2026-12-17",
+"asof": "2026-12-19",
 "theses": {
 "IAM": {
 "name": "Iambic Therapeutics, Inc.",
 "title": "AI drug design with the fastest lab loop (\"the checker\")",
 "since": "2026-12-15",
-"price_then": 21.09,
-"price_then_date": "2026-12-14",
+"price_then": 18.52,
+"price_then_date": "2026-12-15",
 "notes": [
 {
 "id": "iam-the-checker-thesis",
@@ -314,8 +314,8 @@
 "name": "Quantum Corporation",
 "title": "Air-gapped tape as quantum-safe storage",
 "since": "2026-12-16",
-"price_then": 15.28,
-"price_then_date": "2026-12-14",
+"price_then": 15.94,
+"price_then_date": "2026-12-16",
 "notes": [
 {
 "id": "qmco-quantum-safe-tape-thesis",
@@ -400,8 +400,8 @@
 "name": "New Era Energy & Digital, Inc.",
 "title": "Powered land in the Permian",
 "since": "2026-12-16",
-"price_then": 4.36,
-"price_then_date": "2026-12-14",
+"price_then": 4.67,
+"price_then_date": "2026-12-16",
 "notes": [
 {
 "id": "nuai-powered-land-thesis",
@@ -450,8 +450,8 @@
 "name": "Velo3D, Inc.",
 "title": "Printing the metal parts behind rockets and defense",
 "since": "2026-12-17",
-"price_then": 2.73,
-"price_then_date": "2026-12-14",
+"price_then": 2.71,
+"price_then_date": "2026-12-17",
 "notes": [
 {
 "id": "velo-printed-parts-thesis",
@@ -499,6 +499,67 @@
 "status": "open",
 "detail": "Now expected in 2028, pushed out from 2H 2026.",
 "when": "2028",
+"src": ""
+}
+]
+},
+"BB": {
+"name": "BlackBerry Limited",
+"title": "QNX's operating leverage: old design wins paying royalties",
+"since": "2026-12-19",
+"price_then": 12.72,
+"price_then_date": "2026-12-18",
+"notes": [
+{
+"id": "bb-qnx-operating-leverage-thesis",
+"title": "BlackBerry: QNX's operating leverage finally shows up (Dec 2026)"
+},
+{
+"id": "bb-q3-fy27-earnings",
+"title": "BlackBerry Q3 FY2027: QNX drives a clear beat and a higher full-year outlook (Dec 2026)"
+}
+],
+"checks": [
+{
+"what": "QNX growth turns into profit",
+"status": "confirmed",
+"detail": "Q3 FY27: QNX revenue +35% to $92.7M; adjusted EBITDA +146% to $40.3M (43% margin).",
+"when": "2026-12-17",
+"src": ""
+},
+{
+"what": "Full-year outlook keeps rising",
+"status": "confirmed",
+"detail": "Raised for a third straight quarter: revenue $635-643M, adjusted EBITDA $171-179M; QNX $330-334M.",
+"when": "2026-12-17",
+"src": ""
+},
+{
+"what": "Royalty backlog converts to revenue",
+"status": "on track",
+"detail": "$1.2B+ royalty backlog (company figure at the end of Q2); watch QNX growth in Q4.",
+"when": "2027-04",
+"src": ""
+},
+{
+"what": "QNX grows outside cars (factory automation, robots)",
+"status": "open",
+"detail": "Largest GEM order of Q3 came from a major industrial automation company (management comment); GEM is about 20% of QNX.",
+"when": "2027",
+"src": ""
+},
+{
+"what": "Post-quantum security brings real revenue",
+"status": "open",
+"detail": "First comments on the Q3 call: more interest, few details.",
+"when": "2027",
+"src": ""
+},
+{
+"what": "Secure Communications stabilises",
+"status": "open",
+"detail": "Revenue -9% in Q3 FY27.",
+"when": "2027-04",
 "src": ""
 }
 ]
