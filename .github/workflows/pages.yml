@@ -37,10 +37,11 @@ jobs:
           node scripts/rules.mjs data || echo "Rule scoreboard failed."
           node scripts/patterns.mjs data || echo "Pattern checker failed."
           node scripts/insiders.mjs data || echo "Insider data failed."
-          if [ -n "$(git status --porcelain data/prices data/latest-prices.json data/signals.json data/suite.json data/rules.json data/insiders.json data/markets-now.json data/drivers.json data/patterns.json)" ]; then
+          node scripts/calendar.mjs data || echo "Calendar failed."
+          if [ -n "$(git status --porcelain data/prices data/latest-prices.json data/signals.json data/suite.json data/rules.json data/insiders.json data/markets-now.json data/drivers.json data/patterns.json data/calendar.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/prices data/latest-prices.json data/signals.json data/suite.json data/rules.json data/insiders.json data/markets-now.json data/drivers.json data/patterns.json
+            git add data/prices data/latest-prices.json data/signals.json data/suite.json data/rules.json data/insiders.json data/markets-now.json data/drivers.json data/patterns.json data/calendar.json
             git commit -m "Update prices $(date -u +%Y-%m-%d)"
             git pull --rebase --autostash origin main
             git push origin HEAD:main

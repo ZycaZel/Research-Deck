@@ -1,0 +1,34 @@
+# Economic calendar (scripts/calendar.mjs -> data/calendar.json): this week's events, actual US results and
+# Fed meeting dates. The saved commit triggers the site build, so both sites show it.
+name: calendar
+on:
+  schedule:
+    - cron: '50 13 * * 1-5'   # weekdays, 20 minutes after the 8:30 am New York releases (winter time; summer is earlier)
+    - cron: '7 23 * * 0'      # Sunday night UTC = Monday morning in Bangkok: the new week's list
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: calendar
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Refresh the calendar and save it
+        run: |
+          node scripts/calendar.mjs data
+          if [ -n "$(git status --porcelain data/calendar.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/calendar.json
+            git commit -m "Update economic calendar $(date -u +%Y-%m-%d)"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          else
+            echo "Calendar unchanged."
+          fi
