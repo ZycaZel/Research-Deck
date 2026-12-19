@@ -42,7 +42,7 @@ const server = http.createServer((req, res) => {
   const reports = fs.readdirSync(path.join(ROOT, 'reports')).filter((f) => f.endsWith('.html'));
   const pages = [
     ['/', 'home', '#view'], ['/#VRT', 'ticker VRT', '#fvbox'], ['/#MOG-A', 'ticker MOG-A', '#fvbox'], ['/#QMCO', 'ticker QMCO', '#fvbox'],
-    ['/#n-' + note.id, 'note', '#view'],
+    ['/#n-' + note.id, 'note', '#view'], ['/#markets', 'markets', '#mkGroups'], ['/#NQ-F', 'market NQ-F', '#cbox'],
     ...reports.map((f) => ['/reports/' + f, 'report ' + f, 'main, body']),
   ];
   const browser = await chromium.launch();

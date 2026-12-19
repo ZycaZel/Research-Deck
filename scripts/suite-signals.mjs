@@ -10,6 +10,7 @@ const ctx = { window: {}, localStorage: { getItem: () => null, setItem: () => {}
 vm.createContext(ctx);
 vm.runInContext(await readFile(new URL('../lib/ind.js', import.meta.url), 'utf8'), ctx);
 vm.runInContext(await readFile(new URL('../lib/pivots.js', import.meta.url), 'utf8'), ctx);
+vm.runInContext(await readFile(new URL('../lib/gate.js', import.meta.url), 'utf8'), ctx);
 const calc = ctx.window.RDInd.suiteCalc, piv = ctx.window.RDPiv.calc;
 // broad groups for the heatmap, from each stock's sector label (first match wins)
 const GROUPS = [
@@ -71,3 +72,29 @@ rows.sort((a, b) => a.sym.localeCompare(b.sym));
 await writeFile(`${dir}/suite.json`, JSON.stringify({ asof: new Date().toISOString(), date, look: LOOK, rows }));
 const today = rows.filter((x) => x.events.some((e) => e.back === 0 && e.date === date));
 console.log(`suite.json: ${rows.length} stocks, data to ${date}; signals on the latest close: ${today.map((x) => x.sym + ':' + x.events.filter((e) => e.back === 0).map((e) => e.type).join('+')).join(' ') || 'none'}`);
+
+// Markets tab (lib/markets.js): futures, indexes, metals, crypto, rates and currencies. A small snapshot
+// per market so the Markets page loads fast: last close, change, Trend suite and Trend gate state, latest
+// signal and a 60-day sparkline.
+try {
+  vm.runInContext(await readFile(new URL('../lib/markets.js', import.meta.url), 'utf8'), ctx);
+  const MK = ctx.window.RDMk.LIST;
+  const gateOf = ctx.window.RDGate.compute, out = [];
+  for (const m of MK) {
+    let p; try { p = JSON.parse(await readFile(`${dir}/prices/${m.id}.json`, 'utf8')); } catch { continue; }
+    if (!p?.c?.length || p.c.length < 60) continue;
+    const n = p.c.length, i = n - 1, r = calc(p), r2 = (x) => (x == null ? null : +x.toFixed(x >= 100 ? 2 : x >= 1 ? 3 : 5));
+    let g = 0; try { const G = gateOf({ ...p, v: p.v || p.c.map(() => 0) }); g = G.gate[i]; } catch {}
+    const ev = [];
+    const add = (arr, type) => { for (const k of arr) if (k > i - LOOK) ev.push({ type, date: p.d[k], back: i - k }); };
+    add(r.buy, 'buy'); add(r.sell, 'sell'); add(r.tbuy, 'tup'); add(r.tsell, 'tdown');
+    ev.sort((a, b) => a.back - b.back);
+    const back = (k) => (n > k ? +(p.c[i] / p.c[i - k] - 1).toFixed(4) : null);
+    const yi = p.d.findIndex((d) => d.slice(0, 4) === p.d[i].slice(0, 4));
+    out.push({ id: m.id, y: m.y, date: p.d[i], price: r2(p.c[i]), prev: r2(p.c[i - 1]), chg: back(1), w1: back(5), m1: back(21), ytd: yi > 0 ? +(p.c[i] / p.c[yi - 1] - 1).toFixed(4) : null,
+      state: r.state[i], mom: r.mom[i] == null ? null : +r.mom[i].toFixed(1), trd: r.trd[i] == null ? null : +r.trd[i].toFixed(1),
+      ribbon: r2(r.e1[i]), ext: r.ext.includes(i), gate: g, last: ev[0] || null, spark: p.c.slice(-60).map((x) => r2(x)) });
+  }
+  await writeFile(`${dir}/markets-now.json`, JSON.stringify({ asof: new Date().toISOString(), rows: out }));
+  console.log(`markets-now.json: ${out.length} markets`);
+} catch (e) { console.warn('markets snapshot failed', e.message); }

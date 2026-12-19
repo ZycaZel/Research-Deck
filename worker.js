@@ -43,7 +43,7 @@ async function dispatch(env, job) {
 
 // Latest prices for many stocks at once (public, for the heatmap; cached 60 seconds, open to other origins).
 async function quotes(url, ctx) {
-  const syms = [...new Set((url.searchParams.get('syms') || '').toUpperCase().split(',').map((x) => x.trim()).filter((x) => /^[A-Z0-9][A-Z0-9.\-=^]{0,14}$/.test(x)))].sort().slice(0, 200);
+  const syms = [...new Set((url.searchParams.get('syms') || '').toUpperCase().split(',').map((x) => x.trim()).filter((x) => /^\^?[A-Z0-9][A-Z0-9.\-=]{0,14}$/.test(x)))].sort().slice(0, 200);
   const hdr = { 'content-type': 'application/json', 'cache-control': 'public, max-age=60', 'access-control-allow-origin': '*' };
   if (!syms.length) return new Response(JSON.stringify({ error: 'No tickers.' }), { status: 400, headers: hdr });
   const key = new Request('https://quotes.cache/' + encodeURIComponent(syms.join(','))), cache = caches.default;
@@ -68,7 +68,7 @@ async function quotes(url, ctx) {
 // Today's candle for one stock (public, cached 30 seconds so many viewers cost one Yahoo request).
 async function live(url, ctx) {
   const sym = (url.searchParams.get('sym') || '').toUpperCase();
-  if (!/^[A-Z0-9][A-Z0-9.\-=^]{0,14}$/.test(sym)) return json({ error: 'Bad ticker.' }, 400);
+  if (!/^\^?[A-Z0-9][A-Z0-9.\-=]{0,14}$/.test(sym)) return json({ error: 'Bad ticker.' }, 400);
   const key = new Request('https://live.cache/' + sym), cache = caches.default;
   const hit = await cache.match(key); if (hit) return hit;
   let out = { sym, ok: false };
@@ -93,7 +93,7 @@ async function live(url, ctx) {
 // Intraday candles for the 1D (5-minute) and 5D (15-minute) chart views, cached 60 seconds.
 async function intraday(url, ctx) {
   const sym = (url.searchParams.get('sym') || '').toUpperCase(), IV = { '5m': ['5m', '5d'], '15m': ['15m', '1mo'], '1h': ['60m', '3mo'] }, r = IV[url.searchParams.get('iv')] ? url.searchParams.get('iv') : '5m', [yi, yr] = IV[r];
-  if (!/^[A-Z0-9][A-Z0-9.\-=^]{0,14}$/.test(sym)) return json({ error: 'Bad ticker.' }, 400);
+  if (!/^\^?[A-Z0-9][A-Z0-9.\-=]{0,14}$/.test(sym)) return json({ error: 'Bad ticker.' }, 400);
   const key = new Request(`https://intraday.cache/${sym}/${r}`), cache = caches.default;
   const hit = await cache.match(key); if (hit) return hit;
   let out = { sym, ok: false };
@@ -142,7 +142,7 @@ function json(data, status = 200) {
   return new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
 }
 const sha256 = async (s) => b64u(await crypto.subtle.digest('SHA-256', te.encode(s)));
-const SYM = /^[A-Z0-9][A-Z0-9.\-=^]{0,14}$/;
+const SYM = /^\^?[A-Z0-9][A-Z0-9.\-=]{0,14}$/;
 const fmt = (p) => '$' + (Math.abs(p) >= 1 ? p.toFixed(2) : p.toPrecision(3));
 
 // NYSE trading days: weekdays minus exchange holidays (2025-2028).

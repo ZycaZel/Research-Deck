@@ -37,8 +37,21 @@ export async function getPrices(symbol, range = '5y') {
       rows.set(day(per.start), [o, h, l, c, q.volume?.[k] || m.regularMarketVolume || 0]);
     }
   }
+  // Crypto trades around the clock and the source sometimes leaves a whole past day without prices: fill
+  // that day from its neighbours (open = previous close, close = next day's open), never today's bar.
+  if (/-USD$/.test(sym)) {
+    x.timestamp.forEach((t, i) => {
+      const k = day(t); if (rows.has(k) || i === 0 || i >= x.timestamp.length - 1) return;
+      const pc = q.close[i - 1], no = q.open[i + 1]; if (!(pc > 0) || !(no > 0)) return;
+      const o = q.open[i] ?? pc, c = q.close[i] ?? no;
+      rows.set(k, [o, Math.max(q.high[i] ?? 0, o, c), Math.min(q.low[i] ?? Infinity, o, c), c, q.volume?.[i] || 0]);
+    });
+  }
   // Today's bar is not a close until the regular session ends: leave it out while the market is open.
-  if (per && Date.now() / 1000 < per.end + 120) rows.delete(day(per.start));
+  // Futures (=F) report a trading day that runs to midnight, but they settle in the afternoon: once no
+  // price has come for 30 minutes after the settlement the bar counts as closed.
+  const futuresDone = /=F$/.test(sym) && m.regularMarketTime && Date.now() / 1000 - m.regularMarketTime > 1800 && day(m.regularMarketTime) === day(per?.start ?? 0);
+  if (per && Date.now() / 1000 < per.end + 120 && !futuresDone) rows.delete(day(per.start));
   const d = [...rows.keys()].sort().slice(-1500);
   if (d.length < 2) throw new PriceError('Not enough price data', 404);
 
