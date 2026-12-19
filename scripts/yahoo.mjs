@@ -19,8 +19,11 @@ export async function getPrices(symbol, range = '5y') {
   const q = x?.indicators?.quote?.[0];
   if (!x?.timestamp || !q) throw new PriceError('No price data for this symbol', 404);
 
-  const off = x.meta?.gmtoffset || 0;
-  const day = (t) => new Date((t + off) * 1000).toISOString().slice(0, 10);
+  // each bar's date in the exchange's own time zone (a fixed offset would put summer bars of futures and
+  // currencies, stamped at local midnight, on the day before)
+  const off = x.meta?.gmtoffset || 0, tz = x.meta?.exchangeTimezoneName;
+  let fmtDay = null; try { if (tz) fmtDay = new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }); } catch {}
+  const day = (t) => (fmtDay ? fmtDay.format(new Date(t * 1000)) : new Date((t + off) * 1000).toISOString().slice(0, 10));
   const rows = new Map();
   x.timestamp.forEach((t, i) => {
     const o = q.open[i], h = q.high[i], l = q.low[i], c = q.close[i];
@@ -52,6 +55,14 @@ export async function getPrices(symbol, range = '5y') {
   // price has come for 30 minutes after the settlement the bar counts as closed.
   const futuresDone = /=F$/.test(sym) && m.regularMarketTime && Date.now() / 1000 - m.regularMarketTime > 1800 && day(m.regularMarketTime) === day(per?.start ?? 0);
   if (per && Date.now() / 1000 < per.end + 120 && !futuresDone) rows.delete(day(per.start));
+  // the long range's last bar can hold a stale close (seen on futures): once that day's trading is over, its
+  // close is the final quoted price
+  if (m.regularMarketPrice > 0 && m.regularMarketTime && rows.has(day(m.regularMarketTime)) && (!per || Date.now() / 1000 >= per.end + 120 || futuresDone)) {
+    const k = day(m.regularMarketTime), r = rows.get(k), c = m.regularMarketPrice;
+    if (k === [...rows.keys()].sort().at(-1) && Math.abs(c / r[3] - 1) > 1e-6) rows.set(k, [r[0], Math.max(r[1], c), Math.min(r[2], c), c, r[4]]);
+  }
+  // only crypto trades at weekends: a Saturday or Sunday bar anywhere else is a stray quote
+  if (!/-USD$/.test(sym)) for (const k of [...rows.keys()]) { const w = new Date(k + 'T12:00:00Z').getUTCDay(); if (w === 0 || w === 6) rows.delete(k); }
   const d = [...rows.keys()].sort().slice(-1500);
   if (d.length < 2) throw new PriceError('Not enough price data', 404);
 

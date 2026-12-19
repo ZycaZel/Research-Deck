@@ -38,13 +38,15 @@ function zonesOf(p) {
   const z = (g) => (g ? { lo: +g.lo.toFixed(4), hi: +g.hi.toFixed(4), lab: g.items.map((x) => ({ y: 'Annual', m: 'Monthly', w: 'Weekly' }[x.t] + ' ' + x.nm)).join(' · ') } : null);
   return { zres: z(S.res), zsup: z(S.sup), zat: z(S.at) };
 }
-const rows = [], dates = {};
+const rows = [], dates = {}, BR = {}, CL = {};   // BR: per date [above the 50-day line, stocks]; CL: closes for the drivers
 for (const f of await readdir(`${dir}/prices`)) {
   const sym = f.replace(/\.json$/, '');
   if (!scores[sym]) continue;   // only Research Deck stocks
   let p; try { p = JSON.parse(await readFile(`${dir}/prices/${f}`, 'utf8')); } catch { continue; }
   if (!p?.c?.length || p.c.length < 80) continue;
   const n = p.c.length, r = calc(p), i = n - 1, r2 = (x) => (x == null ? null : +x.toFixed(x >= 100 ? 2 : x >= 1 ? 3 : 4));
+  for (let k = Math.max(0, n - 90); k < n; k++) { const b = (BR[p.d[k]] ||= [0, 0]); if (r.e3[k] != null) { b[1]++; if (p.c[k] > r.e3[k]) b[0]++; } }
+  CL[sym] = p;
   dates[p.d[i]] = (dates[p.d[i]] || 0) + 1;
   const ev = [];
   const add = (arr, type) => { for (const k of arr) if (k > i - LOOK) ev.push({ type, date: p.d[k], price: r2(p.c[k]), back: i - k }); };
@@ -95,6 +97,58 @@ try {
       state: r.state[i], mom: r.mom[i] == null ? null : +r.mom[i].toFixed(1), trd: r.trd[i] == null ? null : +r.trd[i].toFixed(1),
       ribbon: r2(r.e1[i]), ext: r.ext.includes(i), gate: g, last: ev[0] || null, spark: p.c.slice(-60).map((x) => r2(x)) });
   }
-  await writeFile(`${dir}/markets-now.json`, JSON.stringify({ asof: new Date().toISOString(), rows: out }));
+  // Market weather: four daily readings, each +1 (helps buyers), 0 or -1 (hurts them)
+  //   S&P 500 and Nasdaq 100 (SPY, QQQ): above the 50-day line with the Trend gate long = +1; below with it short = -1
+  //   VIX: under 18 = +1 (calm); over 25 = -1 (fear)
+  //   breadth: share of Research Deck stocks above their 50-day line; over 60% = +1, under 40% = -1
+  // total +2 or more = green, -2 or less = red, otherwise yellow
+  const load = async (id) => { try { return JSON.parse(await readFile(`${dir}/prices/${id}.json`, 'utf8')); } catch { return null; } };
+  const trendBy = (p) => {
+    const m = new Map(); if (!p || p.c.length < 60) return m;
+    const r = calc(p); let g = []; try { g = gateOf({ ...p, v: p.v || p.c.map(() => 0) }).gate; } catch {}
+    p.d.forEach((d, i) => { if (r.e3[i] == null) return; const up = p.c[i] > r.e3[i]; m.set(d, { s: up && g[i] === 1 ? 1 : !up && g[i] === -1 ? -1 : 0, up, g: g[i] ?? 0, c: p.c[i] }); });
+    return m;
+  };
+  const SP = trendBy(await load('SPY')), QQ = trendBy(await load('QQQ')), VX = new Map(), vp = await load('VIX');
+  if (vp) vp.d.forEach((d, i) => VX.set(d, vp.c[i]));
+  const days = [...SP.keys()].slice(-60), hist = [];
+  for (const d of days) {
+    const sp = SP.get(d), qq = QQ.get(d), vx = VX.get(d), b = BR[d], br = b && b[1] >= 50 ? b[0] / b[1] : null;
+    const parts = {
+      spy: sp ? sp.s : 0, qqq: qq ? qq.s : 0,
+      vix: vx == null ? 0 : vx < 18 ? 1 : vx > 25 ? -1 : 0,
+      br: br == null ? 0 : br > 0.6 ? 1 : br < 0.4 ? -1 : 0,
+    };
+    const score = parts.spy + parts.qqq + parts.vix + parts.br;
+    hist.push({ d, score, light: score >= 2 ? 'green' : score <= -2 ? 'red' : 'yellow', parts, vix: vx ?? null, br: br == null ? null : +br.toFixed(3),
+      spy: sp ? { up: sp.up, g: sp.g } : null, qqq: qq ? { up: qq.up, g: qq.g } : null });
+  }
+  const wx = hist.at(-1) || null;
+  if (wx) { let k = hist.length - 1; while (k > 0 && hist[k - 1].light === wx.light) k--; wx.since = hist[k].d; wx.days = hist.length - k; }
+  await writeFile(`${dir}/markets-now.json`, JSON.stringify({ asof: new Date().toISOString(), rows: out, weather: wx, wxh: hist.map((h) => [h.d, h.light, h.score]) }));
+  console.log(`market weather: ${wx ? wx.light + ' (' + wx.score + ') since ' + wx.since : 'n/a'}`);
+
+  // What moves each stock: correlation of daily moves over the past year with the S&P 500, Nasdaq 100,
+  // Bitcoin, oil, gold and the 10-year yield, and beta to the S&P 500 (how far it moves when the index moves 1%)
+  const F = [['spy', 'SPY'], ['qqq', 'QQQ'], ['btc', 'BTC-USD'], ['oil', 'CL-F'], ['gold', 'GC-F'], ['tnx', 'TNX']];
+  const fmap = {};
+  for (const [k, id] of F) { const p = await load(id); if (p) fmap[k] = new Map(p.d.map((d, i) => [d, p.c[i]])); }
+  const corr = (a, b) => { const n = a.length, ma = a.reduce((x, y) => x + y, 0) / n, mb = b.reduce((x, y) => x + y, 0) / n; let sab = 0, saa = 0, sbb = 0; for (let i = 0; i < n; i++) { const x = a[i] - ma, y = b[i] - mb; sab += x * y; saa += x * x; sbb += y * y; } return saa && sbb ? { c: sab / Math.sqrt(saa * sbb), beta: sab / sbb } : null; };
+  const drv = {};
+  for (const [sym, p] of Object.entries(CL)) {
+    const o = {}; let nn = 0;
+    const start = Math.max(1, p.c.length - 252);
+    for (const [k] of F) {
+      const m = fmap[k]; if (!m) continue;
+      const a = [], b = [];
+      for (let i = start; i < p.c.length; i++) { const f0 = m.get(p.d[i - 1]), f1 = m.get(p.d[i]); if (f0 > 0 && f1 > 0 && p.c[i - 1] > 0) { a.push(p.c[i] / p.c[i - 1] - 1); b.push(f1 / f0 - 1); } }
+      if (a.length < 120) continue;
+      const r = corr(a, b); if (!r) continue;
+      o[k] = +r.c.toFixed(2); if (k === 'spy') o.beta = +r.beta.toFixed(2); nn = Math.max(nn, a.length);
+    }
+    if (nn) drv[sym] = { n: nn, ...o };
+  }
+  await writeFile(`${dir}/drivers.json`, JSON.stringify({ asof: new Date().toISOString(), rows: drv }));
+  console.log(`drivers.json: ${Object.keys(drv).length} stocks`);
   console.log(`markets-now.json: ${out.length} markets`);
 } catch (e) { console.warn('markets snapshot failed', e.message); }

@@ -25,12 +25,14 @@ try {
 // Markets tab (lib/markets.js): futures, indexes, metals, crypto, rates. Saved under a clean id
 // (ES-F) and fetched with the price source's own symbol (ES=F).
 const ysym = new Map();
+let SYN = [];
 try {
   const ctx = { window: {} };
   vm.runInNewContext(await readFile(new URL('../lib/markets.js', import.meta.url), 'utf8'), ctx);
   for (const m of ctx.window.RDMk.LIST) {
     if (m?.id && m?.y) { list.add(m.id); ysym.set(m.id, m.y); }
   }
+  SYN = ctx.window.RDMk.LIST.filter((m) => m.syn);
 } catch { /* no markets list */ }
 
 await mkdir(out, { recursive: true });
@@ -46,5 +48,15 @@ for (const s of [...list].filter(Boolean).sort()) {
     failed++;
   }
   await new Promise((r) => setTimeout(r, 400));
+}
+// markets worked out from two others (gold in baht = gold futures x USD/THB x k), on the days both have
+for (const m of SYN) {
+  try {
+    const [A, B] = await Promise.all(m.syn.map(async (id) => JSON.parse(await readFile(`${out}/${id}.json`, 'utf8'))));
+    const fx = new Map(B.d.map((d, i) => [d, B.c[i]])), keep = A.d.map((d, i) => (fx.has(d) ? i : -1)).filter((i) => i >= 0);
+    const f = (arr) => keep.map((i) => +(arr[i] * fx.get(A.d[i]) * m.k).toFixed(2));
+    await writeFile(`${out}/${m.id}.json`, JSON.stringify({ sym: m.id, d: keep.map((i) => A.d[i]), o: f(A.o), h: f(A.h), l: f(A.l), c: f(A.c), v: keep.map(() => 0), updated: A.updated, source: 'Worked out from Yahoo Finance prices' }));
+    console.log(`${m.id}: ${keep.length} days worked out from ${m.syn.join(' and ')}`);
+  } catch (e) { console.warn(`${m.id}: kept previous file (${e.message})`); }
 }
 console.log(`Done: ${ok} updated, ${failed} kept as they were.`);
