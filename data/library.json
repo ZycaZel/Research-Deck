@@ -810,6 +810,22 @@
    "updated": "2026-12-19"
   },
   {
+   "id": "BCP-BK",
+   "sym": "BCP.BK",
+   "name": "Bangchak Corporation PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Oil refiner with Bangchak petrol stations across Thailand; it bought Esso Thailand in 2023 and also invests in power and resources.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
+  },
+  {
    "id": "BE",
    "sym": "BE",
    "name": "Bloom Energy Corporation",
@@ -3534,6 +3550,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "RCL-BK",
+   "sym": "RCL.BK",
+   "name": "Regional Container Lines PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Container shipping line across Asia; profits rise and fall with freight rates.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
+  },
+  {
    "id": "RKLB",
    "sym": "RKLB",
    "name": "Rocket Lab Corporation",
@@ -3844,6 +3876,22 @@
    "conviction": 0,
    "target": "",
    "one": "Integrated chicken and pig producer, from feed and farms to processing, with a growing business in Vietnam.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "TOP-BK",
+   "sym": "TOP.BK",
+   "name": "Thai Oil PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Thailand's largest oil refinery (Sriracha), part of the PTT group, also making petrochemicals and power; a big Clean Fuel Project expansion is under way.",
    "bull": [],
    "bear": [],
    "watch": [],
