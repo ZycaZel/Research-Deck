@@ -27,8 +27,17 @@ export async function getPrices(symbol, range = '5y') {
     if ([o, h, l, c].some((v) => v == null) || c <= 0) return;
     rows.set(day(t), [o, Math.max(h, o, c), Math.min(l, o, c), c, q.volume?.[i] || 0]);
   });
+  // Right after the close, long ranges often hold the session's bar without its close (null). Once the
+  // regular session has ended, fill it from the quote summary (regularMarketPrice and the day's range).
+  const per = x.meta?.currentTradingPeriod?.regular, m = x.meta || {};
+  if (per && Date.now() / 1000 >= per.end + 120 && m.regularMarketPrice > 0 && !rows.has(day(per.start))) {
+    const k = x.timestamp.findIndex((t) => day(t) === day(per.start));
+    if (k >= 0) {
+      const c = m.regularMarketPrice, o = q.open[k] ?? c, h = Math.max(q.high[k] ?? 0, m.regularMarketDayHigh ?? 0, o, c), l = Math.min(q.low[k] ?? Infinity, m.regularMarketDayLow ?? Infinity, o, c);
+      rows.set(day(per.start), [o, h, l, c, q.volume?.[k] || m.regularMarketVolume || 0]);
+    }
+  }
   // Today's bar is not a close until the regular session ends: leave it out while the market is open.
-  const per = x.meta?.currentTradingPeriod?.regular;
   if (per && Date.now() / 1000 < per.end + 120) rows.delete(day(per.start));
   const d = [...rows.keys()].sort().slice(-1500);
   if (d.length < 2) throw new PriceError('Not enough price data', 404);
