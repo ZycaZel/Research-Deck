@@ -48,6 +48,22 @@
    "mcap": 886372358.4,
    "note": "egbn-shortlist-2026-12-19",
    "credit": "Zyca"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "NTAP",
+   "name": "NetApp, Inc.",
+   "theme": "Data storage for AI",
+   "one": "A large enterprise data storage company riding AI demand: record quarterly revenue up 35% and all-flash sales up 45%, with a raised outlook, though rising memory chip costs are squeezing gross margins.",
+   "oneTh": "บริษัทระบบจัดเก็บข้อมูลองค์กรรายใหญ่ที่ได้ประโยชน์จากความต้องการ AI รายได้รายไตรมาสสูงสุดเป็นประวัติการณ์ เพิ่มขึ้น 35% ยอดขาย all-flash เพิ่ม 45% และปรับเพิ่มคาดการณ์ทั้งปี แต่ต้นทุนชิปหน่วยความจำที่สูงขึ้นกำลังกดอัตรากำไรขั้นต้น",
+   "why": "NetApp competes with Pure Storage, Quantum and Seagate, which you follow, and ZycaScan flagged a breakout to a 20-day high on Dec 18, 2026. It came two weeks after a record quarter: revenue up 35% with all-flash storage sales up 45%, and a raised full-year outlook.",
+   "whyTh": "NetApp เป็นคู่แข่งของ Pure Storage, Quantum และ Seagate ที่คุณติดตามอยู่ และ ZycaScan พบการทะลุจุดสูงสุดในรอบ 20 วันเมื่อ 18 ธ.ค. 2026 สองสัปดาห์หลังไตรมาสที่ทำสถิติ รายได้เพิ่ม 35% ยอดขายระบบจัดเก็บแบบ all-flash เพิ่ม 45% และปรับเพิ่มคาดการณ์ทั้งปี",
+   "verdict": "Worth a deeper look. Growth has re-accelerated sharply and the valuation is moderate for that growth. The questions to study are how much of the margin squeeze from memory costs can be recovered through pricing, and whether AI-driven demand lasts beyond this year.",
+   "verdictTh": "น่าศึกษาเพิ่มเติม การเติบโตกลับมาเร่งตัวอย่างมาก และมูลค่ายังไม่แพงเมื่อเทียบกับการเติบโต คำถามที่ต้องศึกษาคือ ต้นทุนหน่วยความจำที่กดมาร์จิ้นจะชดเชยด้วยการขึ้นราคาได้มากแค่ไหน และความต้องการจาก AI จะต่อเนื่องเกินปีนี้หรือไม่",
+   "price": 198.07,
+   "mcap": 38821720000.0,
+   "note": "ntap-shortlist-2026-12-18",
+   "credit": "Zyca"
   }
  ]
 }

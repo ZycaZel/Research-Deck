@@ -2742,6 +2742,35 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "NTAP",
+   "sym": "NTAP",
+   "name": "NetApp, Inc.",
+   "sector": "Data storage for AI",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "A large enterprise data storage company riding AI demand: record quarterly revenue up 35% and all-flash sales up 45%, with a raised outlook, though rising memory chip costs are squeezing gross margins.",
+   "bull": [
+    "All-flash storage demand from AI projects (up 45% in Q2 fiscal 2027)",
+    "Cloud storage services through Amazon, Microsoft and Google (up 19%)",
+    "Support and subscription revenue on a large installed base"
+   ],
+   "bear": [
+    "Rising memory chip costs squeezing gross margins (management expects more pressure in Q3)",
+    "A cyclical slowdown after a strong AI buying year",
+    "Competition from Pure Storage, Dell and cloud-native storage"
+   ],
+   "watch": [
+    "Q3 fiscal 2027 results (late February 2027, estimated)",
+    "Product gross margin versus memory chip costs",
+    "All-flash growth and AI deal count"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "shortlist": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
    "id": "NUAI",
    "sym": "NUAI",
    "name": "New Era Energy & Digital, Inc.",
@@ -36429,6 +36458,31 @@
     }
    ],
    "updated": "2026-12-19"
+  },
+  {
+   "id": "ntap-shortlist-2026-12-18",
+   "title": "NetApp, Inc. (NTAP): daily shortlist pick",
+   "date": "2026-12-18",
+   "author": "Pick by Zyca",
+   "source": "https://www.morningstar.com/news/business-wire/20261201100653/netapp-reports-second-quarter-of-fiscal-year-2027-results",
+   "summary": "A large enterprise data storage company riding AI demand: record quarterly revenue up 35% and all-flash sales up 45%, with a raised outlook, though rising memory chip costs are squeezing gross margins.",
+   "summaryTh": "บริษัทระบบจัดเก็บข้อมูลองค์กรรายใหญ่ที่ได้ประโยชน์จากความต้องการ AI รายได้รายไตรมาสสูงสุดเป็นประวัติการณ์ เพิ่มขึ้น 35% ยอดขาย all-flash เพิ่ม 45% และปรับเพิ่มคาดการณ์ทั้งปี แต่ต้นทุนชิปหน่วยความจำที่สูงขึ้นกำลังกดอัตรากำไรขั้นต้น",
+   "body": "Daily shortlist pick by Zyca. Educational, not a recommendation to buy or sell.\n## Why we picked it\nNetApp competes with Pure Storage, Quantum and Seagate, which you follow, and ZycaScan flagged a breakout to a 20-day high on Dec 18, 2026. It came two weeks after a record quarter: revenue up 35% with all-flash storage sales up 45%, and a raised full-year outlook.\n## At a glance (numbers)\n- Price $198.07 (2026-12-18); 52-week range $94.11 to $239.18; 1-year change +77%\n- Market value $38.8B\n- Revenue, last 4 quarters $7.4B\n- Operating margin 26%; free cash flow $1.6B\n- Cash $3.6B; debt $2.5B\n- P/E about 27\n## What it does\nNetApp sells the storage systems that companies use to keep and manage their data: fast all-flash arrays, cheaper hybrid systems, and software that connects that data to the big public clouds (Amazon, Microsoft, Google). AI projects need large amounts of well-organised data close to the computing power, which is why storage demand has picked up.\n## How it makes money\nIt earns money from selling storage hardware with its own software, from multi-year support contracts on the installed base, and from cloud storage services sold through the major cloud providers. Support and subscriptions give it a large stream of recurring revenue.\n## Why investors care\nEvery AI system has to be fed with data, and companies are rebuilding their storage to do it. NetApp signed about 450 AI and data-lake modernisation deals in its fiscal second quarter and launched an AI infrastructure platform, NetApp Novus, so it is one of the established ways to follow AI spending beyond chips.\n## What could go right\nAI and data-lake projects keep lifting all-flash sales, NetApp passes rising memory costs on to customers, cloud revenue keeps growing, and the fiscal 2027 outlook of about $9 billion in revenue is beaten again.\n- All-flash storage demand from AI projects (up 45% in Q2 fiscal 2027)\n- Cloud storage services through Amazon, Microsoft and Google (up 19%)\n- Support and subscription revenue on a large installed base\n## What could go wrong\nMemory chip costs keep rising faster than prices, gross margins fall further, the AI-driven buying wave slows after a strong year, and competition from Pure Storage and Dell limits pricing.\n- Rising memory chip costs squeezing gross margins (management expects more pressure in Q3)\n- A cyclical slowdown after a strong AI buying year\n- Competition from Pure Storage, Dell and cloud-native storage\n## Valuation\nAt about $198 the company is worth about $39 billion, roughly 17 to 18 times its fiscal 2027 adjusted earnings guidance of $11.10 to $11.40 a share. The stock is still about 17% below its 52-week high of about $239, even after the recent breakout.\n## Coming up\n- **2027-02:** Q3 fiscal 2027 results (date estimated from last year's late-February report)\n## Our take\nWorth a deeper look. Growth has re-accelerated sharply and the valuation is moderate for that growth. The questions to study are how much of the margin squeeze from memory costs can be recovered through pricing, and whether AI-driven demand lasts beyond this year.\n## What to watch\n- Q3 fiscal 2027 results (late February 2027, estimated)\n- Product gross margin versus memory chip costs\n- All-flash growth and AI deal count\n## Sources\n- [1] NetApp reports second quarter of fiscal year 2027 results (Business Wire via Morningstar), 2026-12-01: https://www.morningstar.com/news/business-wire/20261201100653/netapp-reports-second-quarter-of-fiscal-year-2027-results\n- [2] NetApp's Q2 earnings beat estimates on strong all-flash demand (Zacks), 2026-12: https://www.zacks.com/stock/news/3038434/netapps-q2-earnings-beat-estimates-on-strong-all-flash-demand\n- [3] Rising AI tide lifting NetApp's flash and hybrid boats (Blocks and Files), 2026-12-02: https://www.blocksandfiles.com/flash/2026/12/02/rising-ai-tide-lifting-netapps-flash-and-hybrid-boats/5313963\n- [4] NetApp braces for further gross margin pressure after record quarter (Webull), 2026-12: https://www.webull.com/news/16023955763848192\n- [5] NetApp Q2 profit rises, raises FY27 outlook (RTTNews), 2026-12: https://www.rttnews.com/3719612/netapp-q2-profit-rises-raises-fy27-outlook.aspx\nNumbers from Yahoo Finance (free, unofficial) on 2026-12-18. Not investment advice.",
+   "bodyTh": "หุ้นคัดเลือกประจำวันโดย Zyca เพื่อการศึกษา ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## ทำไมเราเลือกตัวนี้\nNetApp เป็นคู่แข่งของ Pure Storage, Quantum และ Seagate ที่คุณติดตามอยู่ และ ZycaScan พบการทะลุจุดสูงสุดในรอบ 20 วันเมื่อ 18 ธ.ค. 2026 สองสัปดาห์หลังไตรมาสที่ทำสถิติ รายได้เพิ่ม 35% ยอดขายระบบจัดเก็บแบบ all-flash เพิ่ม 45% และปรับเพิ่มคาดการณ์ทั้งปี\n## ภาพรวม (ตัวเลข)\n- ราคา $198.07 (2026-12-18) ช่วง 52 สัปดาห์ $94.11 ถึง $239.18 เปลี่ยนแปลง 1 ปี +77%\n- มูลค่าตลาด $38.8B\n- รายได้ 4 ไตรมาสล่าสุด $7.4B\n- อัตรากำไรจากการดำเนินงาน 26%; กระแสเงินสดอิสระ $1.6B\n- เงินสด $3.6B; หนี้ $2.5B\n- P/E ประมาณ 27 เท่า\n## บริษัททำอะไร\nNetApp ขายระบบจัดเก็บข้อมูลที่บริษัทต่าง ๆ ใช้เก็บและจัดการข้อมูล ได้แก่ ระบบ all-flash ที่เร็วมาก ระบบไฮบริดที่ถูกกว่า และซอฟต์แวร์ที่เชื่อมข้อมูลเข้ากับคลาวด์รายใหญ่ (Amazon, Microsoft, Google) โครงการ AI ต้องใช้ข้อมูลจำนวนมากที่จัดระเบียบดีและอยู่ใกล้กับพลังประมวลผล ความต้องการระบบจัดเก็บข้อมูลจึงเพิ่มขึ้น\n## หาเงินอย่างไร\nรายได้มาจากการขายฮาร์ดแวร์จัดเก็บข้อมูลพร้อมซอฟต์แวร์ของบริษัท สัญญาบริการหลายปีกับลูกค้าเดิม และบริการจัดเก็บข้อมูลบนคลาวด์ที่ขายผ่านผู้ให้บริการคลาวด์รายใหญ่ บริการและสมาชิกรายปีทำให้มีรายได้ประจำจำนวนมาก\n## ทำไมนักลงทุนสนใจ\nระบบ AI ทุกระบบต้องป้อนข้อมูล และบริษัทต่าง ๆ กำลังปรับระบบจัดเก็บข้อมูลใหม่เพื่อการนี้ NetApp ได้ดีลด้าน AI และการปรับปรุง data lake ราว 450 ดีลในไตรมาส 2 ของปีงบประมาณ และเปิดตัวแพลตฟอร์ม AI ชื่อ NetApp Novus จึงเป็นอีกทางหนึ่งในการติดตามการลงทุน AI นอกเหนือจากชิป\n## อะไรที่อาจไปได้ดี\nโครงการ AI และ data lake ช่วยดันยอดขาย all-flash ต่อเนื่อง NetApp ส่งต่อต้นทุนหน่วยความจำที่สูงขึ้นให้ลูกค้าได้ รายได้คลาวด์โตต่อ และทำได้ดีกว่าคาดการณ์รายได้ปีงบประมาณ 2027 ราว 9,000 ล้านดอลลาร์อีกครั้ง\n- ความต้องการระบบ all-flash จากโครงการ AI (เพิ่ม 45% ในไตรมาส 2 ปีงบประมาณ 2027)\n- บริการจัดเก็บข้อมูลบนคลาวด์ผ่าน Amazon, Microsoft และ Google (เพิ่ม 19%)\n- รายได้จากบริการและสมาชิกรายปีบนฐานลูกค้าขนาดใหญ่\n## อะไรที่อาจผิดพลาด\nต้นทุนชิปหน่วยความจำเพิ่มเร็วกว่าราคาขาย อัตรากำไรขั้นต้นลดลงต่อ คลื่นการซื้อจาก AI ชะลอหลังปีที่แข็งแกร่ง และการแข่งขันจาก Pure Storage และ Dell จำกัดการตั้งราคา\n- ต้นทุนชิปหน่วยความจำที่สูงขึ้นกดอัตรากำไรขั้นต้น (ผู้บริหารคาดว่าจะถูกกดดันเพิ่มในไตรมาส 3)\n- การชะลอตัวตามวัฏจักรหลังปีที่ซื้อเพื่อ AI อย่างหนัก\n- การแข่งขันจาก Pure Storage, Dell และระบบจัดเก็บข้อมูลบนคลาวด์\n## มูลค่า\nที่ราคาราว $198 บริษัทมีมูลค่าราว 39,000 ล้านดอลลาร์ คิดเป็นราว 17 ถึง 18 เท่าของกำไรต่อหุ้นปรับปรุงที่คาดสำหรับปีงบประมาณ 2027 ($11.10 ถึง $11.40) หุ้นยังต่ำกว่าจุดสูงสุดในรอบ 52 สัปดาห์ราว $239 อยู่ราว 17% แม้จะทะลุขึ้นมาเมื่อเร็ว ๆ นี้\n## เหตุการณ์ที่กำลังจะมา\n- **2027-02:** ผลประกอบการไตรมาส 3 ปีงบประมาณ 2027 (วันที่ประมาณจากรายงานปลายเดือนกุมภาพันธ์ของปีก่อน)\n## มุมมองของเรา\nน่าศึกษาเพิ่มเติม การเติบโตกลับมาเร่งตัวอย่างมาก และมูลค่ายังไม่แพงเมื่อเทียบกับการเติบโต คำถามที่ต้องศึกษาคือ ต้นทุนหน่วยความจำที่กดมาร์จิ้นจะชดเชยด้วยการขึ้นราคาได้มากแค่ไหน และความต้องการจาก AI จะต่อเนื่องเกินปีนี้หรือไม่\n## สิ่งที่ต้องติดตาม\n- ผลประกอบการไตรมาส 3 ปีงบประมาณ 2027 (ปลายเดือนกุมภาพันธ์ 2027 โดยประมาณ)\n- อัตรากำไรขั้นต้นของสินค้าเทียบกับต้นทุนชิปหน่วยความจำ\n- การเติบโตของ all-flash และจำนวนดีล AI\n## แหล่งข้อมูล\n- [1] NetApp reports second quarter of fiscal year 2027 results (Business Wire via Morningstar), 2026-12-01: https://www.morningstar.com/news/business-wire/20261201100653/netapp-reports-second-quarter-of-fiscal-year-2027-results\n- [2] NetApp's Q2 earnings beat estimates on strong all-flash demand (Zacks), 2026-12: https://www.zacks.com/stock/news/3038434/netapps-q2-earnings-beat-estimates-on-strong-all-flash-demand\n- [3] Rising AI tide lifting NetApp's flash and hybrid boats (Blocks and Files), 2026-12-02: https://www.blocksandfiles.com/flash/2026/12/02/rising-ai-tide-lifting-netapps-flash-and-hybrid-boats/5313963\n- [4] NetApp braces for further gross margin pressure after record quarter (Webull), 2026-12: https://www.webull.com/news/16023955763848192\n- [5] NetApp Q2 profit rises, raises FY27 outlook (RTTNews), 2026-12: https://www.rttnews.com/3719612/netapp-q2-profit-rises-raises-fy27-outlook.aspx\nตัวเลขจาก Yahoo Finance (ฟรี ไม่เป็นทางการ) วันที่ 2026-12-18 ไม่ใช่คำแนะนำการลงทุน",
+   "tickers": [
+    "NTAP"
+   ],
+   "sectors": [
+    "Data storage for AI"
+   ],
+   "takes": [
+    {
+     "sym": "NTAP",
+     "t": "Shortlist pick: A large enterprise data storage company riding AI demand: record quarterly revenue up 35% and all-flash sales up 45%, with a raised outlook, though rising memory chip costs are squeezing gross margins.",
+     "tTh": "หุ้นคัดเลือก: บริษัทระบบจัดเก็บข้อมูลองค์กรรายใหญ่ที่ได้ประโยชน์จากความต้องการ AI รายได้รายไตรมาสสูงสุดเป็นประวัติการณ์ เพิ่มขึ้น 35% ยอดขาย all-flash เพิ่ม 45% และปรับเพิ่มคาดการณ์ทั้งปี แต่ต้นทุนชิปหน่วยความจำที่สูงขึ้นกำลังกดอัตรากำไรขั้นต้น"
+    }
+   ],
+   "updated": "2026-12-18"
   }
  ]
 }
