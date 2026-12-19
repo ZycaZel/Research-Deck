@@ -3884,6 +3884,22 @@
    "updated": "2026-12-19"
   },
   {
+   "id": "THANI-BK",
+   "sym": "THANI.BK",
+   "name": "Ratchthani Leasing PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Car and truck hire-purchase lender, part of the Thanachart group.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
+  },
+  {
    "id": "TOP-BK",
    "sym": "TOP.BK",
    "name": "Thai Oil PCL",
