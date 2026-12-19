@@ -74,6 +74,10 @@
 "price_then_date": "2026-10-23",
 "notes": [
 {
+"id": "naut-proteomics-ai-thesis",
+"title": "Nautilus: why proteins, not just DNA, may matter for AI-driven biology (Dec 2026)"
+},
+{
 "id": "naut-proteoform-thesis",
 "title": "Why Nautilus could matter more as AI designs proteins: the proteoform thesis"
 },
@@ -90,22 +94,36 @@
 {
 "what": "Peer-reviewed proof of the technology",
 "status": "confirmed",
-"detail": "Nature Methods paper on tau proteoforms (announced Sep 4, 2026): detects versions at 0.1%.",
+"detail": "Nature Methods paper on tau proteoforms (announced Sep 4, 2026): about 130 proteoform groups, versions detected at 0.1%.",
 "when": "2026-09-04",
+"src": ""
+},
+{
+"what": "Outside research funding",
+"status": "confirmed",
+"detail": "Joined the ARPA-H-funded SEEDS consortium (Alzheimer's and Ewing sarcoma); expects up to $6M.",
+"when": "2026-10-27",
+"src": ""
+},
+{
+"what": "AKT1 cancer assay enters Early Access",
+"status": "open",
+"detail": "First AKT1 data shown at World HUPO 2026; Early Access planned for late 2026.",
+"when": "2026-12",
 "src": ""
 },
 {
 "what": "Voyager launches on time",
 "status": "mixed",
-"detail": "The launch already slipped from late 2026; preorders now planned for early 2027.",
-"when": "2027-Q1",
+"detail": "The launch already slipped from late 2026; customer availability now planned for around mid-2027.",
+"when": "2027-06",
 "src": ""
 },
 {
-"what": "First instruments ship with tau and AKT1 assays",
+"what": "About 20 proteoform assays",
 "status": "open",
-"detail": "Planned for mid-2027.",
-"when": "2027-06",
+"detail": "Company plan: about 20 assays by mid-2028, with development resources tripled.",
+"when": "2028-06",
 "src": ""
 },
 {
@@ -118,7 +136,7 @@
 {
 "what": "Funding without heavy dilution",
 "status": "open",
-"detail": "Cash covers about 1.6 years of spending; a raise is likely before sales scale.",
+"detail": "$114.3M of cash and investments at Sep 30, 2026; company says runway into Q1 2028, so a raise is likely before sales scale.",
 "when": "2027",
 "src": ""
 }
