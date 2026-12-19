@@ -29,6 +29,7 @@ const PATTERNS = [
   { id: 'trend-up', name: 'Trend turned up', group: 'Trend suite arrows', what: 'The trend line crosses above zero: price moves above its 50-day line by enough to count.', test: (x, i) => x.tbuy.has(i) },
   { id: 'trend-down', name: 'Trend turned down', group: 'Trend suite arrows', what: 'The trend line crosses below zero.', test: (x, i) => x.tsell.has(i) },
   { id: 'overextended', name: 'Overextended (first day)', group: 'Trend suite arrows', what: 'Price is more than 2.5 daily ranges above its 21-day average: stretched.', test: (x, i) => x.ext.has(i) && !x.ext.has(i - 1) },
+  { id: 'god-candle', name: 'God candle', group: 'Big candles', what: 'One huge green day: a body at least twice the usual daily range, on at least twice the usual volume, closing near the high.', test: (x, i) => x.god.has(i) },
   { id: 'gate-long', name: 'Trend gate opens: Long only', group: 'Trend gate', what: 'The 13-day line moves above the 34-day line with the price above the 50-day line.', test: (x, i) => x.gate[i] === 1 && x.gate[i - 1] !== 1 },
   { id: 'gate-short', name: 'Trend gate turns: Short only', group: 'Trend gate', what: 'The 13-day line drops below the 34-day line with the price below the 50-day line.', test: (x, i) => x.gate[i] === -1 && x.gate[i - 1] !== -1 },
 ];
@@ -60,7 +61,7 @@ for (const f of files) {
   if (!p?.c?.length || p.c.length < 250) continue;
   stocks++;
   const r = calc(p); let g = []; try { g = gateOf({ ...p, v: p.v || p.c.map(() => 0) }).gate; } catch {}
-  const x = { st: r.state, e3: r.e3, c: p.c, buy: new Set(r.buy), sell: new Set(r.sell), tbuy: new Set(r.tbuy), tsell: new Set(r.tsell), ext: new Set(r.ext), gate: g };
+  const x = { st: r.state, e3: r.e3, c: p.c, buy: new Set(r.buy), sell: new Set(r.sell), tbuy: new Set(r.tbuy), tsell: new Set(r.tsell), ext: new Set(r.ext), god: new Set(r.god || []), gate: g };
   const c = p.c;
   for (let i = 60; i < c.length; i++) {
     const d = p.d[i], m = mkt.get(d), mf = m == null ? null : m ? 'up' : 'down', half = d < mid ? 0 : 1;

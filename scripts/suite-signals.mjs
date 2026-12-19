@@ -50,7 +50,7 @@ for (const f of await readdir(`${dir}/prices`)) {
   dates[p.d[i]] = (dates[p.d[i]] || 0) + 1;
   const ev = [];
   const add = (arr, type) => { for (const k of arr) if (k > i - LOOK) ev.push({ type, date: p.d[k], price: r2(p.c[k]), back: i - k }); };
-  add(r.buy, 'buy'); add(r.sell, 'sell'); add(r.tbuy, 'tup'); add(r.tsell, 'tdown');
+  add(r.buy, 'buy'); add(r.sell, 'sell'); add(r.tbuy, 'tup'); add(r.tsell, 'tdown'); add(r.god, 'god');
   // overextended: only the first day of each run, so a long stretch shows once
   add(r.ext.filter((k, j, a) => a[j - 1] !== k - 1), 'ext');
   ev.sort((a, b) => a.back - b.back);
@@ -89,7 +89,7 @@ try {
     let g = 0; try { const G = gateOf({ ...p, v: p.v || p.c.map(() => 0) }); g = G.gate[i]; } catch {}
     const ev = [];
     const add = (arr, type) => { for (const k of arr) if (k > i - LOOK) ev.push({ type, date: p.d[k], back: i - k }); };
-    add(r.buy, 'buy'); add(r.sell, 'sell'); add(r.tbuy, 'tup'); add(r.tsell, 'tdown');
+    add(r.buy, 'buy'); add(r.sell, 'sell'); add(r.tbuy, 'tup'); add(r.tsell, 'tdown'); add(r.god, 'god');
     ev.sort((a, b) => a.back - b.back);
     const back = (k) => (n > k ? +(p.c[i] / p.c[i - k] - 1).toFixed(4) : null);
     const yi = p.d.findIndex((d) => d.slice(0, 4) === p.d[i].slice(0, 4));

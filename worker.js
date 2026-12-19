@@ -188,7 +188,7 @@ export class Store extends DurableObject {
   }
   get(k, d = null) { const r = this.sql.exec('SELECT v FROM kv WHERE k=?', k).toArray()[0]; return r ? JSON.parse(r.v) : d; }
   put(k, v) { this.sql.exec('INSERT INTO kv (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', k, JSON.stringify(v)); }
-  settings() { const s = { discord: '', account: null, movePct: 5, ...this.get('settings', {}) }; s.push = { drawings: true, plans: true, breakouts: true, moves: true, fair: true, brief: true, signals: true, zones: true, earnings: true, insiders: true, fear: true, ...(s.push || {}) }; return s; }
+  settings() { const s = { discord: '', account: null, movePct: 5, ...this.get('settings', {}) }; s.push = { drawings: true, plans: true, breakouts: true, moves: true, fair: true, brief: true, signals: true, zones: true, earnings: true, insiders: true, fear: true, god: true, ...(s.push || {}) }; return s; }
 
   async vapid() {
     let v = this.get('vapid');
@@ -281,7 +281,7 @@ export class Store extends DurableObject {
         if (d && !/^https:\/\/(discord\.com|discordapp\.com|ptb\.discord\.com|canary\.discord\.com)\/api\/webhooks\/\d+\/[\w-]+$/.test(d)) return json({ error: 'That is not a Discord webhook link (it starts with https://discord.com/api/webhooks/).' }, 400);
         st.discord = d;
       }
-      if (body.push && typeof body.push === 'object') for (const k of ['drawings', 'plans', 'breakouts', 'moves', 'fair', 'brief', 'signals', 'zones', 'earnings', 'insiders', 'fear']) if (k in body.push) st.push[k] = !!body.push[k];
+      if (body.push && typeof body.push === 'object') for (const k of ['drawings', 'plans', 'breakouts', 'moves', 'fair', 'brief', 'signals', 'zones', 'earnings', 'insiders', 'fear', 'god']) if (k in body.push) st.push[k] = !!body.push[k];
       if (body.movePct !== undefined) st.movePct = Math.min(Math.max(+body.movePct || 5, 2), 30);
       if (body.account !== undefined) st.account = body.account && typeof body.account === 'object' ? { size: +body.account.size || null, ccy: body.account.ccy === 'THB' ? 'THB' : 'USD', risk: Math.min(Math.max(+body.account.risk || 1, 0.1), 10) } : null;
       this.put('settings', st);
@@ -455,6 +455,16 @@ export class Store extends DurableObject {
     const ev = buys.length <= 3 ? buys.map((b) => ({ kind: 'signals', sym: b.sym, title: `Buy signal: ${b.sym}`, body: `${b.ruleName}: ${b.why}, at the close of ${fmt2(b.price)}. A rule-based signal, not a recommendation.`, url: '/#' + b.sym, tag: 'sg' + b.sym }))
       : [{ kind: 'signals', sym: buys[0].sym, title: `${buys.length} buy signals at the close`, body: buys.map((b) => `${b.sym} (${b.rule})`).join(', '), url: '/#brief', tag: 'sg' + s.date }];
     this.put('sigDone', s.date); this.put('sigLast', { date: s.date, buys: buys.map((b) => [b.sym, b.rule, b.ruleName]) });
+    // god candles at the same close (Trend suite: a huge green day on heavy volume), from suite.json
+    try {
+      const su = await this.asset('data/suite.json');
+      if (su?.date && this.get('godDone') !== su.date) {
+        this.put('godDone', su.date);
+        const g = (su.rows || []).filter((r) => (r.events || []).some((e) => e.type === 'god' && e.back === 0 && e.date === su.date));
+        if (g.length === 1) ev.push({ kind: 'god', sym: g[0].sym, title: `God candle: ${g[0].sym}`, body: `${g[0].name} closed at ${fmt2(g[0].price)}, ${g[0].chg >= 0 ? '+' : ''}${((g[0].chg || 0) * 100).toFixed(1)}% on heavy volume: a huge green day closing near the high. Dramatic, but on its own not a predictor; check the Pattern checker.`, url: '/#' + g[0].sym, tag: 'god' + su.date });
+        else if (g.length > 1) ev.push({ kind: 'god', sym: g[0].sym, title: `${g.length} god candles at the close`, body: g.map((r) => `${r.sym} ${r.chg >= 0 ? '+' : ''}${((r.chg || 0) * 100).toFixed(1)}%`).join(', '), url: '/reports/suite.html#god', tag: 'god' + su.date });
+      }
+    } catch (e) { console.log('god candles: ' + e.message); }
     return ev.length ? await this.notify(ev) : { sent: 0, none: true };
   }
   // Results due on the next trading day (catalyst calendar), sent after the close; once per date
