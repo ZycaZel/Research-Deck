@@ -1096,6 +1096,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "CHG-BK",
+   "sym": "CHG.BK",
+   "name": "Chularat Hospital PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Private hospital group east of Bangkok, serving both self-paying and social-security patients.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
+  },
+  {
    "id": "CIFR",
    "sym": "CIFR",
    "name": "Cipher Digital Inc.",
@@ -2669,6 +2685,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "MTC-BK",
+   "sym": "MTC.BK",
+   "name": "Muangthai Capital PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Thailand's largest lender against vehicle titles and land, through thousands of small branches nationwide.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
+  },
+  {
    "id": "MU",
    "sym": "MU",
    "name": "Micron Technology, Inc.",
@@ -3106,6 +3138,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "OSP-BK",
+   "sym": "OSP.BK",
+   "name": "Osotspa PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Thai drinks and personal-care maker behind M-150 energy drinks, C-vitt and Shark, with exports to Myanmar, Cambodia and Laos.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
   },
   {
    "id": "OUST",
@@ -3786,6 +3834,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "TFG-BK",
+   "sym": "TFG.BK",
+   "name": "Thaifoods Group PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Integrated chicken and pig producer, from feed and farms to processing, with a growing business in Vietnam.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-19"
   },
   {
    "id": "TRT",
