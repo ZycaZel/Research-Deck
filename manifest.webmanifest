@@ -1,20 +1,42 @@
 {
-  "name": "Research Deck",
+  "name": "Research Desk",
   "short_name": "Research",
   "description": "Personal stock research library: notes, scores, fair values, theses and charts.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#2433c8",
+  "background_color": "#f7f5f0",
+  "theme_color": "#0f0e0c",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    { "name": "Scorecard", "url": "reports/scorecard.html" },
-    { "name": "Thesis tracker", "url": "reports/theses.html" },
-    { "name": "Reports", "url": "reports/" }
+    {
+      "name": "Scorecard",
+      "url": "reports/scorecard.html"
+    },
+    {
+      "name": "Thesis tracker",
+      "url": "reports/theses.html"
+    },
+    {
+      "name": "Reports",
+      "url": "reports/"
+    }
   ]
 }
