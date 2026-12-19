@@ -582,6 +582,63 @@
 }
 ]
 },
+"P": {
+"name": "Everpure, Inc.",
+"title": "AI data storage growing 40%+ with profit growing faster (operating leverage)",
+"since": "2026-12-19",
+"price_then": 133.66,
+"price_then_date": "2026-12-18",
+"notes": [
+{
+"id": "p-premium-for-growth-thesis",
+"title": "Everpure: a premium price for 40%+ growth that turns into profit even faster (Dec 2026)"
+}
+],
+"checks": [
+{
+"what": "Operating profit grows faster than revenue",
+"status": "confirmed",
+"detail": "Q3 FY27: revenue +51% to $1.46B; non-GAAP operating income +76% to $345M (23.6% margin).",
+"when": "2026-11",
+"src": ""
+},
+{
+"what": "Guidance keeps rising",
+"status": "confirmed",
+"detail": "FY27 revenue guidance raised for a third quarter in a row, to $5.20-5.21B (about 42% growth).",
+"when": "2026-11",
+"src": ""
+},
+{
+"what": "Contracted revenue keeps building",
+"status": "on track",
+"detail": "RPO $4.2B, up 44%; watch the Q4 figure.",
+"when": "2027-02",
+"src": ""
+},
+{
+"what": "FY27 delivered and FY28 guided at $7.0-7.3B",
+"status": "open",
+"detail": "Preliminary FY28 outlook: $7.0-7.3B revenue, $1.7-1.9B non-GAAP operating income; formal guidance with Q4 results.",
+"when": "2027-02",
+"src": ""
+},
+{
+"what": "Margins hold as memory prices rise",
+"status": "open",
+"detail": "Large flash purchase commitments for 2028; watch gross margin.",
+"when": "2027",
+"src": ""
+},
+{
+"what": "Revenue growth stays above 35%",
+"status": "open",
+"detail": "FY28 outlook implies about 35-40% growth from the raised FY27 base.",
+"when": "2028",
+"src": ""
+}
+]
+},
 "DGXX": {
 "name": "Digi Power X Inc.",
 "title": "Power sites turned into AI capacity: Cerebras campus plus GPU inference",
