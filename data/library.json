@@ -1294,6 +1294,35 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "EGBN",
+   "sym": "EGBN",
+   "name": "Eagle Bancorp, Inc.",
+   "sector": "Bank turnaround (Washington DC area)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "A Washington DC-area business bank in a turnaround under a new CEO, cleaning up commercial real estate loans; it trades at roughly three-quarters of tangible book value, and insiders bought shares in November 2026.",
+   "bull": [
+    "Fewer problem loans and lower loan-loss provisions",
+    "Cheaper deposit funding lifting the net interest margin",
+    "Loan and deposit growth in 2027 under the new CEO"
+   ],
+   "bear": [
+    "Office and commercial real estate loan losses (non-performing assets rose to $166 million in Q3 2026)",
+    "Falling core earnings: pre-provision net revenue dropped to $23.8 million from $29.1 million",
+    "Dividend cut to $0.01 a quarter; possible need for more capital"
+   ],
+   "watch": [
+    "Q4 2026 results (around late January 2027, estimated)",
+    "Non-performing assets and new problem-loan inflows",
+    "Pre-provision net revenue and deposit costs"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "shortlist": "2026-12-19",
+   "updated": "2026-12-19"
+  },
+  {
    "id": "ERII",
    "sym": "ERII",
    "name": "Energy Recovery, Inc.",
@@ -36375,6 +36404,31 @@
     }
    ],
    "updated": "2026-12-17"
+  },
+  {
+   "id": "egbn-shortlist-2026-12-19",
+   "title": "Eagle Bancorp, Inc. (EGBN): daily shortlist pick",
+   "date": "2026-12-19",
+   "author": "Pick by Zyca",
+   "source": "https://finviz.com/news/405891/eagle-bancorp-inc-announces-third-quarter-2026-results",
+   "summary": "A Washington DC-area business bank in a turnaround under a new CEO, cleaning up commercial real estate loans; it trades at roughly three-quarters of tangible book value, and insiders bought shares in November 2026.",
+   "summaryTh": "ธนาคารธุรกิจในเขตวอชิงตัน ดี.ซี. ที่กำลังฟื้นฟูกิจการภายใต้ซีอีโอคนใหม่ และกำลังจัดการสินเชื่ออสังหาริมทรัพย์เชิงพาณิชย์ หุ้นซื้อขายราวสามในสี่ของมูลค่าทางบัญชีสุทธิ และผู้บริหารซื้อหุ้นเพิ่มในเดือนพฤศจิกายน 2026",
+   "body": "Daily shortlist pick by Zyca. Educational, not a recommendation to buy or sell.\n## Why we picked it\nOur ZycaAlgo scan flagged a qualifying insider purchase on Nov 12, 2026 (open-market buying of at least $100,000 by an officer or director, not a pre-planned trade), months after a new CEO took over. The stock trades below the value of the bank's net assets on its books, while profits rebounded in Q3 2026 as loan-loss charges fell.\n## At a glance (numbers)\n- Price $29.08 (2026-12-19); 52-week range $20.85 to $34.44; 1-year change +37%\n- Market value $886M\n- Revenue, last 4 quarters $301M\n- Operating margin n/a; free cash flow $91M\n- Cash $542M; debt $111M\n- P/E about 20\n## What it does\nEagle Bancorp owns EagleBank, a bank based in Bethesda, Maryland that lends mainly to businesses and property investors around Washington DC. Over the past few years it was hurt by loans on office buildings, whose values fell as more people worked from home. The board appointed Stephen Curley as CEO to steady the bank, and management has been shrinking risky office loans and relying less on expensive borrowed deposits.\n## How it makes money\nLike most banks, it earns the difference between the interest it charges on loans and the interest it pays on deposits (the net interest margin, 2.60% in Q3 2026), plus some fees. Profit then depends heavily on how much it must set aside for loans that may not be repaid.\n## Why investors care\nWhen a bank's problem loans peak, its shares can trade well below book value; if the clean-up works, the price can move back toward book value and earnings recover. Insider buying after a CEO change can be a sign that management sees value, though it is no guarantee.\n## What could go right\nProblem office loans are worked out with smaller losses than feared, provisions stay low, deposits and loans grow as guided for 2027, core earnings rise, and the shares move back toward tangible book value with the dividend restored over time.\n- Fewer problem loans and lower loan-loss provisions\n- Cheaper deposit funding lifting the net interest margin\n- Loan and deposit growth in 2027 under the new CEO\n## What could go wrong\nMore office and commercial property loans go bad (non-performing assets already rose to 1.75% of assets in Q3 from 1.17%), new losses force bigger provisions, core earnings keep shrinking and the bank needs more capital.\n- Office and commercial real estate loan losses (non-performing assets rose to $166 million in Q3 2026)\n- Falling core earnings: pre-provision net revenue dropped to $23.8 million from $29.1 million\n- Dividend cut to $0.01 a quarter; possible need for more capital\n## Valuation\nAt about $29 the shares trade at roughly 0.77 times tangible book value of about $37.70 a share (June 30, 2026), a discount that reflects the loan worries. Q3 2026 earnings of $0.79 a share were lifted by an $18.6 million cut in loan-loss provisions, so a normal earnings level is still uncertain; book value and credit trends matter more than the P/E here.\n## Coming up\n- **2027-01:** Q4 2026 results (estimated from the usual late-January timing)\n## Our take\nWatch from a distance. The discount to book value and insider buying are interesting, but non-performing assets rose sharply in Q3 and core earnings are shrinking. The questions to study are whether problem loans peak in Q4, how much more office exposure remains, and whether the 2027 growth plan holds up.\n## What to watch\n- Q4 2026 results (around late January 2027, estimated)\n- Non-performing assets and new problem-loan inflows\n- Pre-provision net revenue and deposit costs\n## Sources\n- [1] Eagle Bancorp announces third quarter 2026 results (company, via Finviz), 2026-10-21: https://finviz.com/news/405891/eagle-bancorp-inc-announces-third-quarter-2026-results\n- [2] Eagle Bancorp crushes estimates on credit relief, but shrinking PPNR and an NPA spike temper the beat (Earnings Whispers via Finviz), 2026-10: https://finviz.com/news/407022/eagle-bancorp-crushes-estimates-on-credit-relief-and-pivots-to-growth-guidance-but-shrinking-ppnr-and-an-npa-spike-temper-the-beat\n- [3] Eagle Bancorp announces second quarter 2026 results (company), 2026-07: https://ir.eaglebankcorp.com/news/news-details/2026/Eagle-Bancorp-Inc--Announces-Second-Quarter-2026-Results/default.aspx\n- [4] Eagle Bancorp board appoints Stephen Curley chief executive officer (Barchart), 2026: https://www.barchart.com/story/news/1873165/eagle-bancorp-board-appoints-stephen-curley-chief-executive-officer\n- [5] ZycaAlgo insider-buying scan, EGBN flagged on 2026-11-12 (qualifying SEC Form 4 open-market purchase), 2026-11-12: https://github.com/ZycaZel/ZycaAlgo\nNumbers from Yahoo Finance (free, unofficial) on 2026-12-19. Not investment advice.",
+   "bodyTh": "หุ้นคัดเลือกประจำวันโดย Zyca เพื่อการศึกษา ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## ทำไมเราเลือกตัวนี้\nระบบสแกน ZycaAlgo ของเราพบการซื้อหุ้นของคนในที่เข้าเกณฑ์เมื่อ 12 พ.ย. 2026 (ซื้อในตลาดอย่างน้อย 100,000 ดอลลาร์ โดยผู้บริหารหรือกรรมการ และไม่ใช่การซื้อตามแผนล่วงหน้า) หลังจากเปลี่ยนซีอีโอได้ไม่กี่เดือน หุ้นซื้อขายต่ำกว่ามูลค่าสินทรัพย์สุทธิตามบัญชีของธนาคาร ขณะที่กำไรไตรมาส 3 ปี 2026 ฟื้นตัวเพราะการตั้งสำรองหนี้เสียลดลง\n## ภาพรวม (ตัวเลข)\n- ราคา $29.08 (2026-12-19) ช่วง 52 สัปดาห์ $20.85 ถึง $34.44 เปลี่ยนแปลง 1 ปี +37%\n- มูลค่าตลาด $886M\n- รายได้ 4 ไตรมาสล่าสุด $301M\n- อัตรากำไรจากการดำเนินงาน n/a; กระแสเงินสดอิสระ $91M\n- เงินสด $542M; หนี้ $111M\n- P/E ประมาณ 20 เท่า\n## บริษัททำอะไร\nEagle Bancorp เป็นเจ้าของ EagleBank ธนาคารในเมือง Bethesda รัฐแมริแลนด์ ที่ปล่อยกู้ให้ธุรกิจและนักลงทุนอสังหาริมทรัพย์รอบกรุงวอชิงตัน ดี.ซี. เป็นหลัก ช่วงหลายปีที่ผ่านมาได้รับผลกระทบจากสินเชื่ออาคารสำนักงาน ซึ่งมูลค่าลดลงเมื่อคนทำงานจากบ้านมากขึ้น คณะกรรมการแต่งตั้ง Stephen Curley เป็นซีอีโอเพื่อพลิกฟื้นธนาคาร และผู้บริหารกำลังลดสินเชื่ออาคารสำนักงานที่มีความเสี่ยง และลดการพึ่งพาเงินฝากต้นทุนสูง\n## หาเงินอย่างไร\nเหมือนธนาคารส่วนใหญ่ รายได้มาจากส่วนต่างระหว่างดอกเบี้ยเงินกู้ที่เก็บได้กับดอกเบี้ยเงินฝากที่จ่ายไป (ส่วนต่างอัตราดอกเบี้ยสุทธิ 2.60% ในไตรมาส 3 ปี 2026) บวกค่าธรรมเนียมบางส่วน กำไรจึงขึ้นอยู่มากกับว่าต้องตั้งสำรองสำหรับหนี้ที่อาจไม่ได้รับคืนมากแค่ไหน\n## ทำไมนักลงทุนสนใจ\nเมื่อหนี้เสียของธนาคารขึ้นถึงจุดสูงสุด หุ้นมักซื้อขายต่ำกว่ามูลค่าทางบัญชีมาก ถ้าการแก้ปัญหาได้ผล ราคาอาจกลับไปใกล้มูลค่าทางบัญชีและกำไรฟื้นตัว การที่ผู้บริหารซื้อหุ้นหลังเปลี่ยนซีอีโออาจเป็นสัญญาณว่าเห็นคุณค่า แต่ไม่ได้รับประกันอะไร\n## อะไรที่อาจไปได้ดี\nสินเชื่ออาคารสำนักงานที่มีปัญหาถูกแก้ไขโดยขาดทุนน้อยกว่าที่กลัว การตั้งสำรองยังต่ำ เงินฝากและสินเชื่อโตตามเป้าปี 2027 กำไรหลักเพิ่มขึ้น และราคาหุ้นกลับไปใกล้มูลค่าทางบัญชีสุทธิ พร้อมเงินปันผลที่ค่อย ๆ กลับมา\n- หนี้เสียลดลงและการตั้งสำรองต่ำลง\n- ต้นทุนเงินฝากที่ถูกลงช่วยเพิ่มส่วนต่างอัตราดอกเบี้ย\n- การเติบโตของสินเชื่อและเงินฝากในปี 2027 ภายใต้ซีอีโอคนใหม่\n## อะไรที่อาจผิดพลาด\nสินเชื่ออาคารสำนักงานและอสังหาฯ เชิงพาณิชย์เสียเพิ่ม (สินทรัพย์ด้อยคุณภาพเพิ่มเป็น 1.75% ของสินทรัพย์ในไตรมาส 3 จาก 1.17%) ความเสียหายใหม่ทำให้ต้องตั้งสำรองมากขึ้น กำไรหลักหดตัวต่อ และธนาคารต้องเพิ่มทุน\n- ความเสียหายจากสินเชื่ออาคารสำนักงานและอสังหาฯ เชิงพาณิชย์ (สินทรัพย์ด้อยคุณภาพเพิ่มเป็น 166 ล้านดอลลาร์ในไตรมาส 3 ปี 2026)\n- กำไรหลักลดลง: กำไรก่อนตั้งสำรองลดเหลือ 23.8 ล้านดอลลาร์ จาก 29.1 ล้านดอลลาร์\n- เงินปันผลถูกลดเหลือ 0.01 ดอลลาร์ต่อไตรมาส และอาจต้องเพิ่มทุน\n## มูลค่า\nที่ราคาราว $29 หุ้นซื้อขายราว 0.77 เท่าของมูลค่าทางบัญชีสุทธิที่จับต้องได้ประมาณ $37.70 ต่อหุ้น (30 มิ.ย. 2026) ส่วนลดนี้สะท้อนความกังวลเรื่องสินเชื่อ กำไรไตรมาส 3 ปี 2026 ที่ 0.79 ดอลลาร์ต่อหุ้นได้แรงหนุนจากการลดสำรองหนี้ 18.6 ล้านดอลลาร์ ระดับกำไรปกติจึงยังไม่ชัด มูลค่าทางบัญชีและแนวโน้มหนี้เสียสำคัญกว่า P/E\n## เหตุการณ์ที่กำลังจะมา\n- **2027-01:** ผลประกอบการไตรมาส 4 ปี 2026 (ประมาณจากช่วงปลายเดือนมกราคมตามปกติ)\n## มุมมองของเรา\nเฝ้าดูอยู่ห่าง ๆ ส่วนลดจากมูลค่าทางบัญชีและการซื้อหุ้นของผู้บริหารน่าสนใจ แต่สินทรัพย์ด้อยคุณภาพเพิ่มขึ้นมากในไตรมาส 3 และกำไรหลักกำลังหดตัว คำถามที่ต้องศึกษาคือ หนี้เสียจะถึงจุดสูงสุดในไตรมาส 4 หรือไม่ ยังเหลือสินเชื่ออาคารสำนักงานอีกเท่าไร และแผนเติบโตปี 2027 จะเป็นไปได้หรือไม่\n## สิ่งที่ต้องติดตาม\n- ผลประกอบการไตรมาส 4 ปี 2026 (ราวปลายเดือนมกราคม 2027 โดยประมาณ)\n- สินทรัพย์ด้อยคุณภาพและหนี้เสียใหม่ที่เพิ่มเข้ามา\n- กำไรก่อนตั้งสำรองและต้นทุนเงินฝาก\n## แหล่งข้อมูล\n- [1] Eagle Bancorp announces third quarter 2026 results (company, via Finviz), 2026-10-21: https://finviz.com/news/405891/eagle-bancorp-inc-announces-third-quarter-2026-results\n- [2] Eagle Bancorp crushes estimates on credit relief, but shrinking PPNR and an NPA spike temper the beat (Earnings Whispers via Finviz), 2026-10: https://finviz.com/news/407022/eagle-bancorp-crushes-estimates-on-credit-relief-and-pivots-to-growth-guidance-but-shrinking-ppnr-and-an-npa-spike-temper-the-beat\n- [3] Eagle Bancorp announces second quarter 2026 results (company), 2026-07: https://ir.eaglebankcorp.com/news/news-details/2026/Eagle-Bancorp-Inc--Announces-Second-Quarter-2026-Results/default.aspx\n- [4] Eagle Bancorp board appoints Stephen Curley chief executive officer (Barchart), 2026: https://www.barchart.com/story/news/1873165/eagle-bancorp-board-appoints-stephen-curley-chief-executive-officer\n- [5] ZycaAlgo insider-buying scan, EGBN flagged on 2026-11-12 (qualifying SEC Form 4 open-market purchase), 2026-11-12: https://github.com/ZycaZel/ZycaAlgo\nตัวเลขจาก Yahoo Finance (ฟรี ไม่เป็นทางการ) วันที่ 2026-12-19 ไม่ใช่คำแนะนำการลงทุน",
+   "tickers": [
+    "EGBN"
+   ],
+   "sectors": [
+    "Bank turnaround (Washington DC area)"
+   ],
+   "takes": [
+    {
+     "sym": "EGBN",
+     "t": "Shortlist pick: A Washington DC-area business bank in a turnaround under a new CEO, cleaning up commercial real estate loans; it trades at roughly three-quarters of tangible book value, and insiders bought shares in November 2026.",
+     "tTh": "หุ้นคัดเลือก: ธนาคารธุรกิจในเขตวอชิงตัน ดี.ซี. ที่กำลังฟื้นฟูกิจการภายใต้ซีอีโอคนใหม่ และกำลังจัดการสินเชื่ออสังหาริมทรัพย์เชิงพาณิชย์ หุ้นซื้อขายราวสามในสี่ของมูลค่าทางบัญชีสุทธิ และผู้บริหารซื้อหุ้นเพิ่มในเดือนพฤศจิกายน 2026"
+    }
+   ],
+   "updated": "2026-12-19"
   }
  ]
 }

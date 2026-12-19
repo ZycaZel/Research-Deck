@@ -32,6 +32,22 @@
    "mcap": 40188508385.490005,
    "note": "carr-shortlist-2026-12-17",
    "credit": "Zyca"
+  },
+  {
+   "date": "2026-12-19",
+   "sym": "EGBN",
+   "name": "Eagle Bancorp, Inc.",
+   "theme": "Bank turnaround (Washington DC area)",
+   "one": "A Washington DC-area business bank in a turnaround under a new CEO, cleaning up commercial real estate loans; it trades at roughly three-quarters of tangible book value, and insiders bought shares in November 2026.",
+   "oneTh": "ธนาคารธุรกิจในเขตวอชิงตัน ดี.ซี. ที่กำลังฟื้นฟูกิจการภายใต้ซีอีโอคนใหม่ และกำลังจัดการสินเชื่ออสังหาริมทรัพย์เชิงพาณิชย์ หุ้นซื้อขายราวสามในสี่ของมูลค่าทางบัญชีสุทธิ และผู้บริหารซื้อหุ้นเพิ่มในเดือนพฤศจิกายน 2026",
+   "why": "Our ZycaAlgo scan flagged a qualifying insider purchase on Nov 12, 2026 (open-market buying of at least $100,000 by an officer or director, not a pre-planned trade), months after a new CEO took over. The stock trades below the value of the bank's net assets on its books, while profits rebounded in Q3 2026 as loan-loss charges fell.",
+   "whyTh": "ระบบสแกน ZycaAlgo ของเราพบการซื้อหุ้นของคนในที่เข้าเกณฑ์เมื่อ 12 พ.ย. 2026 (ซื้อในตลาดอย่างน้อย 100,000 ดอลลาร์ โดยผู้บริหารหรือกรรมการ และไม่ใช่การซื้อตามแผนล่วงหน้า) หลังจากเปลี่ยนซีอีโอได้ไม่กี่เดือน หุ้นซื้อขายต่ำกว่ามูลค่าสินทรัพย์สุทธิตามบัญชีของธนาคาร ขณะที่กำไรไตรมาส 3 ปี 2026 ฟื้นตัวเพราะการตั้งสำรองหนี้เสียลดลง",
+   "verdict": "Watch from a distance. The discount to book value and insider buying are interesting, but non-performing assets rose sharply in Q3 and core earnings are shrinking. The questions to study are whether problem loans peak in Q4, how much more office exposure remains, and whether the 2027 growth plan holds up.",
+   "verdictTh": "เฝ้าดูอยู่ห่าง ๆ ส่วนลดจากมูลค่าทางบัญชีและการซื้อหุ้นของผู้บริหารน่าสนใจ แต่สินทรัพย์ด้อยคุณภาพเพิ่มขึ้นมากในไตรมาส 3 และกำไรหลักกำลังหดตัว คำถามที่ต้องศึกษาคือ หนี้เสียจะถึงจุดสูงสุดในไตรมาส 4 หรือไม่ ยังเหลือสินเชื่ออาคารสำนักงานอีกเท่าไร และแผนเติบโตปี 2027 จะเป็นไปได้หรือไม่",
+   "price": 29.08,
+   "mcap": 886372358.4,
+   "note": "egbn-shortlist-2026-12-19",
+   "credit": "Zyca"
   }
  ]
 }
