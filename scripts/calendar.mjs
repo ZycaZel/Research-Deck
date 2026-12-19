@@ -39,7 +39,8 @@ try {
       list.push({ start: iso(m1, d1), end: iso(m2, d2), sep: !!x[5] });
     }
   }
-  if (list.length >= 6) { out.fomc = [...new Map(list.map((x) => [x.end, x])).values()].sort((a, b) => a.end.localeCompare(b.end)); out.sources.fomc = 'ok'; }
+  const from = new Date(Date.now() - 200 * 864e5).toISOString().slice(0, 10);   // recent and upcoming meetings only
+  if (list.length >= 6) { out.fomc = [...new Map(list.filter((x) => x.end >= from).map((x) => [x.end, x])).values()].sort((a, b) => a.end.localeCompare(b.end)); out.sources.fomc = 'ok'; }
   else throw new Error('no meetings found');
 } catch (e) { out.sources.fomc = 'kept previous (' + e.message + ')'; }
 
