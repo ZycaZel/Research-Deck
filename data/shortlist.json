@@ -64,6 +64,22 @@
    "mcap": 38821720000.0,
    "note": "ntap-shortlist-2026-12-18",
    "credit": "Zyca"
+  },
+  {
+   "date": "2026-12-20",
+   "sym": "HBAN",
+   "name": "Huntington Bancshares Incorporated",
+   "theme": "Regional bank (Midwest and South)",
+   "one": "One of the largest US regional banks, now bigger after buying Cadence and Veritex; the stock is down about 25% in a year and near its low after a reported cyber breach, while two directors bought shares in October.",
+   "oneTh": "หนึ่งในธนาคารระดับภูมิภาคที่ใหญ่ที่สุดของสหรัฐ ใหญ่ขึ้นอีกหลังซื้อ Cadence และ Veritex หุ้นลดลงราว 25% ในหนึ่งปี และอยู่ใกล้จุดต่ำสุดหลังมีรายงานการถูกเจาะระบบ ขณะที่กรรมการสองคนซื้อหุ้นในเดือนตุลาคม",
+   "why": "Two directors bought shares in late October 2026: ZycaAlgo flagged Gary Torgow's purchase of 12,700 shares at about $15.74 (about $200,000) on Oct 27, plus buying by James Rollins III, a cluster of insider buying. Since then the stock has fallen to about $13.23 after a reported cyber incident and a slide in bank stocks, so it now trades about 16% below what the director paid.",
+   "whyTh": "กรรมการสองคนซื้อหุ้นช่วงปลายเดือนตุลาคม 2026: ZycaAlgo พบว่า Gary Torgow ซื้อ 12,700 หุ้นที่ราวหุ้นละ $15.74 (ราว $200,000) เมื่อ 27 ต.ค. และ James Rollins III ก็ซื้อด้วย เป็นการซื้อของคนในหลายคนพร้อมกัน หลังจากนั้นหุ้นลดลงเหลือราว $13.23 จากรายงานเหตุด้านไซเบอร์และการปรับตัวลงของหุ้นธนาคาร จึงต่ำกว่าราคาที่กรรมการจ่ายราว 16%",
+   "verdict": "Watch from a distance. The valuation and the directors' buying are interesting, but the cyber incident is still under investigation and credit numbers edged worse in Q3. The questions to study are what the investigation finds, whether loan losses keep rising in Q4, and whether the 2027 earnings growth target holds.",
+   "verdictTh": "ดูอยู่ห่างๆ มูลค่าและการซื้อหุ้นของกรรมการน่าสนใจ แต่เหตุไซเบอร์ยังอยู่ระหว่างการสอบสวน และตัวเลขคุณภาพสินเชื่อแย่ลงเล็กน้อยในไตรมาส 3 คำถามที่ควรศึกษาคือผลการสอบสวน หนี้เสียจะยังเพิ่มในไตรมาส 4 หรือไม่ และเป้าการเติบโตของกำไรปี 2027 ยังอยู่หรือไม่",
+   "price": 13.23,
+   "mcap": 26663573330.73,
+   "note": "hban-shortlist-2026-12-20",
+   "credit": "Zyca"
   }
  ]
 }
