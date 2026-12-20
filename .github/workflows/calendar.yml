@@ -5,6 +5,7 @@ on:
   schedule:
     - cron: '50 13 * * 1-5'   # weekdays, 20 minutes after the 8:30 am New York releases (winter time; summer is earlier)
     - cron: '7 23 * * 0'      # Sunday night UTC = Monday morning in Bangkok: the new week's list
+    - cron: '7 1,12 * * 0,6'  # weekend: pick up next week's list as soon as the feed has it
   workflow_dispatch:
 permissions:
   contents: write

@@ -12,16 +12,24 @@ let prev = {};
 try { prev = JSON.parse(await readFile(OUT, 'utf8')); } catch {}
 const out = { asof: new Date().toISOString(), events: prev.events || [], week: prev.week || null, fomc: prev.fomc || [], actuals: prev.actuals || {}, sources: {} };
 
-// 1. this week's events
-try {
-  const r = await fetch('https://nfs.faireconomy.media/ff_calendar_thisweek.json', { headers: UA });
-  if (!r.ok) throw new Error('HTTP ' + r.status);
+// 1. this week's events; once every one of them is over (the weekend), next week's list if the feed has it
+const ffKeep = (j) => j.filter((e) => e && e.date && (e.impact === 'High' || (e.country === 'USD' && (e.impact === 'Medium' || e.impact === 'Holiday'))))
+  .map((e) => ({ t: e.date, c: e.country, title: e.title, impact: e.impact, forecast: e.forecast || '', previous: e.previous || '' }));
+const ffGet = async (which) => {
+  const r = await fetch(`https://nfs.faireconomy.media/ff_calendar_${which}.json`, { headers: UA });
+  if (!r.ok) throw new Error(which + ' HTTP ' + r.status);
   const j = await r.json();
-  const keep = j.filter((e) => e && e.date && (e.impact === 'High' || (e.country === 'USD' && (e.impact === 'Medium' || e.impact === 'Holiday'))));
-  out.events = keep.map((e) => ({ t: e.date, c: e.country, title: e.title, impact: e.impact, forecast: e.forecast || '', previous: e.previous || '' }));
+  if (!Array.isArray(j) || !j.length) throw new Error(which + ' empty');
   const ds = j.map((e) => e.date.slice(0, 10)).sort();
-  out.week = ds.length ? [ds[0], ds[ds.length - 1]] : out.week;
+  return { events: ffKeep(j), week: [ds[0], ds[ds.length - 1]] };
+};
+try {
+  let w = await ffGet('thisweek');
   out.sources.events = 'ok';
+  if (!w.events.some((e) => Date.parse(e.t) > Date.now())) {
+    try { w = await ffGet('nextweek'); out.sources.events = 'ok (next week)'; } catch (e) { out.sources.events = 'ok (next week not out yet: ' + e.message + ')'; }
+  }
+  out.events = w.events; out.week = w.week;
 } catch (e) { out.sources.events = 'kept previous (' + e.message + ')'; }
 
 // 2. Fed meeting dates (decision on the last day, 2 pm New York)
