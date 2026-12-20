@@ -1444,6 +1444,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "FBLG",
+   "sym": "FBLG",
+   "name": "FibroBiologics, Inc.",
+   "sector": "Regenerative medicine (cell therapy)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Early-stage company developing therapies from fibroblasts (connective-tissue cells) for wounds, cartilage, spinal discs and more; tiny cash, heavy dilution and Nasdaq delisting notices.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-20"
+  },
+  {
    "id": "FCEL",
    "sym": "FCEL",
    "name": "FuelCell Energy, Inc.",
