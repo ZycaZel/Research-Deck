@@ -1414,6 +1414,35 @@
    "updated": "2026-12-16"
   },
   {
+   "id": "D",
+   "sym": "D",
+   "name": "Dominion Energy, Inc.",
+   "sector": "Electric utility (Virginia, Carolinas)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Virginia-based utility serving the world's largest data-center market, now being bought by NextEra Energy in an all-stock deal (0.8138 NextEra share per Dominion share) expected to close in 2027.",
+   "bull": [
+    "NextEra's share price (the deal sets the exchange ratio)",
+    "Regulatory approvals in Virginia, the Carolinas, FERC and the NRC",
+    "Data-center growth and offshore wind completion"
+   ],
+   "bear": [
+    "Deal blocked or delayed by regulators",
+    "NextEra shares falling, which lowers Dominion's value too",
+    "Offshore wind cost overruns",
+    "Political pushback on rising bills in Virginia"
+   ],
+   "watch": [
+    "Virginia and North Carolina regulators' decisions on the merger",
+    "NextEra's share price and Q4 results",
+    "Offshore wind completion and costs"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-21"
+  },
+  {
    "id": "DGXX",
    "sym": "DGXX",
    "name": "Digi Power X Inc.",
@@ -1517,6 +1546,35 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "ETR",
+   "sym": "ETR",
+   "name": "Entergy Corporation",
+   "sector": "Electric utility (US Gulf South)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Gulf South electric utility (Louisiana, Texas, Arkansas, Mississippi) riding an industrial and data-center boom, including Meta's giant Louisiana data center; earnings guided to grow over 8% a year to 2030.",
+   "bull": [
+    "Data-center and industrial contracts (Meta and others)",
+    "Rate-base growth from the $55 billion capital plan",
+    "Constructive regulation in Louisiana and Texas"
+   ],
+   "bear": [
+    "Hurricane damage on the Gulf Coast",
+    "Heavy spending needs new shares and debt",
+    "A data-center slowdown or a large customer pulling back",
+    "Regulators could limit rate increases for households"
+   ],
+   "watch": [
+    "Q4 2026 results and updated outlook (around mid-February 2027)",
+    "New data-center and industrial contracts",
+    "Equity issuance under the $5.2 billion plan"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-21"
   },
   {
    "id": "FBLG",
@@ -3461,6 +3519,35 @@
     "Firewall unit growth vs price-driven growth",
     "How PQC shows up in hardware bookings"
    ]
+  },
+  {
+   "id": "PCG",
+   "sym": "PCG",
+   "name": "PG&E Corporation",
+   "sector": "Electric and gas utility (California)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Northern California's electric and gas utility, cheap at about 9 times earnings because of wildfire liability risk; a strategic review could split off the gas business after a California wildfire bill stalled.",
+   "bull": [
+    "A durable California wildfire liability framework",
+    "Outcome of the strategic review (gas business separation or sale)",
+    "Regaining an investment-grade credit rating"
+   ],
+   "bear": [
+    "A large wildfire caused by its equipment",
+    "Legislation that fails to limit liability",
+    "Rate pressure from affordability concerns",
+    "Heavy debt (about $65 billion)"
+   ],
+   "watch": [
+    "Q4 2026 results and 2027 guidance update (around mid-February 2027)",
+    "California wildfire legislation (possible special session)",
+    "Strategic review decisions on the gas business"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-21"
   },
   {
    "id": "PENG",
@@ -38473,6 +38560,675 @@
     }
    ],
    "updated": "2026-12-21"
+  },
+  {
+   "id": "etr-research-2026-12",
+   "title": "Entergy Corporation (ETR): beginner research report",
+   "date": "2026-12-21",
+   "author": "Claude, equity research (watchlist addition)",
+   "source": "",
+   "summary": "Gulf South electric utility (Louisiana, Texas, Arkansas, Mississippi) riding an industrial and data-center boom, including Meta's giant Louisiana data center; earnings guided to grow over 8% a year to 2030.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $103.16 on 2026-12-18; 52-week range $90.87 to $118.45\n- Change over 1 year +12%; since Dec 31, 2025 +12%\n- Market value $49.29 billion; enterprise value $79.90 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $14.22 billion; latest quarter $4.35 billion\n- Margins, last 4 quarters: gross 49%, operating 26%; net income $2.28 billion; free cash flow -$2.91 billion\n- Cash and short-term investments $4.21 billion; total debt $34.81 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nEntergy owns regulated electric utilities serving about 3 million customers in Louisiana, Arkansas, Mississippi and Texas, plus New Orleans. It generates power (gas, nuclear and increasingly solar), runs transmission lines and delivers electricity. Regulators set its prices so it can earn an allowed return on the money it invests, so profits grow mainly by investing more. Its region is home to heavy industry (chemicals, LNG export terminals) and now large data centers.\n## Revenue streams\n- Regulated electricity sales to homes, businesses and industry\n- Large industrial and data-center customers under long contracts\n- Transmission and other regulated services\n## Industry trends\n- Industrial and data-center demand in the Gulf South is growing faster than almost anywhere in the US\n- Utilities are building new gas plants, solar and transmission to keep up\n- Higher spending needs new debt and share sales, which regulators must approve in customer rates\n## Competitors\nRegulated monopoly in its service areas; competes for new industrial and data-center projects with Southern Company, AEP, Duke and Texas power markets.\n## Financial performance (reported facts)\n- Q3 2026: adjusted EPS $1.98, above the roughly $1.71 consensus [1][2]\n- 2026 adjusted EPS guidance narrowed to $4.35 to $4.45; outlook of $4.90 to $5.20 for 2027 rising to $7.05 to $7.35 for 2030, more than 8% a year [2]\n- Capital plan of about $55 billion for 2027 to 2030, with about $5.2 billion of new equity [2]\n- Meta's Richland Parish, Louisiana data center could grow to about 5 GW; Meta pays for the utility infrastructure needed to serve it [3][4]\n- Management sees 7 to 12 GW of data-center interest and 3 to 5 GW of industrial demand that could become contracts within 24 months [2]\n## Valuation\n- Price to sales 3.5x; enterprise value to sales 5.6x\n- Price to earnings 21.7x\n**Analyst view (interpretation):** At $103.16 (Dec 18) Entergy is worth about $49 billion: about 23 times the midpoint of 2026 guidance and about 20 times 2027, a premium to most utilities for its faster growth. The dividend yields about 2.5%.\n## Growth drivers\n- Data-center and industrial contracts (Meta and others)\n- Rate-base growth from the $55 billion capital plan\n- Constructive regulation in Louisiana and Texas\n## Risks\n- Hurricane damage on the Gulf Coast\n- Heavy spending needs new shares and debt\n- A data-center slowdown or a large customer pulling back\n- Regulators could limit rate increases for households\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** More data-center contracts convert, earnings hit the top of the 8%+ growth outlook and the stock keeps a premium valuation.\n- **Base:** Earnings grow about 8% a year as planned; the stock tracks earnings with a 2.5% dividend.\n- **Bear:** A major hurricane or delayed projects raise costs, data-center demand cools, and the premium valuation shrinks.\n## Research summary\nOne of the clearest utility plays on AI data centers and Gulf industry, with guidance for 8%+ yearly earnings growth to 2030. It already trades at a premium to other utilities, and hurricanes plus heavy financing needs are the main risks.\n## What to watch\n- Q4 2026 results and updated outlook (around mid-February 2027)\n- New data-center and industrial contracts\n- Equity issuance under the $5.2 billion plan\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Entergy reports third quarter 2026 financial results (company release via Finviz), 2026-11-02: https://finviz.com/news/412965/entergy-reports-third-quarter-2026-financial-results\n- [2] Entergy Q3 earnings top estimates (Zacks), 2026-11: https://zacks.com/stock/news/3021021/entergy-q3-earnings-top-estimates-revenues-increase-year-over-year\n- [3] Entergy boosts four-year capex plan by $14B on back of Meta deal (T&D World), 2026: https://www.tdworld.com/utility-business/news/55375316/entergy-boosts-four-year-capex-plan-by-14b-on-back-of-meta-deal\n- [4] Entergy Louisiana to power Meta's data center in Richland Parish (Louisiana Economic Development), 2024-12: https://opportunitylouisiana.gov/news/entergy-louisiana-to-power-metas-data-center-in-richland-parish\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "ETR"
+   ],
+   "sectors": [
+    "Electric utility (US Gulf South)"
+   ],
+   "takes": [
+    {
+     "sym": "ETR",
+     "t": "One of the clearest utility plays on AI data centers and Gulf industry, with guidance for 8%+ yearly earnings growth to 2030. It already trades at a premium to other utilities, and hurricanes plus heavy financing needs are the main risks."
+    }
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "etr-earnings-call-latest",
+   "title": "Entergy Corporation (ETR): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Adjusted EPS $1.98, beating the roughly $1.71 consensus [1][2]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), reported Nov 2, 2026\n- Guidance direction: n/a\n## 5 biggest takeaways\n- 1. Adjusted EPS $1.98, beating the roughly $1.71 consensus [1][2]\n- 2. 2026 adjusted EPS guidance narrowed to $4.35 to $4.45 [2]\n- 3. Outlook of more than 8% yearly adjusted EPS growth through 2030, reaching $7.05 to $7.35 in 2030 [2]\n- 4. About $55 billion capital plan for 2027 to 2030 with about $5.2 billion of equity [2]\n- 5. 7 to 12 GW of data-center interest and 3 to 5 GW of industrial demand could become contracts within 24 months [2]\n## Revenue\nRevenue rose year over year (Zacks) [2].\n## Margins\nRegulated returns; margins set largely by rate cases.\n## Guidance\n2026 adjusted EPS $4.35 to $4.45; 2027 $4.90 to $5.20; 2028 $5.55 to $5.85; 2029 $6.25 to $6.55; 2030 $7.05 to $7.35 [2].\n## Management tone (interpretation)\nConfident, growth-focused (interpretation).\n## Analyst concerns\nQuestions centred on how fast data-center interest turns into contracts and how much new equity the plan needs [2].\n## Positive surprises\n- EPS beat\n- Multi-year growth outlook above 8%\n- Large data-center pipeline\n## Negative surprises\n- About $5.2 billion of new equity\n- Hurricane exposure\n## What investors should watch next\n- Q4 results and outlook\n- New contracts\n- Equity issuance\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-03-31) | $4.35B | $3.17B | +37% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 53.1% | 47.8% | +5.3 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | 34.0% | 18.6% | +15.4 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | $945.6M | $390.8M | +$554.8M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$544.7M | -$1.57B | +$1.03B | Cash left after capital spending |\n| Adjusted EPS (Q3) | $1.98 | about $1.71 est. | Beat | Strong quarter |\n| 2026 guidance | $4.35 to $4.45 | narrowed | — | On track |\n| 2030 outlook | $7.05 to $7.35 | — | 8%+ a year | Long-term growth |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Entergy reports third quarter 2026 financial results (company release via Finviz), 2026-11-02: https://finviz.com/news/412965/entergy-reports-third-quarter-2026-financial-results\n- [2] Entergy Q3 earnings top estimates (Zacks), 2026-11: https://zacks.com/stock/news/3021021/entergy-q3-earnings-top-estimates-revenues-increase-year-over-year\n- [3] Entergy boosts four-year capex plan by $14B on back of Meta deal (T&D World), 2026: https://www.tdworld.com/utility-business/news/55375316/entergy-boosts-four-year-capex-plan-by-14b-on-back-of-meta-deal\n- [4] Entergy Louisiana to power Meta's data center in Richland Parish (Louisiana Economic Development), 2024-12: https://opportunitylouisiana.gov/news/entergy-louisiana-to-power-metas-data-center-in-richland-parish",
+   "tickers": [
+    "ETR"
+   ],
+   "sectors": [
+    "Electric utility (US Gulf South)"
+   ],
+   "takes": [
+    {
+     "sym": "ETR",
+     "t": "Latest call: Adjusted EPS $1.98, beating the roughly $1.71 consensus [1][2]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "d-earnings-call-latest",
+   "title": "Dominion Energy, Inc. (D): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Operating EPS $1.28 versus $1.06 a year earlier; GAAP EPS $1.30 [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), reported Oct 30, 2026\n- Guidance direction: n/a\n## 5 biggest takeaways\n- 1. Operating EPS $1.28 versus $1.06 a year earlier; GAAP EPS $1.30 [1]\n- 2. 2026 operating EPS expected in the top half of $3.45 to $3.69; 5% to 7% long-term growth reaffirmed [1][2]\n- 3. Data-center contracted capacity about 54.9 GW, up about 13% since December 2025 [2]\n- 4. Offshore wind about 85% complete, completion targeted by end of 2027 [2]\n- 5. Merger with NextEra: regulatory applications filed July 15, 2026 [5]\n## Revenue\nDominion Energy Virginia operating earnings $862 million versus $679 million [1].\n## Margins\nRegulated returns; about $0.05 of the quarter came from renewable natural gas tax credits and $0.05 from weather [1].\n## Guidance\n2026 operating EPS in the top half of $3.45 to $3.69; 5% to 7% growth to 2030; capital plan about $65 billion for 2026 to 2030 [1][2].\n## Management tone (interpretation)\nSteady; focused on execution while the merger is reviewed (interpretation).\n## Analyst concerns\nDiscussion covered data-center demand, offshore wind progress and the merger approval timeline [2].\n## Positive surprises\n- Earnings up about 21%\n- Data-center pipeline growing\n- Offshore wind on track\n## Negative surprises\n- Part of the beat from weather and tax credits\n- Merger approval risk\n## What investors should watch next\n- Merger approvals\n- Offshore wind completion\n- NextEra share price\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-03-31) | $5.59B | $5.09B | +10% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 50.0% | 43.5% | +6.5 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | 33.3% | 26.7% | +6.6 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | $1.16B | $621.0M | +$539.0M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$1.44B | -$2.14B | +$704.0M | Cash left after capital spending |\n| Operating EPS (Q3) | $1.28 | $1.06 | +21% | Helped by weather and credits |\n| Data-center contracts | 54.9 GW | 48.6 GW (Dec 2025) | +13% | Growing |\n| Offshore wind | about 85% done | 81% (Q2) | — | Due end of 2027 |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Dominion Energy announces third quarter 2026 results (company release via Finviz), 2026-10-30: https://finviz.com/news/412493/dominion-energy-announces-third-quarter-2026-results\n- [2] Dominion Energy (D) Q3 2026 earnings summary (Quartr), 2026-10: https://quartr.com/events/dominion-energy-inc-d-q3-2026_3PWHl4Bo\n- [3] NextEra, Dominion merger would create world's largest regulated electric utility (Utility Dive), 2026-05: https://www.utilitydive.com/news/nextera-dominion-merger-would-create-worlds-largest-regulated-electric-ut/820457/\n- [4] Dominion to be acquired by NextEra Energy in $66.8 billion deal (Yahoo Finance), 2026-05-18: https://finance.yahoo.com/markets/article/nextera-energy-to-acquire-dominion-in-668-billion-deal-125549885.html\n- [5] Merger updates (Dominion Energy), 2026: https://www.dominionenergy.com/updates/merger",
+   "tickers": [
+    "D"
+   ],
+   "sectors": [
+    "Electric utility (Virginia, Carolinas)"
+   ],
+   "takes": [
+    {
+     "sym": "D",
+     "t": "Latest call: Operating EPS $1.28 versus $1.06 a year earlier; GAAP EPS $1.30 [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "pcg-earnings-call-latest",
+   "title": "PG&E Corporation (PCG): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Core EPS $0.41 versus $0.50 a year earlier, slightly below the $0.42 consensus [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), reported Oct 22, 2026\n- Guidance direction: n/a\n## 5 biggest takeaways\n- 1. Core EPS $0.41 versus $0.50 a year earlier, slightly below the $0.42 consensus [1]\n- 2. Nine-month core EPS $1.24 versus $1.14 [1]\n- 3. 2026 core EPS guidance $1.64 to $1.66 and 2027 $1.78 to $1.82 reaffirmed [1]\n- 4. 2027 capital plan cut by about $2 billion to about $11.4 billion after the wildfire bill stalled [2][3]\n- 5. Strategic review under way; options include separating or selling the gas business [3][4]\n## Revenue\nRate-base growth offset by a lower authorised return on equity in 2026 [1].\n## Margins\nLower authorised ROE, no repeat of last year's one-time tax catch-up, and higher Wildfire Fund expense (GAAP only) [1].\n## Guidance\n2026 core EPS $1.64 to $1.66; 2027 $1.78 to $1.82 [1].\n## Management tone (interpretation)\nDefensive on wildfire policy, confident on cost savings (interpretation).\n## Analyst concerns\nThe CEO said California needs a durable wildfire liability framework that works for customers and investors; analysts asked about the review and credit ratings [1][4].\n## Positive surprises\n- Guidance reaffirmed\n- Nine-month EPS up\n- Cost savings\n## Negative surprises\n- Q3 EPS down and slightly below estimates\n- Capital plan cut\n- Wildfire policy uncertainty\n## What investors should watch next\n- Wildfire legislation\n- Strategic review\n- 2027 rate decisions\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $6.19B | $5.90B | +5% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 42.5% | 41.5% | +1.0 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | 20.2% | 21.4% | -1.2 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | $776.0M | $761.0M | +$15.0M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$794.0M | -$2.06B | +$1.27B | Cash left after capital spending |\n| Core EPS (Q3) | $0.41 | $0.50 | -18% | Lower allowed return |\n| 2027 capital plan | about $11.4B | about $13.4B | -$2B | Deferred spending |\n| 2027 core EPS guide | $1.78 to $1.82 | — | about +9% | Reaffirmed |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] PG&E Corporation reports third quarter 2026 results (SEC 8-K), 2026-10-22: https://www.sec.gov/Archives/edgar/data/0001004980/000100498026000056/pge-q32026pressrelease.htm\n- [2] PG&E (PCG) Q3 2026 earnings summary (Quartr), 2026-10: https://quartr.com/events/pg-e-corporation-pcg-q3-2026_3sMct0fE\n- [3] PG&E launches review, defers $2 billion in spending after wildfire bill setback (Business Insurance), 2026-09: https://www.businessinsurance.com/pge-launches-review-defers-2-billion-in-spending-after-wildfire-bill-setback/\n- [4] PG&E weighs gas unit separation over California fire rules (Bloomberg Government), 2026-10: https://news.bgov.com/california-brief/pg-e-weighs-gas-unit-separation-over-california-fire-rules-1",
+   "tickers": [
+    "PCG"
+   ],
+   "sectors": [
+    "Electric and gas utility (California)"
+   ],
+   "takes": [
+    {
+     "sym": "PCG",
+     "t": "Latest call: Core EPS $0.41 versus $0.50 a year earlier, slightly below the $0.42 consensus [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "etr-forensic-red-flags",
+   "title": "Entergy Corporation (ETR): forensic red-flag review",
+   "date": "2026-12-15",
+   "author": "Claude, forensic review",
+   "source": "",
+   "summary": "Forensic red flag score 3/10 (Moderate). Biggest concern: cash flow.",
+   "body": "Forensic red-flag review. It looks for warning signs in reported numbers and public records; it is not a recommendation to buy or sell, and a flag is not proof of wrongdoing.\n## Overall red flag score\n- **3 / 10 (Moderate)**\n- Biggest concern: Cash flow (severity 3/5): Capital spending exceeds operating cash flow: free cash flow -$2.79B (operating cash flow $5.15B) over the last 12 months, against $4.21B of cash.\n## Concerns found\n| Category | Severity | Finding | Why it matters | Evidence |\n|---|---|---|---|---|\n| Cash flow | 3/5 Meaningful | Capital spending exceeds operating cash flow: free cash flow -$2.79B (operating cash flow $5.15B) over the last 12 months, against $4.21B of cash. | The business generates operating cash, but its build-out must be funded with debt, equity or customer prepayments until it pays off. | [1] (calculated) |\n| Debt | 3/5 Meaningful | Net debt $30.61B is 5.9x operating cash flow ($5.15B TTM). | High leverage leaves little room if growth or margins disappoint and makes the company dependent on refinancing markets. | [2] (calculated) |\n| Dilution | 2/5 Watch | The 2027 to 2030 capital plan of about $55 billion includes about $5.2 billion of new equity. | Growth is funded partly by issuing shares, which spreads earnings over more stock. | [3] |\n## Categories with no flag\nNo flag found in: Revenue quality, Margins, Customer concentration, Accounting, Legal, Management language.\nInsider activity was not checked for this stock: Form 4 trade data was not available through the data sources used, so the absence of a flag here means \"not checked\", not \"clean\".\n## How this score works\nEach concern gets a severity from 1 (minor) to 5 (severe). The overall score starts at 1 and adds points for the worst concern in each of ten categories (5 = 2.2, 4 = 1.4, 3 = 0.7, 2 = 0.25, 1 = 0.1), capped at 10. Any severe (5) concern sets a floor of 7, and any serious (4) concern a floor of 5. Quantitative tests use Yahoo Finance quarterly data retrieved Dec 15, 2026, which can lag or differ from company filings; qualitative items come from dated news, filings and call coverage, and allegations by short sellers or plaintiffs are labelled as unproven.\n## Sources\n- [1] Yahoo Finance TTM operating cash flow, free cash flow and latest cash, 2026-12-15\n- [2] Yahoo Finance latest total debt, cash and TTM operating cash flow, 2026-12-15\n- [3] Entergy reports third quarter 2026 financial results (company release via Finviz), 2026-11-02: https://finviz.com/news/412965/entergy-reports-third-quarter-2026-financial-results",
+   "tickers": [
+    "ETR"
+   ],
+   "sectors": [
+    "Electric utility (US Gulf South)"
+   ],
+   "takes": [
+    {
+     "sym": "ETR",
+     "t": "Red flag score 3/10 (Moderate)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "d-forensic-red-flags",
+   "title": "Dominion Energy, Inc. (D): forensic red-flag review",
+   "date": "2026-12-15",
+   "author": "Claude, forensic review",
+   "source": "",
+   "summary": "Forensic red flag score 5/10 (Elevated). Biggest concern: debt.",
+   "body": "Forensic red-flag review. It looks for warning signs in reported numbers and public records; it is not a recommendation to buy or sell, and a flag is not proof of wrongdoing.\n## Overall red flag score\n- **5 / 10 (Elevated)**\n- Biggest concern: Debt (severity 4/5): Net debt $54.21B is 9.6x operating cash flow ($5.67B TTM).\n## Concerns found\n| Category | Severity | Finding | Why it matters | Evidence |\n|---|---|---|---|---|\n| Debt | 4/5 Serious | Net debt $54.21B is 9.6x operating cash flow ($5.67B TTM). | High leverage leaves little room if growth or margins disappoint and makes the company dependent on refinancing markets. | [1] (calculated) |\n| Cash flow | 3/5 Meaningful | Capital spending exceeds operating cash flow: free cash flow -$6.29B (operating cash flow $5.67B) over the last 12 months, against $435.0M of cash. | The business generates operating cash, but its build-out must be funded with debt, equity or customer prepayments until it pays off. | [2] (calculated) |\n## Categories with no flag\nNo flag found in: Revenue quality, Margins, Dilution, Customer concentration, Accounting, Legal, Management language.\nInsider activity was not checked for this stock: Form 4 trade data was not available through the data sources used, so the absence of a flag here means \"not checked\", not \"clean\".\n## How this score works\nEach concern gets a severity from 1 (minor) to 5 (severe). The overall score starts at 1 and adds points for the worst concern in each of ten categories (5 = 2.2, 4 = 1.4, 3 = 0.7, 2 = 0.25, 1 = 0.1), capped at 10. Any severe (5) concern sets a floor of 7, and any serious (4) concern a floor of 5. Quantitative tests use Yahoo Finance quarterly data retrieved Dec 15, 2026, which can lag or differ from company filings; qualitative items come from dated news, filings and call coverage, and allegations by short sellers or plaintiffs are labelled as unproven.\n## Sources\n- [1] Yahoo Finance latest total debt, cash and TTM operating cash flow, 2026-12-15\n- [2] Yahoo Finance TTM operating cash flow, free cash flow and latest cash, 2026-12-15",
+   "tickers": [
+    "D"
+   ],
+   "sectors": [
+    "Electric utility (Virginia, Carolinas)"
+   ],
+   "takes": [
+    {
+     "sym": "D",
+     "t": "Red flag score 5/10 (Elevated)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "pcg-forensic-red-flags",
+   "title": "PG&E Corporation (PCG): forensic red-flag review",
+   "date": "2026-12-15",
+   "author": "Claude, forensic review",
+   "source": "",
+   "summary": "Forensic red flag score 5/10 (Elevated). Biggest concern: debt.",
+   "body": "Forensic red-flag review. It looks for warning signs in reported numbers and public records; it is not a recommendation to buy or sell, and a flag is not proof of wrongdoing.\n## Overall red flag score\n- **5 / 10 (Elevated)**\n- Biggest concern: Debt (severity 4/5): Net debt $64.58B is 8.3x operating cash flow ($7.80B TTM).\n## Concerns found\n| Category | Severity | Finding | Why it matters | Evidence |\n|---|---|---|---|---|\n| Debt | 4/5 Serious | Net debt $64.58B is 8.3x operating cash flow ($7.80B TTM). | High leverage leaves little room if growth or margins disappoint and makes the company dependent on refinancing markets. | [1] (calculated) |\n| Cash flow | 3/5 Meaningful | Capital spending exceeds operating cash flow: free cash flow -$4.98B (operating cash flow $7.80B) over the last 12 months, against $902.0M of cash. | The business generates operating cash, but its build-out must be funded with debt, equity or customer prepayments until it pays off. | [2] (calculated) |\n| Debt | 3/5 Meaningful | Interest coverage is thin: operating income $5.21B vs interest expense $3.16B (TTM). | Coverage under 2x means a modest profit dip could make interest hard to cover. | [3] (calculated) |\n| Dilution | 3/5 Meaningful | Shares outstanding rose 37% in about a year (to 3,002 million as of 2026-09-30). | Each new share shrinks existing owners' slice; growth must outpace dilution for per-share value to rise. Some increases reflect acquisitions, IPOs or debt conversions. | [4] (calculated) |\n| Legal | 3/5 Meaningful | California holds utilities liable for wildfires their equipment starts, even without negligence (inverse condemnation); PG&E went bankrupt in 2019 over fire claims and a 2026 reform bill stalled. | A single large fire can cost billions; this is the main reason for the low valuation. | [5] |\n| Debt | 2/5 Watch | About $65 billion of debt and no investment-grade credit rating; the 2027 capital plan was cut by about $2 billion to limit borrowing. | High borrowing costs and refinancing needs while wildfire policy is unresolved. | [5] |\n## Categories with no flag\nNo flag found in: Revenue quality, Margins, Customer concentration, Accounting, Management language.\nInsider activity was not checked for this stock: Form 4 trade data was not available through the data sources used, so the absence of a flag here means \"not checked\", not \"clean\".\n## How this score works\nEach concern gets a severity from 1 (minor) to 5 (severe). The overall score starts at 1 and adds points for the worst concern in each of ten categories (5 = 2.2, 4 = 1.4, 3 = 0.7, 2 = 0.25, 1 = 0.1), capped at 10. Any severe (5) concern sets a floor of 7, and any serious (4) concern a floor of 5. Quantitative tests use Yahoo Finance quarterly data retrieved Dec 15, 2026, which can lag or differ from company filings; qualitative items come from dated news, filings and call coverage, and allegations by short sellers or plaintiffs are labelled as unproven.\n## Sources\n- [1] Yahoo Finance latest total debt, cash and TTM operating cash flow, 2026-12-15\n- [2] Yahoo Finance TTM operating cash flow, free cash flow and latest cash, 2026-12-15\n- [3] Yahoo Finance TTM operating income and interest expense, 2026-12-15\n- [4] Yahoo Finance quarterly ordinary share count, 2026-12-15\n- [5] PG&E Corporation reports third quarter 2026 results (SEC 8-K), 2026-10-22: https://www.sec.gov/Archives/edgar/data/0001004980/000100498026000056/pge-q32026pressrelease.htm",
+   "tickers": [
+    "PCG"
+   ],
+   "sectors": [
+    "Electric and gas utility (California)"
+   ],
+   "takes": [
+    {
+     "sym": "PCG",
+     "t": "Red flag score 5/10 (Elevated)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etr-moat-analysis",
+   "title": "Entergy Corporation (ETR): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 4.4/5 (Wide), trend expanding. Strongest advantage: Exclusive service territory in a fast-growing industrial region",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 4.4 / 5 (Wide)**, the average of its five strongest moat sources\n- **Trend: Expanding**. A regulated monopoly whose growth opportunity has widened sharply with Gulf South industry and data centers. Regulators, not competitors, are the main constraint.\n- Average across all ten sources: 3.4 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 2 | Utility brand matters little |\n| Network effects | 3 | The grid itself: every new customer must connect to it |\n| Switching costs | 5 | Customers cannot switch electricity supplier in most of its area |\n| Cost advantage | 3 | Large gas and nuclear fleet; costs passed through to customers |\n| Scale | 4 | About 3 million customers and a $49 billion company |\n| IP | 2 | Little |\n| Distribution | 5 | Owns the wires: the only way to deliver power in its territory |\n| Regulation | 5 | Regulated monopoly with allowed returns |\n| Data | 2 | Some grid and load data |\n| Customer loyalty | 3 | Long industrial relationships |\n## Strongest advantages\n- Exclusive service territory in a fast-growing industrial region\n- Large contracted data-center and industrial demand\n## Biggest threats\n- Hurricanes and storm costs\n- Regulators limiting rate increases\n## Compared with competitors\nEntergy's expected earnings growth (8%+ a year) is faster than most US utilities (about 5% to 7%), which is why it trades at a premium P/E.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Entergy Corporation (ETR) | $14.2B | 49% | 26% |\n| The Southern Company (SO) | $29.9B | 51% | 26% |\n| Duke Energy Corporation (DUK) | $33.8B | 52% | 27% |\n| American Electric Power Company, Inc. (AEP) | $23.1B | 63% | 24% |\n| NextEra Energy, Inc. (NEE) | $28.8B | 60% | 29% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Entergy reports third quarter 2026 financial results (company release via Finviz), 2026-11-02: https://finviz.com/news/412965/entergy-reports-third-quarter-2026-financial-results",
+   "tickers": [
+    "ETR"
+   ],
+   "sectors": [
+    "Electric utility (US Gulf South)"
+   ],
+   "takes": [
+    {
+     "sym": "ETR",
+     "t": "Moat wide (4.4/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "d-moat-analysis",
+   "title": "Dominion Energy, Inc. (D): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 4.4/5 (Wide), trend expanding. Strongest advantage: Monopoly in the world's largest data-center market",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 4.4 / 5 (Wide)**, the average of its five strongest moat sources\n- **Trend: Expanding**. Owns the grid in Northern Virginia, the world's largest data-center hub, and is joining NextEra, the largest US utility. Regulation and politics over rising bills are the main limits.\n- Average across all ten sources: 3.4 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 2 | Utility brand matters little |\n| Network effects | 3 | The grid itself |\n| Switching costs | 5 | Customers cannot switch electricity supplier |\n| Cost advantage | 3 | Large generation fleet; costs passed through |\n| Scale | 4 | About 3.6 million electric customers; joining NextEra adds scale |\n| IP | 2 | Little |\n| Distribution | 5 | Owns the wires in the world's largest data-center market |\n| Regulation | 5 | Regulated monopoly with allowed returns |\n| Data | 2 | Some grid and load data |\n| Customer loyalty | 3 | Long-standing customers |\n## Strongest advantages\n- Monopoly in the world's largest data-center market\n- Scale of the combined NextEra company\n## Biggest threats\n- Merger conditions or rejection\n- Offshore wind cost overruns\n## Compared with competitors\nDominion's guided earnings growth (5% to 7%) is in line with most utilities and below Entergy's 8%+; the merger ties its future to NextEra.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Dominion Energy, Inc. (D) | $19.4B | 47% | 30% |\n| Duke Energy Corporation (DUK) | $33.8B | 52% | 27% |\n| The Southern Company (SO) | $29.9B | 51% | 26% |\n| American Electric Power Company, Inc. (AEP) | $23.1B | 63% | 24% |\n| NextEra Energy, Inc. (NEE) | $28.8B | 60% | 29% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Dominion Energy announces third quarter 2026 results (company release via Finviz), 2026-10-30: https://finviz.com/news/412493/dominion-energy-announces-third-quarter-2026-results",
+   "tickers": [
+    "D"
+   ],
+   "sectors": [
+    "Electric utility (Virginia, Carolinas)"
+   ],
+   "takes": [
+    {
+     "sym": "D",
+     "t": "Moat wide (4.4/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "pcg-moat-analysis",
+   "title": "PG&E Corporation (PCG): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 4.2/5 (Wide), trend stable. Strongest advantage: Exclusive territory in a large, electrifying state",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 4.2 / 5 (Wide)**, the average of its five strongest moat sources\n- **Trend: Stable**. Still a regulated monopoly, but the value of that monopoly is reduced by California's wildfire liability rules and affordability pressure. A durable legal fix would strengthen it a lot.\n- Average across all ten sources: 3.1 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 2 | Brand damaged by past wildfires and bankruptcy |\n| Network effects | 3 | The grid itself |\n| Switching costs | 5 | Customers cannot switch delivery utility |\n| Cost advantage | 2 | High costs and some of the highest rates in the US |\n| Scale | 4 | About 16 million people served |\n| IP | 2 | Little |\n| Distribution | 5 | Owns the wires and gas pipes in its territory |\n| Regulation | 4 | Regulated monopoly, but California's wildfire liability rules weigh heavily |\n| Data | 2 | Some grid and load data |\n| Customer loyalty | 2 | Customer frustration over bills and outages |\n## Strongest advantages\n- Exclusive territory in a large, electrifying state\n- Regulated returns on a growing rate base\n## Biggest threats\n- Wildfire liability under inverse condemnation\n- Affordability and political pressure on rates\n## Compared with competitors\nPG&E trades at about 9 times earnings against about 15 to 20 times for most utilities and about 7 times for Edison International, which faces the same California rules.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| PG&E Corporation (PCG) | $25.8B | 41% | 20% |\n| Edison International (EIX) | $18.6B | 49% | 27% |\n| Sempra (SRE) | $13.6B | 51% | 28% |\n| NextEra Energy, Inc. (NEE) | $28.8B | 60% | 29% |\n| Duke Energy Corporation (DUK) | $33.8B | 52% | 27% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] PG&E Corporation reports third quarter 2026 results (SEC 8-K), 2026-10-22: https://www.sec.gov/Archives/edgar/data/0001004980/000100498026000056/pge-q32026pressrelease.htm",
+   "tickers": [
+    "PCG"
+   ],
+   "sectors": [
+    "Electric and gas utility (California)"
+   ],
+   "takes": [
+    {
+     "sym": "PCG",
+     "t": "Moat wide (4.2/5), stable"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etr-valuation-comps",
+   "title": "Entergy Corporation (ETR): valuation versus peers",
+   "date": "2026-12-15",
+   "author": "Claude, valuation comparison",
+   "source": "",
+   "summary": "Expensive versus SO, DUK, AEP, NEE. At $103.16, Entergy trades at about 23 times the midpoint of 2026 guidance and about 20 times 2027, above Southern, Duke and AEP (about 18 to 21 times trailing earnings).",
+   "body": "Valuation comparison with sector competitors. It is not a recommendation to buy or sell.\n## Verdict versus peers\n- **Expensive** versus the peer group\nAt $103.16, Entergy trades at about 23 times the midpoint of 2026 guidance and about 20 times 2027, above Southern, Duke and AEP (about 18 to 21 times trailing earnings). The premium reflects guided growth above 8% a year to 2030, faster than most utilities. The 2.5% dividend yield is below the sector. The price is fair if data-center and industrial demand arrives as planned, but leaves little room for setbacks.\n## Comparison table\n| Company | Market cap | Revenue growth | Gross margin | Operating margin | P/E | Run-rate P/E | EV/Revenue | EV/EBITDA | Price/FCF |\n|---|---|---|---|---|---|---|---|---|---|\n| **Entergy (ETR)** | $49.3B | 15% | 48% | 25% | 28.0x | 13.1x | 6.2x | 13.4x | n/m |\n| The Southern Company (SO) | $106.9B | n/m | 51% | 26% | 21.4x | 13.1x | 6.0x | 12.1x | n/m |\n| Duke Energy (DUK) | $97.8B | n/m | 52% | 27% | 18.3x | 15.8x | 5.7x | 11.2x | n/m |\n| American Electric Power Company (AEP) | $67.5B | n/m | 63% | 24% | 20.1x | 14.2x | 5.3x | 12.4x | n/m |\n| NextEra Energy (NEE) | $168.4B | 2% | 60% | 29% | 14.5x | 8.8x | 9.6x | 18.2x | 41.2x |\n| Peer median | $102.3B | 2% | 56% | 27% | 19.2x | 13.6x | 5.8x | 12.2x | 41.2x |\n## What has to be true to justify the price\n- Earnings grow above 8% a year to 2030\n- New equity is issued on schedule\n- No major hurricane setback\n## What could make the multiple expand\n- More data-center contracts\n- Earnings at the top of the range\n## What could make the multiple contract\n- Hurricane costs\n- Data-center delays\n- Higher interest rates\n## How to read this\nMarket cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter's profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). P/E is also shown as n/m when the company has an operating loss of more than 5% of revenue, because any net profit then comes from one-off items such as investment or warrant gains. † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance's own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.",
+   "tickers": [
+    "ETR"
+   ],
+   "sectors": [
+    "Electric utility (US Gulf South)"
+   ],
+   "takes": [
+    {
+     "sym": "ETR",
+     "t": "Valuation vs peers: expensive"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "d-valuation-comps",
+   "title": "Dominion Energy, Inc. (D): valuation versus peers",
+   "date": "2026-12-15",
+   "author": "Claude, valuation comparison",
+   "source": "",
+   "summary": "Fair versus DUK, SO, AEP, NEE. Dominion now trades on the NextEra deal: each share becomes 0.8138 NextEra share.",
+   "body": "Valuation comparison with sector competitors. It is not a recommendation to buy or sell.\n## Verdict versus peers\n- **Fair** versus the peer group\nDominion now trades on the NextEra deal: each share becomes 0.8138 NextEra share. At $65.38 it sits about 2.4% below the implied value of about $66.93 (NextEra at $82.24). On its own, about 18 times 2026 operating earnings and a 4.1% yield are in line with utility peers. The value depends mostly on NextEra's share price and on regulators approving the deal.\n## Comparison table\n| Company | Market cap | Revenue growth | Gross margin | Operating margin | P/E | Run-rate P/E | EV/Revenue | EV/EBITDA | Price/FCF |\n|---|---|---|---|---|---|---|---|---|---|\n| **Dominion Energy (D)** | $57.5B | 24% | 49% | 30% | 19.5x | 12.5x | 6.8x | 12.6x | n/m |\n| Duke Energy (DUK) | $97.8B | n/m | 52% | 27% | 18.3x | 15.8x | 5.7x | 11.2x | n/m |\n| The Southern Company (SO) | $106.9B | n/m | 51% | 26% | 21.4x | 13.1x | 6.0x | 12.1x | n/m |\n| American Electric Power Company (AEP) | $67.5B | n/m | 63% | 24% | 20.1x | 14.2x | 5.3x | 12.4x | n/m |\n| NextEra Energy (NEE) | $168.4B | 2% | 60% | 29% | 14.5x | 8.8x | 9.6x | 18.2x | 41.2x |\n| Peer median | $102.3B | 2% | 56% | 27% | 19.2x | 13.6x | 5.8x | 12.2x | 41.2x |\n## What has to be true to justify the price\n- The merger closes in 2027\n- NextEra shares hold their value\n## What could make the multiple expand\n- NextEra shares rise\n- Faster approvals\n## What could make the multiple contract\n- Regulators reject or delay the deal\n- NextEra shares fall\n## How to read this\nMarket cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter's profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). P/E is also shown as n/m when the company has an operating loss of more than 5% of revenue, because any net profit then comes from one-off items such as investment or warrant gains. † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance's own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.",
+   "tickers": [
+    "D"
+   ],
+   "sectors": [
+    "Electric utility (Virginia, Carolinas)"
+   ],
+   "takes": [
+    {
+     "sym": "D",
+     "t": "Valuation vs peers: fair"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "pcg-valuation-comps",
+   "title": "PG&E Corporation (PCG): valuation versus peers",
+   "date": "2026-12-15",
+   "author": "Claude, valuation comparison",
+   "source": "",
+   "summary": "Cheap versus EIX, SRE, NEE, DUK. At $14.72, PG&E trades at about 9 times 2026 core earnings guidance and about 8 times 2027, roughly half the multiple of typical utilities (about 15 to 20 times).",
+   "body": "Valuation comparison with sector competitors. It is not a recommendation to buy or sell.\n## Verdict versus peers\n- **Cheap** versus the peer group\nAt $14.72, PG&E trades at about 9 times 2026 core earnings guidance and about 8 times 2027, roughly half the multiple of typical utilities (about 15 to 20 times). Edison International, with the same California exposure, trades even lower. The discount is the market's price for wildfire liability and a sub-investment-grade rating; it narrows only if California creates a durable liability framework or the review unlocks value.\n## Comparison table\n| Company | Market cap | Revenue growth | Gross margin | Operating margin | P/E | Run-rate P/E | EV/Revenue | EV/EBITDA | Price/FCF |\n|---|---|---|---|---|---|---|---|---|---|\n| **PG&E (PCG)** | $44.2B | n/m | 41% | 20% | 14.8x | 14.8x | 4.2x | 10.1x | n/m |\n| Edison International (EIX) | $24.5B | n/m | 49% | 27% | 6.7x | 8.5x | 3.6x | 7.9x | n/m |\n| Sempra (SRE) | $51.0B | n/m | 51% | 28% | 16.7x | 14.5x | 6.5x | 14.1x | n/m |\n| NextEra Energy (NEE) | $168.4B | 2% | 60% | 29% | 14.5x | 8.8x | 9.6x | 18.2x | 41.2x |\n| Duke Energy (DUK) | $97.8B | n/m | 52% | 27% | 18.3x | 15.8x | 5.7x | 11.2x | n/m |\n| Peer median | $74.4B | 2% | 51% | 28% | 15.6x | 11.7x | 6.1x | 12.6x | 41.2x |\n## What has to be true to justify the price\n- Earnings grow as guided (about 9% in 2027)\n- No catastrophic fire caused by its equipment\n## What could make the multiple expand\n- Wildfire legislation\n- Gas business separation or sale\n- Credit upgrade\n## What could make the multiple contract\n- A major fire\n- Another failed bill\n- Rate cuts for affordability\n## How to read this\nMarket cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter's profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). P/E is also shown as n/m when the company has an operating loss of more than 5% of revenue, because any net profit then comes from one-off items such as investment or warrant gains. † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance's own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.",
+   "tickers": [
+    "PCG"
+   ],
+   "sectors": [
+    "Electric and gas utility (California)"
+   ],
+   "takes": [
+    {
+     "sym": "PCG",
+     "t": "Valuation vs peers: cheap"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etr-dcf",
+   "title": "Entergy Corporation (ETR): DCF bear, base and bull cases",
+   "date": "2026-12-15",
+   "author": "Claude, DCF scenarios",
+   "source": "",
+   "summary": "Base case $96.50 per share vs $103 (−6%); bear $52.96, bull $163.  At today's price the base case implies about 7.7% a year.",
+   "body": "Discounted cash flow (DCF) scenarios. Assumptions are judgments, not forecasts, and this is not a recommendation to buy or sell.\n## Result at a glance\n- **Base case $96.50 per share** versus a price of $103 (−6%). Bear $52.96, bull $163.\n- **What the price implies:** if the base case plays out, buying at $103 would earn about **7.7% a year**, against the 8.0% return this DCF requires.\n- **Insurer:** valued on net income (an equity DCF) at the cost of equity, without adding cash that backs insurance policies.\n## Starting point (last four quarters)\n| Item | Value |\n|---|---|\n| Revenue | $14.2B |\n| Revenue growth (latest quarter vs a year earlier) | 15% |\n| Net margin | 12.4% |\n| Free cash flow | −$2.9B |\n| Net cash (debt) | −$30.6B |\n| Beta (2 years, weekly) | 0.37 |\n## Assumptions\n| Assumption | Bear | Base | Bull |\n|---|---|---|---|\n| Revenue growth (yr 1 → yr 5 → terminal) | 3% → 3% (yr 5) → 2.0% | 8% → 6% (yr 5) → 2.5% | 11% → 7% (yr 5) → 3.0% |\n| Net margin | 13.0% by yr 5 | 16.0% by yr 5 | 18.0% by yr 5 |\n| Capital set aside (per $1 of added sales) | 60¢ | 60¢ | 60¢ |\n| Discount rate | 9.0% | 8.0% | 7.0% |\n| Terminal growth | 2.0% | 2.5% | 3.0% |\n## Free cash flow and value\n| | Bear | Base | Bull |\n|---|---|---|---|\n| Revenue, year 5 | $16.5B | $19.9B | $21.9B |\n| Revenue, year 10 | $18.6B | $24.1B | $27.4B |\n| Free cash flow, year 1 | $1.6B | $1.3B | $1.2B |\n| Free cash flow, year 5 | $1.9B | $2.5B | $3.1B |\n| Free cash flow, year 10 | $2.2B | $3.5B | $4.4B |\n| Equity value of cash flows | $25.3B | $46.1B | $77.9B |\n| Equity value | $25.3B | $46.1B | $77.9B |\n| **Value per share** | **$52.96** (−49%) | **$96.50** (−6%) | **$163** (+58%) |\n## Why these assumptions\n- **Revenue:** Revenue about $14.2B over four quarters, growing about 15% (Yahoo). Base 8% next year fading to 6% as data-center load arrives; bear 3%; bull 11%.\n- **Margins:** Valued on net income (an equity DCF), as for other regulated utilities: debt funds much of the rate base and is repaid through customer rates. Net margin about 16%; base 16%, bear 13%, bull 18%.\n- **Capex:** Utilities reinvest heavily: we assume 60% of each added dollar of revenue is kept as new equity for the rate base.\n- **Capital set aside:** each extra $1 of sales ties up about 60¢ in the base case (60¢ bear, 60¢ bull).\n- **Free cash flow:** net income minus capital set aside. Stock-based pay is treated as a real cost (it is already inside GAAP operating profit). Last four quarters: −$2.9B; base case year 1 $1.3B, year 10 $3.5B.\n- **Discount rate:** cost of equity = 10-year Treasury 4.9% + adjusted beta 0.58 × 4.5% market premium = 7.5%, rounded to 8.0%. Minimum 8%. Bear adds 1 point (more risk), bull subtracts 1 point.\n- **Terminal growth:** 2% bear, 2.5% base, 3% bull, close to long-run inflation plus real growth and below the discount rate. The terminal value is about 66% of the base-case value, so long-run assumptions matter a lot.\n- **Other:** Discounted at the cost of equity (minimum 8%). The company also plans about $5.2B of new shares by 2030, which this simple model does not add.\n## Sensitivity: base-case value per share\nRows are discount rates, columns are terminal growth rates. Price today: $103.\n| Discount rate | g 1.5% | g 2.0% | g 2.5% | g 3.0% | g 3.5% |\n|---|---|---|---|---|---|\n| 6.0% | $129 (+25%) | $141 (+37%) | $157 (+52%) | $178 (+72%) | $207 (+100%) |\n| 7.0% | $104 (+1%) | $111 (+8%) | $120 (+16%) | $131 (+27%) | $145 (+41%) |\n| **8.0%** | $86.22 (−16%) | $90.93 (−12%) | $96.50 (−6%) | $103 (+0%) | $111 (+8%) |\n| 9.0% | $73.40 (−29%) | $76.62 (−26%) | $80.33 (−22%) | $84.67 (−18%) | $89.79 (−13%) |\n| 10.0% | $63.65 (−38%) | $65.94 (−36%) | $68.54 (−34%) | $71.51 (−31%) | $74.93 (−27%) |\n## How to read this\nTen-year projection of free cash flow to the whole company, discounted to today, plus a terminal value for the years after (year-10 cash flow growing at the terminal rate forever). Net cash is added (net debt subtracted) to get equity value, divided by today's share count. Future share sales are not modeled separately: the DCF already subtracts the cash burn they would fund, but selling shares at low prices would reduce per-share value further. Starting data: Yahoo Finance, last four reported quarters, retrieved Dec 15, 2026; beta from two years of weekly prices versus the S&P 500.",
+   "tickers": [
+    "ETR"
+   ],
+   "sectors": [
+    "Electric utility (US Gulf South)"
+   ],
+   "takes": [
+    {
+     "sym": "ETR",
+     "t": "DCF base $96.50 vs price $103 (−6%)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "d-dcf",
+   "title": "Dominion Energy, Inc. (D): DCF bear, base and bull cases",
+   "date": "2026-12-15",
+   "author": "Claude, DCF scenarios",
+   "source": "",
+   "summary": "Base case $71.20 per share vs $65.38 (+9%); bear $42.68, bull $118.  At today's price the base case implies about 8.5% a year.",
+   "body": "Discounted cash flow (DCF) scenarios. Assumptions are judgments, not forecasts, and this is not a recommendation to buy or sell.\n## Result at a glance\n- **Base case $71.20 per share** versus a price of $65.38 (+9%). Bear $42.68, bull $118.\n- **What the price implies:** if the base case plays out, buying at $65.38 would earn about **8.5% a year**, against the 8.0% return this DCF requires.\n- **Insurer:** valued on net income (an equity DCF) at the cost of equity, without adding cash that backs insurance policies.\n## Starting point (last four quarters)\n| Item | Value |\n|---|---|\n| Revenue | $19.4B |\n| Revenue growth (latest quarter vs a year earlier) | 24% |\n| Net margin | 15.2% |\n| Free cash flow | −$6.3B |\n| Net cash (debt) | −$54.2B |\n| Beta (2 years, weekly) | 0.18 |\n## Assumptions\n| Assumption | Bear | Base | Bull |\n|---|---|---|---|\n| Revenue growth (yr 1 → yr 5 → terminal) | 2% → 3% (yr 5) → 2.0% | 5% → 5% (yr 5) → 2.5% | 8% → 6% (yr 5) → 3.0% |\n| Net margin | 14.0% by yr 5 | 17.0% by yr 5 | 19.0% by yr 5 |\n| Capital set aside (per $1 of added sales) | 60¢ | 60¢ | 60¢ |\n| Discount rate | 9.0% | 8.0% | 7.0% |\n| Terminal growth | 2.0% | 2.5% | 3.0% |\n## Free cash flow and value\n| | Bear | Base | Bull |\n|---|---|---|---|\n| Revenue, year 5 | $22.0B | $24.8B | $27.2B |\n| Revenue, year 10 | $24.7B | $29.4B | $33.4B |\n| Free cash flow, year 1 | $2.7B | $2.6B | $2.4B |\n| Free cash flow, year 5 | $2.7B | $3.5B | $4.2B |\n| Free cash flow, year 10 | $3.2B | $4.6B | $5.8B |\n| Equity value of cash flows | $37.5B | $62.6B | $103.8B |\n| Equity value | $37.5B | $62.6B | $103.8B |\n| **Value per share** | **$42.68** (−35%) | **$71.20** (+9%) | **$118** (+80%) |\n## Why these assumptions\n- **Revenue:** Revenue about $19.4B over four quarters. Base 5% a year, in line with 5% to 7% earnings growth guidance; bear 2%; bull 8% with faster data-center growth.\n- **Margins:** Valued on net income (an equity DCF), as for other regulated utilities: debt funds much of the rate base and is repaid through customer rates. Net margin about 17%; base 17%, bear 14%, bull 19%.\n- **Capex:** About 60% of each added dollar of revenue kept as equity for the rate base.\n- **Capital set aside:** each extra $1 of sales ties up about 60¢ in the base case (60¢ bear, 60¢ bull).\n- **Free cash flow:** net income minus capital set aside. Stock-based pay is treated as a real cost (it is already inside GAAP operating profit). Last four quarters: −$6.3B; base case year 1 $2.6B, year 10 $4.6B.\n- **Discount rate:** cost of equity = 10-year Treasury 4.9% + adjusted beta 0.45 × 4.5% market premium = 6.9%, rounded to 8.0%. Minimum 8%. Bear adds 1 point (more risk), bull subtracts 1 point.\n- **Terminal growth:** 2% bear, 2.5% base, 3% bull, close to long-run inflation plus real growth and below the discount rate. The terminal value is about 63% of the base-case value, so long-run assumptions matter a lot.\n- **Other:** Standalone value only. Under the NextEra deal each share becomes 0.8138 NextEra share, so the market price follows NextEra, not this DCF.\n## Sensitivity: base-case value per share\nRows are discount rates, columns are terminal growth rates. Price today: $65.38.\n| Discount rate | g 1.5% | g 2.0% | g 2.5% | g 3.0% | g 3.5% |\n|---|---|---|---|---|---|\n| 6.0% | $94.62 (+45%) | $103 (+58%) | $114 (+75%) | $129 (+97%) | $149 (+128%) |\n| 7.0% | $76.46 (+17%) | $81.60 (+25%) | $87.88 (+34%) | $95.73 (+46%) | $106 (+62%) |\n| **8.0%** | $63.93 (−2%) | $67.27 (+3%) | $71.20 (+9%) | $75.93 (+16%) | $81.70 (+25%) |\n| 9.0% | $54.79 (−16%) | $57.07 (−13%) | $59.69 (−9%) | $62.76 (−4%) | $66.38 (+2%) |\n| 10.0% | $47.83 (−27%) | $49.45 (−24%) | $51.28 (−22%) | $53.38 (−18%) | $55.80 (−15%) |\n## How to read this\nTen-year projection of free cash flow to the whole company, discounted to today, plus a terminal value for the years after (year-10 cash flow growing at the terminal rate forever). Net cash is added (net debt subtracted) to get equity value, divided by today's share count. Future share sales are not modeled separately: the DCF already subtracts the cash burn they would fund, but selling shares at low prices would reduce per-share value further. Starting data: Yahoo Finance, last four reported quarters, retrieved Dec 15, 2026; beta from two years of weekly prices versus the S&P 500.",
+   "tickers": [
+    "D"
+   ],
+   "sectors": [
+    "Electric utility (Virginia, Carolinas)"
+   ],
+   "takes": [
+    {
+     "sym": "D",
+     "t": "DCF base $71.20 vs price $65.38 (+9%)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "pcg-dcf",
+   "title": "PG&E Corporation (PCG): DCF bear, base and bull cases",
+   "date": "2026-12-15",
+   "author": "Claude, DCF scenarios",
+   "source": "",
+   "summary": "Base case $19.48 per share vs $14.72 (+32%); bear $10.05, bull $32.49.  At today's price the base case implies about 9.7% a year.",
+   "body": "Discounted cash flow (DCF) scenarios. Assumptions are judgments, not forecasts, and this is not a recommendation to buy or sell.\n## Result at a glance\n- **Base case $19.48 per share** versus a price of $14.72 (+32%). Bear $10.05, bull $32.49.\n- **What the price implies:** if the base case plays out, buying at $14.72 would earn about **9.7% a year**, against the 8.0% return this DCF requires.\n- **Insurer:** valued on net income (an equity DCF) at the cost of equity, without adding cash that backs insurance policies.\n## Starting point (last four quarters)\n| Item | Value |\n|---|---|\n| Revenue | $25.8B |\n| Revenue growth (latest quarter vs a year earlier) | n/a |\n| Net margin | 11.6% |\n| Free cash flow | −$5.0B |\n| Net cash (debt) | −$64.6B |\n| Beta (2 years, weekly) | 0.20 |\n## Assumptions\n| Assumption | Bear | Base | Bull |\n|---|---|---|---|\n| Revenue growth (yr 1 → yr 5 → terminal) | 1% → 2% (yr 5) → 2.0% | 4% → 4% (yr 5) → 2.5% | 6% → 5% (yr 5) → 3.0% |\n| Net margin | 9.0% by yr 5 | 13.0% by yr 5 | 15.0% by yr 5 |\n| Capital set aside (per $1 of added sales) | 60¢ | 60¢ | 60¢ |\n| Discount rate | 9.0% | 8.0% | 7.0% |\n| Terminal growth | 2.0% | 2.5% | 3.0% |\n## Free cash flow and value\n| | Bear | Base | Bull |\n|---|---|---|---|\n| Revenue, year 5 | $27.8B | $31.4B | $33.7B |\n| Revenue, year 10 | $30.7B | $36.5B | $40.6B |\n| Free cash flow, year 1 | $2.7B | $2.6B | $2.4B |\n| Free cash flow, year 5 | $2.2B | $3.4B | $4.1B |\n| Free cash flow, year 10 | $2.4B | $4.2B | $5.4B |\n| Equity value of cash flows | $30.2B | $58.5B | $97.6B |\n| Equity value | $30.2B | $58.5B | $97.6B |\n| **Value per share** | **$10.05** (−32%) | **$19.48** (+32%) | **$32.49** (+121%) |\n## Why these assumptions\n- **Revenue:** Revenue about $25.8B over four quarters. Base 4% a year; bear 1% if affordability limits rates; bull 6% with electrification and data centers.\n- **Margins:** Valued on net income (an equity DCF), as for other regulated utilities: debt funds much of the rate base and is repaid through customer rates. Net margin about 12%; base 13%, bear 9% (wildfire costs), bull 15%.\n- **Capex:** About 60% of each added dollar of revenue kept as equity for the rate base.\n- **Capital set aside:** each extra $1 of sales ties up about 60¢ in the base case (60¢ bear, 60¢ bull).\n- **Free cash flow:** net income minus capital set aside. Stock-based pay is treated as a real cost (it is already inside GAAP operating profit). Last four quarters: −$5.0B; base case year 1 $2.6B, year 10 $4.2B.\n- **Discount rate:** cost of equity = 10-year Treasury 4.9% + adjusted beta 0.47 × 4.5% market premium = 7.0%, rounded to 8.0%. Minimum 8%. Bear adds 1 point (more risk), bull subtracts 1 point.\n- **Terminal growth:** 2% bear, 2.5% base, 3% bull, close to long-run inflation plus real growth and below the discount rate. The terminal value is about 62% of the base-case value, so long-run assumptions matter a lot.\n- **Other:** Wildfire liability is not modelled; one large fire could cost billions. The discount rate includes PG&E's higher risk.\n## Sensitivity: base-case value per share\nRows are discount rates, columns are terminal growth rates. Price today: $14.72.\n| Discount rate | g 1.5% | g 2.0% | g 2.5% | g 3.0% | g 3.5% |\n|---|---|---|---|---|---|\n| 6.0% | $25.82 (+75%) | $28.13 (+91%) | $31.10 (+111%) | $35.05 (+138%) | $40.59 (+176%) |\n| 7.0% | $20.91 (+42%) | $22.29 (+51%) | $23.99 (+63%) | $26.11 (+77%) | $28.84 (+96%) |\n| **8.0%** | $17.51 (+19%) | $18.41 (+25%) | $19.48 (+32%) | $20.75 (+41%) | $22.32 (+52%) |\n| 9.0% | $15.04 (+2%) | $15.65 (+6%) | $16.36 (+11%) | $17.19 (+17%) | $18.17 (+23%) |\n| 10.0% | $13.15 (−11%) | $13.58 (−8%) | $14.08 (−4%) | $14.65 (−0%) | $15.30 (+4%) |\n## How to read this\nTen-year projection of free cash flow to the whole company, discounted to today, plus a terminal value for the years after (year-10 cash flow growing at the terminal rate forever). Net cash is added (net debt subtracted) to get equity value, divided by today's share count. Future share sales are not modeled separately: the DCF already subtracts the cash burn they would fund, but selling shares at low prices would reduce per-share value further. Starting data: Yahoo Finance, last four reported quarters, retrieved Dec 15, 2026; beta from two years of weekly prices versus the S&P 500.",
+   "tickers": [
+    "PCG"
+   ],
+   "sectors": [
+    "Electric and gas utility (California)"
+   ],
+   "takes": [
+    {
+     "sym": "PCG",
+     "t": "DCF base $19.48 vs price $14.72 (+32%)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etr-catalysts",
+   "title": "Entergy Corporation (ETR): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "7 catalysts over the next 12 months. Next 3 months: Feb 18, 2027 (est.): Results: Q4 2026 and 2027 outlook.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Feb 18, 2027 (est.): Results: Q4 2026 and 2027 outlook\n- **3–6 months:** Apr 29, 2027 (est.): Q1 2027 results; Jun 2027: Atlantic hurricane season (June to November)\n- **6–12 months:** Jul 29, 2027 (est.): Q2 2027 results; Oct 28, 2027 (est.): Q3 2027 results\n- **Ongoing:** During 2027: New data-center and industrial contracts (7 to 12 GW of data-center interest); During 2027: Equity issuance under the $5.2 billion plan\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Feb 18, 2027 (est.) | Next 3 months | Earnings | Results: Q4 2026 and 2027 outlook | High | 2027 guidance at or above $4.90 to $5.20 and new data-center contracts. | Lower guidance or more equity than planned. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Apr 29, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Jun 2027 | 3–6 months | Macro | Atlantic hurricane season (June to November) | High | A quiet season. | Storm damage and costs. | Low: weather | Company commentary (our earnings-call note) |\n| Jul 29, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Oct 28, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Major contract | New data-center and industrial contracts (7 to 12 GW of data-center interest) | High | Signed contracts lift the growth outlook. | Interest fails to convert. | Medium: company commentary | Company commentary (our earnings-call note) |\n| During 2027 | Ongoing | Financing | Equity issuance under the $5.2 billion plan | Medium | Issued smoothly at good prices. | Share sales weigh on the stock. | Medium: company plan | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "ETR"
+   ],
+   "sectors": [
+    "Electric utility (US Gulf South)"
+   ],
+   "takes": [
+    {
+     "sym": "ETR",
+     "t": "Next: Feb 18, 2027 (est.): Results: Q4 2026 and 2027 outlook"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "d-catalysts",
+   "title": "Dominion Energy, Inc. (D): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "7 catalysts over the next 12 months. Next 3 months: Feb 12, 2027 (est.): Results: Q4 2026 and full year 2026.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Feb 12, 2027 (est.): Results: Q4 2026 and full year 2026\n- **3–6 months:** May 1, 2027 (est.): Q1 2027 results\n- **6–12 months:** Jul 31, 2027 (est.): Q2 2027 results; Second half 2027: Expected merger closing (12 to 18 months from May 2026); Oct 30, 2027 (est.): Q3 2027 results; Nov 2027: Coastal Virginia Offshore Wind completion (target end of 2027)\n- **Ongoing:** During 2027: Merger approvals from Virginia, North Carolina, South Carolina, FERC and the NRC\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Feb 12, 2027 (est.) | Next 3 months | Earnings | Results: Q4 2026 and full year 2026 | High | Earnings at the top of guidance and progress on approvals. | Weaker earnings or approval delays. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| May 1, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Jul 31, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Second half 2027 | 6–12 months | Financing | Expected merger closing (12 to 18 months from May 2026) | High | Dominion holders receive NextEra shares. | Delay beyond 2027. | Medium: company estimate | Utility Dive https://www.utilitydive.com/news/nextera-dominion-merger-would-create-worlds-largest-regulated-electric-ut/820457/ |\n| Oct 30, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Nov 2027 | 6–12 months | Major contract | Coastal Virginia Offshore Wind completion (target end of 2027) | Medium | Finished on budget. | Delays or cost overruns. | Medium: company target | Company commentary (our earnings-call note) |\n| During 2027 | Ongoing | Regulatory | Merger approvals from Virginia, North Carolina, South Carolina, FERC and the NRC | High | Approvals on time; the price gap to the deal value closes. | Tough conditions or rejection. | Medium: applications filed July 15, 2026 | Dominion merger page https://www.dominionenergy.com/updates/merger |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "D"
+   ],
+   "sectors": [
+    "Electric utility (Virginia, Carolinas)"
+   ],
+   "takes": [
+    {
+     "sym": "D",
+     "t": "Next: Feb 12, 2027 (est.): Results: Q4 2026 and full year 2026"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "pcg-catalysts",
+   "title": "PG&E Corporation (PCG): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "7 catalysts over the next 12 months. Next 3 months: Feb 12, 2027 (est.): Results: Q4 2026 and 2027 guidance.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Feb 12, 2027 (est.): Results: Q4 2026 and 2027 guidance\n- **3–6 months:** Apr 23, 2027 (est.): Q1 2027 results\n- **6–12 months:** Jul 2027: California wildfire season (summer to autumn); Jul 23, 2027 (est.): Q2 2027 results; Oct 22, 2027 (est.): Q3 2027 results\n- **Ongoing:** During 2027: California wildfire liability legislation (possible special session); During 2027: Strategic review outcome, including a possible gas business separation or sale\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Feb 12, 2027 (est.) | Next 3 months | Earnings | Results: Q4 2026 and 2027 guidance | High | 2027 guidance held and progress on the strategic review. | Guidance cut or wildfire costs rise. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Apr 23, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Jul 2027 | 6–12 months | Macro | California wildfire season (summer to autumn) | High | A quiet season. | A fire linked to its equipment. | Low: weather | Company commentary (our earnings-call note) |\n| Jul 23, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Oct 22, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Regulatory | California wildfire liability legislation (possible special session) | High | A durable framework that limits liability; the discount narrows. | No deal; the discount persists. | Low: depends on lawmakers | Business Insurance https://www.businessinsurance.com/pge-launches-review-defers-2-billion-in-spending-after-wildfire-bill-setback/ |\n| During 2027 | Ongoing | Financing | Strategic review outcome, including a possible gas business separation or sale | High | Unlocks value and improves credit. | Costly or delayed restructuring. | Medium: 12 to 18 month review from Sep 2026 | Bloomberg Government https://news.bgov.com/california-brief/pg-e-weighs-gas-unit-separation-over-california-fire-rules-1 |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "PCG"
+   ],
+   "sectors": [
+    "Electric and gas utility (California)"
+   ],
+   "takes": [
+    {
+     "sym": "PCG",
+     "t": "Next: Feb 12, 2027 (est.): Results: Q4 2026 and 2027 guidance"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etr-leadership",
+   "title": "Entergy Corporation (ETR): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.3/5 across twelve areas. Acts like long-term owners: Partly. Management has won large data-center and industrial projects (including Meta) on terms that protect other customers, and keeps meeting guidance. Like most utility executives, they own little stock relative to the company.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Management has won large data-center and industrial projects (including Meta) on terms that protect other customers, and keeps meeting guidance. Like most utility executives, they own little stock relative to the company.\n- **Average score: 3.3 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Drew Marsh.\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Landed the Meta project with customer protections and raised the growth outlook. |\n| CFO credibility | 3 / 5 | No notable issues found. |\n| Guidance accuracy | 4 / 5 | Beat Q3 2026 estimates and narrowed guidance. |\n| Transparency | 3 / 5 | Adequate disclosure. |\n| Capital allocation | 4 / 5 | Large capital plan matched to signed demand. |\n| Acquisitions | 3 / 5 | No major deals found. |\n| Buybacks | 3 / 5 | No meaningful buybacks. |\n| Dilution | 3 / 5 | About $5.2 billion of new equity planned. |\n| Insider ownership | 3 / 5 | Ownership not unusual either way. |\n| Compensation | 3 / 5 | No notable issues found. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 4 / 5 | Clear multi-year outlook. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (4), Guidance accuracy (4), Capital allocation (4)\n- **Weakest:** CFO credibility (3), Transparency (3), Acquisitions (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call and research notes; company filings.",
+   "tickers": [
+    "ETR"
+   ],
+   "sectors": [
+    "Electric utility (US Gulf South)"
+   ],
+   "takes": [
+    {
+     "sym": "ETR",
+     "t": "Leadership 3.3/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "d-leadership",
+   "title": "Dominion Energy, Inc. (D): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.1/5 across twelve areas. Acts like long-term owners: Partly. Management delivered steady earnings and is steering offshore wind to completion, but chose to sell the company to NextEra, so long-term ownership passes to NextEra's team.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Management delivered steady earnings and is steering offshore wind to completion, but chose to sell the company to NextEra, so long-term ownership passes to NextEra's team.\n- **Average score: 3.1 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Robert Blue; John Ketchum (NextEra) would lead the combined company.\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 3 / 5 | Restored steady earnings after a 2023-24 business review, then agreed to the NextEra sale. |\n| CFO credibility | 3 / 5 | No notable issues found. |\n| Guidance accuracy | 4 / 5 | Expects the top half of 2026 guidance. |\n| Transparency | 3 / 5 | Adequate disclosure. |\n| Capital allocation | 3 / 5 | No notable issues found. |\n| Acquisitions | 3 / 5 | Being acquired in an all-stock deal. |\n| Buybacks | 3 / 5 | No meaningful buybacks. |\n| Dilution | 3 / 5 | No major dilution found. |\n| Insider ownership | 3 / 5 | Ownership not unusual either way. |\n| Compensation | 3 / 5 | No notable issues found. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 3 / 5 | Steady. |\n## Strongest and weakest areas\n- **Strongest:** Guidance accuracy (4), CEO track record (3), CFO credibility (3)\n- **Weakest:** CEO track record (3), CFO credibility (3), Transparency (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call and research notes; company filings.",
+   "tickers": [
+    "D"
+   ],
+   "sectors": [
+    "Electric utility (Virginia, Carolinas)"
+   ],
+   "takes": [
+    {
+     "sym": "D",
+     "t": "Leadership 3.1/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "pcg-leadership",
+   "title": "PG&E Corporation (PCG): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.1/5 across twelve areas. Acts like long-term owners: Partly. Management has cut costs and pushed hard for wildfire reform, but the company still lacks an investment-grade rating years after bankruptcy, and it cut its 2027 capital plan after the legislative setback.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Management has cut costs and pushed hard for wildfire reform, but the company still lacks an investment-grade rating years after bankruptcy, and it cut its 2027 capital plan after the legislative setback.\n- **Average score: 3.1 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Patti Poppe (since 2021).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 3 / 5 | Improved safety and costs; wildfire policy still unresolved. |\n| CFO credibility | 3 / 5 | No notable issues found. |\n| Guidance accuracy | 4 / 5 | Reaffirmed 2026 and 2027 guidance. |\n| Transparency | 3 / 5 | Clear on policy risk. |\n| Capital allocation | 3 / 5 | Deferred $2 billion of 2027 spending to protect the balance sheet. |\n| Acquisitions | 3 / 5 | No major deals found. |\n| Buybacks | 3 / 5 | No meaningful buybacks. |\n| Dilution | 3 / 5 | No major dilution found. |\n| Insider ownership | 3 / 5 | Ownership not unusual either way. |\n| Compensation | 3 / 5 | No notable issues found. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 3 / 5 | Advocacy-heavy on wildfire policy. |\n## Strongest and weakest areas\n- **Strongest:** Guidance accuracy (4), CEO track record (3), CFO credibility (3)\n- **Weakest:** CEO track record (3), CFO credibility (3), Transparency (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call and research notes; company filings.",
+   "tickers": [
+    "PCG"
+   ],
+   "sectors": [
+    "Electric and gas utility (California)"
+   ],
+   "takes": [
+    {
+     "sym": "PCG",
+     "t": "Leadership 3.1/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etr-committee-debate",
+   "title": "Entergy Corporation (ETR): investment committee debate",
+   "date": "2026-12-15",
+   "author": "Claude, simulated committee debate",
+   "source": "",
+   "summary": "Bull versus bear on growth, valuation, quality, risks, financials, management and catalysts. Judge: balanced (1 topics bull, 2 bear).",
+   "body": "A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.\n## Opening statements\n- **Bull analyst:** More data-center contracts convert, earnings hit the top of the 8%+ growth outlook and the stock keeps a premium valuation. Key drivers: Data-center and industrial contracts (Meta and others); Rate-base growth from the $55 billion capital plan; Constructive regulation in Louisiana and Texas.\n- **Bear analyst:** A major hurricane or delayed projects raise costs, data-center demand cools, and the premium valuation shrinks. Key risks: Hurricane damage on the Gulf Coast; Heavy spending needs new shares and debt; A data-center slowdown or a large customer pulling back.\n## 1. Growth\n- **Bull:** Revenue grew 15% in the latest quarter versus a year earlier, with $14.2B over the last four quarters. Main driver: Data-center and industrial contracts (Meta and others).\n- **Bear:** Even our base case has growth fading from 8% to 6% by year 5, and the bear case starts at 3%. Main risk: Hurricane damage on the Gulf Coast.\n## 2. Valuation\n- **Bull:** Versus peers, the stock looks expensive: At $103.16, Entergy trades at about 23 times the midpoint of 2026 guidance and about 20 times 2027, above Southern, Duke and AEP (about 18 to 21 times trailing earnings). The premium reflects guided growth above 8% a year to 2030, faster than most utilities. The 2.5% dividend yield is below the sector. The price is fair if data-center and industrial demand arrives as planned, but leaves little room for setbacks. Our DCF bull case is $163 per share against $103 today.\n- **Bear:** The DCF base case is $96.50 per share, -6% versus the price, and buying today would earn about 7.7% a year if it plays out, against the 8.0% required. The bear case is $52.96. What could compress the multiple: Hurricane costs.\n## 3. Business quality\n- **Bull:** Moat 4.4/5 with an expanding trend. Strongest sources: switching costs (5/5: Customers cannot switch electricity supplier in most of its area) and distribution (5/5). Key advantage: Exclusive service territory in a fast-growing industrial region.\n- **Bear:** Weak spots are brand (2/5) and IP (2/5). Biggest threat: Hurricanes and storm costs. Entergy's expected earnings growth (8%+ a year) is faster than most US utilities (about 5% to 7%), which is why it trades at a premium P/E.\n## 4. Risks\n- **Bull:** The forensic red-flag score is 3/10. No serious accounting or legal flags were found.\n- **Bear:** The biggest concern is cash flow (severity 3/5): Capital spending exceeds operating cash flow: free cash flow -$2.79B (operating cash flow $5.15B) over the last 12 months, against $4.21B of cash. Also: debt (3/5): Net debt $30.61B is 5.9x operating cash flow ($5.15B TTM).\n## 5. Financials\n- **Bull:** Cash of $4.2B against debt of $34.8B funds the plan for now. Free cash flow of −$2.9B over four quarters is mostly investment, the bull argues, and the gross margin is 49%.\n- **Bear:** The weak spots are cash burn of $2.9B a year; net debt of $30.6B; dilution: the 2027 to 2030 capital plan of about $55 billion includes about $5.2 billion of new equity.\n## 6. Management\n- **Bull:** Leadership averages 3.3/5. Strongest: CEO track record (4/5: Landed the Meta project with customer protections and raised the growth outlook).\n- **Bear:** Do they act like long-term owners? Our answer is partly, and the weakest area is CFO credibility (3/5: No notable issues found).\n## 7. Upcoming catalysts\n- **Bull:** Results: Q4 2026 and 2027 outlook (Feb 18, 2027): 2027 guidance at or above $4.90 to $5.20 and new data-center contracts. New data-center and industrial contracts (7 to 12 GW of data-center interest) (2027): Signed contracts lift the growth outlook.\n- **Bear:** Results: Q4 2026 and 2027 outlook: Lower guidance or more equity than planned. New data-center and industrial contracts (7 to 12 GW of data-center interest): Interest fails to convert.\n## Judge's summary\n- **Verdict: Balanced: neither side clearly wins** (1 topic favors the bull, 2 topics the bear, 4 even).\n| Topic | Edge | Deciding fact |\n|---|---|---|\n| Growth | Even | Revenue growth 15% (latest quarter vs a year ago) |\n| Valuation | Even | DCF base $96.50 vs price $103; peer verdict expensive |\n| Business quality | Bull | Moat 4.4/5, expanding |\n| Risks | Even | Forensic score 3/10 |\n| Financials | Bear | Free cash flow −$2.9B; net cash −$30.6B |\n| Management | Even | Leadership 3.3/5; owner mindset: partly |\n| Catalysts | Bear | 3 high-impact events in the next 12 months |\n- **What is uncertain:** Valuation is highly sensitive: the DCF base ranges from $68.54 to $157 per share across discount rates of 10.0% to 6.0%, and about 66% of the value comes after year 10. The key assumption behind the current price: Earnings grow above 8% a year to 2030. Timing of this event, which has no confirmed date: Atlantic hurricane season (June to November).\n- **What to verify next:** In the next report: Q4 2026 results and updated outlook (around mid-February 2027). The cash flow flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The date of the next earnings report (Q4 2026 and 2027 outlook); our Feb 18, 2027 date is an estimate.\n## How to read this\nThe bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.",
+   "tickers": [
+    "ETR"
+   ],
+   "sectors": [
+    "Electric utility (US Gulf South)"
+   ],
+   "takes": [
+    {
+     "sym": "ETR",
+     "t": "Committee debate: balanced (1-2)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etr-beginner-guide",
+   "bodyTh": "คู่มือภาษาง่าย ๆ สำหรับนักลงทุนมือใหม่ นำตัวเลขจากงานวิจัยของเรามาอธิบายทีละตัวด้วยคำที่เข้าใจง่าย ไม่ใช่คำแนะนำให้ซื้อหรือขาย (ส่วนที่อธิบายธุรกิจของหุ้นตัวนี้ยังเป็นภาษาอังกฤษ)\n## สรุปในหนึ่งประโยค\nGulf South electric utility (Louisiana, Texas, Arkansas, Mississippi) riding an industrial and data-center boom, including Meta's giant Louisiana data center; earnings guided to grow over 8% a year to 2030.\n## บริษัททำอะไร\nEntergy is the electric company for much of Louisiana, Arkansas, Mississippi and southeast Texas.\n## หาเงินอย่างไร\nCustomers pay regulated electricity prices that let Entergy earn an approved return on the power plants and lines it builds.\nแหล่งรายได้หลัก:\n- Regulated electricity sales to homes, businesses and industry\n- Large industrial and data-center customers under long contracts\n- Transmission and other regulated services\n## ทำไมนักลงทุนสนใจ\nHuge factories and AI data centers (including one for Meta) are coming to its region, so it plans to invest about $55 billion and grow earnings over 8% a year; the catch is hurricanes and the need to sell new shares.\n## อะไรที่อาจไปได้ดี\nMore data-center contracts convert, earnings hit the top of the 8%+ growth outlook and the stock keeps a premium valuation.\n- Data-center and industrial contracts (Meta and others)\n- Rate-base growth from the $55 billion capital plan\n- Constructive regulation in Louisiana and Texas\n## อะไรที่อาจผิดพลาด\nA major hurricane or delayed projects raise costs, data-center demand cools, and the premium valuation shrinks.\n- Hurricane damage on the Gulf Coast\n- Heavy spending needs new shares and debt\n- A data-center slowdown or a large customer pulling back\n## ทำกำไรได้ไหม\n- **อัตรากำไรขั้นต้น 49%:** ทุกยอดขาย 100 ดอลลาร์ เหลือประมาณ $49 หลังหักต้นทุนการผลิตสินค้าโดยตรง\n- **อัตรากำไรจากการดำเนินงาน 26%:** หลังจ่ายค่าพนักงาน งานวิจัย และสำนักงานแล้ว ทุกยอดขาย 100 ดอลลาร์ เป็นกำไรประมาณ $26\n- **กระแสเงินสดอิสระ −$2.9B** ในสี่ไตรมาสล่าสุด คือเงินสดที่เหลือหลังจ่ายทุกอย่างรวมถึงอุปกรณ์ใหม่ ติดลบแปลว่าต้องใช้เงินเก็บหรือเงินจากภายนอกเพื่อเดินต่อ\n**ควรรู้:** มีกำไรทางบัญชี แต่ตอนนี้ใช้เงินสดมากกว่าที่หาได้ (มักเป็นการลงทุนสร้างโรงงานหรืออุปกรณ์)\n## กำลังเติบโตไหม\nยอดขายสี่ไตรมาสล่าสุดรวม $14.2B ไตรมาสล่าสุดยอดขายเพิ่มขึ้น 15% เทียบกับไตรมาสเดียวกันของปีก่อน\n**ควรรู้:** โตช้าถึงปานกลาง หุ้นจึงขึ้นกับกำไรและเงินปันผลมากกว่าการขยายตัว\nกรณีฐานของเราสมมติว่าโต 8% ในปีหน้า และ 6% ในปีที่ 5\n## หนี้และเงินสด: ปลอดภัยแค่ไหน\nเงินสดและเงินลงทุนระยะสั้น: $4.2B หนี้: $34.8B\nมีหนี้มากกว่าเงินสด และยังไม่สร้างเงินสดมาจ่ายหนี้ จึงเปราะบางถ้าต้นทุนการกู้สูงขึ้น\nเผาเงินสดประมาณ $2.9B ต่อปี ด้วยอัตรานี้เงินสดจะพอใช้ประมาณ 1.4 ปี มีแนวโน้มต้องระดมทุน ทั้งกู้หรือออกหุ้นใหม่ หุ้นใหม่ทำให้สัดส่วนความเป็นเจ้าของของผู้ถือเดิมลดลง (เรียกว่า dilution)\n## มูลค่า: ราคาสมเหตุสมผลไหม\nราคาหุ้นประมาณ $103 มูลค่าทั้งบริษัทประมาณ $49.3B\n- **P/E (ราคาต่อกำไร) ประมาณ 28:** จ่ายประมาณ 28 ดอลลาร์ต่อกำไรปีละ 1 ดอลลาร์ บริษัทใหญ่ในสหรัฐฯ มักซื้อขายแถว 20 เท่า จึงสูงกว่าเฉลี่ย นักลงทุนมักยอมจ่ายแพงเมื่อคาดว่าจะโตแรง หรือเมื่อกำไรปัจจุบันต่ำชั่วคราว\n- **เทียบกับบริษัทคล้ายกัน (แพง):** At $103.16, Entergy trades at about 23 times the midpoint of 2026 guidance and about 20 times 2027, above Southern, Duke and AEP (about 18 to 21 times trailing earnings). The premium reflects guided growth above 8% a year to 2030, faster than most utilities. The 2.5% dividend yield is below the sector. The price is fair if data-center and industrial demand arrives as planned, but leaves little room for setbacks.\n- **แบบจำลองกระแสเงินสด (DCF):** DCF ประเมินมูลค่าวันนี้จากเงินสดที่บริษัทอาจสร้างได้ในอนาคต กรณีฐานของเราคือ $96.50 ต่อหุ้น ต่างจากราคา -6% ช่วงมูลค่าอยู่ระหว่าง $52.96 (กรณีแย่) ถึง $163 (กรณีดี)\n## ความเสี่ยงหลัก\n1. Hurricane damage on the Gulf Coast\n2. Heavy spending needs new shares and debt\n3. A data-center slowdown or a large customer pulling back\nสัญญาณอันตรายจากการตรวจสอบงบ (กระแสเงินสด ความรุนแรง 3/5): Capital spending exceeds operating cash flow: free cash flow -$2.79B (operating cash flow $5.15B) over the last 12 months, against $4.21B of cash.\nภัยคุกคามจากคู่แข่งที่ใหญ่ที่สุด: Hurricanes and storm costs\n## เช็กลิสต์สำหรับมือใหม่\n| คำถาม | คำตอบ | เหตุผล |\n|---|---|---|\n| เข้าใจง่าย | ใช่ | A utility is easy to understand; judging how much growth is already in the price is harder. |\n| การเงินแข็งแรง | ไม่ | เผาเงินสด ($2.9B ต่อปี) และมีหนี้มากกว่าเงินสด |\n| กำลังเติบโต | บางส่วน | ยอดขายโต 15%: มั่นคงแต่ไม่เร็ว |\n| ราคาสมเหตุสมผล | ใช่ | มูลค่ากรณีฐานของเรา ($96.50) ใกล้เคียงหรือสูงกว่าราคา ($103) |\n| เข้าใจความเสี่ยง | บางส่วน | มีสัญญาณอันตรายบางส่วน (คะแนน 3/10) อ่านความเสี่ยงอันดับแรกให้ละเอียด |\n| ต้องศึกษาเพิ่ม | ใช่ | ตรวจดู: Q4 2026 results and updated outlook (around mid-February 2027) in the next report; the cash flow red flag in the latest quarterly filing; New data-center and industrial contracts (7 to 12 GW of data-center interest) |\n**สรุป:** ผ่านชัดเจน 2 จาก 5 ข้อ มีจุดแข็งจริง แต่ยังมีคำถามสำคัญอย่างน้อยหนึ่งข้อ\n## คำศัพท์ในหน้านี้\n- **อัตรากำไร (margin):** สัดส่วนที่บริษัทเก็บไว้ได้จากทุกยอดขาย 100 ดอลลาร์ ในแต่ละขั้น\n- **กระแสเงินสดอิสระ (free cash flow):** เงินสดที่เหลือหลังดำเนินธุรกิจและซื้ออุปกรณ์\n- **P/E:** ราคาหุ้นหารด้วยกำไรต่อหุ้น\n- **DCF:** แบบจำลองที่แปลงเงินสดในอนาคตเป็นมูลค่าวันนี้\n- **การเพิ่มจำนวนหุ้น (dilution):** เมื่อบริษัทออกหุ้นใหม่ หุ้นเดิมแต่ละหุ้นจะเป็นเจ้าของบริษัทในสัดส่วนที่เล็กลง\nไม่ใช่คำแนะนำให้ซื้อหรือขาย ตัวเลขมาจากงบการเงินผ่าน Yahoo Finance และงานวิจัยของเรา ข้อความบางส่วน (ความเสี่ยง ปัจจัยขับเคลื่อน และผลการตรวจสอบ) ยังเป็นภาษาอังกฤษตามต้นฉบับ",
+   "summaryTh": "บทเรียนภาษาง่าย: บริษัททำอะไร หาเงินอย่างไร กำไร การเติบโต หนี้ มูลค่า และความเสี่ยงหลัก พร้อมเช็กลิสต์สำหรับมือใหม่ (ผ่านชัดเจน 2 จาก 5 ข้อ)",
+   "title": "Entergy Corporation (ETR): beginner's guide",
+   "date": "2026-12-16",
+   "author": "Claude, beginner investing guide",
+   "source": "",
+   "summary": "Plain-language lesson: what it does, how it makes money, profitability, growth, debt, valuation and top risks, with a beginner checklist (2 of 5 clear yes).",
+   "body": "A plain-language guide for new investors. It takes the numbers from our research notes and explains each one in simple words. It is not a recommendation to buy or sell.\n## In one sentence\nGulf South electric utility (Louisiana, Texas, Arkansas, Mississippi) riding an industrial and data-center boom, including Meta's giant Louisiana data center; earnings guided to grow over 8% a year to 2030.\n## What it does\nEntergy is the electric company for much of Louisiana, Arkansas, Mississippi and southeast Texas.\n## How it makes money\nCustomers pay regulated electricity prices that let Entergy earn an approved return on the power plants and lines it builds.\nMain sources of revenue:\n- Regulated electricity sales to homes, businesses and industry\n- Large industrial and data-center customers under long contracts\n- Transmission and other regulated services\n## Why investors care\nHuge factories and AI data centers (including one for Meta) are coming to its region, so it plans to invest about $55 billion and grow earnings over 8% a year; the catch is hurricanes and the need to sell new shares. A bigger trend behind it: Industrial and data-center demand in the Gulf South is growing faster than almost anywhere in the US.\n## What could go right\nMore data-center contracts convert, earnings hit the top of the 8%+ growth outlook and the stock keeps a premium valuation.\n- Data-center and industrial contracts (Meta and others)\n- Rate-base growth from the $55 billion capital plan\n- Constructive regulation in Louisiana and Texas\n## What could go wrong\nA major hurricane or delayed projects raise costs, data-center demand cools, and the premium valuation shrinks.\n- Hurricane damage on the Gulf Coast\n- Heavy spending needs new shares and debt\n- A data-center slowdown or a large customer pulling back\n## Profitability: does it make money?\n- **Gross margin 49%:** out of every $100 of sales, about $49 is left after paying the direct cost of making what it sells.\n- **Operating margin 26%:** after also paying for staff, research and offices, about $26 of every $100 of sales is profit.\n- **Free cash flow −$2.9B** over the last four quarters. This is the cash left after paying for everything, including new equipment. Negative means it needs savings or outside money to keep going.\n**Good to know:** It is profitable on paper, but it is spending more cash than it brings in right now (often on new factories or equipment).\n## Growth: is it getting bigger?\nSales were $14.2B over the last four quarters. In the latest quarter, sales grew 15% compared with the same quarter a year earlier.\n**Good to know:** that is slow to moderate growth. The stock then depends more on profits and dividends than on expansion.\nOur base-case forecast assumes growth of 8% next year and 6% by year 5.\n## Debt and cash: how safe is it?\nCash and short-term investments: $4.2B. Debt: $34.8B.\nIt owes more than it holds in cash and is not producing cash to pay debt down. That makes it fragile if borrowing gets more expensive.\nIt burns about $2.9B a year. At that pace its cash would last about 1.4 years. It will probably need to raise money, either by borrowing or by selling new shares. New shares shrink each existing owner's slice of the company (called dilution).\n## Valuation: is the price fair?\nThe share price is about $103, so the whole company is valued at about $49.3B.\n- **P/E (price to earnings) about 28:** you pay about $28 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is above average. Investors usually pay more only when they expect strong growth, or when today's profit is temporarily low.\n- **Compared with similar companies (expensive):** At $103.16, Entergy trades at about 23 times the midpoint of 2026 guidance and about 20 times 2027, above Southern, Duke and AEP (about 18 to 21 times trailing earnings). The premium reflects guided growth above 8% a year to 2030, faster than most utilities. The 2.5% dividend yield is below the sector. The price is fair if data-center and industrial demand arrives as planned, but leaves little room for setbacks.\n- **Our cash-flow model (DCF):** a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $96.50 per share, -6% versus the price. The range runs from $52.96 (bear) to $163 (bull).\n## Top risks\n1. Hurricane damage on the Gulf Coast\n2. Heavy spending needs new shares and debt\n3. A data-center slowdown or a large customer pulling back\nRed flag from our forensic review (cash flow, severity 3/5): Capital spending exceeds operating cash flow: free cash flow -$2.79B (operating cash flow $5.15B) over the last 12 months, against $4.21B of cash.\nBiggest competitive threat: Hurricanes and storm costs.\n## Beginner checklist\n| Question | Answer | Why |\n|---|---|---|\n| Easy to understand | Yes | A utility is easy to understand; judging how much growth is already in the price is harder. |\n| Financially strong | No | It burns cash ($2.9B a year) and has more debt than cash. |\n| Growing | Partly | Sales grew 15%: steady but not fast. |\n| Reasonably valued | Yes | Our base-case value ($96.50) is close to or above the price ($103). |\n| Risks understood | Partly | Some red flags (forensic score 3/10). Read the top risk carefully. |\n| Needs more research | Yes | Check: Q4 2026 results and updated outlook (around mid-February 2027) in the next report; the cash flow red flag in the latest quarterly filing; New data-center and industrial contracts (7 to 12 GW of data-center interest). |\n**Bottom line:** 2 of 5 checks are a clear yes. It has real strengths, but at least one important question is open.\n## Words used here\n- **Margin:** the share of each $100 of sales the company keeps at a given step.\n- **Free cash flow:** cash left after running the business and buying equipment.\n- **P/E:** share price divided by profit per share.\n- **DCF:** a model that turns forecast future cash into a value today.\n- **Dilution:** when a company issues new shares, so each existing share owns a smaller slice.\nNot a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.",
+   "tickers": [
+    "ETR"
+   ],
+   "sectors": [
+    "Electric utility (US Gulf South)"
+   ],
+   "takes": [
+    {
+     "sym": "ETR",
+     "t": "Beginner checklist: 2 of 5 clear yes",
+     "tTh": "เช็กลิสต์มือใหม่: ผ่านชัดเจน 2 จาก 5 ข้อ"
+    }
+   ],
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "d-research-2026-12",
+   "title": "Dominion Energy, Inc. (D): beginner research report",
+   "date": "2026-12-21",
+   "author": "Claude, equity research (watchlist addition)",
+   "source": "",
+   "summary": "Virginia-based utility serving the world's largest data-center market, now being bought by NextEra Energy in an all-stock deal (0.8138 NextEra share per Dominion share) expected to close in 2027.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $65.38 on 2026-12-18; 52-week range $55.85 to $72.99\n- Change over 1 year +9%; since Dec 31, 2025 +12%\n- Market value $57.50 billion; enterprise value $111.71 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $19.40 billion; latest quarter $5.59 billion\n- Margins, last 4 quarters: gross 47%, operating 30%; net income $3.35 billion; free cash flow -$7.47 billion\n- Cash and short-term investments $435 million; total debt $54.65 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nDominion Energy owns regulated utilities serving about 3.6 million electric customers in Virginia and North Carolina and gas customers in South Carolina. Northern Virginia ('data center alley') is the biggest concentration of data centers in the world, so Dominion is building new power plants, transmission and the 2.6 GW Coastal Virginia Offshore Wind project. In May 2026 it agreed to be acquired by NextEra Energy, creating the largest regulated electric utility by market value.\n## Revenue streams\n- Regulated electricity in Virginia and North Carolina (largest part)\n- Regulated gas distribution in South Carolina\n- Contracted generation and renewable natural gas credits\n## Industry trends\n- Data-center demand in Virginia keeps rising (54.9 GW contracted capacity in various stages)\n- Utilities consolidating to fund huge investment programs\n- Offshore wind costs and politics\n## Competitors\nRegulated monopoly in its territory; after the merger it becomes part of NextEra Energy, alongside Florida Power & Light.\n## Financial performance (reported facts)\n- Q3 2026: operating EPS $1.28 versus $1.06 a year earlier; GAAP EPS $1.30 [1]\n- 2026 operating EPS expected in the top half of the $3.45 to $3.69 range; long-term growth of 5% to 7% a year through 2030 reaffirmed [1][2]\n- Data-center contracted capacity about 54.9 GW in September 2026, up about 13% since December 2025 [2]\n- Coastal Virginia Offshore Wind about 85% complete, targeted for completion by the end of 2027 [2]\n- May 18, 2026: agreed to be acquired by NextEra in an all-stock deal valued at about $66.8 billion; regulatory filings made July 15, 2026; closing expected within 12 to 18 months of signing [3][4][5]\n## Valuation\n- Price to sales 3.0x; enterprise value to sales 5.8x\n- Price to earnings 17.1x\n**Analyst view (interpretation):** At $65.38 (Dec 18), Dominion trades about 2.4% below the value implied by the deal (0.8138 x NextEra's $82.24 = about $66.93). That gap is what the market charges for the risk the deal fails or is delayed. The stock now moves mostly with NextEra. Dividend yield about 4.1%.\n## Growth drivers\n- NextEra's share price (the deal sets the exchange ratio)\n- Regulatory approvals in Virginia, the Carolinas, FERC and the NRC\n- Data-center growth and offshore wind completion\n## Risks\n- Deal blocked or delayed by regulators\n- NextEra shares falling, which lowers Dominion's value too\n- Offshore wind cost overruns\n- Political pushback on rising bills in Virginia\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** The deal closes on time and NextEra shares rise on data-center growth, lifting Dominion holders with them.\n- **Base:** The deal closes in 2027 and the small price gap to the deal value closes.\n- **Bear:** Regulators demand costly conditions or block the deal, and Dominion trades on its own slower-growth outlook.\n## Research summary\nNow mainly a merger-arbitrage and NextEra story: Dominion shareholders will receive 0.8138 NextEra share each, and the stock trades about 2.4% below that value. The Virginia data-center growth is real, but holders are effectively becoming NextEra owners.\n## What to watch\n- Virginia and North Carolina regulators' decisions on the merger\n- NextEra's share price and Q4 results\n- Offshore wind completion and costs\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Dominion Energy announces third quarter 2026 results (company release via Finviz), 2026-10-30: https://finviz.com/news/412493/dominion-energy-announces-third-quarter-2026-results\n- [2] Dominion Energy (D) Q3 2026 earnings summary (Quartr), 2026-10: https://quartr.com/events/dominion-energy-inc-d-q3-2026_3PWHl4Bo\n- [3] NextEra, Dominion merger would create world's largest regulated electric utility (Utility Dive), 2026-05: https://www.utilitydive.com/news/nextera-dominion-merger-would-create-worlds-largest-regulated-electric-ut/820457/\n- [4] Dominion to be acquired by NextEra Energy in $66.8 billion deal (Yahoo Finance), 2026-05-18: https://finance.yahoo.com/markets/article/nextera-energy-to-acquire-dominion-in-668-billion-deal-125549885.html\n- [5] Merger updates (Dominion Energy), 2026: https://www.dominionenergy.com/updates/merger\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "D"
+   ],
+   "sectors": [
+    "Electric utility (Virginia, Carolinas)"
+   ],
+   "takes": [
+    {
+     "sym": "D",
+     "t": "Now mainly a merger-arbitrage and NextEra story: Dominion shareholders will receive 0.8138 NextEra share each, and the stock trades about 2.4% below that value. The Virginia data-center growth is real, but holders are effectively becoming NextEra owners."
+    }
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "d-committee-debate",
+   "title": "Dominion Energy, Inc. (D): investment committee debate",
+   "date": "2026-12-15",
+   "author": "Claude, simulated committee debate",
+   "source": "",
+   "summary": "Bull versus bear on growth, valuation, quality, risks, financials, management and catalysts. Judge: balanced (1 topics bull, 2 bear).",
+   "body": "A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.\n## Opening statements\n- **Bull analyst:** The deal closes on time and NextEra shares rise on data-center growth, lifting Dominion holders with them. Key drivers: NextEra's share price (the deal sets the exchange ratio); Regulatory approvals in Virginia, the Carolinas, FERC and the NRC; Data-center growth and offshore wind completion.\n- **Bear analyst:** Regulators demand costly conditions or block the deal, and Dominion trades on its own slower-growth outlook. Key risks: Deal blocked or delayed by regulators; NextEra shares falling, which lowers Dominion's value too; Offshore wind cost overruns.\n## 1. Growth\n- **Bull:** Revenue grew 24% in the latest quarter versus a year earlier, with $19.4B over the last four quarters. Main driver: NextEra's share price (the deal sets the exchange ratio).\n- **Bear:** Our base case assumes only 5% growth next year and 5% by year 5, and the bear case starts at 2%. Main risk: Deal blocked or delayed by regulators.\n## 2. Valuation\n- **Bull:** Versus peers, the stock looks fair: Dominion now trades on the NextEra deal: each share becomes 0.8138 NextEra share. At $65.38 it sits about 2.4% below the implied value of about $66.93 (NextEra at $82.24). On its own, about 18 times 2026 operating earnings and a 4.1% yield are in line with utility peers. The value depends mostly on NextEra's share price and on regulators approving the deal. Our DCF bull case is $118 per share against $65.38 today.\n- **Bear:** The DCF base case is $71.20 per share, +9% versus the price, and buying today would earn about 8.5% a year if it plays out, against the 8.0% required. The bear case is $42.68. What could compress the multiple: Regulators reject or delay the deal.\n## 3. Business quality\n- **Bull:** Moat 4.4/5 with an expanding trend. Strongest sources: switching costs (5/5: Customers cannot switch electricity supplier) and distribution (5/5). Key advantage: Monopoly in the world's largest data-center market.\n- **Bear:** Weak spots are brand (2/5) and IP (2/5). Biggest threat: Merger conditions or rejection. Dominion's guided earnings growth (5% to 7%) is in line with most utilities and below Entergy's 8%+; the merger ties its future to NextEra.\n## 4. Risks\n- **Bull:** The forensic red-flag score is 5/10. The bull argues these flags are known and already in the price.\n- **Bear:** The biggest concern is debt (severity 4/5): Net debt $54.21B is 9.6x operating cash flow ($5.67B TTM). Also: cash flow (3/5): Capital spending exceeds operating cash flow: free cash flow -$6.29B (operating cash flow $5.67B) over the last 12 months, against $435.0M of cash.\n## 5. Financials\n- **Bull:** Cash of $435M against debt of $54.6B funds the plan for now. Free cash flow of −$7.5B over four quarters is mostly investment, the bull argues, and the gross margin is 47%.\n- **Bear:** The weak spots are cash burn of $7.5B a year; net debt of $54.2B.\n## 6. Management\n- **Bull:** Leadership averages 3.1/5. Strongest: guidance accuracy (4/5: Expects the top half of 2026 guidance).\n- **Bear:** Do they act like long-term owners? Our answer is partly, and the weakest area is CEO track record (3/5: Restored steady earnings after a 2023-24 business review, then agreed to the NextEra sale).\n## 7. Upcoming catalysts\n- **Bull:** Results: Q4 2026 and full year 2026 (Feb 12, 2027): Earnings at the top of guidance and progress on approvals. Merger approvals from Virginia, North Carolina, South Carolina, FERC and the NRC (2027): Approvals on time; the price gap to the deal value closes.\n- **Bear:** Results: Q4 2026 and full year 2026: Weaker earnings or approval delays. Merger approvals from Virginia, North Carolina, South Carolina, FERC and the NRC: Tough conditions or rejection.\n## Judge's summary\n- **Verdict: Balanced: neither side clearly wins** (1 topic favors the bull, 2 topics the bear, 4 even).\n| Topic | Edge | Deciding fact |\n|---|---|---|\n| Growth | Even | Revenue growth 24% (latest quarter vs a year ago) |\n| Valuation | Even | DCF base $71.20 vs price $65.38; peer verdict fair |\n| Business quality | Bull | Moat 4.4/5, expanding |\n| Risks | Even | Forensic score 5/10 |\n| Financials | Bear | Free cash flow −$7.5B; net cash −$54.2B |\n| Management | Even | Leadership 3.1/5; owner mindset: partly |\n| Catalysts | Bear | 3 high-impact events in the next 12 months |\n- **What is uncertain:** Valuation is highly sensitive: the DCF base ranges from $51.28 to $114 per share across discount rates of 10.0% to 6.0%, and about 63% of the value comes after year 10. The key assumption behind the current price: The merger closes in 2027.\n- **What to verify next:** In the next report: Virginia and North Carolina regulators' decisions on the merger. The debt flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The date of the next earnings report (Q4 2026 and full year 2026); our Feb 12, 2027 date is an estimate.\n## How to read this\nThe bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.",
+   "tickers": [
+    "D"
+   ],
+   "sectors": [
+    "Electric utility (Virginia, Carolinas)"
+   ],
+   "takes": [
+    {
+     "sym": "D",
+     "t": "Committee debate: balanced (1-2)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "d-beginner-guide",
+   "bodyTh": "คู่มือภาษาง่าย ๆ สำหรับนักลงทุนมือใหม่ นำตัวเลขจากงานวิจัยของเรามาอธิบายทีละตัวด้วยคำที่เข้าใจง่าย ไม่ใช่คำแนะนำให้ซื้อหรือขาย (ส่วนที่อธิบายธุรกิจของหุ้นตัวนี้ยังเป็นภาษาอังกฤษ)\n## สรุปในหนึ่งประโยค\nVirginia-based utility serving the world's largest data-center market, now being bought by NextEra Energy in an all-stock deal (0.8138 NextEra share per Dominion share) expected to close in 2027.\n## บริษัททำอะไร\nDominion Energy supplies electricity in Virginia and North Carolina, including the world's biggest cluster of data centers, and gas in South Carolina.\n## หาเงินอย่างไร\nIt earns regulated returns on its power plants, wind farms and lines; customers pay approved rates.\nแหล่งรายได้หลัก:\n- Regulated electricity in Virginia and North Carolina (largest part)\n- Regulated gas distribution in South Carolina\n- Contracted generation and renewable natural gas credits\n## ทำไมนักลงทุนสนใจ\nNextEra Energy has agreed to buy it: each Dominion share will become 0.8138 NextEra share, so the stock now moves mostly with NextEra while regulators review the deal.\n## อะไรที่อาจไปได้ดี\nThe deal closes on time and NextEra shares rise on data-center growth, lifting Dominion holders with them.\n- NextEra's share price (the deal sets the exchange ratio)\n- Regulatory approvals in Virginia, the Carolinas, FERC and the NRC\n- Data-center growth and offshore wind completion\n## อะไรที่อาจผิดพลาด\nRegulators demand costly conditions or block the deal, and Dominion trades on its own slower-growth outlook.\n- Deal blocked or delayed by regulators\n- NextEra shares falling, which lowers Dominion's value too\n- Offshore wind cost overruns\n## ทำกำไรได้ไหม\n- **อัตรากำไรขั้นต้น 47%:** ทุกยอดขาย 100 ดอลลาร์ เหลือประมาณ $47 หลังหักต้นทุนการผลิตสินค้าโดยตรง\n- **อัตรากำไรจากการดำเนินงาน 30%:** หลังจ่ายค่าพนักงาน งานวิจัย และสำนักงานแล้ว ทุกยอดขาย 100 ดอลลาร์ เป็นกำไรประมาณ $30\n- **กระแสเงินสดอิสระ −$7.5B** ในสี่ไตรมาสล่าสุด คือเงินสดที่เหลือหลังจ่ายทุกอย่างรวมถึงอุปกรณ์ใหม่ ติดลบแปลว่าต้องใช้เงินเก็บหรือเงินจากภายนอกเพื่อเดินต่อ\n**ควรรู้:** มีกำไรทางบัญชี แต่ตอนนี้ใช้เงินสดมากกว่าที่หาได้ (มักเป็นการลงทุนสร้างโรงงานหรืออุปกรณ์)\n## กำลังเติบโตไหม\nยอดขายสี่ไตรมาสล่าสุดรวม $19.4B ไตรมาสล่าสุดยอดขายเพิ่มขึ้น 24% เทียบกับไตรมาสเดียวกันของปีก่อน\n**ควรรู้:** เป็นการเติบโตที่ดี บริษัทใหญ่หลายแห่งโตไม่ถึง 10% ต่อปี\nกรณีฐานของเราสมมติว่าโต 5% ในปีหน้า และ 5% ในปีที่ 5\n## หนี้และเงินสด: ปลอดภัยแค่ไหน\nเงินสดและเงินลงทุนระยะสั้น: $435M หนี้: $54.6B\nมีหนี้มากกว่าเงินสด และยังไม่สร้างเงินสดมาจ่ายหนี้ จึงเปราะบางถ้าต้นทุนการกู้สูงขึ้น\nเผาเงินสดประมาณ $7.5B ต่อปี ด้วยอัตรานี้เงินสดจะพอใช้ประมาณ 0.1 ปี มีแนวโน้มต้องระดมทุน ทั้งกู้หรือออกหุ้นใหม่ หุ้นใหม่ทำให้สัดส่วนความเป็นเจ้าของของผู้ถือเดิมลดลง (เรียกว่า dilution)\n## มูลค่า: ราคาสมเหตุสมผลไหม\nราคาหุ้นประมาณ $65.38 มูลค่าทั้งบริษัทประมาณ $57.5B\n- **P/E (ราคาต่อกำไร) ประมาณ 19:** จ่ายประมาณ 19 ดอลลาร์ต่อกำไรปีละ 1 ดอลลาร์ บริษัทใหญ่ในสหรัฐฯ มักซื้อขายแถว 20 เท่า จึงอยู่ระดับเฉลี่ย\n- **เทียบกับบริษัทคล้ายกัน (เหมาะสม):** Dominion now trades on the NextEra deal: each share becomes 0.8138 NextEra share. At $65.38 it sits about 2.4% below the implied value of about $66.93 (NextEra at $82.24). On its own, about 18 times 2026 operating earnings and a 4.1% yield are in line with utility peers. The value depends mostly on NextEra's share price and on regulators approving the deal.\n- **แบบจำลองกระแสเงินสด (DCF):** DCF ประเมินมูลค่าวันนี้จากเงินสดที่บริษัทอาจสร้างได้ในอนาคต กรณีฐานของเราคือ $71.20 ต่อหุ้น ต่างจากราคา +9% ช่วงมูลค่าอยู่ระหว่าง $42.68 (กรณีแย่) ถึง $118 (กรณีดี)\n## ความเสี่ยงหลัก\n1. Deal blocked or delayed by regulators\n2. NextEra shares falling, which lowers Dominion's value too\n3. Offshore wind cost overruns\nสัญญาณอันตรายจากการตรวจสอบงบ (หนี้สิน ความรุนแรง 4/5): Net debt $54.21B is 9.6x operating cash flow ($5.67B TTM).\nภัยคุกคามจากคู่แข่งที่ใหญ่ที่สุด: Merger conditions or rejection\n## เช็กลิสต์สำหรับมือใหม่\n| คำถาม | คำตอบ | เหตุผล |\n|---|---|---|\n| เข้าใจง่าย | ใช่ | The business is simple; the merger terms are what matter now. |\n| การเงินแข็งแรง | ไม่ | เผาเงินสด ($7.5B ต่อปี) และมีหนี้มากกว่าเงินสด |\n| กำลังเติบโต | ใช่ | ยอดขายไตรมาสล่าสุดโต 24% เทียบกับปีก่อน |\n| ราคาสมเหตุสมผล | ใช่ | มูลค่ากรณีฐานของเรา ($71.20) ใกล้เคียงหรือสูงกว่าราคา ($65.38) |\n| เข้าใจความเสี่ยง | บางส่วน | มีสัญญาณอันตรายบางส่วน (คะแนน 5/10) อ่านความเสี่ยงอันดับแรกให้ละเอียด |\n| ต้องศึกษาเพิ่ม | ใช่ | ตรวจดู: Virginia and North Carolina regulators' decisions on the merger in the next report; the debt red flag in the latest quarterly filing; Merger approvals from Virginia, North Carolina, South Carolina, FERC and the NRC (2027) |\n**สรุป:** ผ่านชัดเจน 3 จาก 5 ข้อ มีจุดแข็งจริง แต่ยังมีคำถามสำคัญอย่างน้อยหนึ่งข้อ\n## คำศัพท์ในหน้านี้\n- **อัตรากำไร (margin):** สัดส่วนที่บริษัทเก็บไว้ได้จากทุกยอดขาย 100 ดอลลาร์ ในแต่ละขั้น\n- **กระแสเงินสดอิสระ (free cash flow):** เงินสดที่เหลือหลังดำเนินธุรกิจและซื้ออุปกรณ์\n- **P/E:** ราคาหุ้นหารด้วยกำไรต่อหุ้น\n- **DCF:** แบบจำลองที่แปลงเงินสดในอนาคตเป็นมูลค่าวันนี้\n- **การเพิ่มจำนวนหุ้น (dilution):** เมื่อบริษัทออกหุ้นใหม่ หุ้นเดิมแต่ละหุ้นจะเป็นเจ้าของบริษัทในสัดส่วนที่เล็กลง\nไม่ใช่คำแนะนำให้ซื้อหรือขาย ตัวเลขมาจากงบการเงินผ่าน Yahoo Finance และงานวิจัยของเรา ข้อความบางส่วน (ความเสี่ยง ปัจจัยขับเคลื่อน และผลการตรวจสอบ) ยังเป็นภาษาอังกฤษตามต้นฉบับ",
+   "summaryTh": "บทเรียนภาษาง่าย: บริษัททำอะไร หาเงินอย่างไร กำไร การเติบโต หนี้ มูลค่า และความเสี่ยงหลัก พร้อมเช็กลิสต์สำหรับมือใหม่ (ผ่านชัดเจน 3 จาก 5 ข้อ)",
+   "title": "Dominion Energy, Inc. (D): beginner's guide",
+   "date": "2026-12-16",
+   "author": "Claude, beginner investing guide",
+   "source": "",
+   "summary": "Plain-language lesson: what it does, how it makes money, profitability, growth, debt, valuation and top risks, with a beginner checklist (3 of 5 clear yes).",
+   "body": "A plain-language guide for new investors. It takes the numbers from our research notes and explains each one in simple words. It is not a recommendation to buy or sell.\n## In one sentence\nVirginia-based utility serving the world's largest data-center market, now being bought by NextEra Energy in an all-stock deal (0.8138 NextEra share per Dominion share) expected to close in 2027.\n## What it does\nDominion Energy supplies electricity in Virginia and North Carolina, including the world's biggest cluster of data centers, and gas in South Carolina.\n## How it makes money\nIt earns regulated returns on its power plants, wind farms and lines; customers pay approved rates.\nMain sources of revenue:\n- Regulated electricity in Virginia and North Carolina (largest part)\n- Regulated gas distribution in South Carolina\n- Contracted generation and renewable natural gas credits\n## Why investors care\nNextEra Energy has agreed to buy it: each Dominion share will become 0.8138 NextEra share, so the stock now moves mostly with NextEra while regulators review the deal. A bigger trend behind it: Data-center demand in Virginia keeps rising (54.9 GW contracted capacity in various stages).\n## What could go right\nThe deal closes on time and NextEra shares rise on data-center growth, lifting Dominion holders with them.\n- NextEra's share price (the deal sets the exchange ratio)\n- Regulatory approvals in Virginia, the Carolinas, FERC and the NRC\n- Data-center growth and offshore wind completion\n## What could go wrong\nRegulators demand costly conditions or block the deal, and Dominion trades on its own slower-growth outlook.\n- Deal blocked or delayed by regulators\n- NextEra shares falling, which lowers Dominion's value too\n- Offshore wind cost overruns\n## Profitability: does it make money?\n- **Gross margin 47%:** out of every $100 of sales, about $47 is left after paying the direct cost of making what it sells.\n- **Operating margin 30%:** after also paying for staff, research and offices, about $30 of every $100 of sales is profit.\n- **Free cash flow −$7.5B** over the last four quarters. This is the cash left after paying for everything, including new equipment. Negative means it needs savings or outside money to keep going.\n**Good to know:** It is profitable on paper, but it is spending more cash than it brings in right now (often on new factories or equipment).\n## Growth: is it getting bigger?\nSales were $19.4B over the last four quarters. In the latest quarter, sales grew 24% compared with the same quarter a year earlier.\n**Good to know:** that is healthy growth. Many large companies grow less than 10% a year.\nOur base-case forecast assumes growth of 5% next year and 5% by year 5.\n## Debt and cash: how safe is it?\nCash and short-term investments: $435M. Debt: $54.6B.\nIt owes more than it holds in cash and is not producing cash to pay debt down. That makes it fragile if borrowing gets more expensive.\nIt burns about $7.5B a year. At that pace its cash would last about 0.1 years. It will probably need to raise money, either by borrowing or by selling new shares. New shares shrink each existing owner's slice of the company (called dilution).\n## Valuation: is the price fair?\nThe share price is about $65.38, so the whole company is valued at about $57.5B.\n- **P/E (price to earnings) about 19:** you pay about $19 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is about average.\n- **Compared with similar companies (fair):** Dominion now trades on the NextEra deal: each share becomes 0.8138 NextEra share. At $65.38 it sits about 2.4% below the implied value of about $66.93 (NextEra at $82.24). On its own, about 18 times 2026 operating earnings and a 4.1% yield are in line with utility peers. The value depends mostly on NextEra's share price and on regulators approving the deal.\n- **Our cash-flow model (DCF):** a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $71.20 per share, +9% versus the price. The range runs from $42.68 (bear) to $118 (bull).\n## Top risks\n1. Deal blocked or delayed by regulators\n2. NextEra shares falling, which lowers Dominion's value too\n3. Offshore wind cost overruns\nRed flag from our forensic review (debt, severity 4/5): Net debt $54.21B is 9.6x operating cash flow ($5.67B TTM).\nBiggest competitive threat: Merger conditions or rejection.\n## Beginner checklist\n| Question | Answer | Why |\n|---|---|---|\n| Easy to understand | Yes | The business is simple; the merger terms are what matter now. |\n| Financially strong | No | It burns cash ($7.5B a year) and has more debt than cash. |\n| Growing | Yes | Sales grew 24% in the latest quarter versus a year earlier. |\n| Reasonably valued | Yes | Our base-case value ($71.20) is close to or above the price ($65.38). |\n| Risks understood | Partly | Some red flags (forensic score 5/10). Read the top risk carefully. |\n| Needs more research | Yes | Check: Virginia and North Carolina regulators' decisions on the merger in the next report; the debt red flag in the latest quarterly filing; Merger approvals from Virginia, North Carolina, South Carolina, FERC and the NRC (2027). |\n**Bottom line:** 3 of 5 checks are a clear yes. It has real strengths, but at least one important question is open.\n## Words used here\n- **Margin:** the share of each $100 of sales the company keeps at a given step.\n- **Free cash flow:** cash left after running the business and buying equipment.\n- **P/E:** share price divided by profit per share.\n- **DCF:** a model that turns forecast future cash into a value today.\n- **Dilution:** when a company issues new shares, so each existing share owns a smaller slice.\nNot a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.",
+   "tickers": [
+    "D"
+   ],
+   "sectors": [
+    "Electric utility (Virginia, Carolinas)"
+   ],
+   "takes": [
+    {
+     "sym": "D",
+     "t": "Beginner checklist: 3 of 5 clear yes",
+     "tTh": "เช็กลิสต์มือใหม่: ผ่านชัดเจน 3 จาก 5 ข้อ"
+    }
+   ],
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "pcg-research-2026-12",
+   "title": "PG&E Corporation (PCG): beginner research report",
+   "date": "2026-12-21",
+   "author": "Claude, equity research (watchlist addition)",
+   "source": "",
+   "summary": "Northern California's electric and gas utility, cheap at about 9 times earnings because of wildfire liability risk; a strategic review could split off the gas business after a California wildfire bill stalled.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $14.72 on 2026-12-18; 52-week range $11.77 to $19.16\n- Change over 1 year -7%; since Dec 31, 2025 -8%\n- Market value $44.19 billion; enterprise value $108.77 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $25.77 billion; latest quarter $6.19 billion\n- Margins, last 4 quarters: gross 41%, operating 20%; net income $3.09 billion; free cash flow -$4.98 billion\n- Cash and short-term investments $902 million; total debt $65.48 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nPG&E serves about 16 million people in northern and central California with electricity and natural gas. It emerged from bankruptcy in 2020 after wildfire liabilities, and is spending heavily on burying power lines, grid safety and new connections. California's rules make utilities liable for fires their equipment starts even without negligence ('inverse condemnation'), which is why investors demand a large discount.\n## Revenue streams\n- Regulated electricity delivery and generation\n- Regulated natural gas distribution and transmission\n- New connections for housing, electrification and data centers\n## Industry trends\n- Wildfire risk and the state's liability rules dominate the valuation\n- Electrification and data centers add new demand in California\n- Affordability pressure: Californians pay some of the highest power prices in the US\n## Competitors\nRegulated monopoly; peers Edison International and Sempra face similar California rules.\n## Financial performance (reported facts)\n- Q3 2026: core EPS $0.41 versus $0.50 a year earlier (slightly below the $0.42 consensus); nine-month core EPS $1.24 versus $1.14 [1]\n- 2026 core EPS guidance $1.64 to $1.66 and 2027 $1.78 to $1.82, both reaffirmed [1]\n- Strategic review launched in September 2026 after California's wildfire bill stalled; options include separating or selling the gas business [3][4]\n- 2027 capital plan cut by about $2 billion to about $11.4 billion [2][3]\n- 174 MW of new data-center load energized since 2024; management says each 1 GW of data-center load could cut customer bills by 1% or more [1]\n## Valuation\n- Price to sales 1.7x; enterprise value to sales 4.2x\n- Price to earnings 14.3x\n**Analyst view (interpretation):** At $14.72 (Dec 18), PG&E is worth about $44 billion: about 9 times 2026 guidance and about 8 times 2027, roughly half the multiple of most utilities. The dividend is small (about 1.4%). The discount reflects wildfire liability and the lack of an investment-grade credit rating.\n## Growth drivers\n- A durable California wildfire liability framework\n- Outcome of the strategic review (gas business separation or sale)\n- Regaining an investment-grade credit rating\n## Risks\n- A large wildfire caused by its equipment\n- Legislation that fails to limit liability\n- Rate pressure from affordability concerns\n- Heavy debt (about $65 billion)\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** California passes durable wildfire reform, the review unlocks value from the gas business, credit ratings rise and the P/E moves toward peers.\n- **Base:** Earnings grow as guided while the valuation stays discounted until legislation passes.\n- **Bear:** A major fire or another failed bill keeps the stock cheap or makes it cheaper.\n## Research summary\nThe cheapest of the three on earnings, but for a clear reason: wildfire liability. Upside depends on California policy and the strategic review, not just on earnings growth.\n## What to watch\n- Q4 2026 results and 2027 guidance update (around mid-February 2027)\n- California wildfire legislation (possible special session)\n- Strategic review decisions on the gas business\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] PG&E Corporation reports third quarter 2026 results (SEC 8-K), 2026-10-22: https://www.sec.gov/Archives/edgar/data/0001004980/000100498026000056/pge-q32026pressrelease.htm\n- [2] PG&E (PCG) Q3 2026 earnings summary (Quartr), 2026-10: https://quartr.com/events/pg-e-corporation-pcg-q3-2026_3sMct0fE\n- [3] PG&E launches review, defers $2 billion in spending after wildfire bill setback (Business Insurance), 2026-09: https://www.businessinsurance.com/pge-launches-review-defers-2-billion-in-spending-after-wildfire-bill-setback/\n- [4] PG&E weighs gas unit separation over California fire rules (Bloomberg Government), 2026-10: https://news.bgov.com/california-brief/pg-e-weighs-gas-unit-separation-over-california-fire-rules-1\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "PCG"
+   ],
+   "sectors": [
+    "Electric and gas utility (California)"
+   ],
+   "takes": [
+    {
+     "sym": "PCG",
+     "t": "The cheapest of the three on earnings, but for a clear reason: wildfire liability. Upside depends on California policy and the strategic review, not just on earnings growth."
+    }
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "pcg-committee-debate",
+   "title": "PG&E Corporation (PCG): investment committee debate",
+   "date": "2026-12-15",
+   "author": "Claude, simulated committee debate",
+   "source": "",
+   "summary": "Bull versus bear on growth, valuation, quality, risks, financials, management and catalysts. Judge: balanced (2 topics bull, 3 bear).",
+   "body": "A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.\n## Opening statements\n- **Bull analyst:** California passes durable wildfire reform, the review unlocks value from the gas business, credit ratings rise and the P/E moves toward peers. Key drivers: A durable California wildfire liability framework; Outcome of the strategic review (gas business separation or sale); Regaining an investment-grade credit rating.\n- **Bear analyst:** A major fire or another failed bill keeps the stock cheap or makes it cheaper. Key risks: A large wildfire caused by its equipment; Legislation that fails to limit liability; Rate pressure from affordability concerns.\n## 1. Growth\n- **Bull:** Revenue was $25.8B over four quarters (no clean year-over-year comparison). Main driver: A durable California wildfire liability framework.\n- **Bear:** Our base case assumes only 4% growth next year and 4% by year 5, and the bear case starts at 1%. Main risk: A large wildfire caused by its equipment.\n## 2. Valuation\n- **Bull:** Versus peers, the stock looks cheap: At $14.72, PG&E trades at about 9 times 2026 core earnings guidance and about 8 times 2027, roughly half the multiple of typical utilities (about 15 to 20 times). Edison International, with the same California exposure, trades even lower. The discount is the market's price for wildfire liability and a sub-investment-grade rating; it narrows only if California creates a durable liability framework or the review unlocks value. Our DCF bull case is $32.49 per share against $14.72 today.\n- **Bear:** The DCF base case is $19.48 per share, +32% versus the price, and buying today would earn about 9.7% a year if it plays out, against the 8.0% required. The bear case is $10.05. What could compress the multiple: A major fire.\n## 3. Business quality\n- **Bull:** Moat 4.2/5 with a stable trend. Strongest sources: switching costs (5/5: Customers cannot switch delivery utility) and distribution (5/5). Key advantage: Exclusive territory in a large, electrifying state.\n- **Bear:** Weak spots are brand (2/5) and cost advantage (2/5). Biggest threat: Wildfire liability under inverse condemnation. PG&E trades at about 9 times earnings against about 15 to 20 times for most utilities and about 7 times for Edison International, which faces the same California rules.\n## 4. Risks\n- **Bull:** The forensic red-flag score is 5/10. The bull argues these flags are known and already in the price.\n- **Bear:** The biggest concern is debt (severity 4/5): Net debt $64.58B is 8.3x operating cash flow ($7.80B TTM). Also: cash flow (3/5): Capital spending exceeds operating cash flow: free cash flow -$4.98B (operating cash flow $7.80B) over the last 12 months, against $902.0M of cash.\n## 5. Financials\n- **Bull:** Cash of $902M against debt of $65.5B funds the plan for now. Free cash flow of −$5.0B over four quarters is mostly investment, the bull argues, and the gross margin is 41%.\n- **Bear:** The weak spots are cash burn of $5.0B a year; net debt of $64.6B; dilution: shares outstanding rose 37% in about a year, to 3,002 million as of 2026-09-30.\n## 6. Management\n- **Bull:** Leadership averages 3.1/5. Strongest: guidance accuracy (4/5: Reaffirmed 2026 and 2027 guidance).\n- **Bear:** Do they act like long-term owners? Our answer is partly, and the weakest area is CEO track record (3/5: Improved safety and costs; wildfire policy still unresolved).\n## 7. Upcoming catalysts\n- **Bull:** Results: Q4 2026 and 2027 guidance (Feb 12, 2027): 2027 guidance held and progress on the strategic review. California wildfire liability legislation (possible special session) (2027): A durable framework that limits liability; the discount narrows.\n- **Bear:** Results: Q4 2026 and 2027 guidance: Guidance cut or wildfire costs rise. California wildfire liability legislation (possible special session): No deal; the discount persists.\n## Judge's summary\n- **Verdict: Balanced: neither side clearly wins** (2 topics favor the bull, 3 topics the bear, 2 even).\n| Topic | Edge | Deciding fact |\n|---|---|---|\n| Growth | Bear | No meaningful revenue yet |\n| Valuation | Bull | DCF base $19.48 vs price $14.72; peer verdict cheap |\n| Business quality | Bull | Moat 4.2/5, stable |\n| Risks | Even | Forensic score 5/10 |\n| Financials | Bear | Free cash flow −$5.0B; net cash −$64.6B |\n| Management | Even | Leadership 3.1/5; owner mindset: partly |\n| Catalysts | Bear | 4 high-impact events in the next 12 months |\n- **What is uncertain:** Valuation is highly sensitive: the DCF base ranges from $14.08 to $31.10 per share across discount rates of 10.0% to 6.0%, and about 62% of the value comes after year 10. The key assumption behind the current price: Earnings grow as guided (about 9% in 2027). Timing of this event, which has no confirmed date: California wildfire liability legislation (possible special session).\n- **What to verify next:** In the next report: Q4 2026 results and 2027 guidance update (around mid-February 2027). The debt flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The date of the next earnings report (Q4 2026 and 2027 guidance); our Feb 12, 2027 date is an estimate.\n## How to read this\nThe bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.",
+   "tickers": [
+    "PCG"
+   ],
+   "sectors": [
+    "Electric and gas utility (California)"
+   ],
+   "takes": [
+    {
+     "sym": "PCG",
+     "t": "Committee debate: balanced (2-3)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "pcg-beginner-guide",
+   "bodyTh": "คู่มือภาษาง่าย ๆ สำหรับนักลงทุนมือใหม่ นำตัวเลขจากงานวิจัยของเรามาอธิบายทีละตัวด้วยคำที่เข้าใจง่าย ไม่ใช่คำแนะนำให้ซื้อหรือขาย (ส่วนที่อธิบายธุรกิจของหุ้นตัวนี้ยังเป็นภาษาอังกฤษ)\n## สรุปในหนึ่งประโยค\nNorthern California's electric and gas utility, cheap at about 9 times earnings because of wildfire liability risk; a strategic review could split off the gas business after a California wildfire bill stalled.\n## บริษัททำอะไร\nPG&E delivers electricity and gas to about 16 million people in northern and central California.\n## หาเงินอย่างไร\nIt earns regulated returns on the grid and pipes it builds, paid through customer bills.\nแหล่งรายได้หลัก:\n- Regulated electricity delivery and generation\n- Regulated natural gas distribution and transmission\n- New connections for housing, electrification and data centers\n## ทำไมนักลงทุนสนใจ\nIt trades at about half the price of other utilities (about 9 times earnings) because California can make it pay for wildfires its equipment starts; a new law or splitting off the gas business could change that.\n## อะไรที่อาจไปได้ดี\nCalifornia passes durable wildfire reform, the review unlocks value from the gas business, credit ratings rise and the P/E moves toward peers.\n- A durable California wildfire liability framework\n- Outcome of the strategic review (gas business separation or sale)\n- Regaining an investment-grade credit rating\n## อะไรที่อาจผิดพลาด\nA major fire or another failed bill keeps the stock cheap or makes it cheaper.\n- A large wildfire caused by its equipment\n- Legislation that fails to limit liability\n- Rate pressure from affordability concerns\n## ทำกำไรได้ไหม\n- **อัตรากำไรขั้นต้น 41%:** ทุกยอดขาย 100 ดอลลาร์ เหลือประมาณ $41 หลังหักต้นทุนการผลิตสินค้าโดยตรง\n- **อัตรากำไรจากการดำเนินงาน 20%:** หลังจ่ายค่าพนักงาน งานวิจัย และสำนักงานแล้ว ทุกยอดขาย 100 ดอลลาร์ เป็นกำไรประมาณ $20\n- **กระแสเงินสดอิสระ −$5.0B** ในสี่ไตรมาสล่าสุด คือเงินสดที่เหลือหลังจ่ายทุกอย่างรวมถึงอุปกรณ์ใหม่ ติดลบแปลว่าต้องใช้เงินเก็บหรือเงินจากภายนอกเพื่อเดินต่อ\n**ควรรู้:** มีกำไรทางบัญชี แต่ตอนนี้ใช้เงินสดมากกว่าที่หาได้ (มักเป็นการลงทุนสร้างโรงงานหรืออุปกรณ์)\n## กำลังเติบโตไหม\nยังไม่มียอดขายจริงให้เติบโต การเติบโตในอนาคตขึ้นอยู่กับเรื่องนี้ก่อน: A durable California wildfire liability framework\nกรณีฐานของเราสมมติว่าโต 4% ในปีหน้า และ 4% ในปีที่ 5\n## หนี้และเงินสด: ปลอดภัยแค่ไหน\nเงินสดและเงินลงทุนระยะสั้น: $902M หนี้: $65.5B\nมีหนี้มากกว่าเงินสด และยังไม่สร้างเงินสดมาจ่ายหนี้ จึงเปราะบางถ้าต้นทุนการกู้สูงขึ้น\nเผาเงินสดประมาณ $5.0B ต่อปี ด้วยอัตรานี้เงินสดจะพอใช้ประมาณ 0.2 ปี มีแนวโน้มต้องระดมทุน ทั้งกู้หรือออกหุ้นใหม่ หุ้นใหม่ทำให้สัดส่วนความเป็นเจ้าของของผู้ถือเดิมลดลง (เรียกว่า dilution)\nตรวจการเพิ่มจำนวนหุ้น: Shares outstanding rose 37% in about a year (to 3,002 million as of 2026-09-30).\n## มูลค่า: ราคาสมเหตุสมผลไหม\nราคาหุ้นประมาณ $14.72 มูลค่าทั้งบริษัทประมาณ $44.2B\n- **P/E (ราคาต่อกำไร) ประมาณ 15:** จ่ายประมาณ 15 ดอลลาร์ต่อกำไรปีละ 1 ดอลลาร์ บริษัทใหญ่ในสหรัฐฯ มักซื้อขายแถว 20 เท่า จึงถูกกว่าปกติ\n- **เทียบกับบริษัทคล้ายกัน (ถูก):** At $14.72, PG&E trades at about 9 times 2026 core earnings guidance and about 8 times 2027, roughly half the multiple of typical utilities (about 15 to 20 times). Edison International, with the same California exposure, trades even lower. The discount is the market's price for wildfire liability and a sub-investment-grade rating; it narrows only if California creates a durable liability framework or the review unlocks value.\n- **แบบจำลองกระแสเงินสด (DCF):** DCF ประเมินมูลค่าวันนี้จากเงินสดที่บริษัทอาจสร้างได้ในอนาคต กรณีฐานของเราคือ $19.48 ต่อหุ้น ต่างจากราคา +32% ช่วงมูลค่าอยู่ระหว่าง $10.05 (กรณีแย่) ถึง $32.49 (กรณีดี)\n## ความเสี่ยงหลัก\n1. A large wildfire caused by its equipment\n2. Legislation that fails to limit liability\n3. Rate pressure from affordability concerns\nสัญญาณอันตรายจากการตรวจสอบงบ (หนี้สิน ความรุนแรง 4/5): Net debt $64.58B is 8.3x operating cash flow ($7.80B TTM).\nภัยคุกคามจากคู่แข่งที่ใหญ่ที่สุด: Wildfire liability under inverse condemnation\n## เช็กลิสต์สำหรับมือใหม่\n| คำถาม | คำตอบ | เหตุผล |\n|---|---|---|\n| เข้าใจง่าย | บางส่วน | The utility is simple, but wildfire law and politics are hard to judge. |\n| การเงินแข็งแรง | ไม่ | เผาเงินสด ($5.0B ต่อปี) และมีหนี้มากกว่าเงินสด |\n| กำลังเติบโต | ยังเร็วไป | ยังไม่มียอดขายที่มีนัยสำคัญ การเติบโตยังเป็นแค่คำสัญญา |\n| ราคาสมเหตุสมผล | ใช่ | มูลค่ากรณีฐานของเรา ($19.48) ใกล้เคียงหรือสูงกว่าราคา ($14.72) |\n| เข้าใจความเสี่ยง | บางส่วน | มีสัญญาณอันตรายบางส่วน (คะแนน 5/10) อ่านความเสี่ยงอันดับแรกให้ละเอียด |\n| ต้องศึกษาเพิ่ม | ใช่ | ตรวจดู: Q4 2026 results and 2027 guidance update (around mid-February 2027) in the next report; the debt red flag in the latest quarterly filing; California wildfire liability legislation (possible special session) |\n**สรุป:** ผ่านชัดเจน 1 จาก 5 ข้อ เป็นหุ้นระดับสูงที่เสี่ยงมาก ควรศึกษาหลังจากเข้าใจบริษัทที่ง่ายกว่าแล้ว\n## คำศัพท์ในหน้านี้\n- **อัตรากำไร (margin):** สัดส่วนที่บริษัทเก็บไว้ได้จากทุกยอดขาย 100 ดอลลาร์ ในแต่ละขั้น\n- **กระแสเงินสดอิสระ (free cash flow):** เงินสดที่เหลือหลังดำเนินธุรกิจและซื้ออุปกรณ์\n- **P/E:** ราคาหุ้นหารด้วยกำไรต่อหุ้น\n- **DCF:** แบบจำลองที่แปลงเงินสดในอนาคตเป็นมูลค่าวันนี้\n- **การเพิ่มจำนวนหุ้น (dilution):** เมื่อบริษัทออกหุ้นใหม่ หุ้นเดิมแต่ละหุ้นจะเป็นเจ้าของบริษัทในสัดส่วนที่เล็กลง\nไม่ใช่คำแนะนำให้ซื้อหรือขาย ตัวเลขมาจากงบการเงินผ่าน Yahoo Finance และงานวิจัยของเรา ข้อความบางส่วน (ความเสี่ยง ปัจจัยขับเคลื่อน และผลการตรวจสอบ) ยังเป็นภาษาอังกฤษตามต้นฉบับ",
+   "summaryTh": "บทเรียนภาษาง่าย: บริษัททำอะไร หาเงินอย่างไร กำไร การเติบโต หนี้ มูลค่า และความเสี่ยงหลัก พร้อมเช็กลิสต์สำหรับมือใหม่ (ผ่านชัดเจน 1 จาก 5 ข้อ)",
+   "title": "PG&E Corporation (PCG): beginner's guide",
+   "date": "2026-12-16",
+   "author": "Claude, beginner investing guide",
+   "source": "",
+   "summary": "Plain-language lesson: what it does, how it makes money, profitability, growth, debt, valuation and top risks, with a beginner checklist (1 of 5 clear yes).",
+   "body": "A plain-language guide for new investors. It takes the numbers from our research notes and explains each one in simple words. It is not a recommendation to buy or sell.\n## In one sentence\nNorthern California's electric and gas utility, cheap at about 9 times earnings because of wildfire liability risk; a strategic review could split off the gas business after a California wildfire bill stalled.\n## What it does\nPG&E delivers electricity and gas to about 16 million people in northern and central California.\n## How it makes money\nIt earns regulated returns on the grid and pipes it builds, paid through customer bills.\nMain sources of revenue:\n- Regulated electricity delivery and generation\n- Regulated natural gas distribution and transmission\n- New connections for housing, electrification and data centers\n## Why investors care\nIt trades at about half the price of other utilities (about 9 times earnings) because California can make it pay for wildfires its equipment starts; a new law or splitting off the gas business could change that. A bigger trend behind it: Wildfire risk and the state's liability rules dominate the valuation.\n## What could go right\nCalifornia passes durable wildfire reform, the review unlocks value from the gas business, credit ratings rise and the P/E moves toward peers.\n- A durable California wildfire liability framework\n- Outcome of the strategic review (gas business separation or sale)\n- Regaining an investment-grade credit rating\n## What could go wrong\nA major fire or another failed bill keeps the stock cheap or makes it cheaper.\n- A large wildfire caused by its equipment\n- Legislation that fails to limit liability\n- Rate pressure from affordability concerns\n## Profitability: does it make money?\n- **Gross margin 41%:** out of every $100 of sales, about $41 is left after paying the direct cost of making what it sells.\n- **Operating margin 20%:** after also paying for staff, research and offices, about $20 of every $100 of sales is profit.\n- **Free cash flow −$5.0B** over the last four quarters. This is the cash left after paying for everything, including new equipment. Negative means it needs savings or outside money to keep going.\n**Good to know:** It is profitable on paper, but it is spending more cash than it brings in right now (often on new factories or equipment).\n## Growth: is it getting bigger?\nThere are no real sales to grow yet. Future growth depends on this first: A durable California wildfire liability framework.\nOur base-case forecast assumes growth of 4% next year and 4% by year 5.\n## Debt and cash: how safe is it?\nCash and short-term investments: $902M. Debt: $65.5B.\nIt owes more than it holds in cash and is not producing cash to pay debt down. That makes it fragile if borrowing gets more expensive.\nIt burns about $5.0B a year. At that pace its cash would last about 0.2 years. It will probably need to raise money, either by borrowing or by selling new shares. New shares shrink each existing owner's slice of the company (called dilution).\nDilution check: Shares outstanding rose 37% in about a year (to 3,002 million as of 2026-09-30).\n## Valuation: is the price fair?\nThe share price is about $14.72, so the whole company is valued at about $44.2B.\n- **P/E (price to earnings) about 15:** you pay about $15 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is cheaper than usual.\n- **Compared with similar companies (cheap):** At $14.72, PG&E trades at about 9 times 2026 core earnings guidance and about 8 times 2027, roughly half the multiple of typical utilities (about 15 to 20 times). Edison International, with the same California exposure, trades even lower. The discount is the market's price for wildfire liability and a sub-investment-grade rating; it narrows only if California creates a durable liability framework or the review unlocks value.\n- **Our cash-flow model (DCF):** a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $19.48 per share, +32% versus the price. The range runs from $10.05 (bear) to $32.49 (bull).\n## Top risks\n1. A large wildfire caused by its equipment\n2. Legislation that fails to limit liability\n3. Rate pressure from affordability concerns\nRed flag from our forensic review (debt, severity 4/5): Net debt $64.58B is 8.3x operating cash flow ($7.80B TTM).\nBiggest competitive threat: Wildfire liability under inverse condemnation.\n## Beginner checklist\n| Question | Answer | Why |\n|---|---|---|\n| Easy to understand | Partly | The utility is simple, but wildfire law and politics are hard to judge. |\n| Financially strong | No | It burns cash ($5.0B a year) and has more debt than cash. |\n| Growing | Early | No meaningful sales yet; growth is still a promise. |\n| Reasonably valued | Yes | Our base-case value ($19.48) is close to or above the price ($14.72). |\n| Risks understood | Partly | Some red flags (forensic score 5/10). Read the top risk carefully. |\n| Needs more research | Yes | Check: Q4 2026 results and 2027 guidance update (around mid-February 2027) in the next report; the debt red flag in the latest quarterly filing; California wildfire liability legislation (possible special session). |\n**Bottom line:** 1 of 5 checks is a clear yes. This is an advanced, high-risk stock. Study it only after you understand simpler companies.\n## Words used here\n- **Margin:** the share of each $100 of sales the company keeps at a given step.\n- **Free cash flow:** cash left after running the business and buying equipment.\n- **P/E:** share price divided by profit per share.\n- **DCF:** a model that turns forecast future cash into a value today.\n- **Dilution:** when a company issues new shares, so each existing share owns a smaller slice.\nNot a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.",
+   "tickers": [
+    "PCG"
+   ],
+   "sectors": [
+    "Electric and gas utility (California)"
+   ],
+   "takes": [
+    {
+     "sym": "PCG",
+     "t": "Beginner checklist: 1 of 5 clear yes",
+     "tTh": "เช็กลิสต์มือใหม่: ผ่านชัดเจน 1 จาก 5 ข้อ"
+    }
+   ],
+   "updated": "2026-12-16"
   }
  ]
 }
