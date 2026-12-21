@@ -244,6 +244,35 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "AGLT",
+   "sym": "AGLT",
+   "name": "Agility Robotics, Inc.",
+   "sector": "Humanoid robots",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "The first US-listed pure-play humanoid robot maker (Digit, used in warehouses and factories); listed through a SPAC in November 2026 with about $465 million raised, but revenue is still negligible and it spends about $180 million a year.",
+   "bull": [
+    "Turning the $300 million of committed Digit 5 orders into deployed robots and revenue",
+    "New customers from the 40-name pipeline (GXO and others)",
+    "Lower robot costs and better 'physical AI' software"
+   ],
+   "bear": [
+    "Almost no revenue yet; value rests on future deployments",
+    "Cash burn of about $180 million a year: more share sales likely by 2028",
+    "Very strong competition from Tesla, Figure AI and Chinese makers",
+    "Lock-up expiry around May 2027 (180 days after closing) and unlocked PIPE shares"
+   ],
+   "watch": [
+    "Q4 2026 results (first full report as a public company, around March 2027)",
+    "First Digit 5 deliveries and revenue in 2027",
+    "Cash runway and any new share sales; lock-up expiry around May 2027"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-21"
+  },
+  {
    "id": "ALB",
    "sym": "ALB",
    "name": "Albemarle Corporation",
@@ -3589,6 +3618,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "QBAK",
+   "sym": "QBAK",
+   "name": "Qualstar Corporation",
+   "sector": "Data storage",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Very small maker of tape libraries and power supplies (about $7 million of yearly revenue), traded over the counter with very little volume; its 2025 audit was still pending in 2026.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-21"
+  },
+  {
    "id": "QMCO",
    "sym": "QMCO",
    "name": "Quantum Corporation",
@@ -3618,22 +3663,6 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-16"
-  },
-  {
-   "id": "QBAK",
-   "sym": "QBAK",
-   "name": "Qualstar Corporation",
-   "sector": "Data storage",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Very small maker of tape libraries and power supplies (about $7 million of yearly revenue), traded over the counter with very little volume; its 2025 audit was still pending in 2026.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-21"
   },
   {
    "id": "QSI",
@@ -37894,6 +37923,229 @@
     }
    ],
    "updated": "2026-12-21"
+  },
+  {
+   "id": "aglt-research-2026-12",
+   "title": "Agility Robotics, Inc. (AGLT): beginner research report",
+   "date": "2026-12-21",
+   "author": "Claude, equity research (watchlist addition)",
+   "source": "",
+   "summary": "The first US-listed pure-play humanoid robot maker (Digit, used in warehouses and factories); listed through a SPAC in November 2026 with about $465 million raised, but revenue is still negligible and it spends about $180 million a year.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $13.49 on 2026-12-18; 52-week range $5.14 to $19.69\n- Change over 1 year +31% (listed 2026-02-09)\n- Market value $3.06 billion; enterprise value $3.07 billion (market value plus debt minus cash)\n- No meaningful revenue reported yet\n- Cash and short-term investments $15 million; total debt $17 million (latest balance sheet 2026-06-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nAgility Robotics builds Digit, a two-legged humanoid robot designed to move totes and boxes in warehouses and factories alongside people. Customers mostly rent the robots under a robots-as-a-service model (a monthly fee that includes the software and support) through its Customer Access Program, and Agility's Arc cloud software manages the robot fleet. The new Digit 5 model, unveiled in September 2026, is built to work safely near people at scale. The company was founded in 2015 as a spin-out from Oregon State University and became public by merging with Churchill Capital Corp XI on Nov 4, 2026.\n## Revenue streams\n- Robots-as-a-service: monthly fees for Digit robots, software and support\n- Arc fleet-management software\n- Engineering and pilot programs with large customers\n## Industry trends\n- Warehouses and factories struggle to hire for repetitive lifting and carrying work\n- 'Physical AI' (AI models that control robots) is improving quickly\n- Many well-funded rivals are racing to make humanoid robots cheap and reliable\n## Competitors\nTesla (Optimus), Figure AI, Apptronik, Boston Dynamics (Hyundai), Unitree and UBTech in humanoids; wheeled warehouse robots and automation from Symbotic, Amazon Robotics and others.\n## Financial performance (reported facts)\n- 2025 revenue about $1.8 million; operating expenses about $111 million, up from $71 million in 2024 (preliminary, from merger filings) [2]\n- 2026 guidance: about $183 million of adjusted operating expenses (excluding stock pay) and negligible revenue; Digit 5 revenue expected to ramp in 2027 and 2028 [2]\n- Merger closed Nov 4, 2026: about $465 million of gross capital (about $164 million from the SPAC trust after 61.5% redemptions, a $201 million PIPE led by Foxconn at $10 a share, and $100 million raised earlier); about 242 million shares outstanding after closing [3][4]\n- More than $300 million of committed multi-year Digit 5 orders, subject to milestones and product specifications; the company says this is not current revenue [5][6]\n- Dec 16, 2026 update: pipeline grew from 30 to 40 customers and prospects, eight new customer facilities signed in 2026, and GXO expanding Digit to two more US warehouses from early 2027 [1]\n- Stock-based pay of about $315 million in the first nine months of 2026, mostly tied to the merger [1]\n## Valuation\n- Price to earnings: not meaningful (no profit over the last 4 quarters)\n**Analyst view (interpretation):** At $13.49 (Dec 18) and about 242 million shares, Agility is worth about $3.3 billion, roughly 1,800 times 2025 revenue. The price is a bet on Digit 5 orders turning into large revenue in 2027 to 2030. With about $180 million of yearly spending, the cash raised (an estimated $350 to $450 million after costs) covers roughly two years.\n## Growth drivers\n- Turning the $300 million of committed Digit 5 orders into deployed robots and revenue\n- New customers from the 40-name pipeline (GXO and others)\n- Lower robot costs and better 'physical AI' software\n## Risks\n- Almost no revenue yet; value rests on future deployments\n- Cash burn of about $180 million a year: more share sales likely by 2028\n- Very strong competition from Tesla, Figure AI and Chinese makers\n- Lock-up expiry around May 2027 (180 days after closing) and unlocked PIPE shares\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Digit 5 ships on time, customers scale from pilots to fleets, and revenue grows into the hundreds of millions by 2028, making Agility the listed leader in humanoids.\n- **Base:** Digit 5 revenue starts in 2027 but ramps slowly; losses continue and the company raises more money in 2027 or 2028.\n- **Bear:** Deployments slip, rivals win the big customers, and the company has to raise money at a lower share price.\n## Research summary\nThe first listed pure-play humanoid robot company, with real warehouse customers and a $300 million order book for its next robot. But revenue is still close to zero, it burns about $180 million a year, and the $3.3 billion valuation prices in years of success against much bigger rivals.\n## What to watch\n- Q4 2026 results (first full report as a public company, around March 2027)\n- First Digit 5 deliveries and revenue in 2027\n- Cash runway and any new share sales; lock-up expiry around May 2027\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Agility Robotics highlights growing commercial momentum and advances in physical AI (company release via Finviz), 2026-12-16: https://finviz.com/news/434413/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai\n- [2] Agility Robotics expects $183M in expenses in 2026 with negligible revenue (The Robot Report), 2026: https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/\n- [3] Agility Robotics completes merger and secures $465 million in capital ahead of Nasdaq listing (Robotics & Automation News), 2026-11-11: https://roboticsandautomationnews.com/2026/11/11/agility-robotics-completes-merger-and-secures-465-million-in-capital-ahead-of-nasdaq-listing/107039/\n- [4] Agility Robotics Form 8-K on completion of the business combination (SEC), 2026-11-06: https://www.sec.gov/Archives/edgar/data/0002074973/000121390026116898/ea031120401ex99-1.htm\n- [5] Agility unveils Digit 5 humanoid robot built for cooperatively safe work at scale (company release via Finviz), 2026-09: https://finviz.com/news/391950/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale\n- [6] Agility's new Digit 5 robot has $300M in orders, but there's a catch (TechRepublic), 2026: https://www.techrepublic.com/article/news-agility-digit-5-humanoid-robot-factory-workers/\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "AGLT"
+   ],
+   "sectors": [
+    "Humanoid robots"
+   ],
+   "takes": [
+    {
+     "sym": "AGLT",
+     "t": "The first listed pure-play humanoid robot company, with real warehouse customers and a $300 million order book for its next robot. But revenue is still close to zero, it burns about $180 million a year, and the $3.3 billion valuation prices in years of success against much bigger rivals."
+    }
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "aglt-earnings-call-latest",
+   "title": "Agility Robotics, Inc. (AGLT): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Pipeline grew from 30 to 40 customers and prospects since the October investor day; eight new customer facilities signed in 2026 [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Business update of Dec 16, 2026 (no earnings call yet as a public company; the SPAC filed Q3 2026 results before the merger)\n- Guidance direction: n/a\n## 5 biggest takeaways\n- 1. Pipeline grew from 30 to 40 customers and prospects since the October investor day; eight new customer facilities signed in 2026 [1]\n- 2. GXO is expanding Digit to two more US warehouses (North Carolina and Tennessee) from early 2027, after Digit moved more than 100,000 totes at its Georgia site [1]\n- 3. More than $300 million of committed multi-year Digit 5 orders, tied to milestones and product specifications [1][3]\n- 4. 2026 guidance: about $183 million of adjusted operating expenses and negligible revenue; Digit 5 revenue to ramp in 2027 and 2028 [2]\n- 5. The company put its five-year obtainable market at about $9 billion (company estimate) [1]\n## Revenue\nNegligible in 2026 (Customer Access Program). 2025 revenue was about $1.8 million [2].\n## Margins\nNot meaningful yet. Adjusted operating expenses about $183 million in 2026; GAAP costs are much higher because of about $315 million of stock pay in the first nine months [1][2].\n## Guidance\n2026: adjusted operating expenses about $183 million and negligible revenue. No 2027 revenue guidance yet [2].\n## Management tone (interpretation)\nVery confident about demand; vague on timing of revenue (interpretation).\n## Analyst concerns\nThe key open question is how fast the $300 million of conditional Digit 5 orders turns into deployed robots and revenue, and whether customers move from pilots to large fleets [3].\n## Positive surprises\n- Pipeline up from 30 to 40 names\n- GXO expanding to more sites\n- About $465 million raised at the merger\n## Negative surprises\n- Revenue still negligible\n- About $180 million a year of spending\n- Orders are conditional on milestones\n## What investors should watch next\n- First Q4 report as a public company\n- Digit 5 delivery schedule\n- Cash runway\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| 2026 revenue | Negligible | 2025: $1.8M | — | Pre-commercial |\n| 2026 adjusted opex | about $183M | 2025: about $111M | +65% | Spending ramps ahead of revenue |\n| Committed Digit 5 orders | $300M+ | — | — | Multi-year, conditional |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Agility Robotics highlights growing commercial momentum and advances in physical AI (company release via Finviz), 2026-12-16: https://finviz.com/news/434413/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai\n- [2] Agility Robotics expects $183M in expenses in 2026 with negligible revenue (The Robot Report), 2026: https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/\n- [3] Agility's new Digit 5 robot has $300M in orders, but there's a catch (TechRepublic), 2026: https://www.techrepublic.com/article/news-agility-digit-5-humanoid-robot-factory-workers/",
+   "tickers": [
+    "AGLT"
+   ],
+   "sectors": [
+    "Humanoid robots"
+   ],
+   "takes": [
+    {
+     "sym": "AGLT",
+     "t": "Latest call: Pipeline grew from 30 to 40 customers and prospects since the October investor day; eight new customer facilities signed in 2026 [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "aglt-forensic-red-flags",
+   "title": "Agility Robotics, Inc. (AGLT): forensic red-flag review",
+   "date": "2026-12-15",
+   "author": "Claude, forensic review",
+   "source": "",
+   "summary": "Forensic red flag score 7/10 (High). Biggest concern: cash flow.",
+   "body": "Forensic red-flag review. It looks for warning signs in reported numbers and public records; it is not a recommendation to buy or sell, and a flag is not proof of wrongdoing.\n## Overall red flag score\n- **7 / 10 (High)**\n- Biggest concern: Cash flow (severity 5/5): Free cash flow was -$102.4M over the last 12 months against $14.7M of cash and short-term investments (about 0.1 years at this burn rate).\n## Concerns found\n| Category | Severity | Finding | Why it matters | Evidence |\n|---|---|---|---|---|\n| Cash flow | 5/5 Severe | Free cash flow was -$102.4M over the last 12 months against $14.7M of cash and short-term investments (about 0.1 years at this burn rate). | Cash burn must be funded by new shares or debt unless the business turns cash-positive; a short runway raises the odds of a dilutive raise. | [1] (calculated) |\n| Dilution | 3/5 Meaningful | Went public through a SPAC merger with a PIPE and warrants; about 242 million shares after closing, stock-based pay of about $315 million in the first nine months of 2026, and spending of about $180 million a year with negligible revenue. | More share sales are likely before the company earns money, and early holders can sell after the lock-up ends around May 2027. | [2] |\n| Revenue quality | 2/5 Watch | Little or no revenue (trailing 12 months about $1.8M). | The valuation rests on future plans, not on sales that can be checked; small revenue lines are easy to dress up with one-off items. | [3] (calculated) |\n| Accounting | 2/5 Watch | The SPAC reported $109.4 million of Q3 2026 net income, almost all from a non-cash gain on a subscription agreement, while the robot business earned almost nothing. | Headline profit figures around the merger do not reflect the business; watch operating expenses and cash instead. | [2] |\n## Categories with no flag\nNo flag found in: Margins, Debt, Customer concentration, Legal, Management language.\nInsider activity was not checked for this stock: Form 4 trade data was not available through the data sources used, so the absence of a flag here means \"not checked\", not \"clean\".\n## How this score works\nEach concern gets a severity from 1 (minor) to 5 (severe). The overall score starts at 1 and adds points for the worst concern in each of ten categories (5 = 2.2, 4 = 1.4, 3 = 0.7, 2 = 0.25, 1 = 0.1), capped at 10. Any severe (5) concern sets a floor of 7, and any serious (4) concern a floor of 5. Quantitative tests use Yahoo Finance quarterly data retrieved Dec 15, 2026, which can lag or differ from company filings; qualitative items come from dated news, filings and call coverage, and allegations by short sellers or plaintiffs are labelled as unproven.\n## Sources\n- [1] Yahoo Finance TTM free cash flow and latest cash, 2026-12-15\n- [2] Agility Robotics highlights growing commercial momentum and advances in physical AI (company release via Finviz), 2026-12-16: https://finviz.com/news/434413/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai\n- [3] Yahoo Finance quarterly revenue (TTM), 2026-12-15",
+   "tickers": [
+    "AGLT"
+   ],
+   "sectors": [
+    "Humanoid robots"
+   ],
+   "takes": [
+    {
+     "sym": "AGLT",
+     "t": "Red flag score 7/10 (High)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "aglt-moat-analysis",
+   "title": "Agility Robotics, Inc. (AGLT): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 2.4/5 (Weak), trend expanding. Strongest advantage: Real paid deployments in logistics (GXO) and a $300 million conditional order book for Digit 5",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 2.4 / 5 (Weak)**, the average of its five strongest moat sources\n- **Trend: Expanding**. Agility's edge is a head start in real warehouse deployments and safety near people, plus a growing data set from those sites. But the market is young, rivals are better funded, and no humanoid maker has yet shown it can build robots cheaply at scale, so the moat is narrow and unproven.\n- Average across all ten sources: 1.9 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 3 | One of the best-known humanoid robot names, and the first listed pure-play |\n| Network effects | 1 | None yet |\n| Switching costs | 2 | Pilots are easy to end; switching gets harder once fleets and software are in place |\n| Cost advantage | 1 | Robots are still expensive to build at low volume |\n| Scale | 1 | Tiny revenue next to Tesla and well-funded private rivals |\n| IP | 3 | Ten years of work on two-legged walking and safety near people |\n| Distribution | 2 | Direct sales to large logistics and manufacturing customers |\n| Regulation | 2 | Safety standards for robots working near people could favour early movers |\n| Data | 2 | Real-world operating data from customer sites such as GXO |\n| Customer loyalty | 2 | Early customers are expanding, but contracts are young |\n## Strongest advantages\n- Real paid deployments in logistics (GXO) and a $300 million conditional order book for Digit 5\n- Safety design for working alongside people, a likely requirement for wide use\n## Biggest threats\n- Tesla Optimus, Figure AI, Apptronik and Boston Dynamics with deep funding\n- Low-cost Chinese humanoid makers such as Unitree and UBTech\n## Compared with competitors\nAgility has no meaningful margins yet. Listed robotics peers are far ahead commercially: Symbotic and Teradyne have hundreds of millions to billions of dollars of revenue, while Serve Robotics and Richtech, like Agility, are still early.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Agility Robotics, Inc. (AGLT) | n/a | n/a | n/a |\n| Teradyne, Inc. (TER) | $4.5B | 59% | 31% |\n| Symbotic Inc. (SYM) | $2.6B | 22% | 1% |\n| Serve Robotics Inc. (SERV) | $10M | -322% | -2208% |\n| Richtech Robotics Inc. (RR) | $5M | 38% | -479% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Agility Robotics highlights growing commercial momentum and advances in physical AI (company release via Finviz), 2026-12-16: https://finviz.com/news/434413/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
+   "tickers": [
+    "AGLT"
+   ],
+   "sectors": [
+    "Humanoid robots"
+   ],
+   "takes": [
+    {
+     "sym": "AGLT",
+     "t": "Moat weak (2.4/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "aglt-valuation-comps",
+   "title": "Agility Robotics, Inc. (AGLT): valuation versus peers",
+   "date": "2026-12-15",
+   "author": "Claude, valuation comparison",
+   "source": "",
+   "summary": "Expensive versus TER, SYM, SERV, RR. At about $3.3 billion (about 242 million shares at $13.49), Agility trades at roughly 1,800 times its 2025 revenue of $1.8 million and has no profits, so standard multiples do not work.",
+   "body": "Valuation comparison with sector competitors. It is not a recommendation to buy or sell.\n## Verdict versus peers\n- **Expensive** versus the peer group\nAt about $3.3 billion (about 242 million shares at $13.49), Agility trades at roughly 1,800 times its 2025 revenue of $1.8 million and has no profits, so standard multiples do not work. Even if the $300 million of committed Digit 5 orders were all delivered over several years, the price would still be about 10 times that order book. Listed peers with real revenue trade far lower on sales (Teradyne about 5 to 6 times, Symbotic about 2 to 3 times). The price is a bet on humanoids becoming a very large market and Agility keeping a leading share.\n## Comparison table\n| Company | Market cap | Revenue growth | Gross margin | Operating margin | P/E | Run-rate P/E | EV/Revenue | EV/EBITDA | Price/FCF |\n|---|---|---|---|---|---|---|---|---|---|\n| **Agility Robotics (AGLT)** | $3.1B | n/m | -151% | -7886% | n/m | n/m | >999x | n/m | n/m |\n| Teradyne (TER) | $34.4B | 104% | 59% | 31% | 29.9x | 23.0x | 7.7x | 22.6x | 43.0x |\n| Symbotic (SYM) | $4.4B | n/m | 22% | 1% | 347.9x | 94.1x | 1.0x | 31.7x | 6.0x |\n| Serve Robotics (SERV)† | $197M | 313% | -322% | -2208% | n/m | n/m | 0.8x | n/m | n/m |\n| Richtech Robotics (RR)† | $340M | n/m | 38% | -479% | n/m | n/m | 0.2x | n/m | n/m |\n| Peer median | $2.4B | 208% | 30% | -239% | 188.9x | 58.5x | 0.9x | 27.2x | 24.5x |\n## What has to be true to justify the price\n- Digit 5 revenue ramps from 2027\n- Customers scale from pilots to fleets\n- More funding is available when needed\n## What could make the multiple expand\n- Fast Digit 5 deployments and new large customers\n- A strategic partner or large order (Foxconn is an investor)\n- Humanoid enthusiasm lifting the whole group\n## What could make the multiple contract\n- Delays or safety issues with Digit 5\n- A share sale at a lower price\n- Lock-up expiry and PIPE holders selling\n## How to read this\nMarket cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter's profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). P/E is also shown as n/m when the company has an operating loss of more than 5% of revenue, because any net profit then comes from one-off items such as investment or warrant gains. † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance's own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.",
+   "tickers": [
+    "AGLT"
+   ],
+   "sectors": [
+    "Humanoid robots"
+   ],
+   "takes": [
+    {
+     "sym": "AGLT",
+     "t": "Valuation vs peers: expensive"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "aglt-dcf",
+   "title": "Agility Robotics, Inc. (AGLT): DCF bear, base and bull cases",
+   "date": "2026-12-15",
+   "author": "Claude, DCF scenarios",
+   "source": "",
+   "summary": "Base case $3.91 per share vs $13.49 (−71%); bear $0.00, bull $17.78.  At today's price the base case implies about 6.7% a year.",
+   "body": "Discounted cash flow (DCF) scenarios. Assumptions are judgments, not forecasts, and this is not a recommendation to buy or sell.\n## Result at a glance\n- **Base case $3.91 per share** versus a price of $13.49 (−71%). Bear $0.00, bull $17.78.\n- **What the price implies:** if the base case plays out, buying at $13.49 would earn about **6.7% a year**, against the 12.0% return this DCF requires.\n- **Early-stage company:** revenue and profit are year-by-year scenario paths rather than growth rates, because there is little history to extend. Treat the values as rough ranges.\n## Starting point (last four quarters)\n| Item | Value |\n|---|---|\n| Revenue | $2M |\n| Revenue growth (latest quarter vs a year earlier) | 491% |\n| Operating margin (GAAP) | -7886.3% |\n| Reported tax rate | n/m (losses) |\n| Capex (% of sales) | 143.2% |\n| Depreciation and amortization (% of sales) | 0.0% |\n| Working capital (% of sales) | 155% |\n| Free cash flow | −$102M |\n| Net cash (debt) | $383M |\n| Beta (2 years, weekly) | 0.62 |\n## Assumptions\n| Assumption | Bear | Base | Bull |\n|---|---|---|---|\n| Revenue path | $5M → $60M (yr 5) → $135M (yr 10) | $15M → $400M (yr 5) → $1.1B (yr 10) | $25M → $1.0B (yr 5) → $3.2B (yr 10) |\n| Operating margin | −$190M → −$10M in yr 10 (-7%) | −$200M → $340M in yr 10 (31%) | −$190M → $980M in yr 10 (31%) |\n| Tax rate | 21% | 21% | 21% |\n| Capex | $57M over yrs 1–5, then $10M/yr | $150M over yrs 1–5, then $65M/yr | $245M over yrs 1–5, then $180M/yr |\n| Working capital (per $1 of added sales) | 10¢ | 10¢ | 10¢ |\n| Discount rate | 13.0% | 12.0% | 11.0% |\n| Terminal growth | 2.0% | 2.5% | 3.0% |\n## Free cash flow and value\n| | Bear | Base | Bull |\n|---|---|---|---|\n| Revenue, year 5 | $60M | $400M | $1.0B |\n| Revenue, year 10 | $135M | $1.1B | $3.2B |\n| Free cash flow, year 1 | −$193M | −$205M | −$197M |\n| Free cash flow, year 5 | −$84M | −$42M | $102M |\n| Free cash flow, year 10 | −$14M | $246M | $708M |\n| Enterprise value | −$595M | $563M | $3.9B |\n| Equity value | $0 | $946M | $4.3B |\n| **Value per share** | **$0.00** (−100%) | **$3.91** (−71%) | **$17.78** (+32%) |\n## Why these assumptions\n- **Revenue:** Revenue is negligible today ($1.8M in 2025). Base: Digit 5 orders ($300M+ committed over several years) start in 2027 and new customers lift revenue to about $1.1B by year 10; bear: pilots never scale, about $135M by year 10; bull: humanoids take off and Agility reaches about $3.2B.\n- **Margins:** Operating losses of about $180-200M a year until scale. Base turns profitable around year 6 and reaches about 30% margins; bear cuts costs but never earns a profit; bull reaches about 30% by year 10 with much more revenue.\n- **Tax rate:** no meaningful tax today because of losses; base 21% (US federal 21% plus state and foreign mix, adjusted for the company's history), bear 21%, bull 21%. Tax is charged only in profitable years; past losses are not credited, which is slightly conservative.\n- **Capex:** Robots rented to customers need upfront capital (robots-as-a-service), so capex rises with the fleet.\n- **Working capital:** each extra $1 of sales ties up about 10¢ in the base case (10¢ bear, 10¢ bull).\n- **Free cash flow:** after-tax operating profit plus depreciation, minus capex and working capital. Stock-based pay is treated as a real cost (it is already inside GAAP operating profit). Last four quarters: −$102M; base case year 1 −$205M, year 10 $246M.\n- **Discount rate:** cost of equity = 10-year Treasury 4.9% + adjusted beta 0.75 × 4.5% market premium = 8.2%, rounded to 12.0%. Early-stage companies get at least 12%. Bear adds 1 point (more risk), bull subtracts 1 point.\n- **Terminal growth:** 2% bear, 2.5% base, 3% bull, close to long-run inflation plus real growth and below the discount rate. Most of the value comes after year 10, so long-run assumptions dominate.\n- **Other:** This is a scenario sketch, not a forecast. In the base and bear cases the company would need to raise more money, which would add shares; we do not model that dilution, so the per-share values flatter the bear case.\n## Sensitivity: base-case value per share\nRows are discount rates, columns are terminal growth rates. Price today: $13.49.\n| Discount rate | g 1.5% | g 2.0% | g 2.5% | g 3.0% | g 3.5% |\n|---|---|---|---|---|---|\n| 10.0% | $5.14 (−62%) | $5.46 (−60%) | $5.82 (−57%) | $6.23 (−54%) | $6.70 (−50%) |\n| 11.0% | $4.24 (−69%) | $4.47 (−67%) | $4.73 (−65%) | $5.03 (−63%) | $5.36 (−60%) |\n| **12.0%** | $3.54 (−74%) | $3.72 (−72%) | $3.91 (−71%) | $4.12 (−69%) | $4.36 (−68%) |\n| 13.0% | $2.99 (−78%) | $3.12 (−77%) | $3.27 (−76%) | $3.43 (−75%) | $3.61 (−73%) |\n| 14.0% | $2.54 (−81%) | $2.65 (−80%) | $2.76 (−80%) | $2.88 (−79%) | $3.02 (−78%) |\n## How to read this\nTen-year projection of free cash flow to the whole company, discounted to today, plus a terminal value for the years after (year-10 cash flow growing at the terminal rate forever). Net cash is added (net debt subtracted) to get equity value, divided by today's share count. Future share sales are not modeled separately: the DCF already subtracts the cash burn they would fund, but selling shares at low prices would reduce per-share value further. Starting data: Yahoo Finance, last four reported quarters, retrieved Dec 15, 2026; beta from two years of weekly prices versus the S&P 500.",
+   "tickers": [
+    "AGLT"
+   ],
+   "sectors": [
+    "Humanoid robots"
+   ],
+   "takes": [
+    {
+     "sym": "AGLT",
+     "t": "DCF base $3.91 vs price $13.49 (−71%)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "aglt-catalysts",
+   "title": "Agility Robotics, Inc. (AGLT): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "8 catalysts over the next 12 months. Next 3 months: Q1 2027: GXO deployments at two more US warehouses (North Carolina and Tennessee).",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Q1 2027: GXO deployments at two more US warehouses (North Carolina and Tennessee)\n- **3–6 months:** Mar 25, 2027 (est.): Results: Q4 2026 and first 2027 outlook; First half 2027: First Digit 5 deliveries to customers; May 13, 2027 (est.): Q1 2027 results; May 2027: Lock-up expiry for former Agility holders and the SPAC sponsor (180 days after the Nov 4, 2026 closing)\n- **6–12 months:** Aug 12, 2027 (est.): Q2 2027 results; Nov 11, 2027 (est.): Q3 2027 results\n- **Ongoing:** During 2027: Possible new share sale or warrant exercises to fund growth\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Q1 2027 | Next 3 months | Major contract | GXO deployments at two more US warehouses (North Carolina and Tennessee) | Medium | Smooth rollout and further expansion. | Slow rollout. | High: announced Dec 16, 2026 | Company update (Finviz) https://finviz.com/news/434413/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai |\n| Mar 25, 2027 (est.) | 3–6 months | Earnings | Results: Q4 2026 and first 2027 outlook | High | Spending in line with the $183M guide, a clear Digit 5 delivery schedule and 2027 revenue guidance. | No revenue guidance, higher burn or delays to Digit 5. | Low: first year as a public company | Estimated from typical reporting timing for newly listed companies |\n| First half 2027 | 3–6 months | Product | First Digit 5 deliveries to customers | High | Deliveries start on schedule and customers expand fleets. | Delays or safety and reliability problems. | Medium: company says Digit 5 revenue ramps in 2027 | Company commentary (our earnings-call note) |\n| May 13, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Deployments and orders ahead of plan. | Delays or higher cash burn. | Low: first year as a public company | Estimated from typical reporting timing for newly listed companies |\n| May 2027 | 3–6 months | Financing | Lock-up expiry for former Agility holders and the SPAC sponsor (180 days after the Nov 4, 2026 closing) | High | Little selling. | Heavy selling pressure. | Medium: terms from merger filings | Merger coverage (Robotics & Automation News) https://roboticsandautomationnews.com/2026/11/11/agility-robotics-completes-merger-and-secures-465-million-in-capital-ahead-of-nasdaq-listing/107039/ |\n| Aug 12, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Deployments and orders ahead of plan. | Delays or higher cash burn. | Low: first year as a public company | Estimated from typical reporting timing for newly listed companies |\n| Nov 11, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Deployments and orders ahead of plan. | Delays or higher cash burn. | Low: first year as a public company | Estimated from typical reporting timing for newly listed companies |\n| During 2027 | Ongoing | Financing | Possible new share sale or warrant exercises to fund growth | Medium | Raised at a higher price. | Raised at a lower price, diluting holders. | Low: depends on markets | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "AGLT"
+   ],
+   "sectors": [
+    "Humanoid robots"
+   ],
+   "takes": [
+    {
+     "sym": "AGLT",
+     "t": "Next: Q1 2027: GXO deployments at two more US warehouses (North Carolina and Tennessee)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "aglt-leadership",
+   "title": "Agility Robotics, Inc. (AGLT): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 2.9/5 across twelve areas. Acts like long-term owners: Partly. Management has signed real customers and raised enough money for about two years, and early holders are locked up. But stock pay is very large (about $315 million in nine months), revenue has not started, and the company went public through a SPAC, which often brings heavy dilution.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Management has signed real customers and raised enough money for about two years, and early holders are locked up. But stock pay is very large (about $315 million in nine months), revenue has not started, and the company went public through a SPAC, which often brings heavy dilution.\n- **Average score: 2.9 / 5.** Confidence in this assessment: Low.\n- **People:** CEO Peggy Johnson (since 2024).\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Experienced executive (formerly Magic Leap and Microsoft) who has signed GXO and other customers and taken the company public. |\n| CFO credibility | 3 / 5 | No notable issues found. |\n| Guidance accuracy | 3 / 5 | No public track record yet; 2026 expense guidance appears on track. |\n| Transparency | 3 / 5 | Clear that orders are conditional and revenue negligible, but the $9 billion market estimate is a company figure. |\n| Capital allocation | 3 / 5 | Raised about $465 million; spending ramps fast. |\n| Acquisitions | 3 / 5 | No major deals found. |\n| Buybacks | 3 / 5 | No meaningful buybacks. |\n| Dilution | 2 / 5 | SPAC merger, PIPE, warrants and large stock awards. |\n| Insider ownership | 3 / 5 | Ownership not unusual either way. |\n| Compensation | 2 / 5 | About $315 million of stock pay in nine months. |\n| Board quality | 3 / 5 | New public board; Foxconn is a large investor. |\n| Communication style | 3 / 5 | Upbeat, focused on pipeline and market size. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (4), CFO credibility (3), Guidance accuracy (3)\n- **Weakest:** Dilution (2), Compensation (2), CFO credibility (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call and research notes; company filings.",
+   "tickers": [
+    "AGLT"
+   ],
+   "sectors": [
+    "Humanoid robots"
+   ],
+   "takes": [
+    {
+     "sym": "AGLT",
+     "t": "Leadership 2.9/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "aglt-committee-debate",
+   "title": "Agility Robotics, Inc. (AGLT): investment committee debate",
+   "date": "2026-12-15",
+   "author": "Claude, simulated committee debate",
+   "source": "",
+   "summary": "Bull versus bear on growth, valuation, quality, risks, financials, management and catalysts. Judge: bear has the stronger evidence (0 topics bull, 4 bear).",
+   "body": "A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.\n## Opening statements\n- **Bull analyst:** Digit 5 ships on time, customers scale from pilots to fleets, and revenue grows into the hundreds of millions by 2028, making Agility the listed leader in humanoids. Key drivers: Turning the $300 million of committed Digit 5 orders into deployed robots and revenue; New customers from the 40-name pipeline (GXO and others); Lower robot costs and better 'physical AI' software.\n- **Bear analyst:** Deployments slip, rivals win the big customers, and the company has to raise money at a lower share price. Key risks: Almost no revenue yet; value rests on future deployments; Cash burn of about $180 million a year: more share sales likely by 2028; Very strong competition from Tesla, Figure AI and Chinese makers.\n## 1. Growth\n- **Bull:** Revenue was $2M over four quarters (no clean year-over-year comparison). Main driver: Turning the $300 million of committed Digit 5 orders into deployed robots and revenue. (The base is still small, so percentages swing a lot.)\n- **Bear:** Revenue is still a forecast: the base case needs $400M by year 5, and the bear case only $60M. Main risk: Almost no revenue yet; value rests on future deployments.\n## 2. Valuation\n- **Bull:** Versus peers, the stock looks expensive: At about $3.3 billion (about 242 million shares at $13.49), Agility trades at roughly 1,800 times its 2025 revenue of $1.8 million and has no profits, so standard multiples do not work. Even if the $300 million of committed Digit 5 orders were all delivered over several years, the price would still be about 10 times that order book. Listed peers with real revenue trade far lower on sales (Teradyne about 5 to 6 times, Symbotic about 2 to 3 times). The price is a bet on humanoids becoming a very large market and Agility keeping a leading share. Our DCF bull case is $17.78 per share against $13.49 today.\n- **Bear:** The DCF base case is $3.91 per share, -71% versus the price, and buying today would earn about 6.7% a year if it plays out, against the 12.0% required. The bear case is $0.00. What could compress the multiple: Delays or safety issues with Digit 5.\n## 3. Business quality\n- **Bull:** Moat 2.4/5 with an expanding trend. Strongest sources: brand (3/5: One of the best-known humanoid robot names, and the first listed pure-play) and IP (3/5). Key advantage: Real paid deployments in logistics (GXO) and a $300 million conditional order book for Digit 5.\n- **Bear:** Weak spots are network effects (1/5) and cost advantage (1/5). Biggest threat: Tesla Optimus, Figure AI, Apptronik and Boston Dynamics with deep funding. Agility has no meaningful margins yet. Listed robotics peers are far ahead commercially: Symbotic and Teradyne have hundreds of millions to billions of dollars of revenue, while Serve Robotics and Richtech, like Agility, are still early.\n## 4. Risks\n- **Bull:** The forensic red-flag score is 7/10. The bull argues these flags are known and already in the price.\n- **Bear:** The biggest concern is cash flow (severity 5/5): Free cash flow was -$102.4M over the last 12 months against $14.7M of cash and short-term investments (about 0.1 years at this burn rate). Also: dilution (3/5): Went public through a SPAC merger with a PIPE and warrants; about 242 million shares after closing, stock-based pay of about $315 million in the first nine months of 2026, and spending of about $180 million a year with negligible revenue.\n## 5. Financials\n- **Bull:** Cash flow data are limited; cash of $15M against debt of $17M.\n- **Bear:** The weak spots are net debt of $3M; dilution: went public through a SPAC merger with a PIPE and warrants; about 242 million shares after closing, stock-based pay of about $315 million in the first nine months of 2026, and spending of about $180 million a year with negligible revenue.\n## 6. Management\n- **Bull:** Leadership averages 2.9/5. Strongest: CEO track record (4/5: Experienced executive (formerly Magic Leap and Microsoft) who has signed GXO and other customers and taken the company public).\n- **Bear:** Do they act like long-term owners? Our answer is partly, and the weakest area is dilution (2/5: SPAC merger, PIPE, warrants and large stock awards).\n## 7. Upcoming catalysts\n- **Bull:** Results: Q4 2026 and first 2027 outlook (Mar 25, 2027): Spending in line with the $183M guide, a clear Digit 5 delivery schedule and 2027 revenue guidance. Lock-up expiry for former Agility holders and the SPAC sponsor (180 days after the Nov 4, 2026 closing) (May 2027): Little selling.\n- **Bear:** Results: Q4 2026 and first 2027 outlook: No revenue guidance, higher burn or delays to Digit 5. Lock-up expiry for former Agility holders and the SPAC sponsor (180 days after the Nov 4, 2026 closing): Heavy selling pressure.\n## Judge's summary\n- **Verdict: The bear has the stronger evidence** (0 topics favor the bull, 4 topics the bear, 3 even).\n| Topic | Edge | Deciding fact |\n|---|---|---|\n| Growth | Bear | No meaningful revenue yet |\n| Valuation | Bear | DCF base $3.91 vs price $13.49; peer verdict expensive |\n| Business quality | Bear | Moat 2.4/5, expanding |\n| Risks | Bear | Forensic score 7/10 |\n| Financials | Even | Free cash flow not reported; net cash −$3M |\n| Management | Even | Leadership 2.9/5; owner mindset: partly |\n| Catalysts | Even | 3 high-impact events in the next 12 months |\n- **What is uncertain:** Valuation is highly sensitive: the DCF base ranges from $2.76 to $5.82 per share across discount rates of 14.0% to 10.0%. The key assumption behind the current price: Digit 5 revenue ramps from 2027. Timing of this event, which has no confirmed date: Results: Q4 2026 and first 2027 outlook.\n- **What to verify next:** In the next report: Q4 2026 results (first full report as a public company, around March 2027). The cash flow flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The date of the next earnings report (Q4 2026 and first 2027 outlook); our Mar 25, 2027 date is an estimate.\n## How to read this\nThe bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.",
+   "tickers": [
+    "AGLT"
+   ],
+   "sectors": [
+    "Humanoid robots"
+   ],
+   "takes": [
+    {
+     "sym": "AGLT",
+     "t": "Committee debate: bear (0-4)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "aglt-beginner-guide",
+   "bodyTh": "คู่มือภาษาง่าย ๆ สำหรับนักลงทุนมือใหม่ นำตัวเลขจากงานวิจัยของเรามาอธิบายทีละตัวด้วยคำที่เข้าใจง่าย ไม่ใช่คำแนะนำให้ซื้อหรือขาย (ส่วนที่อธิบายธุรกิจของหุ้นตัวนี้ยังเป็นภาษาอังกฤษ)\n## สรุปในหนึ่งประโยค\nThe first US-listed pure-play humanoid robot maker (Digit, used in warehouses and factories); listed through a SPAC in November 2026 with about $465 million raised, but revenue is still negligible and it spends about $180 million a year.\n## บริษัททำอะไร\nAgility Robotics makes Digit, a robot shaped like a person that walks on two legs and carries boxes and plastic tubs in warehouses and factories.\n## หาเงินอย่างไร\nCompanies rent Digit robots for a monthly fee that includes the software and support; today this brings in very little money, but the company has about $300 million of conditional orders for its new Digit 5.\nแหล่งรายได้หลัก:\n- Robots-as-a-service: monthly fees for Digit robots, software and support\n- Arc fleet-management software\n- Engineering and pilot programs with large customers\n## ทำไมนักลงทุนสนใจ\nHumanoid robots could become a huge market, and Agility is the first pure humanoid company on the US stock market. But it spends about $180 million a year with almost no revenue, and much bigger rivals such as Tesla are racing to build the same thing.\n## อะไรที่อาจไปได้ดี\nDigit 5 ships on time, customers scale from pilots to fleets, and revenue grows into the hundreds of millions by 2028, making Agility the listed leader in humanoids.\n- Turning the $300 million of committed Digit 5 orders into deployed robots and revenue\n- New customers from the 40-name pipeline (GXO and others)\n- Lower robot costs and better 'physical AI' software\n## อะไรที่อาจผิดพลาด\nDeployments slip, rivals win the big customers, and the company has to raise money at a lower share price.\n- Almost no revenue yet; value rests on future deployments\n- Cash burn of about $180 million a year: more share sales likely by 2028\n- Very strong competition from Tesla, Figure AI and Chinese makers\n## ทำกำไรได้ไหม\nยังไม่ได้ บริษัทแทบไม่มียอดขาย จึงยังไม่มีกำไรให้วัด กำลังใช้เงินของนักลงทุนสร้างผลิตภัณฑ์\n## กำลังเติบโตไหม\nยังไม่มียอดขายจริงให้เติบโต การเติบโตในอนาคตขึ้นอยู่กับเรื่องนี้ก่อน: Turning the $300 million of committed Digit 5 orders into deployed robots and revenue\n## หนี้และเงินสด: ปลอดภัยแค่ไหน\nเงินสดและเงินลงทุนระยะสั้น: $15M หนี้: $17M\nมีหนี้มากกว่าเงินสด และยังไม่สร้างเงินสดมาจ่ายหนี้ จึงเปราะบางถ้าต้นทุนการกู้สูงขึ้น\nตรวจการเพิ่มจำนวนหุ้น: Went public through a SPAC merger with a PIPE and warrants; about 242 million shares after closing, stock-based pay of about $315 million in the first nine months of 2026, and spending of about $180 million a year with negligible revenue.\n## มูลค่า: ราคาสมเหตุสมผลไหม\nราคาหุ้นประมาณ $13.49 มูลค่าทั้งบริษัทประมาณ $3.1B\n- **เทียบกับบริษัทคล้ายกัน (แพง):** At about $3.3 billion (about 242 million shares at $13.49), Agility trades at roughly 1,800 times its 2025 revenue of $1.8 million and has no profits, so standard multiples do not work. Even if the $300 million of committed Digit 5 orders were all delivered over several years, the price would still be about 10 times that order book. Listed peers with real revenue trade far lower on sales (Teradyne about 5 to 6 times, Symbotic about 2 to 3 times). The price is a bet on humanoids becoming a very large market and Agility keeping a leading share.\n- **แบบจำลองกระแสเงินสด (DCF):** DCF ประเมินมูลค่าวันนี้จากเงินสดที่บริษัทอาจสร้างได้ในอนาคต กรณีฐานของเราคือ $3.91 ต่อหุ้น ต่างจากราคา -71% ช่วงมูลค่าอยู่ระหว่าง $0.00 (กรณีแย่) ถึง $17.78 (กรณีดี)\n## ความเสี่ยงหลัก\n1. Almost no revenue yet; value rests on future deployments\n2. Cash burn of about $180 million a year: more share sales likely by 2028\n3. Very strong competition from Tesla, Figure AI and Chinese makers\nสัญญาณอันตรายจากการตรวจสอบงบ (กระแสเงินสด ความรุนแรง 5/5): Free cash flow was -$102.4M over the last 12 months against $14.7M of cash and short-term investments (about 0.1 years at this burn rate).\nภัยคุกคามจากคู่แข่งที่ใหญ่ที่สุด: Tesla Optimus, Figure AI, Apptronik and Boston Dynamics with deep funding\n## เช็กลิสต์สำหรับมือใหม่\n| คำถาม | คำตอบ | เหตุผล |\n|---|---|---|\n| เข้าใจง่าย | บางส่วน | A robot that carries boxes is easy to picture; judging when and how much money it will make is very hard. |\n| การเงินแข็งแรง | บางส่วน | ข้อมูลกระแสเงินสดยังไม่ครบ |\n| กำลังเติบโต | ยังเร็วไป | ยังไม่มียอดขายที่มีนัยสำคัญ การเติบโตยังเป็นแค่คำสัญญา |\n| ราคาสมเหตุสมผล | ไม่ | มูลค่ากรณีฐานของเรา ($3.91) ต่ำกว่าครึ่งหนึ่งของราคา ($13.49) |\n| เข้าใจความเสี่ยง | ไม่ | สัญญาณอันตรายเยอะ (คะแนน 7/10) ศึกษาเรื่องเหล่านี้ก่อนเรื่องอื่น |\n| ต้องศึกษาเพิ่ม | ใช่ | ตรวจดู: Q4 2026 results (first full report as a public company, around March 2027) in the next report; the cash flow red flag in the latest quarterly filing; Q4 2026 and first 2027 outlook (Mar 25, 2027) |\n**สรุป:** ผ่านชัดเจน 0 จาก 5 ข้อ เป็นหุ้นระดับสูงที่เสี่ยงมาก ควรศึกษาหลังจากเข้าใจบริษัทที่ง่ายกว่าแล้ว\n## คำศัพท์ในหน้านี้\n- **อัตรากำไร (margin):** สัดส่วนที่บริษัทเก็บไว้ได้จากทุกยอดขาย 100 ดอลลาร์ ในแต่ละขั้น\n- **กระแสเงินสดอิสระ (free cash flow):** เงินสดที่เหลือหลังดำเนินธุรกิจและซื้ออุปกรณ์\n- **P/E:** ราคาหุ้นหารด้วยกำไรต่อหุ้น\n- **DCF:** แบบจำลองที่แปลงเงินสดในอนาคตเป็นมูลค่าวันนี้\n- **การเพิ่มจำนวนหุ้น (dilution):** เมื่อบริษัทออกหุ้นใหม่ หุ้นเดิมแต่ละหุ้นจะเป็นเจ้าของบริษัทในสัดส่วนที่เล็กลง\nไม่ใช่คำแนะนำให้ซื้อหรือขาย ตัวเลขมาจากงบการเงินผ่าน Yahoo Finance และงานวิจัยของเรา ข้อความบางส่วน (ความเสี่ยง ปัจจัยขับเคลื่อน และผลการตรวจสอบ) ยังเป็นภาษาอังกฤษตามต้นฉบับ",
+   "summaryTh": "บทเรียนภาษาง่าย: บริษัททำอะไร หาเงินอย่างไร กำไร การเติบโต หนี้ มูลค่า และความเสี่ยงหลัก พร้อมเช็กลิสต์สำหรับมือใหม่ (ผ่านชัดเจน 0 จาก 5 ข้อ)",
+   "title": "Agility Robotics, Inc. (AGLT): beginner's guide",
+   "date": "2026-12-16",
+   "author": "Claude, beginner investing guide",
+   "source": "",
+   "summary": "Plain-language lesson: what it does, how it makes money, profitability, growth, debt, valuation and top risks, with a beginner checklist (0 of 5 clear yes).",
+   "body": "A plain-language guide for new investors. It takes the numbers from our research notes and explains each one in simple words. It is not a recommendation to buy or sell.\n## In one sentence\nThe first US-listed pure-play humanoid robot maker (Digit, used in warehouses and factories); listed through a SPAC in November 2026 with about $465 million raised, but revenue is still negligible and it spends about $180 million a year.\n## What it does\nAgility Robotics makes Digit, a robot shaped like a person that walks on two legs and carries boxes and plastic tubs in warehouses and factories.\n## How it makes money\nCompanies rent Digit robots for a monthly fee that includes the software and support; today this brings in very little money, but the company has about $300 million of conditional orders for its new Digit 5.\nMain sources of revenue:\n- Robots-as-a-service: monthly fees for Digit robots, software and support\n- Arc fleet-management software\n- Engineering and pilot programs with large customers\n## Why investors care\nHumanoid robots could become a huge market, and Agility is the first pure humanoid company on the US stock market. But it spends about $180 million a year with almost no revenue, and much bigger rivals such as Tesla are racing to build the same thing. A bigger trend behind it: Warehouses and factories struggle to hire for repetitive lifting and carrying work.\n## What could go right\nDigit 5 ships on time, customers scale from pilots to fleets, and revenue grows into the hundreds of millions by 2028, making Agility the listed leader in humanoids.\n- Turning the $300 million of committed Digit 5 orders into deployed robots and revenue\n- New customers from the 40-name pipeline (GXO and others)\n- Lower robot costs and better 'physical AI' software\n## What could go wrong\nDeployments slip, rivals win the big customers, and the company has to raise money at a lower share price.\n- Almost no revenue yet; value rests on future deployments\n- Cash burn of about $180 million a year: more share sales likely by 2028\n- Very strong competition from Tesla, Figure AI and Chinese makers\n## Profitability: does it make money?\nNot yet. It has almost no sales, so there are no profits to measure. It is spending investors' money to build its product.\n## Growth: is it getting bigger?\nThere are no real sales to grow yet. Future growth depends on this first: Turning the $300 million of committed Digit 5 orders into deployed robots and revenue.\n## Debt and cash: how safe is it?\nCash and short-term investments: $15M. Debt: $17M.\nIt owes more than it holds in cash and is not producing cash to pay debt down. That makes it fragile if borrowing gets more expensive.\nDilution check: Went public through a SPAC merger with a PIPE and warrants; about 242 million shares after closing, stock-based pay of about $315 million in the first nine months of 2026, and spending of about $180 million a year with negligible revenue.\n## Valuation: is the price fair?\nThe share price is about $13.49, so the whole company is valued at about $3.1B.\n- **Compared with similar companies (expensive):** At about $3.3 billion (about 242 million shares at $13.49), Agility trades at roughly 1,800 times its 2025 revenue of $1.8 million and has no profits, so standard multiples do not work. Even if the $300 million of committed Digit 5 orders were all delivered over several years, the price would still be about 10 times that order book. Listed peers with real revenue trade far lower on sales (Teradyne about 5 to 6 times, Symbotic about 2 to 3 times). The price is a bet on humanoids becoming a very large market and Agility keeping a leading share.\n- **Our cash-flow model (DCF):** a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $3.91 per share, -71% versus the price. The range runs from $0.00 (bear) to $17.78 (bull).\n## Top risks\n1. Almost no revenue yet; value rests on future deployments\n2. Cash burn of about $180 million a year: more share sales likely by 2028\n3. Very strong competition from Tesla, Figure AI and Chinese makers\nRed flag from our forensic review (cash flow, severity 5/5): Free cash flow was -$102.4M over the last 12 months against $14.7M of cash and short-term investments (about 0.1 years at this burn rate).\nBiggest competitive threat: Tesla Optimus, Figure AI, Apptronik and Boston Dynamics with deep funding.\n## Beginner checklist\n| Question | Answer | Why |\n|---|---|---|\n| Easy to understand | Partly | A robot that carries boxes is easy to picture; judging when and how much money it will make is very hard. |\n| Financially strong | Partly | Cash flow data are incomplete. |\n| Growing | Early | No meaningful sales yet; growth is still a promise. |\n| Reasonably valued | No | Our base-case value ($3.91) is less than half the price ($13.49). |\n| Risks understood | No | Many red flags (forensic score 7/10). Study these before anything else. |\n| Needs more research | Yes | Check: Q4 2026 results (first full report as a public company, around March 2027) in the next report; the cash flow red flag in the latest quarterly filing; Q4 2026 and first 2027 outlook (Mar 25, 2027). |\n**Bottom line:** 0 of 5 checks are a clear yes. This is an advanced, high-risk stock. Study it only after you understand simpler companies.\n## Words used here\n- **Margin:** the share of each $100 of sales the company keeps at a given step.\n- **Free cash flow:** cash left after running the business and buying equipment.\n- **P/E:** share price divided by profit per share.\n- **DCF:** a model that turns forecast future cash into a value today.\n- **Dilution:** when a company issues new shares, so each existing share owns a smaller slice.\nNot a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.",
+   "tickers": [
+    "AGLT"
+   ],
+   "sectors": [
+    "Humanoid robots"
+   ],
+   "takes": [
+    {
+     "sym": "AGLT",
+     "t": "Beginner checklist: 0 of 5 clear yes",
+     "tTh": "เช็กลิสต์มือใหม่: ผ่านชัดเจน 0 จาก 5 ข้อ"
+    }
+   ],
+   "updated": "2026-12-16"
   }
  ]
 }
