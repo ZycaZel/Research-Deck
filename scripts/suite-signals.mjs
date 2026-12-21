@@ -67,7 +67,7 @@ for (const f of await readdir(`${dir}/prices`)) {
   }
   rows.push({
     sym, name: scores[sym]?.name || libNames[sym] || sym, date: p.d[i], price: r2(p.c[i]), chg: n > 1 ? +(p.c[i] / p.c[i - 1] - 1).toFixed(4) : null,
-    state: r.state[i], mom: r.mom[i] == null ? null : +r.mom[i].toFixed(1), trd: r.trd[i] == null ? null : +r.trd[i].toFixed(1),
+    state: r.state[i], prev: i > 0 ? r.state[i - 1] : null, mom: r.mom[i] == null ? null : +r.mom[i].toFixed(1), trd: r.trd[i] == null ? null : +r.trd[i].toFixed(1),
     ribbon: r2(r.e1[i]), gap: r.e1[i] ? +(p.c[i] / r.e1[i] - 1).toFixed(4) : null, ext: r.ext.includes(i), trigger, events: ev,
     // for the live candle colour on suite.html: 12/26/50-day EMAs, 14-day ATR, the close and the 34-day ribbon, as of this close
     lv: [r.m12[i], r.m26[i], r.e3[i], r.A[i], p.c[i], r.e1[i]].map((x) => (x == null ? null : +x.toPrecision(7))),
