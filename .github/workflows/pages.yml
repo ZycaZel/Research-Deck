@@ -4,8 +4,12 @@ on:
   push:
     branches: [main]
   schedule:
-    # Weekdays at 22:17 UTC, after the US market closes, to refresh prices.
+    # Weekdays at 22:17 UTC, after the US market closes, to refresh prices (prices, Trend suite, market weather).
+    # GitHub often starts scheduled runs hours late, so two backup times follow; a run that finds
+    # nothing new commits nothing. The worker also starts this workflow at 21:45 UTC (GH_DISPATCH_TOKEN).
     - cron: '17 22 * * 1-5'
+    - cron: '43 0 * * 2-6'
+    - cron: '13 3 * * 2-6'
   workflow_dispatch:
 
 permissions:
