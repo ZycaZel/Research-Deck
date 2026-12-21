@@ -380,6 +380,7 @@ dialog[open]{transition:opacity 220ms var(--ease-out),transform 220ms var(--ease
 <script src="lib/sizer.js"></script>
 <script src="lib/journal.js"></script>
 <script src="lib/stats.js"></script>
+<script src="lib/story.js"></script>
 <script src="lib/brief.js"></script>
 <script src="lib/hit.js" defer></script>
 <script>
@@ -764,8 +765,10 @@ function noteView(v,id){
  ${(th(n)?n.summaryTh:n.summary)?`<p class="lead" style="margin-top:20px">${esc(th(n)?n.summaryTh:n.summary)}</p>`:''}
  ${(n.takes||[]).length?`<h2>${th(n)?'สรุปรายหุ้น':'Takeaway by ticker'}</h2><div class="takes">${n.takes.map(x=>{const i=tid(x.sym);return trow(i,SYM(x.sym),T.get(i)?.stance,th(n)&&x.tTh||x.t)}).join('')}</div>`:''}
  <div class="md">${n.lazy?'<p class="muted">Loading the full note…</p>':md((th(n)?n.bodyTh:n.body)||'')}</div></div>
- <div class="act"><button class="pri" data-a="note" data-id="${esc(n.id)}">Edit note</button></div></article>`;
+ <div class="act"><button class="pri" data-a="note" data-id="${esc(n.id)}">Edit note</button><button type="button" data-story="${esc(n.id)}">${th(n)?'แชร์เป็นสตอรี่':'Share as story'}</button></div></article>`;
 }
+// details the story maker needs (lib/story.js)
+window.RDNoteGet=id=>{const n=N.get(id);if(!n)return null;const au=n.author||'';return {id:n.id,title:n.title,summary:n.summary,summaryTh:n.summaryTh,tickers:(n.tickers||[]).map(SYM),ids:(n.tickers||[]).map(tid),thai:th(n),dateLabel:fdate(n.date),kindLabel:/^Daily thesis/.test(au)?'Daily thesis':/^Own research/.test(au)?'Own research':/^Earnings recap/.test(au)?'Earnings recap':/shortlist|Pick by/i.test(au+n.id)?'Shortlist pick':'Research note'}};
 
 function render(){
  const v=$('#view');chips();
