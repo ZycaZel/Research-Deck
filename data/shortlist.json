@@ -80,6 +80,22 @@
    "mcap": 26663573330.73,
    "note": "hban-shortlist-2026-12-20",
    "credit": "Zyca"
+  },
+  {
+   "date": "2026-12-21",
+   "sym": "L",
+   "name": "Loews Corporation",
+   "theme": "Holding company (insurance, pipelines, hotels)",
+   "one": "A family-run holding company that owns most of insurer CNA, all of the Boardwalk natural gas pipelines and Loews Hotels; trading close to book value after a CNA reserve charge, while it keeps buying back its own shares.",
+   "oneTh": "บริษัทโฮลดิ้งที่ครอบครัวควบคุม ถือหุ้นส่วนใหญ่ในบริษัทประกันภัย CNA ถือท่อส่งก๊าซธรรมชาติ Boardwalk ทั้งหมด และ Loews Hotels ราคาหุ้นใกล้มูลค่าทางบัญชีหลัง CNA ตั้งสำรองเพิ่ม ขณะที่บริษัทยังซื้อหุ้นคืนต่อเนื่อง",
+   "why": "ZycaScan flagged an oversold bounce on Dec 18, 2026, and Loews is a peer of Berkshire Hathaway, which you follow. At $103.13 the stock is near its 52-week low of about $101 after a weak third quarter at its insurance arm, CNA.",
+   "whyTh": "ZycaScan พบสัญญาณเด้งจากภาวะขายมากเกินไปเมื่อ 18 ธ.ค. 2026 และ Loews เป็นคู่เทียบของ Berkshire Hathaway ที่คุณติดตามอยู่ ที่ราคา $103.13 หุ้นอยู่ใกล้จุดต่ำสุดในรอบ 52 สัปดาห์ราว $101 หลังไตรมาส 3 ที่อ่อนแอของ CNA บริษัทประกันในเครือ",
+   "verdict": "Watch from a distance. It is a steady, conservatively run business priced close to book value with ongoing buybacks, but growth is slow and the recent drop has a clear cause at CNA. The questions to study are whether CNA's combined ratio improves from 97% and whether the long-term care charge was a one-off.",
+   "verdictTh": "ติดตามห่างๆ เป็นธุรกิจที่มั่นคงและบริหารอย่างระมัดระวัง ราคาใกล้มูลค่าทางบัญชีและมีการซื้อหุ้นคืนต่อเนื่อง แต่โตช้า และการลดลงล่าสุดมีสาเหตุชัดเจนจาก CNA คำถามที่ควรศึกษาคือ อัตราส่วนรวมของ CNA จะดีขึ้นจาก 97% หรือไม่ และค่าใช้จ่ายด้านประกันการดูแลระยะยาวเป็นแค่ครั้งเดียวหรือเปล่า",
+   "price": 103.13,
+   "mcap": 20920132019.629997,
+   "note": "l-shortlist-2026-12-21",
+   "credit": "Zyca"
   }
  ]
 }
