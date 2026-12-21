@@ -695,6 +695,63 @@
 "src": ""
 }
 ]
+},
+"TLN": {
+"name": "Talen Energy Corporation",
+"title": "Nuclear and gas power for AI data centers, with fast-growing free cash flow",
+"since": "2026-12-21",
+"price_then": 409.15,
+"price_then_date": "2026-12-18",
+"notes": [
+{
+"id": "tln-power-for-ai-cash-flow",
+"title": "Talen Energy: 24/7 power for AI data centers, with free cash flow nearly doubling (Dec 2026)"
+}
+],
+"checks": [
+{
+"what": "Locks in long-term data-center demand",
+"status": "confirmed",
+"detail": "AWS agreement for up to 1,920 MW from Susquehanna through 2042 (about $18B over its life); ramps to 840-1,200 MW by 2029 and 1,680-1,920 MW by 2032.",
+"when": "2025-06",
+"src": ""
+},
+{
+"what": "Capacity revenue secured for 2028/29",
+"status": "confirmed",
+"detail": "Cleared 10,180 MW in PJM's 2028/2029 auction at $325/MW-day, about $1.21B of capacity revenue.",
+"when": "2026-07",
+"src": ""
+},
+{
+"what": "2026 guidance delivered",
+"status": "on track",
+"detail": "Nine-month adjusted EBITDA $1.52B; 2026 guide $2.05-2.20B EBITDA and $1.225-1.325B FCF reaffirmed.",
+"when": "2027-02",
+"src": ""
+},
+{
+"what": "$1.5B accelerated buyback completed",
+"status": "on track",
+"detail": "Expected by the end of Q1 2027, inside a $3.0B program through 2028.",
+"when": "2027-03",
+"src": ""
+},
+{
+"what": "2027 EBITDA grows about 26%",
+"status": "open",
+"detail": "2027 guide: $2.50-2.85B adjusted EBITDA and $1.50-1.75B adjusted FCF.",
+"when": "2028-02",
+"src": ""
+},
+{
+"what": "Debt stays manageable while buying back stock",
+"status": "open",
+"detail": "Net debt about $9.2B at Sep 30, 2026, after gas plant acquisitions.",
+"when": "2027",
+"src": ""
+}
+]
 }
 }
 }
