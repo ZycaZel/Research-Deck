@@ -105,16 +105,28 @@ async function live(url, ctx) {
 // Intraday candles for the 1D (5-minute) and 5D (15-minute) chart views, cached 60 seconds.
 async function intraday(url, ctx) {
   const sym = (url.searchParams.get('sym') || '').toUpperCase(), IV = { '5m': ['5m', '5d'], '15m': ['15m', '1mo'], '1h': ['60m', '3mo'] }, r = IV[url.searchParams.get('iv')] ? url.searchParams.get('iv') : '5m', [yi, yr] = IV[r];
+  const ext = url.searchParams.get('ext') === '1';   // include pre-market (4:00-9:30) and after-hours (16:00-20:00) New York
   if (!/^\^?[A-Z0-9][A-Z0-9.\-=]{0,14}$/.test(sym)) return json({ error: 'Bad ticker.' }, 400);
-  const key = new Request(`https://intraday.cache/${sym}/${r}`), cache = caches.default;
+  const key = new Request(`https://intraday.cache/${sym}/${r}${ext ? '/ext' : ''}`), cache = caches.default;
   const hit = await cache.match(key); if (hit) return hit;
   let out = { sym, ok: false };
   try {
-    const res = (await (await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=${yr}&interval=${yi}&includePrePost=false`, { headers: { 'user-agent': 'Mozilla/5.0' } })).json())?.chart?.result?.[0];
+    const res = (await (await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=${yr}&interval=${yi}&includePrePost=${ext}`, { headers: { 'user-agent': 'Mozilla/5.0' } })).json())?.chart?.result?.[0];
     const m = res?.meta, q = res?.indicators?.quote?.[0] || {}, per = m?.currentTradingPeriod?.regular;
     if (m && res.timestamp) {
       const bars = res.timestamp.map((t, k) => [t, q.open?.[k], q.high?.[k], q.low?.[k], q.close?.[k], q.volume?.[k] || 0]).filter((b) => b[1] != null && b[4] != null);
       out = { sym, ok: true, r, bars, off: m.gmtoffset || 0, prev: m.chartPreviousClose ?? m.previousClose, price: m.regularMarketPrice, time: (m.regularMarketTime || 0) * 1000, marketOpen: !!(per && Date.now() / 1000 >= per.start && Date.now() / 1000 < per.end) };
+      if (ext) {
+        // session of each candle by New York clock time: p = pre-market, r = regular, a = after hours (US listings only)
+        const tp = m.currentTradingPeriod || {}, now = Date.now() / 1000, inP = (x) => !!(x && now >= x.start && now < x.end);
+        out.ext = true; out.session = inP(tp.pre) ? 'pre' : inP(tp.regular) ? 'regular' : inP(tp.post) ? 'post' : 'closed';
+        if (m.exchangeTimezoneName === 'America/New_York') {
+          const fmt = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' });
+          out.sess = bars.map((b) => { const [h, mi] = fmt.format(new Date(b[0] * 1000)).split(':').map(Number), t = h * 60 + mi; return t < 570 ? 'p' : t < 960 ? 'r' : 'a'; });
+          // the last trade price outside regular hours (Yahoo's regular price stops at 4 pm)
+          const lb = bars[bars.length - 1]; if (lb && out.session !== 'regular') out.extPrice = lb[4];
+        }
+      }
     }
   } catch (e) { out.error = 'Price service did not answer.'; }
   const resp = new Response(JSON.stringify(out), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=60' } });
