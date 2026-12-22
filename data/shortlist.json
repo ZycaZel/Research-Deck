@@ -96,6 +96,22 @@
    "mcap": 20920132019.629997,
    "note": "l-shortlist-2026-12-21",
    "credit": "Zyca"
+  },
+  {
+   "date": "2026-12-22",
+   "sym": "BAH",
+   "name": "Booz Allen Hamilton Holding Corporation",
+   "theme": "Government technology and defense IT",
+   "one": "A large US government technology contractor (cyber, AI, defense software and consulting) whose profits are growing even as civil-agency revenue shrinks; the stock has rebounded about 80% from its 52-week low.",
+   "oneTh": "ผู้รับเหมาด้านเทคโนโลยีรายใหญ่ของรัฐบาลสหรัฐฯ (ไซเบอร์ AI ซอฟต์แวร์ด้านกลาโหม และที่ปรึกษา) กำไรเติบโตแม้รายได้จากหน่วยงานพลเรือนลดลง ราคาหุ้นฟื้นขึ้นมาราว 80% จากจุดต่ำสุดในรอบ 52 สัปดาห์",
+   "why": "ZycaScan flagged a bull flag on Dec 21, 2026, and Booz Allen is a direct peer of Amentum (AMTM), which you follow. The stock has climbed from about $60 to about $107 in the past year after a hard 2025 for government contractors, so it is a useful case of a recovery that has already been priced in quickly.",
+   "whyTh": "ZycaScan พบรูปแบบ bull flag เมื่อ 21 ธ.ค. 2026 และ Booz Allen เป็นคู่แข่งโดยตรงของ Amentum (AMTM) ที่คุณติดตามอยู่ หุ้นขึ้นจากราว $60 เป็นราว $107 ในหนึ่งปีหลังจากปี 2025 ที่ยากลำบากของผู้รับเหมารัฐ จึงเป็นกรณีศึกษาที่ดีของการฟื้นตัวที่ราคาสะท้อนไปเร็วแล้ว",
+   "verdict": "Watch from a distance. The business is steady and profits are rising, but revenue is still shrinking, debt went up to fund acquisitions, and the stock has already rebounded about 80% to near its 52-week high. The questions to study are when civil revenue stops falling and whether the defense tech purchases lift growth. Not a recommendation to buy or sell.",
+   "verdictTh": "เฝ้าดูห่างๆ ธุรกิจมั่นคงและกำไรเพิ่มขึ้น แต่รายได้ยังหดตัว หนี้เพิ่มขึ้นเพื่อซื้อกิจการ และหุ้นฟื้นขึ้นมาแล้วราว 80% จนใกล้จุดสูงสุดในรอบ 52 สัปดาห์ คำถามที่ควรศึกษาคือรายได้พลเรือนจะหยุดลดลงเมื่อไร และการซื้อกิจการด้านเทคโนโลยีกลาโหมจะช่วยเร่งการเติบโตได้หรือไม่ ไม่ใช่คำแนะนำให้ซื้อหรือขาย",
+   "price": 107.32,
+   "mcap": 12781486605.759998,
+   "note": "bah-shortlist-2026-12-22",
+   "credit": "Zyca"
   }
  ]
 }

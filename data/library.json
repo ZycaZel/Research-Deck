@@ -842,6 +842,35 @@
    "updated": "2026-12-16"
   },
   {
+   "id": "BAH",
+   "sym": "BAH",
+   "name": "Booz Allen Hamilton Holding Corporation",
+   "sector": "Government technology and defense IT",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "A large US government technology contractor (cyber, AI, defense software and consulting) whose profits are growing even as civil-agency revenue shrinks; the stock has rebounded about 80% from its 52-week low.",
+   "bull": [
+    "National security revenue: $2.08 billion in the Sep 2026 quarter, up slightly from a year earlier",
+    "Backlog of $40.9 billion (up 1.9%) and a 1.5x quarterly book-to-bill ratio",
+    "Defense tech purchases: Ultra I&C Mission Solutions ($720 million) and Defy Security"
+   ],
+   "bear": [
+    "Civil and commercial revenue fell 15% to $702 million; guidance expects a low double-digit civil decline for fiscal 2027",
+    "Dependence on US federal budgets, shutdowns and contract timing",
+    "More debt: long-term debt rose to $4.39 billion while cash fell to $334 million after the acquisitions"
+   ],
+   "watch": [
+    "Q3 fiscal 2027 results and any guidance change (expected late January 2027)",
+    "Civil revenue trend and new contract awards (book-to-bill)",
+    "US federal budget and appropriations timing"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "shortlist": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
    "id": "BB",
    "sym": "BB",
    "name": "BlackBerry Limited",
@@ -4210,6 +4239,22 @@
    "updated": "2026-12-19"
   },
   {
+   "id": "TLN",
+   "sym": "TLN",
+   "name": "Talen Energy Corporation",
+   "sector": "Power generation (nuclear and gas)",
+   "stance": "bull",
+   "conviction": 0,
+   "target": "",
+   "one": "Independent power producer that owns the Susquehanna nuclear plant and a large gas fleet in PJM; sells around-the-clock power to Amazon Web Services under a contract running to 2042.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-21"
+  },
+  {
    "id": "TOP-BK",
    "sym": "TOP.BK",
    "name": "Thai Oil PCL",
@@ -4550,22 +4595,6 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
-  },
-  {
-   "id": "TLN",
-   "sym": "TLN",
-   "name": "Talen Energy Corporation",
-   "sector": "Power generation (nuclear and gas)",
-   "stance": "bull",
-   "conviction": 0,
-   "target": "",
-   "one": "Independent power producer that owns the Susquehanna nuclear plant and a large gas fleet in PJM; sells around-the-clock power to Amazon Web Services under a contract running to 2042.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-21"
   },
   {
    "id": "WMT",
@@ -39334,6 +39363,31 @@
     }
    ],
    "updated": "2026-12-21"
+  },
+  {
+   "id": "bah-shortlist-2026-12-22",
+   "title": "Booz Allen Hamilton Holding Corporation (BAH): daily shortlist pick",
+   "date": "2026-12-22",
+   "author": "Pick by Zyca",
+   "source": "https://www.sec.gov/Archives/edgar/data/1443646/000162828026066971/bahexhibit991q2fy27.htm",
+   "summary": "A large US government technology contractor (cyber, AI, defense software and consulting) whose profits are growing even as civil-agency revenue shrinks; the stock has rebounded about 80% from its 52-week low.",
+   "summaryTh": "ผู้รับเหมาด้านเทคโนโลยีรายใหญ่ของรัฐบาลสหรัฐฯ (ไซเบอร์ AI ซอฟต์แวร์ด้านกลาโหม และที่ปรึกษา) กำไรเติบโตแม้รายได้จากหน่วยงานพลเรือนลดลง ราคาหุ้นฟื้นขึ้นมาราว 80% จากจุดต่ำสุดในรอบ 52 สัปดาห์",
+   "body": "Daily shortlist pick by Zyca. Educational, not a recommendation to buy or sell.\n## Why we picked it\nZycaScan flagged a bull flag on Dec 21, 2026, and Booz Allen is a direct peer of Amentum (AMTM), which you follow. The stock has climbed from about $60 to about $107 in the past year after a hard 2025 for government contractors, so it is a useful case of a recovery that has already been priced in quickly.\n## At a glance (numbers)\n- Price $107.32 (2026-12-22); 52-week range $59.71 to $109.76; 1-year change +24%\n- Market value $12.8B\n- Revenue, last 4 quarters $11.0B; latest quarter -4% versus a year earlier\n- Operating margin 9%; free cash flow $984M\n- Cash $334M; debt $4.7B\n- P/E about 16\n## What it does\nBooz Allen Hamilton works mostly for the US government. Its engineers and analysts build and run software, cybersecurity, data and AI systems for the Defense Department, intelligence agencies and civil agencies such as health and veterans' departments. About three-quarters of revenue now comes from national security customers.\n## How it makes money\nIt is paid under government contracts, usually for the hours its staff work plus a fee, or a fixed price for a defined job. Some revenue is 'billable expenses' such as subcontractors and travel that it passes through at low margin, so the company also reports revenue excluding those costs ($1.96 billion in the September 2026 quarter).\n## Why investors care\nDefense and intelligence spending on cyber, AI and battlefield software is growing, and Booz Allen is shifting toward selling its own technology products, not only staff time. In the quarter to Sep 30, 2026, adjusted EPS rose 18% to $1.76 and it raised its full-year profit outlook, even though total revenue fell 3.9%.\n## What could go right\nNational security revenue keeps growing mid-single digits, the civil decline bottoms out in 2027, the $720 million Ultra I&C defense software purchase grows at double digits with margins above 20% as management expects, and a $41 billion backlog turns into steady earnings and cash for buybacks and dividends.\n- National security revenue: $2.08 billion in the Sep 2026 quarter, up slightly from a year earlier\n- Backlog of $40.9 billion (up 1.9%) and a 1.5x quarterly book-to-bill ratio\n- Defense tech purchases: Ultra I&C Mission Solutions ($720 million) and Defy Security\n## What could go wrong\nCivil agency cuts go deeper, a US budget fight or government shutdown delays contract awards, the acquisitions add debt without the hoped-for growth, and after an 80% rebound the price already assumes a smooth recovery.\n- Civil and commercial revenue fell 15% to $702 million; guidance expects a low double-digit civil decline for fiscal 2027\n- Dependence on US federal budgets, shutdowns and contract timing\n- More debt: long-term debt rose to $4.39 billion while cash fell to $334 million after the acquisitions\n## Valuation\nAt about $107 and roughly 119 million diluted shares, Booz Allen is worth about $12.8 billion. On its raised fiscal 2027 (year to March 2027) guidance of $6.50 to $6.70 adjusted EPS, the price is about 16 times earnings. Free cash flow is guided to $850 to $925 million, roughly 7% of the market value. The quarterly dividend is $0.59 a share. Note that adjusted EPS excludes acquisition costs and amortization; reported diluted EPS was $1.50 in the quarter.\n## Coming up\n- **2027-01-23:** Q3 fiscal 2027 results (date estimated; the company usually reports in late January)\n## Our take\nWatch from a distance. The business is steady and profits are rising, but revenue is still shrinking, debt went up to fund acquisitions, and the stock has already rebounded about 80% to near its 52-week high. The questions to study are when civil revenue stops falling and whether the defense tech purchases lift growth. Not a recommendation to buy or sell.\n## What to watch\n- Q3 fiscal 2027 results and any guidance change (expected late January 2027)\n- Civil revenue trend and new contract awards (book-to-bill)\n- US federal budget and appropriations timing\n## Sources\n- [1] Booz Allen Hamilton announces second quarter fiscal 2027 results (SEC 8-K, Exhibit 99.1), 2026-10-23: https://www.sec.gov/Archives/edgar/data/1443646/000162828026066971/bahexhibit991q2fy27.htm\n- [2] Q2 FY27 earnings call presentation (SEC 8-K, Exhibit 99.2), 2026-10-23: https://www.sec.gov/Archives/edgar/data/1443646/000162828026066971/q2fy27bahexhibit992.htm\n- [3] Booz Allen targets battlefield software with $720M Ultra deal (The Defense Post), 2026-06-24: https://thedefensepost.com/2026/06/24/booz-allen-ultra-acquisition/\n- [4] 5 green days in a row: Booz Allen Hamilton stock is up 25% (Trefis), 2026-12-09: https://www.trefis.com/stock/bah/articles/632307/5-green-days-in-a-row-booz-allen-hamilton-stock-is-up-25/2026-12-09\n- [5] Booz Allen logs $2.8B in Q2 FY2027 revenue, updates guidance (GovCon Wire), 2026-10-23: https://www.govconwire.com/articles/booz-allen-2-8b-q2-fy2027-revenue-financial-results\nNumbers from Yahoo Finance (free, unofficial) on 2026-12-22. Not investment advice.",
+   "bodyTh": "หุ้นคัดเลือกประจำวันโดย Zyca เพื่อการศึกษา ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## ทำไมเราเลือกตัวนี้\nZycaScan พบรูปแบบ bull flag เมื่อ 21 ธ.ค. 2026 และ Booz Allen เป็นคู่แข่งโดยตรงของ Amentum (AMTM) ที่คุณติดตามอยู่ หุ้นขึ้นจากราว $60 เป็นราว $107 ในหนึ่งปีหลังจากปี 2025 ที่ยากลำบากของผู้รับเหมารัฐ จึงเป็นกรณีศึกษาที่ดีของการฟื้นตัวที่ราคาสะท้อนไปเร็วแล้ว\n## ภาพรวม (ตัวเลข)\n- ราคา $107.32 (2026-12-22) ช่วง 52 สัปดาห์ $59.71 ถึง $109.76 เปลี่ยนแปลง 1 ปี +24%\n- มูลค่าตลาด $12.8B\n- รายได้ 4 ไตรมาสล่าสุด $11.0B; ไตรมาสล่าสุดโต -4% เทียบปีก่อน\n- อัตรากำไรจากการดำเนินงาน 9%; กระแสเงินสดอิสระ $984M\n- เงินสด $334M; หนี้ $4.7B\n- P/E ประมาณ 16 เท่า\n## บริษัททำอะไร\nBooz Allen Hamilton ทำงานให้รัฐบาลสหรัฐฯ เป็นหลัก วิศวกรและนักวิเคราะห์ของบริษัทสร้างและดูแลระบบซอฟต์แวร์ ความปลอดภัยไซเบอร์ ข้อมูล และ AI ให้กระทรวงกลาโหม หน่วยข่าวกรอง และหน่วยงานพลเรือนอย่างด้านสาธารณสุขและทหารผ่านศึก ตอนนี้รายได้ราวสามในสี่มาจากลูกค้าด้านความมั่นคง\n## หาเงินอย่างไร\nบริษัทได้เงินตามสัญญากับรัฐ ส่วนใหญ่คิดตามชั่วโมงทำงานของพนักงานบวกค่าธรรมเนียม หรือราคาคงที่สำหรับงานที่กำหนด รายได้บางส่วนเป็น 'ค่าใช้จ่ายที่เรียกเก็บต่อ' เช่น ผู้รับเหมาช่วงและค่าเดินทางซึ่งมีกำไรต่ำ บริษัทจึงรายงานรายได้ที่ไม่รวมส่วนนี้ด้วย ($1.96 พันล้านในไตรมาสกันยายน 2026)\n## ทำไมนักลงทุนสนใจ\nงบด้านกลาโหมและข่าวกรองสำหรับไซเบอร์ AI และซอฟต์แวร์สนามรบกำลังโต และ Booz Allen กำลังขยับไปขายผลิตภัณฑ์เทคโนโลยีของตัวเอง ไม่ใช่แค่ขายเวลาของพนักงาน ในไตรมาสที่สิ้นสุด 30 ก.ย. 2026 กำไรต่อหุ้นปรับปรุงเพิ่ม 18% เป็น $1.76 และบริษัทปรับเป้ากำไรทั้งปีขึ้น แม้รายได้รวมลดลง 3.9%\n## อะไรที่อาจไปได้ดี\nรายได้ด้านความมั่นคงยังโตระดับเลขหลักเดียวกลางๆ รายได้พลเรือนหยุดลดลงในปี 2027 ธุรกิจซอฟต์แวร์กลาโหม Ultra I&C ที่ซื้อมา $720 ล้านโตสองหลักพร้อมมาร์จิ้นเกิน 20% ตามที่ผู้บริหารคาด และงานในมือ $41 พันล้านกลายเป็นกำไรและเงินสดที่สม่ำเสมอสำหรับซื้อหุ้นคืนและปันผล\n- รายได้ด้านความมั่นคง: $2.08 พันล้านในไตรมาสกันยายน 2026 เพิ่มขึ้นเล็กน้อยจากปีก่อน\n- งานในมือ $40.9 พันล้าน (เพิ่ม 1.9%) และอัตราส่วนงานใหม่ต่อรายได้ 1.5 เท่าในไตรมาส\n- การซื้อกิจการเทคโนโลยีกลาโหม: Ultra I&C Mission Solutions ($720 ล้าน) และ Defy Security\n## อะไรที่อาจผิดพลาด\nการตัดงบหน่วยงานพลเรือนลึกขึ้น การต่อสู้เรื่องงบประมาณหรือรัฐบาลปิดทำการทำให้การให้สัญญาล่าช้า การซื้อกิจการเพิ่มหนี้โดยไม่ได้การเติบโตตามหวัง และหลังจากฟื้นขึ้นมา 80% ราคาได้สะท้อนการฟื้นตัวที่ราบรื่นไปแล้ว\n- รายได้พลเรือนและเชิงพาณิชย์ลดลง 15% เหลือ $702 ล้าน และเป้าปีงบ 2027 คาดว่าจะลดลงระดับเลขสองหลักต้นๆ\n- พึ่งพางบประมาณรัฐบาลกลางสหรัฐฯ การปิดทำการของรัฐ และจังหวะการให้สัญญา\n- หนี้เพิ่มขึ้น: หนี้ระยะยาวขึ้นเป็น $4.39 พันล้าน ขณะที่เงินสดลดเหลือ $334 ล้านหลังการซื้อกิจการ\n## มูลค่า\nที่ราคาราว $107 และหุ้นปรับลดราว 119 ล้านหุ้น Booz Allen มีมูลค่าราว $12.8 พันล้าน เมื่อเทียบกับเป้ากำไรต่อหุ้นปรับปรุงปีงบ 2027 (สิ้นสุดมีนาคม 2027) ที่ปรับขึ้นเป็น $6.50 ถึง $6.70 ราคาอยู่ที่ราว 16 เท่าของกำไร เป้ากระแสเงินสดอิสระ $850 ถึง $925 ล้าน คิดเป็นราว 7% ของมูลค่าตลาด ปันผลรายไตรมาส $0.59 ต่อหุ้น ทั้งนี้กำไรต่อหุ้นปรับปรุงไม่รวมค่าใช้จ่ายการซื้อกิจการและค่าตัดจำหน่าย กำไรต่อหุ้นที่รายงานจริงในไตรมาสนี้คือ $1.50\n## เหตุการณ์ที่กำลังจะมา\n- **2027-01-23:** ผลประกอบการไตรมาส 3 ปีงบ 2027 (วันที่ประมาณ บริษัทมักรายงานช่วงปลายเดือนมกราคม)\n## มุมมองของเรา\nเฝ้าดูห่างๆ ธุรกิจมั่นคงและกำไรเพิ่มขึ้น แต่รายได้ยังหดตัว หนี้เพิ่มขึ้นเพื่อซื้อกิจการ และหุ้นฟื้นขึ้นมาแล้วราว 80% จนใกล้จุดสูงสุดในรอบ 52 สัปดาห์ คำถามที่ควรศึกษาคือรายได้พลเรือนจะหยุดลดลงเมื่อไร และการซื้อกิจการด้านเทคโนโลยีกลาโหมจะช่วยเร่งการเติบโตได้หรือไม่ ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## สิ่งที่ต้องติดตาม\n- ผลประกอบการไตรมาส 3 ปีงบ 2027 และการเปลี่ยนแปลงเป้า (คาดว่าปลายเดือนมกราคม 2027)\n- แนวโน้มรายได้พลเรือนและสัญญาใหม่ (อัตราส่วนงานใหม่ต่อรายได้)\n- จังหวะงบประมาณและการอนุมัติงบของรัฐบาลกลางสหรัฐฯ\n## แหล่งข้อมูล\n- [1] Booz Allen Hamilton announces second quarter fiscal 2027 results (SEC 8-K, Exhibit 99.1), 2026-10-23: https://www.sec.gov/Archives/edgar/data/1443646/000162828026066971/bahexhibit991q2fy27.htm\n- [2] Q2 FY27 earnings call presentation (SEC 8-K, Exhibit 99.2), 2026-10-23: https://www.sec.gov/Archives/edgar/data/1443646/000162828026066971/q2fy27bahexhibit992.htm\n- [3] Booz Allen targets battlefield software with $720M Ultra deal (The Defense Post), 2026-06-24: https://thedefensepost.com/2026/06/24/booz-allen-ultra-acquisition/\n- [4] 5 green days in a row: Booz Allen Hamilton stock is up 25% (Trefis), 2026-12-09: https://www.trefis.com/stock/bah/articles/632307/5-green-days-in-a-row-booz-allen-hamilton-stock-is-up-25/2026-12-09\n- [5] Booz Allen logs $2.8B in Q2 FY2027 revenue, updates guidance (GovCon Wire), 2026-10-23: https://www.govconwire.com/articles/booz-allen-2-8b-q2-fy2027-revenue-financial-results\nตัวเลขจาก Yahoo Finance (ฟรี ไม่เป็นทางการ) วันที่ 2026-12-22 ไม่ใช่คำแนะนำการลงทุน",
+   "tickers": [
+    "BAH"
+   ],
+   "sectors": [
+    "Government technology and defense IT"
+   ],
+   "takes": [
+    {
+     "sym": "BAH",
+     "t": "Shortlist pick: A large US government technology contractor (cyber, AI, defense software and consulting) whose profits are growing even as civil-agency revenue shrinks; the stock has rebounded about 80% from its 52-week low.",
+     "tTh": "หุ้นคัดเลือก: ผู้รับเหมาด้านเทคโนโลยีรายใหญ่ของรัฐบาลสหรัฐฯ (ไซเบอร์ AI ซอฟต์แวร์ด้านกลาโหม และที่ปรึกษา) กำไรเติบโตแม้รายได้จากหน่วยงานพลเรือนลดลง ราคาหุ้นฟื้นขึ้นมาราว 80% จากจุดต่ำสุดในรอบ 52 สัปดาห์"
+    }
+   ],
+   "updated": "2026-12-22"
   }
  ]
 }
