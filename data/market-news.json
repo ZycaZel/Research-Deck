@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-22",
+ "session": "pre-market",
+ "asof": "2026-12-22T11:50Z",
+ "mood": "down",
+ "headline": "Chip stocks slide on new US export curbs, pulling Nasdaq futures down about 1% after a four-day rally",
+ "headlineTh": "หุ้นชิปร่วงจากมาตรการคุมการส่งออกชิปใหม่ของสหรัฐฯ ฉุดฟิวเจอร์ส Nasdaq ลงราว 1% หลังตลาดขึ้นติดต่อกันสี่วัน",
+ "points": [
+  {
+   "t": "The US House unanimously passed tighter controls on exporting advanced AI chips and chipmaking equipment; the bill now goes to President Trump, and China has threatened to retaliate.",
+   "tTh": "สภาผู้แทนราษฎรสหรัฐฯ ผ่านมาตรการคุมการส่งออกชิป AI ขั้นสูงและเครื่องผลิตชิปที่เข้มงวดขึ้นอย่างเป็นเอกฉันท์ ร่างกฎหมายจะส่งต่อให้ประธานาธิบดีทรัมป์ และจีนขู่ว่าจะตอบโต้"
+  },
+  {
+   "t": "Chipmakers fell before the open: AMD and ASML about 6%, Micron and Nvidia about 5%, TSMC about 3.5%.",
+   "tTh": "หุ้นผู้ผลิตชิปร่วงก่อนตลาดเปิด AMD และ ASML ราว 6% Micron และ Nvidia ราว 5% TSMC ราว 3.5%"
+  },
+  {
+   "t": "Asia followed: Korea's Kospi closed down 2.2% as SK Hynix fell about 5% and Samsung about 3.6%.",
+   "tTh": "เอเชียปรับลงตาม ดัชนี Kospi ของเกาหลีปิดลบ 2.2% โดย SK Hynix ลงราว 5% และ Samsung ราว 3.6%"
+  },
+  {
+   "t": "The fall is concentrated in tech: Dow futures were about flat, and the S&P 500 had risen four days in a row last week (about 6.6%).",
+   "tTh": "การปรับลงกระจุกอยู่ที่หุ้นเทคโนโลยี ฟิวเจอร์ส Dow แทบไม่เปลี่ยนแปลง และ S&P 500 ขึ้นติดต่อกันสี่วันเมื่อสัปดาห์ก่อน (ราว 6.6%)"
+  }
+ ],
+ "watch": "Whether the President signs the bill, how China responds, and which chipmakers say how much of their sales go to China.",
+ "watchTh": "ประธานาธิบดีจะลงนามร่างกฎหมายหรือไม่ จีนจะตอบโต้อย่างไร และบริษัทชิปใดจะเปิดเผยว่ายอดขายไปจีนมีสัดส่วนเท่าไร",
+ "sources": [
+  [
+   "US stocks set to snap four-day advance on stricter chip rules (Bloomberg)",
+   "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules"
+  ],
+  [
+   "Nasdaq futures dip; Congress passes new chip export curbs (Yahoo Finance)",
+   "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-dip-congress-passes-093329078.html"
+  ],
+  [
+   "Tech stock futures drop as new US chip export curbs cloud year-end rally hopes (Investing.com)",
+   "https://ca.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5024905"
+  ],
+  [
+   "Nasdaq futures down nearly 1%, Korean stocks close 2.2% lower (Futu)",
+   "https://news.futunn.com/en/post/1008004473/the-year-end-ai-market-rally-faces-a-test-with"
+  ]
+ ],
+ "moves": [
+  {
+   "id": "ES-F",
+   "name": "S&P 500 futures",
+   "last": 7386.75,
+   "chg": -0.00378
+  },
+  {
+   "id": "NQ-F",
+   "name": "Nasdaq 100 futures",
+   "last": 27830,
+   "chg": -0.01233
+  },
+  {
+   "id": "YM-F",
+   "name": "Dow futures",
+   "last": 50256,
+   "chg": 0.00098
+  },
+  {
+   "id": "VIX",
+   "name": "VIX",
+   "last": 17.75,
+   "chg": 0.04412
+  },
+  {
+   "id": "TNX",
+   "name": "10Y yield",
+   "last": 5.01,
+   "chg": 0.00623
+  },
+  {
+   "id": "CL-F",
+   "name": "Crude oil",
+   "last": 82.74,
+   "chg": 0.0131
+  },
+  {
+   "id": "GC-F",
+   "name": "Gold",
+   "last": 3603.2,
+   "chg": -0.00899
+  },
+  {
+   "id": "BTC-USD",
+   "name": "Bitcoin",
+   "last": 45409.09,
+   "chg": 0.00946
+  }
+ ],
+ "past": []
+}
