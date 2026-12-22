@@ -4775,6 +4775,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-22"
+  },
+  {
+   "id": "PUMP",
+   "sym": "PUMP",
+   "name": "ProPetro Holding Corp.",
+   "sector": "Oilfield services and power generation",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Permian Basin fracking services company that is building PROPWR, a behind-the-meter natural gas power business with about 510 MW under contract and about 1.1 GW of generators delivered or on order.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   }
  ],
  "notes": [
