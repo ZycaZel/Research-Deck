@@ -1,96 +1,106 @@
 {
  "date": "2026-12-22",
- "session": "pre-market",
- "asof": "2026-12-22T11:50Z",
+ "session": "close",
+ "asof": "2026-12-22T21:50Z",
  "mood": "down",
- "headline": "Chip stocks slide on new US export curbs, pulling Nasdaq futures down about 1% after a four-day rally",
- "headlineTh": "หุ้นชิปร่วงจากมาตรการคุมการส่งออกชิปใหม่ของสหรัฐฯ ฉุดฟิวเจอร์ส Nasdaq ลงราว 1% หลังตลาดขึ้นติดต่อกันสี่วัน",
+ "headline": "Chip stocks drag the Nasdaq down 1.1% after the House passes new curbs on AI chip exports to China",
+ "headlineTh": "หุ้นชิปฉุด Nasdaq ลง 1.1% หลังสภาผู้แทนฯ ผ่านมาตรการคุมการส่งออกชิป AI ไปจีน",
  "points": [
   {
-   "t": "The US House unanimously passed tighter controls on exporting advanced AI chips and chipmaking equipment; the bill now goes to President Trump, and China has threatened to retaliate.",
-   "tTh": "สภาผู้แทนราษฎรสหรัฐฯ ผ่านมาตรการคุมการส่งออกชิป AI ขั้นสูงและเครื่องผลิตชิปที่เข้มงวดขึ้นอย่างเป็นเอกฉันท์ ร่างกฎหมายจะส่งต่อให้ประธานาธิบดีทรัมป์ และจีนขู่ว่าจะตอบโต้"
+   "t": "The Nasdaq fell about 1.1% and the S&P 500 about 0.4%, ending a four-day winning streak; the Dow was about flat and small caps slipped 0.4%.",
+   "tTh": "Nasdaq ลงราว 1.1% และ S&P 500 ลงราว 0.4% ยุติการขึ้นติดต่อกันสี่วัน ส่วน Dow แทบไม่เปลี่ยนแปลง และหุ้นขนาดเล็กลง 0.4%"
   },
   {
-   "t": "Chipmakers fell before the open: AMD and ASML about 6%, Micron and Nvidia about 5%, TSMC about 3.5%.",
-   "tTh": "หุ้นผู้ผลิตชิปร่วงก่อนตลาดเปิด AMD และ ASML ราว 6% Micron และ Nvidia ราว 5% TSMC ราว 3.5%"
+   "t": "The trigger: the House passed a bill 331 to 0 restricting exports of advanced computing chips and chipmaking equipment to China; it now goes to the President.",
+   "tTh": "ตัวจุดชนวน: สภาผู้แทนฯ ผ่านร่างกฎหมายด้วยคะแนน 331 ต่อ 0 เพื่อจำกัดการส่งออกชิปประมวลผลขั้นสูงและเครื่องผลิตชิปไปจีน ร่างกฎหมายจะส่งต่อให้ประธานาธิบดี"
   },
   {
-   "t": "Asia followed: Korea's Kospi closed down 2.2% as SK Hynix fell about 5% and Samsung about 3.6%.",
-   "tTh": "เอเชียปรับลงตาม ดัชนี Kospi ของเกาหลีปิดลบ 2.2% โดย SK Hynix ลงราว 5% และ Samsung ราว 3.6%"
+   "t": "Chipmakers led the fall: AMD down about 6%, Nvidia about 4.6%, ASML about 4.2%, Micron and TSMC about 3%; Anthropic (ANT) fell about 7%.",
+   "tTh": "หุ้นผู้ผลิตชิปนำการปรับลง AMD ลงราว 6% Nvidia ราว 4.6% ASML ราว 4.2% Micron และ TSMC ราว 3% ส่วน Anthropic (ANT) ลงราว 7%"
   },
   {
-   "t": "The fall is concentrated in tech: Dow futures were about flat, and the S&P 500 had risen four days in a row last week (about 6.6%).",
-   "tTh": "การปรับลงกระจุกอยู่ที่หุ้นเทคโนโลยี ฟิวเจอร์ส Dow แทบไม่เปลี่ยนแปลง และ S&P 500 ขึ้นติดต่อกันสี่วันเมื่อสัปดาห์ก่อน (ราว 6.6%)"
+   "t": "Oil rose about 3.5% to about $84.50 a barrel, with reports pointing to concerns about shipping through the Strait of Hormuz; the 10-year yield stayed near 5.0%.",
+   "tTh": "น้ำมันขึ้นราว 3.5% เป็นราว $84.50 ต่อบาร์เรล โดยมีรายงานถึงความกังวลเรื่องการขนส่งผ่านช่องแคบฮอร์มุซ ส่วนผลตอบแทนพันธบัตร 10 ปีทรงตัวใกล้ 5.0%"
   }
  ],
- "watch": "Whether the President signs the bill, how China responds, and which chipmakers say how much of their sales go to China.",
- "watchTh": "ประธานาธิบดีจะลงนามร่างกฎหมายหรือไม่ จีนจะตอบโต้อย่างไร และบริษัทชิปใดจะเปิดเผยว่ายอดขายไปจีนมีสัดส่วนเท่าไร",
+ "watch": "Whether the President signs the chip bill and how China responds, and whether the chip selloff spreads beyond one day.",
+ "watchTh": "ประธานาธิบดีจะลงนามร่างกฎหมายชิปหรือไม่และจีนจะตอบโต้อย่างไร และการเทขายหุ้นชิปจะลามเกินหนึ่งวันหรือไม่",
  "sources": [
   [
-   "US stocks set to snap four-day advance on stricter chip rules (Bloomberg)",
-   "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules"
+   "Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks (Invezz)",
+   "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
   ],
   [
-   "Nasdaq futures dip; Congress passes new chip export curbs (Yahoo Finance)",
-   "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-dip-congress-passes-093329078.html"
+   "Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower (Yahoo Finance)",
+   "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
   ],
   [
-   "Tech stock futures drop as new US chip export curbs cloud year-end rally hopes (Investing.com)",
-   "https://ca.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5024905"
+   "Stock market news for Dec. 22, 2026 (CNBC)",
+   "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
   ],
   [
-   "Nasdaq futures down nearly 1%, Korean stocks close 2.2% lower (Futu)",
-   "https://news.futunn.com/en/post/1008004473/the-year-end-ai-market-rally-faces-a-test-with"
+   "Why is the stock market down today? Chip bill jolts Nasdaq (Admiral Markets)",
+   "https://admiralmarkets.com/analytics/traders-blog/why-is-the-stock-market-down-today-22-december-2026"
+  ],
+  [
+   "Stock market today, Dec. 22: futures waver as House advances bill to curb China's AI chip access (TipRanks)",
+   "https://www.tipranks.com/news/stock-market-today-dec-22-futures-waver-as-house-advances-bill-to-curb-chinas-ai-chip-access"
   ]
  ],
  "moves": [
   {
-   "id": "ES-F",
-   "name": "S&P 500 futures",
-   "last": 7386.75,
-   "chg": -0.00378
+   "id": "SPY",
+   "name": "S&P 500",
+   "last": 7318.07,
+   "chg": -0.00423
   },
   {
-   "id": "NQ-F",
-   "name": "Nasdaq 100 futures",
-   "last": 27830,
-   "chg": -0.01233
+   "id": "QQQ",
+   "name": "Nasdaq",
+   "last": 24745.98,
+   "chg": -0.01084
   },
   {
    "id": "YM-F",
-   "name": "Dow futures",
-   "last": 50256,
-   "chg": 0.00098
+   "name": "Dow",
+   "last": 49781.23,
+   "chg": -0.00037
+  },
+  {
+   "id": "RTY-F",
+   "name": "Russell 2000",
+   "last": 2676.87,
+   "chg": -0.00383
   },
   {
    "id": "VIX",
    "name": "VIX",
-   "last": 17.75,
-   "chg": 0.04412
+   "last": 17.35,
+   "chg": -0.0023
   },
   {
    "id": "TNX",
    "name": "10Y yield",
-   "last": 5.01,
-   "chg": 0.00623
+   "last": 5.011,
+   "chg": 0.0002
   },
   {
    "id": "CL-F",
    "name": "Crude oil",
-   "last": 82.74,
-   "chg": 0.0131
+   "last": 84.49,
+   "chg": 0.03453
   },
   {
    "id": "GC-F",
    "name": "Gold",
-   "last": 3603.2,
-   "chg": -0.00899
+   "last": 3613.3,
+   "chg": -0.00622
   },
   {
    "id": "BTC-USD",
    "name": "Bitcoin",
-   "last": 45409.09,
-   "chg": 0.00946
+   "last": 47733.63,
+   "chg": 0.06113
   }
  ],
  "past": []
