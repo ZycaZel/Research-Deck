@@ -1,5 +1,5 @@
 {
-"asof": "2026-12-21",
+"asof": "2026-12-22",
 "theses": {
 "IAM": {
 "name": "Iambic Therapeutics, Inc.",
@@ -700,8 +700,8 @@
 "name": "Talen Energy Corporation",
 "title": "Nuclear and gas power for AI data centers, with fast-growing free cash flow",
 "since": "2026-12-21",
-"price_then": 409.15,
-"price_then_date": "2026-12-18",
+"price_then": 422.12,
+"price_then_date": "2026-12-21",
 "notes": [
 {
 "id": "tln-power-for-ai-cash-flow",

@@ -273,6 +273,22 @@
    "updated": "2026-12-21"
   },
   {
+   "id": "AIQ",
+   "sym": "AIQ",
+   "name": "Global X Artificial Intelligence & Technology ETF",
+   "sector": "ETF: artificial intelligence",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of companies developing or using artificial intelligence, including large technology companies and chipmakers.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
    "id": "ALB",
    "sym": "ALB",
    "name": "Albemarle Corporation",
@@ -597,6 +613,38 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "ARKG",
+   "sym": "ARKG",
+   "name": "ARK Genomic Revolution ETF",
+   "sector": "ETF: biotech",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Actively managed ETF of genomics, gene editing and AI-driven drug discovery companies; the fund manager picks the holdings.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "ARKX",
+   "sym": "ARKX",
+   "name": "ARK Space & Defense Innovation ETF",
+   "sector": "ETF: space",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Actively managed ETF of space, defense and aerospace technology companies; the fund manager picks the holdings.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   },
   {
    "id": "ARM",
@@ -1065,6 +1113,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "BOTZ",
+   "sym": "BOTZ",
+   "name": "Global X Robotics & Artificial Intelligence ETF",
+   "sector": "ETF: robotics",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of companies in industrial robots, automation and artificial intelligence.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
    "id": "BRK-B",
    "sym": "BRK-B",
    "name": "Berkshire Hathaway Inc.",
@@ -1216,6 +1280,22 @@
    "updated": "2026-12-19"
   },
   {
+   "id": "CIBR",
+   "sym": "CIBR",
+   "name": "First Trust NASDAQ Cybersecurity ETF",
+   "sector": "ETF: cybersecurity",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of cybersecurity companies: network security, cloud security and identity software.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
    "id": "CIFR",
    "sym": "CIFR",
    "name": "Cipher Digital Inc.",
@@ -1268,6 +1348,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "COPX",
+   "sym": "COPX",
+   "name": "Global X Copper Miners ETF",
+   "sector": "ETF: copper",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of copper mining companies worldwide; moves with mining shares, which tend to swing more than the copper price itself.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   },
   {
    "id": "COST",
@@ -1520,6 +1616,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "DTCR",
+   "sym": "DTCR",
+   "name": "Global X Data Center & Digital Infrastructure ETF",
+   "sector": "ETF: data centers",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of data center owners, cell tower companies and other digital infrastructure.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   },
   {
    "id": "EGBN",
@@ -1914,6 +2026,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "GRID",
+   "sym": "GRID",
+   "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
+   "sector": "ETF: power and grid",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of companies building the electric grid: transmission, smart meters, grid software and electrical equipment.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
    "id": "HBAN",
    "sym": "HBAN",
    "name": "Huntington Bancshares Incorporated",
@@ -2246,6 +2374,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "ITA",
+   "sym": "ITA",
+   "name": "iShares U.S. Aerospace & Defense ETF",
+   "sector": "ETF: defense",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of US aerospace and defense companies, weighted by size, so the largest contractors make up much of the fund.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
    "id": "JNJ",
    "sym": "JNJ",
    "name": "Johnson & Johnson",
@@ -2401,6 +2545,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-20"
+  },
+  {
+   "id": "KOID",
+   "sym": "KOID",
+   "name": "KraneShares Global Humanoid Robotics and Physical AI Index ETF",
+   "sector": "ETF: robotics",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of companies worldwide building humanoid robots and their parts: actuators, sensors, chips and AI software.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   },
   {
    "id": "L",
@@ -3114,6 +3274,22 @@
    ]
   },
   {
+   "id": "NLR",
+   "sym": "NLR",
+   "name": "VanEck Uranium and Nuclear ETF",
+   "sector": "ETF: nuclear and uranium",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of uranium miners, nuclear power utilities and nuclear equipment and services companies.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
    "id": "NOK",
    "sym": "NOK",
    "name": "Nokia Oyj",
@@ -3366,6 +3542,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "OIH",
+   "sym": "OIH",
+   "name": "VanEck Oil Services ETF",
+   "sector": "ETF: oilfield services",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of about 25 of the largest US-listed oilfield services companies, weighted by size.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
    "id": "ONDS",
    "sym": "ONDS",
    "name": "Ondas Inc.",
@@ -3464,6 +3656,35 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-19"
+  },
+  {
+   "id": "OSS",
+   "sym": "OSS",
+   "name": "One Stop Systems, Inc.",
+   "sector": "Rugged edge AI computing (defense, aerospace, space)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Small maker of rugged, data-center-class AI servers and storage for planes, ships, vehicles and hospitals; revenue guided up about 40% in 2026, and the Dec 2026 Novi Space purchase takes it into satellite computing.",
+   "bull": [
+    "Large defense and commercial programs moving from prototypes to production",
+    "Novi Space and onboard computing for satellites",
+    "Operating leverage as revenue scales past fixed costs"
+   ],
+   "bear": [
+    "Two customers made up about 42% of nine-month revenue",
+    "Thin cash after the Novi purchase; a new at-the-market share program can dilute holders",
+    "Defense budget timing and lumpy orders",
+    "Memory and component shortages"
+   ],
+   "watch": [
+    "Q4 2026 results and confirmation of 2027 guidance (around mid-March 2027)",
+    "Large defense and commercial orders management expects to close",
+    "Share sales under the at-the-market program"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   },
   {
    "id": "OUST",
@@ -3734,6 +3955,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "POWR",
+   "sym": "POWR",
+   "name": "iShares U.S. Power Infrastructure ETF",
+   "sector": "ETF: power and grid",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of US companies in power generation, transmission and electrical equipment, a way to follow rising electricity demand from data centers.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
    "id": "PRME",
    "sym": "PRME",
    "name": "Prime Medicine, Inc.",
@@ -3761,6 +3998,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "PUMP",
+   "sym": "PUMP",
+   "name": "ProPetro Holding Corp.",
+   "sector": "Oilfield services and power generation",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Permian Basin fracking services company that is building PROPWR, a behind-the-meter natural gas power business with about 510 MW under contract and about 1.1 GW of generators delivered or on order.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   },
   {
    "id": "QBAK",
@@ -3834,6 +4087,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "QTUM",
+   "sym": "QTUM",
+   "name": "Defiance Quantum ETF",
+   "sector": "ETF: quantum computing",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of companies working on quantum computing and machine learning, including chipmakers and large technology companies.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   },
   {
    "id": "QUCY",
@@ -3930,6 +4199,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "ROKT",
+   "sym": "ROKT",
+   "name": "State Street SPDR S&P Kensho Final Frontiers ETF",
+   "sector": "ETF: space",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of companies working on space exploration and deep-sea exploration technology.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   },
   {
    "id": "SATL",
@@ -4042,6 +4327,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "SHLD",
+   "sym": "SHLD",
+   "name": "Global X Defense Tech ETF",
+   "sector": "ETF: defense",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of defense technology companies: military hardware, cybersecurity, drones and defense electronics.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
    "bear": [
     "A design win isn't a production order",
     "No SACA revenue, volume or margin guidance yet",
@@ -4125,6 +4426,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "SMH",
+   "sym": "SMH",
+   "name": "VanEck Semiconductor ETF",
+   "sector": "ETF: semiconductors",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of about 25 of the largest semiconductor companies listed in the US, including foreign chipmakers that trade as ADRs.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
    "id": "SNOW",
    "sym": "SNOW",
    "name": "Snowflake Inc.",
@@ -4151,6 +4468,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "SOXX",
+   "sym": "SOXX",
+   "name": "iShares Semiconductor ETF",
+   "sector": "ETF: semiconductors",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of about 30 of the largest US-listed semiconductor companies, including chip designers, makers and equipment suppliers.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   },
   {
    "id": "STX",
@@ -4348,6 +4681,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "UFO",
+   "sym": "UFO",
+   "name": "Procure Space ETF",
+   "sector": "ETF: space",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of companies that earn a large share of revenue from space: satellites, launch, ground equipment and space services.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
    "id": "UMAC",
    "sym": "UMAC",
    "name": "Unusual Machines, Inc.",
@@ -4370,6 +4719,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "URA",
+   "sym": "URA",
+   "name": "Global X Uranium ETF",
+   "sector": "ETF: nuclear and uranium",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of uranium mining companies and makers of nuclear fuel and components.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   },
   {
    "id": "USAR",
@@ -4510,6 +4875,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-15"
+  },
+  {
+   "id": "VOYG",
+   "sym": "VOYG",
+   "name": "Voyager Technologies, Inc.",
+   "sector": "Defense and space technology",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Defense and space company: rocket motors and energetics, defense electronics, the Astrobotic lunar landers (NASA CLPS missions) and a 61% stake in the Starlab commercial space station joint venture.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   },
   {
    "id": "VPG",
@@ -4676,6 +5057,38 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "XAR",
+   "sym": "XAR",
+   "name": "State Street SPDR S&P Aerospace & Defense ETF",
+   "sector": "ETF: defense",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of US aerospace and defense companies, close to equal-weighted, so smaller companies count about as much as the giants.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "XBI",
+   "sym": "XBI",
+   "name": "State Street SPDR S&P Biotech ETF",
+   "sector": "ETF: biotech",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of US biotechnology companies, close to equal-weighted, so small drug developers carry real weight.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
    "id": "XE",
    "sym": "XE",
    "name": "X-Energy, Inc.",
@@ -4701,6 +5114,38 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "XES",
+   "sym": "XES",
+   "name": "State Street SPDR S&P Oil & Gas Equipment & Services ETF",
+   "sector": "ETF: oilfield services",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of US oil and gas equipment and services companies, close to equal-weighted, so smaller drillers and frac companies count more.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "XLU",
+   "sym": "XLU",
+   "name": "State Street Utilities Select Sector SPDR ETF",
+   "sector": "ETF: utilities",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Index ETF of the utility companies in the S&P 500: regulated electric, gas and water utilities and independent power producers.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   },
   {
    "id": "XOM",
@@ -4759,422 +5204,6 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
-  },
-  {
-   "id": "VOYG",
-   "sym": "VOYG",
-   "name": "Voyager Technologies, Inc.",
-   "sector": "Defense and space technology",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Defense and space company: rocket motors and energetics, defense electronics, the Astrobotic lunar landers (NASA CLPS missions) and a 61% stake in the Starlab commercial space station joint venture.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "PUMP",
-   "sym": "PUMP",
-   "name": "ProPetro Holding Corp.",
-   "sector": "Oilfield services and power generation",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Permian Basin fracking services company that is building PROPWR, a behind-the-meter natural gas power business with about 510 MW under contract and about 1.1 GW of generators delivered or on order.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "UFO",
-   "sym": "UFO",
-   "name": "Procure Space ETF",
-   "sector": "ETF: space",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of companies that earn a large share of revenue from space: satellites, launch, ground equipment and space services.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "ROKT",
-   "sym": "ROKT",
-   "name": "State Street SPDR S&P Kensho Final Frontiers ETF",
-   "sector": "ETF: space",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of companies working on space exploration and deep-sea exploration technology.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "ARKX",
-   "sym": "ARKX",
-   "name": "ARK Space & Defense Innovation ETF",
-   "sector": "ETF: space",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Actively managed ETF of space, defense and aerospace technology companies; the fund manager picks the holdings.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "SOXX",
-   "sym": "SOXX",
-   "name": "iShares Semiconductor ETF",
-   "sector": "ETF: semiconductors",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of about 30 of the largest US-listed semiconductor companies, including chip designers, makers and equipment suppliers.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "SMH",
-   "sym": "SMH",
-   "name": "VanEck Semiconductor ETF",
-   "sector": "ETF: semiconductors",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of about 25 of the largest semiconductor companies listed in the US, including foreign chipmakers that trade as ADRs.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "POWR",
-   "sym": "POWR",
-   "name": "iShares U.S. Power Infrastructure ETF",
-   "sector": "ETF: power and grid",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of US companies in power generation, transmission and electrical equipment, a way to follow rising electricity demand from data centers.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "GRID",
-   "sym": "GRID",
-   "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
-   "sector": "ETF: power and grid",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of companies building the electric grid: transmission, smart meters, grid software and electrical equipment.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "XLU",
-   "sym": "XLU",
-   "name": "State Street Utilities Select Sector SPDR ETF",
-   "sector": "ETF: utilities",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of the utility companies in the S&P 500: regulated electric, gas and water utilities and independent power producers.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "NLR",
-   "sym": "NLR",
-   "name": "VanEck Uranium and Nuclear ETF",
-   "sector": "ETF: nuclear and uranium",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of uranium miners, nuclear power utilities and nuclear equipment and services companies.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "URA",
-   "sym": "URA",
-   "name": "Global X Uranium ETF",
-   "sector": "ETF: nuclear and uranium",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of uranium mining companies and makers of nuclear fuel and components.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "DTCR",
-   "sym": "DTCR",
-   "name": "Global X Data Center & Digital Infrastructure ETF",
-   "sector": "ETF: data centers",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of data center owners, cell tower companies and other digital infrastructure.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "AIQ",
-   "sym": "AIQ",
-   "name": "Global X Artificial Intelligence & Technology ETF",
-   "sector": "ETF: artificial intelligence",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of companies developing or using artificial intelligence, including large technology companies and chipmakers.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "SHLD",
-   "sym": "SHLD",
-   "name": "Global X Defense Tech ETF",
-   "sector": "ETF: defense",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of defense technology companies: military hardware, cybersecurity, drones and defense electronics.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "ITA",
-   "sym": "ITA",
-   "name": "iShares U.S. Aerospace & Defense ETF",
-   "sector": "ETF: defense",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of US aerospace and defense companies, weighted by size, so the largest contractors make up much of the fund.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "XAR",
-   "sym": "XAR",
-   "name": "State Street SPDR S&P Aerospace & Defense ETF",
-   "sector": "ETF: defense",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of US aerospace and defense companies, close to equal-weighted, so smaller companies count about as much as the giants.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "KOID",
-   "sym": "KOID",
-   "name": "KraneShares Global Humanoid Robotics and Physical AI Index ETF",
-   "sector": "ETF: robotics",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of companies worldwide building humanoid robots and their parts: actuators, sensors, chips and AI software.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "BOTZ",
-   "sym": "BOTZ",
-   "name": "Global X Robotics & Artificial Intelligence ETF",
-   "sector": "ETF: robotics",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of companies in industrial robots, automation and artificial intelligence.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "XBI",
-   "sym": "XBI",
-   "name": "State Street SPDR S&P Biotech ETF",
-   "sector": "ETF: biotech",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of US biotechnology companies, close to equal-weighted, so small drug developers carry real weight.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "ARKG",
-   "sym": "ARKG",
-   "name": "ARK Genomic Revolution ETF",
-   "sector": "ETF: biotech",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Actively managed ETF of genomics, gene editing and AI-driven drug discovery companies; the fund manager picks the holdings.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "CIBR",
-   "sym": "CIBR",
-   "name": "First Trust NASDAQ Cybersecurity ETF",
-   "sector": "ETF: cybersecurity",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of cybersecurity companies: network security, cloud security and identity software.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "QTUM",
-   "sym": "QTUM",
-   "name": "Defiance Quantum ETF",
-   "sector": "ETF: quantum computing",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of companies working on quantum computing and machine learning, including chipmakers and large technology companies.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "OIH",
-   "sym": "OIH",
-   "name": "VanEck Oil Services ETF",
-   "sector": "ETF: oilfield services",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of about 25 of the largest US-listed oilfield services companies, weighted by size.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "XES",
-   "sym": "XES",
-   "name": "State Street SPDR S&P Oil & Gas Equipment & Services ETF",
-   "sector": "ETF: oilfield services",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of US oil and gas equipment and services companies, close to equal-weighted, so smaller drillers and frac companies count more.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
-  },
-  {
-   "id": "COPX",
-   "sym": "COPX",
-   "name": "Global X Copper Miners ETF",
-   "sector": "ETF: copper",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Index ETF of copper mining companies worldwide; moves with mining shares, which tend to swing more than the copper price itself.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-22"
   }
  ],
  "notes": [
@@ -39904,6 +39933,229 @@
     }
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "id": "oss-research-2026-12",
+   "title": "One Stop Systems, Inc. (OSS): beginner research report",
+   "date": "2026-12-22",
+   "author": "Claude, equity research (watchlist addition)",
+   "source": "",
+   "summary": "Small maker of rugged, data-center-class AI servers and storage for planes, ships, vehicles and hospitals; revenue guided up about 40% in 2026, and the Dec 2026 Novi Space purchase takes it into satellite computing.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $6.19 on 2026-12-21; 52-week range $3.80 to $20.88\n- Change over 1 year -15%; since Dec 31, 2025 -14%\n- Market value $155 million; enterprise value $137 million (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $17 million; latest quarter $13 million\n- Margins, last 4 quarters: gross 82%, operating -18%; net income $0 million; free cash flow -$14 million\n- Cash and short-term investments $19 million; total debt $1 million (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nOne Stop Systems designs and builds high-performance computers that work outside the data center: rugged servers, GPU accelerators and storage that fit into military aircraft, naval vessels, ground vehicles, commercial airliners and medical scanners. Customers include defense primes (for example storage on the P-8A Poseidon patrol aircraft), the US Navy, aerospace companies and medical device makers. In December 2026 it bought Novi Space, which makes radiation-tolerant onboard computers for satellites.\n## Revenue streams\n- Rugged servers, compute accelerators and storage sold to defense and aerospace programs\n- Commercial products for in-flight entertainment, medical imaging and specialized data centers\n- Customer-funded engineering and development work\n- Space computers and satellite mission services (Novi Space, from Dec 2026)\n## Industry trends\n- Militaries want AI and sensor processing on the platform itself (the 'edge'), not back in a data center\n- Satellite numbers and onboard AI are growing quickly\n- Memory and component shortages can raise costs and delay deliveries\n## Competitors\nCompetes with Mercury Systems and Curtiss-Wright in rugged defense computing, and with larger server makers such as Super Micro on commercial work; it wins on fitting data-center power into harsh, tight spaces.\n## Financial performance (reported facts)\n- Q3 2026: revenue $12.6 million, up 35.9%; gross margin 42.6% [1]\n- Nine months 2026: revenue $30.0 million, up 48.3%; year-to-date book-to-bill 1.46x [1]\n- 2026 revenue growth guidance raised to about 40% from 25% to 30%; adjusted EBITDA $0.5 million to $1.0 million [1][2]\n- Bought Novi Space on Dec 14, 2026 for about $32 million ($19 million cash plus about 2.6 million shares); Novi expects about $8 million of 2026 sales [2]\n- 2027 guidance: consolidated revenue growth of at least 50% (20% to 25% organic) and adjusted EBITDA of $4.5 million to $5.0 million [2]\n## Valuation\n- Price to sales 9.1x; enterprise value to sales 8.0x\n- Price to earnings 361.0x\n**Analyst view (interpretation):** At $6.19 (Dec 21) and about 27.6 million shares after the Novi deal, OSS is worth about $171 million, roughly 2.5 times our estimate of 2027 revenue (about $68 million). It is not yet profitable on a GAAP basis, and cash is thin after paying $19 million for Novi.\n## Growth drivers\n- Large defense and commercial programs moving from prototypes to production\n- Novi Space and onboard computing for satellites\n- Operating leverage as revenue scales past fixed costs\n## Risks\n- Two customers made up about 42% of nine-month revenue\n- Thin cash after the Novi purchase; a new at-the-market share program can dilute holders\n- Defense budget timing and lumpy orders\n- Memory and component shortages\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Several multi-million-dollar programs convert, Novi grows 50%+, revenue beats the 50% growth guide and adjusted EBITDA climbs well above $5 million in 2027.\n- **Base:** Revenue grows about 50% in 2027 with the Novi deal, EBITDA reaches the $4.5 to $5.0 million guide, and the company funds itself with modest share sales.\n- **Bear:** Large orders slip, a big customer cuts back, cash runs low and the company sells shares at low prices.\n## Research summary\nA small, fast-growing maker of rugged AI computers for defense, aerospace and now space. Growth is real and 2027 guidance is strong, but the company is tiny, depends on a few customers and may need to sell shares, so swings are large.\n## What to watch\n- Q4 2026 results and confirmation of 2027 guidance (around mid-March 2027)\n- Large defense and commercial orders management expects to close\n- Share sales under the at-the-market program\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] One Stop Systems reports Q3 2026 results (SEC 8-K, Exhibit 99.1), 2026-10-28: https://www.sec.gov/Archives/edgar/data/1394056/000119312526435175/oss-ex99_1.htm\n- [2] One Stop Systems acquires Novi Space (SEC 8-K, Exhibit 99.1), 2026-12-14: https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/oss-ex99_1.htm\n- [3] One Stop Systems Form 10-Q for the quarter ended Sep 30, 2026 (SEC), 2026-10-28: https://www.sec.gov/Archives/edgar/data/1394056/000119312526435152/0001193125-26-435152-index.htm\n- [4] One Stop Systems Form 10-K for 2025 (SEC), 2026-03-18: https://www.sec.gov/Archives/edgar/data/1394056/000119312526114051/0001193125-26-114051-index.htm\n- [5] Equity distribution agreement with Piper Sandler (SEC 8-K, Exhibit 1.1), 2026-10-28: https://www.sec.gov/Archives/edgar/data/1394056/000119312526435262/oss-ex1_1.htm\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "OSS"
+   ],
+   "sectors": [
+    "Rugged edge AI computing (defense, aerospace, space)"
+   ],
+   "takes": [
+    {
+     "sym": "OSS",
+     "t": "A small, fast-growing maker of rugged AI computers for defense, aerospace and now space. Growth is real and 2027 guidance is strong, but the company is tiny, depends on a few customers and may need to sell shares, so swings are large."
+    }
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "oss-earnings-call-latest",
+   "title": "One Stop Systems, Inc. (OSS): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Revenue $12.6 million, up 35.9%, led by commercial customers in healthcare, aerospace and data centers [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), reported Oct 28, 2026\n- Guidance direction: n/a\n## 5 biggest takeaways\n- 1. Revenue $12.6 million, up 35.9%, led by commercial customers in healthcare, aerospace and data centers [1]\n- 2. 2026 revenue growth guidance raised to about 40% from 25% to 30% [1]\n- 3. Year-to-date book-to-bill 1.46x; several multi-million-dollar orders expected in Q4 [1]\n- 4. Adjusted EBITDA $0.3 million; about $1.2 million excluding a $0.5 million bad debt and $0.4 million of legal fees [1]\n- 5. Dec 14: bought Novi Space and gave 2027 guidance of 50%+ revenue growth and $4.5 million to $5.0 million adjusted EBITDA [2]\n## Revenue\nNew customers (autonomous energy nodes), higher in-flight entertainment volumes and medical imaging sales drove growth [1].\n## Margins\nGross margin 42.6% versus 45.6%, mainly product mix [1].\n## Guidance\n2026: revenue growth about 40%, gross margin 40% to 42%, adjusted EBITDA $0.5 million to $1.0 million; 2027: revenue growth at least 50% (organic 20% to 25%), gross margin 35% to 45%, adjusted EBITDA $4.5 million to $5.0 million [1][2].\n## Management tone (interpretation)\nUpbeat about demand and large opportunities (interpretation).\n## Analyst concerns\nManagement pointed to potentially transformative defense and commercial opportunities not included in guidance, and flagged memory supply and the federal budget as risks [1][2].\n## Positive surprises\n- Revenue up 36% and guidance raised\n- Customer base broadening beyond defense\n- Accretive space acquisition\n## Negative surprises\n- Small one-off charges kept EBITDA near zero\n- Cash used in operations of $12.4 million in nine months\n- Possible dilution from share sales\n## What investors should watch next\n- Q4 orders\n- Novi integration\n- 2027 guidance delivery\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $12.6M | $9.3M | +35% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 42.6% | 39.1% | +3.5 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | -6.6% | -15.2% | +8.6 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | -$0.6M | -$7.3M | +$6.7M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | -$11.9M | -$4.8M | -$7.1M | Cash left after capital spending |\n| Revenue (Q3) | $12.6M | $9.3M | +35.9% | Commercial growth |\n| Gross margin | 42.6% | 45.6% | -3.0 pts | Product mix |\n| 2026 growth guide | about 40% | 25% to 30% | Raised | Stronger orders |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] One Stop Systems reports Q3 2026 results (SEC 8-K, Exhibit 99.1), 2026-10-28: https://www.sec.gov/Archives/edgar/data/1394056/000119312526435175/oss-ex99_1.htm\n- [2] One Stop Systems acquires Novi Space (SEC 8-K, Exhibit 99.1), 2026-12-14: https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/oss-ex99_1.htm\n- [3] One Stop Systems Form 10-Q for the quarter ended Sep 30, 2026 (SEC), 2026-10-28: https://www.sec.gov/Archives/edgar/data/1394056/000119312526435152/0001193125-26-435152-index.htm\n- [4] One Stop Systems Form 10-K for 2025 (SEC), 2026-03-18: https://www.sec.gov/Archives/edgar/data/1394056/000119312526114051/0001193125-26-114051-index.htm\n- [5] Equity distribution agreement with Piper Sandler (SEC 8-K, Exhibit 1.1), 2026-10-28: https://www.sec.gov/Archives/edgar/data/1394056/000119312526435262/oss-ex1_1.htm",
+   "tickers": [
+    "OSS"
+   ],
+   "sectors": [
+    "Rugged edge AI computing (defense, aerospace, space)"
+   ],
+   "takes": [
+    {
+     "sym": "OSS",
+     "t": "Latest call: Revenue $12.6 million, up 35.9%, led by commercial customers in healthcare, aerospace and data centers [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "oss-forensic-red-flags",
+   "title": "One Stop Systems, Inc. (OSS): forensic red-flag review",
+   "date": "2026-12-15",
+   "author": "Claude, forensic review",
+   "source": "",
+   "summary": "Forensic red flag score 5/10 (Elevated). Biggest concern: cash flow.",
+   "body": "Forensic red-flag review. It looks for warning signs in reported numbers and public records; it is not a recommendation to buy or sell, and a flag is not proof of wrongdoing.\n## Overall red flag score\n- **5 / 10 (Elevated)**\n- Biggest concern: Cash flow (severity 4/5): Free cash flow was -$14.0M over the last 12 months against $18.9M of cash and short-term investments (about 1.4 years at this burn rate).\n## Concerns found\n| Category | Severity | Finding | Why it matters | Evidence |\n|---|---|---|---|---|\n| Cash flow | 4/5 Serious | Free cash flow was -$14.0M over the last 12 months against $18.9M of cash and short-term investments (about 1.4 years at this burn rate). | Cash burn must be funded by new shares or debt unless the business turns cash-positive; a short runway raises the odds of a dilutive raise. | [1] (calculated) |\n| Revenue quality | 3/5 Meaningful | Receivables are growing faster than sales: days sales outstanding (DSO) rose from 60 days (2026-03-31) to 96 days (2026-09-30). | When customers take longer to pay, revenue may be booked before cash is collected, pulled forward, or extended on loose terms. It can also be seasonal or reflect large new contracts. | [2] (calculated) |\n| Margins | 3/5 Meaningful | Gross margin fell 9.1 points, from 51.6% (2026-03-31) to 42.6% (2026-09-30). | Falling margins while revenue grows can mean the growth is being bought with price or mix. | [3] (calculated) |\n| Accounting | 3/5 Meaningful | Net income ($0.4M TTM) is positive only because of non-operating items; operating income was -$3.1M. | Gains on warrants, investments or fair-value changes are not repeatable operating profit and can reverse. | [4] (calculated) |\n| Cash flow | 2/5 Watch | Cash used in continuing operations was $12.4 million in nine months, including a $6.25 million legal settlement and a $7.8 million inventory build. | Cash fell to $18.9 million before the $19 million Novi payment. | [5] |\n| Dilution | 2/5 Watch | Shares outstanding rose 14% in about a year (to 25 million as of 2026-09-30). | Each new share shrinks existing owners' slice; growth must outpace dilution for per-share value to rise. Some increases reflect acquisitions, IPOs or debt conversions. | [6] (calculated) |\n| Dilution | 2/5 Watch | About 2.6 million shares were issued for Novi Space in December 2026, and an at-the-market share program with Piper Sandler was set up in October. | More shares spread future profits thinner. | [5] |\n| Customer concentration | 2/5 Watch | Two customers made up about 42% of revenue in the first nine months of 2026 (55% a year earlier). | Losing or delaying either customer would hit revenue hard. | [5] |\n## Categories with no flag\nNo flag found in: Debt, Legal, Management language.\nInsider activity was not checked for this stock: Form 4 trade data was not available through the data sources used, so the absence of a flag here means \"not checked\", not \"clean\".\n## How this score works\nEach concern gets a severity from 1 (minor) to 5 (severe). The overall score starts at 1 and adds points for the worst concern in each of ten categories (5 = 2.2, 4 = 1.4, 3 = 0.7, 2 = 0.25, 1 = 0.1), capped at 10. Any severe (5) concern sets a floor of 7, and any serious (4) concern a floor of 5. Quantitative tests use Yahoo Finance quarterly data retrieved Dec 15, 2026, which can lag or differ from company filings; qualitative items come from dated news, filings and call coverage, and allegations by short sellers or plaintiffs are labelled as unproven.\n## Sources\n- [1] Yahoo Finance TTM free cash flow and latest cash, 2026-12-15\n- [2] Yahoo Finance quarterly receivables and revenue, 2026-03-31 to 2026-09-30, 2026-12-15\n- [3] Yahoo Finance quarterly gross profit and revenue, 2026-03-31 to 2026-09-30, 2026-12-15\n- [4] Yahoo Finance TTM net income and operating income, 2026-12-15\n- [5] One Stop Systems reports Q3 2026 results (SEC 8-K, Exhibit 99.1), 2026-10-28: https://www.sec.gov/Archives/edgar/data/1394056/000119312526435175/oss-ex99_1.htm\n- [6] Yahoo Finance quarterly ordinary share count, 2026-12-15",
+   "tickers": [
+    "OSS"
+   ],
+   "sectors": [
+    "Rugged edge AI computing (defense, aerospace, space)"
+   ],
+   "takes": [
+    {
+     "sym": "OSS",
+     "t": "Red flag score 5/10 (Elevated)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "oss-moat-analysis",
+   "title": "One Stop Systems, Inc. (OSS): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 3.0/5 (Narrow), trend expanding. Strongest advantage: Designed into long-running military and aircraft programs",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 3.0 / 5 (Narrow)**, the average of its five strongest moat sources\n- **Trend: Expanding**. Design wins on long defense and aerospace programs create real switching costs, and Novi adds space flight heritage that is hard to copy. Scale is the weak point.\n- Average across all ten sources: 2.2 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 2 | Small, little-known brand |\n| Network effects | 1 | None |\n| Switching costs | 4 | Once designed into an aircraft or ship program, products stay for years |\n| Cost advantage | 2 | Small scale limits purchasing power |\n| Scale | 1 | Tiny next to Mercury, Curtiss-Wright and Super Micro |\n| IP | 3 | Know-how in rugged, liquid-cooled and PCIe expansion designs |\n| Distribution | 2 | Direct sales plus a few defense primes |\n| Regulation | 3 | Defense qualification and, with Novi, space flight heritage |\n| Data | 1 | Little |\n| Customer loyalty | 3 | Repeat orders from long programs such as P-8A |\n## Strongest advantages\n- Designed into long-running military and aircraft programs\n- Flight-proven space computers from Novi\n## Biggest threats\n- Larger rivals with deeper pockets\n- Customer concentration\n## Compared with competitors\nMuch smaller than Mercury Systems or Curtiss-Wright; its edge is putting data-center-class GPUs into harsh, cramped places faster than larger rivals.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| One Stop Systems, Inc. (OSS) | $17M | 82% | -18% |\n| Mercury Systems, Inc. (MRCY) | $1.0B | 30% | 3% |\n| Curtiss-Wright Corporation (CW) | $3.7B | 38% | 19% |\n| Super Micro Computer, Inc. (SMCI) | $54.0B | 12% | 9% |\n| Kratos Defense & Security Solutions, Inc. (KTOS) | $1.6B | 23% | 1% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] One Stop Systems reports Q3 2026 results (SEC 8-K, Exhibit 99.1), 2026-10-28: https://www.sec.gov/Archives/edgar/data/1394056/000119312526435175/oss-ex99_1.htm",
+   "tickers": [
+    "OSS"
+   ],
+   "sectors": [
+    "Rugged edge AI computing (defense, aerospace, space)"
+   ],
+   "takes": [
+    {
+     "sym": "OSS",
+     "t": "Moat narrow (3.0/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "oss-valuation-comps",
+   "title": "One Stop Systems, Inc. (OSS): valuation versus peers",
+   "date": "2026-12-15",
+   "author": "Claude, valuation comparison",
+   "source": "",
+   "summary": "Fair versus MRCY, CW, SMCI, KTOS. At $6.19 and about 27.6 million shares after the Novi deal, OSS is worth about $171 million, about 3.8 times trailing revenue of about $42 million and about 2.5 times our 2027 estimate of about $68 million (50% growth on about $45 million in 2026).",
+   "body": "Valuation comparison with sector competitors. It is not a recommendation to buy or sell.\n## Verdict versus peers\n- **Fair** versus the peer group\nAt $6.19 and about 27.6 million shares after the Novi deal, OSS is worth about $171 million, about 3.8 times trailing revenue of about $42 million and about 2.5 times our 2027 estimate of about $68 million (50% growth on about $45 million in 2026). On 2027 adjusted EBITDA guidance of $4.5 to $5.0 million, it trades at more than 30 times. Mercury Systems trades at about 4 times sales. The price is reasonable if 2027 guidance is met, but there is little profit cushion and further share sales are likely.\n## Comparison table\n| Company | Market cap | Revenue growth | Gross margin | Operating margin | P/E | Run-rate P/E | EV/Revenue | EV/EBITDA | Price/FCF |\n|---|---|---|---|---|---|---|---|---|---|\n| **One Stop Systems (OSS)** | $51M | 40% | 82% | -18% | n/m | n/m | 2.0x | 211.0x | n/m |\n| Mercury Systems (MRCY) | $5.6B | n/m | 30% | 3% | n/m | 107.6x | 5.8x | 55.3x | 117.2x |\n| Curtiss-Wright (CW) | $17.6B | 10% | 38% | 19% | 31.7x | 31.7x | 4.9x | 22.3x | 29.9x |\n| Super Micro Computer (SMCI) | $14.0B | 298% | 12% | 9% | 3.9x | 2.2x | 0.3x | 3.3x | n/m |\n| Kratos Defense & Security Solutions (KTOS) | $6.1B | 36% | 23% | 1% | 278.1x | n/m | 3.0x | 48.4x | n/m |\n| Peer median | $10.0B | 36% | 27% | 6% | 31.7x | 31.7x | 4.0x | 35.4x | 73.5x |\n## What has to be true to justify the price\n- 2026 revenue up about 40% and 2027 up at least 50%\n- Adjusted EBITDA reaches $4.5 to $5.0 million in 2027\n- Share sales stay modest\n## What could make the multiple expand\n- Large defense or commercial orders\n- Novi grows faster than 50%\n## What could make the multiple contract\n- Orders slip\n- Dilution at low prices\n- A large customer cuts back\n## How to read this\nMarket cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter's profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). P/E is also shown as n/m when the company has an operating loss of more than 5% of revenue, because any net profit then comes from one-off items such as investment or warrant gains. † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance's own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.",
+   "tickers": [
+    "OSS"
+   ],
+   "sectors": [
+    "Rugged edge AI computing (defense, aerospace, space)"
+   ],
+   "takes": [
+    {
+     "sym": "OSS",
+     "t": "Valuation vs peers: fair"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "oss-dcf",
+   "title": "One Stop Systems, Inc. (OSS): DCF bear, base and bull cases",
+   "date": "2026-12-15",
+   "author": "Claude, DCF scenarios",
+   "source": "",
+   "summary": "Base case $2.95 per share vs $6.19 (−52%); bear $0.61, bull $8.73.  At today's price the base case implies about 8.0% a year.",
+   "body": "Discounted cash flow (DCF) scenarios. Assumptions are judgments, not forecasts, and this is not a recommendation to buy or sell.\n## Result at a glance\n- **Base case $2.95 per share** versus a price of $6.19 (−52%). Bear $0.61, bull $8.73.\n- **What the price implies:** if the base case plays out, buying at $6.19 would earn about **8.0% a year**, against the 13.0% return this DCF requires.\n## Starting point (last four quarters)\n| Item | Value |\n|---|---|\n| Revenue | $42M |\n| Revenue growth (latest quarter vs a year earlier) | n/a |\n| Operating margin (GAAP) | -2.0% |\n| Reported tax rate | n/m (losses) |\n| Capex (% of sales) | 1.0% |\n| Depreciation and amortization (% of sales) | 2.0% |\n| Working capital (% of sales) | 111% |\n| Free cash flow | −$14M |\n| Net cash (debt) | $10M |\n| Beta (2 years, weekly) | 2.20 |\n## Assumptions\n| Assumption | Bear | Base | Bull |\n|---|---|---|---|\n| Revenue growth (yr 1 → yr 5 → terminal) | 15% → 4% (yr 5) → 2.0% | 50% → 10% (yr 5) → 2.5% | 65% → 15% (yr 5) → 3.0% |\n| Operating margin | 2.0% by yr 5 | 8.0% by yr 5 | 14.0% by yr 5 |\n| Tax rate | 21% | 21% | 21% |\n| Capex | 1.0% of sales by yr 5 | 1.0% of sales by yr 5 | 1.0% of sales by yr 5 |\n| Working capital (per $1 of added sales) | 15¢ | 15¢ | 15¢ |\n| Discount rate | 14.0% | 13.0% | 12.0% |\n| Terminal growth | 2.0% | 2.5% | 3.0% |\n## Free cash flow and value\n| | Bear | Base | Bull |\n|---|---|---|---|\n| Revenue, year 5 | $66M | $151M | $217M |\n| Revenue, year 10 | $76M | $198M | $315M |\n| Free cash flow, year 1 | −$870,362 | −$1M | $865,827 |\n| Free cash flow, year 5 | $1M | $9M | $22M |\n| Free cash flow, year 10 | $2M | $14M | $37M |\n| Enterprise value | $7M | $72M | $231M |\n| Equity value | $17M | $82M | $241M |\n| **Value per share** | **$0.61** (−90%) | **$2.95** (−52%) | **$8.73** (+41%) |\n## Why these assumptions\n- **Revenue:** Trailing revenue about $42M; 2026 guided up about 40% and 2027 up at least 50% including Novi (20% to 25% organic). Base 50% next year fading to 10%; bear 15% if orders slip; bull 65%.\n- **Margins:** GAAP operating margin is negative (a $6.25M legal settlement hit 2026). 2027 adjusted EBITDA guidance of $4.5 to $5.0M is about 7% of revenue. Base 8%; bear 2%; bull 14%.\n- **Tax rate:** no meaningful tax today because of losses; base 21% (US federal 21% plus state and foreign mix, adjusted for the company's history), bear 21%, bull 21%. Tax is charged only in profitable years; past losses are not credited, which is slightly conservative.\n- **Capex:** Light (about 1% of sales).\n- **Working capital:** each extra $1 of sales ties up about 15¢ in the base case (15¢ bear, 15¢ bull).\n- **Free cash flow:** after-tax operating profit plus depreciation, minus capex and working capital. Stock-based pay is treated as a real cost (it is already inside GAAP operating profit). Last four quarters: −$14M; base case year 1 −$1M, year 10 $14M.\n- **Discount rate:** cost of equity = 10-year Treasury 4.9% + adjusted beta 1.80 × 4.5% market premium = 13.0%; blended with after-tax debt cost (debt is 0% of capital) = 13.0%, rounded to 13.0%. Minimum 7.5%. Bear adds 1 point (more risk), bull subtracts 1 point.\n- **Terminal growth:** 2% bear, 2.5% base, 3% bull, close to long-run inflation plus real growth and below the discount rate. The terminal value is about 55% of the base-case value, so long-run assumptions matter a lot.\n- **Other:** Inventory and receivables grow with sales (15% of each added dollar of revenue). Assumed cash about $10M after the Novi payment; no debt. More share sales are likely and are not modelled.\n## Sensitivity: base-case value per share\nRows are discount rates, columns are terminal growth rates. Price today: $6.19.\n| Discount rate | g 1.5% | g 2.0% | g 2.5% | g 3.0% | g 3.5% |\n|---|---|---|---|---|---|\n| 11.0% | $3.55 (−43%) | $3.66 (−41%) | $3.79 (−39%) | $3.93 (−36%) | $4.09 (−34%) |\n| 12.0% | $3.15 (−49%) | $3.23 (−48%) | $3.33 (−46%) | $3.43 (−45%) | $3.55 (−43%) |\n| **13.0%** | $2.82 (−55%) | $2.88 (−53%) | $2.95 (−52%) | $3.03 (−51%) | $3.12 (−50%) |\n| 14.0% | $2.54 (−59%) | $2.59 (−58%) | $2.65 (−57%) | $2.71 (−56%) | $2.78 (−55%) |\n| 15.0% | $2.32 (−63%) | $2.36 (−62%) | $2.40 (−61%) | $2.45 (−60%) | $2.50 (−60%) |\n## How to read this\nTen-year projection of free cash flow to the whole company, discounted to today, plus a terminal value for the years after (year-10 cash flow growing at the terminal rate forever). Net cash is added (net debt subtracted) to get equity value, divided by today's share count. Future share sales are not modeled separately: the DCF already subtracts the cash burn they would fund, but selling shares at low prices would reduce per-share value further. Starting data: Yahoo Finance, last four reported quarters, retrieved Dec 15, 2026; beta from two years of weekly prices versus the S&P 500.",
+   "tickers": [
+    "OSS"
+   ],
+   "sectors": [
+    "Rugged edge AI computing (defense, aerospace, space)"
+   ],
+   "takes": [
+    {
+     "sym": "OSS",
+     "t": "DCF base $2.95 vs price $6.19 (−52%)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "oss-catalysts",
+   "title": "One Stop Systems, Inc. (OSS): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "7 catalysts over the next 12 months. Next 3 months: no dated events.",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **3–6 months:** Mar 17, 2027 (est.): Results: Q4 2026 and 2027 outlook; May 6, 2027 (est.): Q1 2027 results\n- **6–12 months:** Aug 5, 2027 (est.): Q2 2027 results; Oct 27, 2027 (est.): Q3 2027 results\n- **Ongoing:** During 2027: Large multi-million-dollar defense and commercial orders management expects; During 2027: Novi Space integration and growth (at least 50% expected); During 2027: Share sales under the at-the-market program with Piper Sandler\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Mar 17, 2027 (est.) | 3–6 months | Earnings | Results: Q4 2026 and 2027 outlook | High | 2026 revenue up about 40% and 2027 guidance of 50%+ growth confirmed. | Weaker Q4 orders or lower 2027 guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| May 6, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Aug 5, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Oct 27, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Major contract | Large multi-million-dollar defense and commercial orders management expects | High | Orders close and lift backlog. | Orders slip again. | Medium: company commentary | Company commentary (our earnings-call note) |\n| During 2027 | Ongoing | Acquisition | Novi Space integration and growth (at least 50% expected) | Medium | Novi beats its growth target. | Integration problems. | Medium: company guidance | Company commentary (our earnings-call note) |\n| During 2027 | Ongoing | Financing | Share sales under the at-the-market program with Piper Sandler | Medium | Little dilution. | Heavy share sales at low prices. | Medium: company filing | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "OSS"
+   ],
+   "sectors": [
+    "Rugged edge AI computing (defense, aerospace, space)"
+   ],
+   "takes": [
+    {
+     "sym": "OSS",
+     "t": "Next: see calendar"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "oss-leadership",
+   "title": "One Stop Systems, Inc. (OSS): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.2/5 across twelve areas. Acts like long-term owners: Partly. Management sold the low-margin Bressner business, refocused on rugged AI computing, raised 2026 guidance and bought Novi Space. The trade-off is a $6.25 million legal settlement this year and a new share-sale program.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** Management sold the low-margin Bressner business, refocused on rugged AI computing, raised 2026 guidance and bought Novi Space. The trade-off is a $6.25 million legal settlement this year and a new share-sale program.\n- **Average score: 3.2 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Mike Knowles.\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Refocused the company and raised guidance. |\n| CFO credibility | 3 / 5 | No notable issues found. |\n| Guidance accuracy | 4 / 5 | Raised 2026 revenue growth guidance to about 40%. |\n| Transparency | 3 / 5 | Adequate disclosure. |\n| Capital allocation | 3 / 5 | No notable issues found. |\n| Acquisitions | 3 / 5 | Novi Space bought for about $32 million; too early to judge. |\n| Buybacks | 3 / 5 | No meaningful buybacks. |\n| Dilution | 2 / 5 | About 2.6 million shares issued for Novi and a new at-the-market program. |\n| Insider ownership | 3 / 5 | Ownership not unusual either way. |\n| Compensation | 3 / 5 | No notable issues found. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 4 / 5 | Clear guidance, including 2027. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (4), Guidance accuracy (4), Communication style (4)\n- **Weakest:** Dilution (2), CFO credibility (3), Transparency (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call and research notes; company filings.",
+   "tickers": [
+    "OSS"
+   ],
+   "sectors": [
+    "Rugged edge AI computing (defense, aerospace, space)"
+   ],
+   "takes": [
+    {
+     "sym": "OSS",
+     "t": "Leadership 3.2/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "oss-committee-debate",
+   "title": "One Stop Systems, Inc. (OSS): investment committee debate",
+   "date": "2026-12-15",
+   "author": "Claude, simulated committee debate",
+   "source": "",
+   "summary": "Bull versus bear on growth, valuation, quality, risks, financials, management and catalysts. Judge: bear has the stronger evidence (1 topics bull, 3 bear).",
+   "body": "A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.\n## Opening statements\n- **Bull analyst:** Several multi-million-dollar programs convert, Novi grows 50%+, revenue beats the 50% growth guide and adjusted EBITDA climbs well above $5 million in 2027. Key drivers: Large defense and commercial programs moving from prototypes to production; Novi Space and onboard computing for satellites; Operating leverage as revenue scales past fixed costs.\n- **Bear analyst:** Large orders slip, a big customer cuts back, cash runs low and the company sells shares at low prices. Key risks: Two customers made up about 42% of nine-month revenue; Thin cash after the Novi purchase; a new at-the-market share program can dilute holders; Defense budget timing and lumpy orders.\n## 1. Growth\n- **Bull:** Revenue grew 40% in the latest quarter versus a year earlier, with $17M over the last four quarters. Main driver: Large defense and commercial programs moving from prototypes to production. (The base is still small, so percentages swing a lot.)\n- **Bear:** Even our base case has growth fading from 50% to 10% by year 5, and the bear case starts at 15%. Main risk: Two customers made up about 42% of nine-month revenue.\n## 2. Valuation\n- **Bull:** Versus peers, the stock looks fair: At $6.19 and about 27.6 million shares after the Novi deal, OSS is worth about $171 million, about 3.8 times trailing revenue of about $42 million and about 2.5 times our 2027 estimate of about $68 million (50% growth on about $45 million in 2026). On 2027 adjusted EBITDA guidance of $4.5 to $5.0 million, it trades at more than 30 times. Mercury Systems trades at about 4 times sales. The price is reasonable if 2027 guidance is met, but there is little profit cushion and further share sales are likely. Our DCF bull case is $8.73 per share against $6.19 today.\n- **Bear:** The DCF base case is $2.95 per share, -52% versus the price, and buying today would earn about 8.0% a year if it plays out, against the 13.0% required. The bear case is $0.61. What could compress the multiple: Orders slip.\n## 3. Business quality\n- **Bull:** Moat 3.0/5 with an expanding trend. Strongest sources: switching costs (4/5: Once designed into an aircraft or ship program, products stay for years) and IP (3/5). Key advantage: Designed into long-running military and aircraft programs.\n- **Bear:** Weak spots are network effects (1/5) and scale (1/5). Biggest threat: Larger rivals with deeper pockets. Much smaller than Mercury Systems or Curtiss-Wright; its edge is putting data-center-class GPUs into harsh, cramped places faster than larger rivals.\n## 4. Risks\n- **Bull:** The forensic red-flag score is 5/10. The bull argues these flags are known and already in the price.\n- **Bear:** The biggest concern is cash flow (severity 4/5): Free cash flow was -$14.0M over the last 12 months against $18.9M of cash and short-term investments (about 1.4 years at this burn rate). Also: revenue quality (3/5): Receivables are growing faster than sales: days sales outstanding (DSO) rose from 60 days (2026-03-31) to 96 days (2026-09-30).\n## 5. Financials\n- **Bull:** Cash of $19M against debt of $1M funds the plan for now. Free cash flow of −$14M over four quarters is mostly investment, the bull argues, and the gross margin is 82%.\n- **Bear:** The weak spots are cash burn of $14M a year; dilution: shares outstanding rose 14% in about a year, to 25 million as of 2026-09-30.\n## 6. Management\n- **Bull:** Leadership averages 3.2/5. Strongest: CEO track record (4/5: Refocused the company and raised guidance).\n- **Bear:** Do they act like long-term owners? Our answer is partly, and the weakest area is dilution (2/5: About 2.6 million shares issued for Novi and a new at-the-market program).\n## 7. Upcoming catalysts\n- **Bull:** Results: Q4 2026 and 2027 outlook (Mar 17, 2027): 2026 revenue up about 40% and 2027 guidance of 50%+ growth confirmed. Large multi-million-dollar defense and commercial orders management expects (2027): Orders close and lift backlog.\n- **Bear:** Results: Q4 2026 and 2027 outlook: Weaker Q4 orders or lower 2027 guidance. Large multi-million-dollar defense and commercial orders management expects: Orders slip again.\n## Judge's summary\n- **Verdict: The bear has the stronger evidence** (1 topic favors the bull, 3 topics the bear, 3 even).\n| Topic | Edge | Deciding fact |\n|---|---|---|\n| Growth | Even | Revenue growth 40% (latest quarter vs a year ago) |\n| Valuation | Bear | DCF base $2.95 vs price $6.19; peer verdict fair |\n| Business quality | Bull | Moat 3.0/5, expanding |\n| Risks | Even | Forensic score 5/10 |\n| Financials | Bear | Free cash flow −$14M; net cash $18M |\n| Management | Even | Leadership 3.2/5; owner mindset: partly |\n| Catalysts | Bear | 2 high-impact events in the next 12 months |\n- **What is uncertain:** Valuation is highly sensitive: the DCF base ranges from $2.40 to $3.79 per share across discount rates of 15.0% to 11.0%, and about 55% of the value comes after year 10. The key assumption behind the current price: 2026 revenue up about 40% and 2027 up at least 50%.\n- **What to verify next:** In the next report: Q4 2026 results and confirmation of 2027 guidance (around mid-March 2027). The cash flow flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The date of the next earnings report (Q4 2026 and 2027 outlook); our Mar 17, 2027 date is an estimate.\n## How to read this\nThe bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.",
+   "tickers": [
+    "OSS"
+   ],
+   "sectors": [
+    "Rugged edge AI computing (defense, aerospace, space)"
+   ],
+   "takes": [
+    {
+     "sym": "OSS",
+     "t": "Committee debate: bear (1-3)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "oss-beginner-guide",
+   "bodyTh": "คู่มือภาษาง่าย ๆ สำหรับนักลงทุนมือใหม่ นำตัวเลขจากงานวิจัยของเรามาอธิบายทีละตัวด้วยคำที่เข้าใจง่าย ไม่ใช่คำแนะนำให้ซื้อหรือขาย (ส่วนที่อธิบายธุรกิจของหุ้นตัวนี้ยังเป็นภาษาอังกฤษ)\n## สรุปในหนึ่งประโยค\nSmall maker of rugged, data-center-class AI servers and storage for planes, ships, vehicles and hospitals; revenue guided up about 40% in 2026, and the Dec 2026 Novi Space purchase takes it into satellite computing.\n## บริษัททำอะไร\nOne Stop Systems builds tough, powerful computers that run AI on planes, ships, military vehicles, airliners and medical scanners, and now in satellites.\n## หาเงินอย่างไร\nIt sells the hardware to defense contractors, the military and companies like aircraft and medical device makers, and earns fees for custom engineering.\nแหล่งรายได้หลัก:\n- Rugged servers, compute accelerators and storage sold to defense and aerospace programs\n- Commercial products for in-flight entertainment, medical imaging and specialized data centers\n- Customer-funded engineering and development work\n- Space computers and satellite mission services (Novi Space, from Dec 2026)\n## ทำไมนักลงทุนสนใจ\nMilitaries want AI processing on the platform itself, and OSS expects revenue to grow about 40% in 2026 and at least 50% in 2027; the catch is that it is tiny, relies on a few customers and may sell more shares.\n## อะไรที่อาจไปได้ดี\nSeveral multi-million-dollar programs convert, Novi grows 50%+, revenue beats the 50% growth guide and adjusted EBITDA climbs well above $5 million in 2027.\n- Large defense and commercial programs moving from prototypes to production\n- Novi Space and onboard computing for satellites\n- Operating leverage as revenue scales past fixed costs\n## อะไรที่อาจผิดพลาด\nLarge orders slip, a big customer cuts back, cash runs low and the company sells shares at low prices.\n- Two customers made up about 42% of nine-month revenue\n- Thin cash after the Novi purchase; a new at-the-market share program can dilute holders\n- Defense budget timing and lumpy orders\n## ทำกำไรได้ไหม\n- **อัตรากำไรขั้นต้น 82%:** ทุกยอดขาย 100 ดอลลาร์ เหลือประมาณ $82 หลังหักต้นทุนการผลิตสินค้าโดยตรง\n- **อัตรากำไรจากการดำเนินงาน -18%:** หลังจ่ายค่าพนักงาน งานวิจัย และสำนักงานแล้ว ขาดทุนประมาณ $18 ต่อยอดขายทุก 100 ดอลลาร์\n- **กระแสเงินสดอิสระ −$14M** ในสี่ไตรมาสล่าสุด คือเงินสดที่เหลือหลังจ่ายทุกอย่างรวมถึงอุปกรณ์ใหม่ ติดลบแปลว่าต้องใช้เงินเก็บหรือเงินจากภายนอกเพื่อเดินต่อ\n**ควรรู้:** ธุรกิจหลักยังขาดทุน กำไรสุทธิที่เห็นมาจากรายการนอกธุรกิจหลัก (เช่นดอกเบี้ยรับหรือขายเงินลงทุน) และยังใช้เงินลงทุนหนัก\n## กำลังเติบโตไหม\nยอดขายสี่ไตรมาสล่าสุดรวม $17M ไตรมาสล่าสุดยอดขายเพิ่มขึ้น 40% เทียบกับไตรมาสเดียวกันของปีก่อน\n**ควรรู้:** ฐานยังเล็ก ตัวเลขเปอร์เซ็นต์สูงจึงเกิดง่าย ให้ดูว่ายอดขายไปถึงขนาดที่มีความหมายหรือยัง\nกรณีฐานของเราสมมติว่าโต 50% ในปีหน้า และ 10% ในปีที่ 5\n## หนี้และเงินสด: ปลอดภัยแค่ไหน\nเงินสดและเงินลงทุนระยะสั้น: $19M หนี้: $1M\nมีเงินสดมากกว่าหนี้ ซึ่งช่วยได้ แต่ยังขาดทุนอยู่ เงินสดก้อนนี้จึงลดลงทุกไตรมาส\nเผาเงินสดประมาณ $14M ต่อปี ด้วยอัตรานี้เงินสดจะพอใช้ประมาณ 1.4 ปี มีแนวโน้มต้องระดมทุน ทั้งกู้หรือออกหุ้นใหม่ หุ้นใหม่ทำให้สัดส่วนความเป็นเจ้าของของผู้ถือเดิมลดลง (เรียกว่า dilution)\n## มูลค่า: ราคาสมเหตุสมผลไหม\nราคาหุ้นประมาณ $6.19 มูลค่าทั้งบริษัทประมาณ $51M\n- **ไม่มี P/E:** ยังไม่มีกำไร จึงใช้ราคาต่อยอดขายแทน ประมาณ 3.00 เท่า คือจ่าย 3.00 ดอลลาร์ต่อยอดขายปีละ 1 ดอลลาร์\n- **เทียบกับบริษัทคล้ายกัน (เหมาะสม):** At $6.19 and about 27.6 million shares after the Novi deal, OSS is worth about $171 million, about 3.8 times trailing revenue of about $42 million and about 2.5 times our 2027 estimate of about $68 million (50% growth on about $45 million in 2026). On 2027 adjusted EBITDA guidance of $4.5 to $5.0 million, it trades at more than 30 times. Mercury Systems trades at about 4 times sales. The price is reasonable if 2027 guidance is met, but there is little profit cushion and further share sales are likely.\n- **แบบจำลองกระแสเงินสด (DCF):** DCF ประเมินมูลค่าวันนี้จากเงินสดที่บริษัทอาจสร้างได้ในอนาคต กรณีฐานของเราคือ $2.95 ต่อหุ้น ต่างจากราคา -52% ช่วงมูลค่าอยู่ระหว่าง $0.61 (กรณีแย่) ถึง $8.73 (กรณีดี)\n## ความเสี่ยงหลัก\n1. Two customers made up about 42% of nine-month revenue\n2. Thin cash after the Novi purchase; a new at-the-market share program can dilute holders\n3. Defense budget timing and lumpy orders\nสัญญาณอันตรายจากการตรวจสอบงบ (กระแสเงินสด ความรุนแรง 4/5): Free cash flow was -$14.0M over the last 12 months against $18.9M of cash and short-term investments (about 1.4 years at this burn rate).\nภัยคุกคามจากคู่แข่งที่ใหญ่ที่สุด: Larger rivals with deeper pockets\n## เช็กลิสต์สำหรับมือใหม่\n| คำถาม | คำตอบ | เหตุผล |\n|---|---|---|\n| เข้าใจง่าย | บางส่วน | The idea is simple, but judging defense orders and a small company's cash needs is harder. |\n| การเงินแข็งแรง | ไม่ | เผาเงินสด ($14M ต่อปี) และเงินสดพอใช้อีกเพียงประมาณ 1.4 ปี |\n| กำลังเติบโต | ยังเร็วไป | ยอดขายโต 40% แต่จากฐานที่เล็กมาก ($17M ต่อปี) |\n| ราคาสมเหตุสมผล | ไม่ | มูลค่ากรณีฐานของเรา ($2.95) ต่ำกว่าครึ่งหนึ่งของราคา ($6.19) |\n| เข้าใจความเสี่ยง | บางส่วน | มีสัญญาณอันตรายบางส่วน (คะแนน 5/10) อ่านความเสี่ยงอันดับแรกให้ละเอียด |\n| ต้องศึกษาเพิ่ม | ใช่ | ตรวจดู: Q4 2026 results and confirmation of 2027 guidance (around mid-March 2027) in the next report; the cash flow red flag in the latest quarterly filing; Large multi-million-dollar defense and commercial orders management expects (2027) |\n**สรุป:** ผ่านชัดเจน 0 จาก 5 ข้อ เป็นหุ้นระดับสูงที่เสี่ยงมาก ควรศึกษาหลังจากเข้าใจบริษัทที่ง่ายกว่าแล้ว\n## คำศัพท์ในหน้านี้\n- **อัตรากำไร (margin):** สัดส่วนที่บริษัทเก็บไว้ได้จากทุกยอดขาย 100 ดอลลาร์ ในแต่ละขั้น\n- **กระแสเงินสดอิสระ (free cash flow):** เงินสดที่เหลือหลังดำเนินธุรกิจและซื้ออุปกรณ์\n- **P/E:** ราคาหุ้นหารด้วยกำไรต่อหุ้น\n- **DCF:** แบบจำลองที่แปลงเงินสดในอนาคตเป็นมูลค่าวันนี้\n- **การเพิ่มจำนวนหุ้น (dilution):** เมื่อบริษัทออกหุ้นใหม่ หุ้นเดิมแต่ละหุ้นจะเป็นเจ้าของบริษัทในสัดส่วนที่เล็กลง\nไม่ใช่คำแนะนำให้ซื้อหรือขาย ตัวเลขมาจากงบการเงินผ่าน Yahoo Finance และงานวิจัยของเรา ข้อความบางส่วน (ความเสี่ยง ปัจจัยขับเคลื่อน และผลการตรวจสอบ) ยังเป็นภาษาอังกฤษตามต้นฉบับ",
+   "summaryTh": "บทเรียนภาษาง่าย: บริษัททำอะไร หาเงินอย่างไร กำไร การเติบโต หนี้ มูลค่า และความเสี่ยงหลัก พร้อมเช็กลิสต์สำหรับมือใหม่ (ผ่านชัดเจน 0 จาก 5 ข้อ)",
+   "title": "One Stop Systems, Inc. (OSS): beginner's guide",
+   "date": "2026-12-16",
+   "author": "Claude, beginner investing guide",
+   "source": "",
+   "summary": "Plain-language lesson: what it does, how it makes money, profitability, growth, debt, valuation and top risks, with a beginner checklist (0 of 5 clear yes).",
+   "body": "A plain-language guide for new investors. It takes the numbers from our research notes and explains each one in simple words. It is not a recommendation to buy or sell.\n## In one sentence\nSmall maker of rugged, data-center-class AI servers and storage for planes, ships, vehicles and hospitals; revenue guided up about 40% in 2026, and the Dec 2026 Novi Space purchase takes it into satellite computing.\n## What it does\nOne Stop Systems builds tough, powerful computers that run AI on planes, ships, military vehicles, airliners and medical scanners, and now in satellites.\n## How it makes money\nIt sells the hardware to defense contractors, the military and companies like aircraft and medical device makers, and earns fees for custom engineering.\nMain sources of revenue:\n- Rugged servers, compute accelerators and storage sold to defense and aerospace programs\n- Commercial products for in-flight entertainment, medical imaging and specialized data centers\n- Customer-funded engineering and development work\n- Space computers and satellite mission services (Novi Space, from Dec 2026)\n## Why investors care\nMilitaries want AI processing on the platform itself, and OSS expects revenue to grow about 40% in 2026 and at least 50% in 2027; the catch is that it is tiny, relies on a few customers and may sell more shares. A bigger trend behind it: Militaries want AI and sensor processing on the platform itself (the 'edge'), not back in a data center.\n## What could go right\nSeveral multi-million-dollar programs convert, Novi grows 50%+, revenue beats the 50% growth guide and adjusted EBITDA climbs well above $5 million in 2027.\n- Large defense and commercial programs moving from prototypes to production\n- Novi Space and onboard computing for satellites\n- Operating leverage as revenue scales past fixed costs\n## What could go wrong\nLarge orders slip, a big customer cuts back, cash runs low and the company sells shares at low prices.\n- Two customers made up about 42% of nine-month revenue\n- Thin cash after the Novi purchase; a new at-the-market share program can dilute holders\n- Defense budget timing and lumpy orders\n## Profitability: does it make money?\n- **Gross margin 82%:** out of every $100 of sales, about $82 is left after paying the direct cost of making what it sells.\n- **Operating margin -18%:** after also paying for staff, research and offices, it loses about $18 for every $100 of sales.\n- **Free cash flow −$14M** over the last four quarters. This is the cash left after paying for everything, including new equipment. Negative means it needs savings or outside money to keep going.\n**Good to know:** Its main business loses money. It shows a net profit only because of gains outside its main business (such as interest on its cash or selling investments), and it is spending heavily.\n## Growth: is it getting bigger?\nSales were $17M over the last four quarters. In the latest quarter, sales grew 40% compared with the same quarter a year earlier.\n**Good to know:** the base is small, so big percentages are easy. Focus on whether sales reach real scale.\nOur base-case forecast assumes growth of 50% next year and 10% by year 5.\n## Debt and cash: how safe is it?\nCash and short-term investments: $19M. Debt: $1M.\nIt has more cash than debt, which helps. But it is losing money, so that cash pile shrinks every quarter.\nIt burns about $14M a year. At that pace its cash would last about 1.4 years. It will probably need to raise money, either by borrowing or by selling new shares. New shares shrink each existing owner's slice of the company (called dilution).\n## Valuation: is the price fair?\nThe share price is about $6.19, so the whole company is valued at about $51M.\n- **No P/E:** it has no profit, so we use price to sales instead. At about 3.00, you pay $3.00 for each $1 of yearly sales.\n- **Compared with similar companies (fair):** At $6.19 and about 27.6 million shares after the Novi deal, OSS is worth about $171 million, about 3.8 times trailing revenue of about $42 million and about 2.5 times our 2027 estimate of about $68 million (50% growth on about $45 million in 2026). On 2027 adjusted EBITDA guidance of $4.5 to $5.0 million, it trades at more than 30 times. Mercury Systems trades at about 4 times sales. The price is reasonable if 2027 guidance is met, but there is little profit cushion and further share sales are likely.\n- **Our cash-flow model (DCF):** a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $2.95 per share, -52% versus the price. The range runs from $0.61 (bear) to $8.73 (bull).\n## Top risks\n1. Two customers made up about 42% of nine-month revenue\n2. Thin cash after the Novi purchase; a new at-the-market share program can dilute holders\n3. Defense budget timing and lumpy orders\nRed flag from our forensic review (cash flow, severity 4/5): Free cash flow was -$14.0M over the last 12 months against $18.9M of cash and short-term investments (about 1.4 years at this burn rate).\nBiggest competitive threat: Larger rivals with deeper pockets.\n## Beginner checklist\n| Question | Answer | Why |\n|---|---|---|\n| Easy to understand | Partly | The idea is simple, but judging defense orders and a small company's cash needs is harder. |\n| Financially strong | No | It burns cash ($14M a year) and its cash covers only about 1.4 years at that pace. |\n| Growing | Early | Sales grew 40%, but from a very small base ($17M a year). |\n| Reasonably valued | No | Our base-case value ($2.95) is less than half the price ($6.19). |\n| Risks understood | Partly | Some red flags (forensic score 5/10). Read the top risk carefully. |\n| Needs more research | Yes | Check: Q4 2026 results and confirmation of 2027 guidance (around mid-March 2027) in the next report; the cash flow red flag in the latest quarterly filing; Large multi-million-dollar defense and commercial orders management expects (2027). |\n**Bottom line:** 0 of 5 checks are a clear yes. This is an advanced, high-risk stock. Study it only after you understand simpler companies.\n## Words used here\n- **Margin:** the share of each $100 of sales the company keeps at a given step.\n- **Free cash flow:** cash left after running the business and buying equipment.\n- **P/E:** share price divided by profit per share.\n- **DCF:** a model that turns forecast future cash into a value today.\n- **Dilution:** when a company issues new shares, so each existing share owns a smaller slice.\nNot a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.",
+   "tickers": [
+    "OSS"
+   ],
+   "sectors": [
+    "Rugged edge AI computing (defense, aerospace, space)"
+   ],
+   "takes": [
+    {
+     "sym": "OSS",
+     "t": "Beginner checklist: 0 of 5 clear yes",
+     "tTh": "เช็กลิสต์มือใหม่: ผ่านชัดเจน 0 จาก 5 ข้อ"
+    }
+   ],
+   "updated": "2026-12-16"
   }
  ]
 }
