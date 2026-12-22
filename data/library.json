@@ -4759,6 +4759,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "VOYG",
+   "sym": "VOYG",
+   "name": "Voyager Technologies, Inc.",
+   "sector": "Defense and space technology",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Defense and space company: rocket motors and energetics, defense electronics, the Astrobotic lunar landers (NASA CLPS missions) and a 61% stake in the Starlab commercial space station joint venture.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-22"
   }
  ],
  "notes": [
