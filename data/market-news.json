@@ -1,107 +1,111 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "session": "close",
- "asof": "2026-12-22T21:50Z",
- "mood": "down",
- "headline": "Chip stocks drag the Nasdaq down 1.1% after the House passes new curbs on AI chip exports to China",
- "headlineTh": "หุ้นชิปฉุด Nasdaq ลง 1.1% หลังสภาผู้แทนฯ ผ่านมาตรการคุมการส่งออกชิป AI ไปจีน",
+ "asof": "2026-12-23T21:51Z",
+ "mood": "up",
+ "headline": "Tech rebounds and the Dow closes back above 50,000, shrugging off a slightly hot inflation report",
+ "headlineTh": "หุ้นเทคฟื้นตัว และ Dow ปิดเหนือ 50,000 อีกครั้ง แม้รายงานเงินเฟ้อจะร้อนกว่าคาดเล็กน้อย",
  "points": [
   {
-   "t": "The Nasdaq fell about 1.1% and the S&P 500 about 0.4%, ending a four-day winning streak; the Dow was about flat and small caps slipped 0.4%.",
-   "tTh": "Nasdaq ลงราว 1.1% และ S&P 500 ลงราว 0.4% ยุติการขึ้นติดต่อกันสี่วัน ส่วน Dow แทบไม่เปลี่ยนแปลง และหุ้นขนาดเล็กลง 0.4%"
+   "t": "The S&P 500 rose about 0.8% to 7,378, the Nasdaq about 1.1% and the Dow about 0.6% to 50,106, its first close above 50,000 since Dec 9.",
+   "tTh": "S&P 500 ขึ้นราว 0.8% เป็น 7,378 Nasdaq ขึ้นราว 1.1% และ Dow ขึ้นราว 0.6% เป็น 50,106 ปิดเหนือ 50,000 ครั้งแรกนับตั้งแต่ 9 ธ.ค."
   },
   {
-   "t": "The trigger: the House passed a bill 331 to 0 restricting exports of advanced computing chips and chipmaking equipment to China; it now goes to the President.",
-   "tTh": "ตัวจุดชนวน: สภาผู้แทนฯ ผ่านร่างกฎหมายด้วยคะแนน 331 ต่อ 0 เพื่อจำกัดการส่งออกชิปประมวลผลขั้นสูงและเครื่องผลิตชิปไปจีน ร่างกฎหมายจะส่งต่อให้ประธานาธิบดี"
+   "t": "Chip stocks won back part of Tuesday's export-curb losses: Nvidia rose about 4.4%, Broadcom about 2.7% and AMD about 2.5%; Anthropic (ANT) jumped about 11%.",
+   "tTh": "หุ้นชิปฟื้นคืนบางส่วนจากการร่วงเมื่อวันอังคารจากมาตรการคุมการส่งออก Nvidia ขึ้นราว 4.4% Broadcom ราว 2.7% และ AMD ราว 2.5% ส่วน Anthropic (ANT) พุ่งราว 11%"
   },
   {
-   "t": "Chipmakers led the fall: AMD down about 6%, Nvidia about 4.6%, ASML about 4.2%, Micron and TSMC about 3%; Anthropic (ANT) fell about 7%.",
-   "tTh": "หุ้นผู้ผลิตชิปนำการปรับลง AMD ลงราว 6% Nvidia ราว 4.6% ASML ราว 4.2% Micron และ TSMC ราว 3% ส่วน Anthropic (ANT) ลงราว 7%"
+   "t": "Morning data showed core PCE inflation at 3.4% from a year earlier, a touch above most forecasts; futures dipped before the open, but stocks rose through the day.",
+   "tTh": "ข้อมูลช่วงเช้าแสดงเงินเฟ้อ PCE พื้นฐานที่ 3.4% จากปีก่อน สูงกว่าคาดการณ์ส่วนใหญ่เล็กน้อย ฟิวเจอร์สอ่อนตัวก่อนตลาดเปิด แต่หุ้นปรับขึ้นตลอดวัน"
   },
   {
-   "t": "Oil rose about 3.5% to about $84.50 a barrel, with reports pointing to concerns about shipping through the Strait of Hormuz; the 10-year yield stayed near 5.0%.",
-   "tTh": "น้ำมันขึ้นราว 3.5% เป็นราว $84.50 ต่อบาร์เรล โดยมีรายงานถึงความกังวลเรื่องการขนส่งผ่านช่องแคบฮอร์มุซ ส่วนผลตอบแทนพันธบัตร 10 ปีทรงตัวใกล้ 5.0%"
+   "t": "Oil fell about 3.7% to about $81 a barrel, lifting airline shares; the VIX fear gauge dropped to about 15.7 and the 10-year yield stayed near 5.0%.",
+   "tTh": "น้ำมันลดลงราว 3.7% เหลือราว $81 ต่อบาร์เรล หนุนหุ้นสายการบิน ดัชนีความกลัว VIX ลดลงเหลือราว 15.7 และผลตอบแทนพันธบัตร 10 ปีทรงตัวใกล้ 5.0%"
   }
  ],
- "watch": "Whether the President signs the chip bill and how China responds, and whether the chip selloff spreads beyond one day.",
- "watchTh": "ประธานาธิบดีจะลงนามร่างกฎหมายชิปหรือไม่และจีนจะตอบโต้อย่างไร และการเทขายหุ้นชิปจะลามเกินหนึ่งวันหรือไม่",
+ "watch": "Thin holiday trading this week, whether the chip rebound holds, and how the hotter inflation reading feeds into expectations of a Fed hike in January.",
+ "watchTh": "การซื้อขายเบาบางช่วงวันหยุดสัปดาห์นี้ การฟื้นตัวของหุ้นชิปจะยืนได้หรือไม่ และเงินเฟ้อที่ร้อนขึ้นจะส่งผลต่อความคาดหวังการขึ้นดอกเบี้ยของเฟดในเดือนมกราคมอย่างไร",
  "sources": [
   [
-   "Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks (Invezz)",
-   "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
+   "Stocks close higher: Nvidia bounces 4.4% and the Dow is back above 50,000 (The Company Chronicle, AP-based)",
+   "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
   ],
   [
-   "Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower (Yahoo Finance)",
-   "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+   "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges (Yahoo Finance)",
+   "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
   ],
   [
-   "Stock market news for Dec. 22, 2026 (CNBC)",
-   "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+   "Stock market news for Dec. 23, 2026 (CNBC)",
+   "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
   ],
   [
-   "Why is the stock market down today? Chip bill jolts Nasdaq (Admiral Markets)",
-   "https://admiralmarkets.com/analytics/traders-blog/why-is-the-stock-market-down-today-22-december-2026"
-  ],
-  [
-   "Stock market today, Dec. 22: futures waver as House advances bill to curb China's AI chip access (TipRanks)",
-   "https://www.tipranks.com/news/stock-market-today-dec-22-futures-waver-as-house-advances-bill-to-curb-chinas-ai-chip-access"
+   "Personal Income and Outlays, November 2026 (BEA)",
+   "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
   ]
  ],
  "moves": [
   {
    "id": "SPY",
    "name": "S&P 500",
-   "last": 7318.07,
-   "chg": -0.00423
+   "last": 7378.44,
+   "chg": 0.00825
   },
   {
    "id": "QQQ",
    "name": "Nasdaq",
-   "last": 24745.98,
-   "chg": -0.01084
+   "last": 25028.96,
+   "chg": 0.01144
   },
   {
    "id": "YM-F",
    "name": "Dow",
-   "last": 49781.23,
-   "chg": -0.00037
+   "last": 50106.46,
+   "chg": 0.00653
   },
   {
    "id": "RTY-F",
    "name": "Russell 2000",
-   "last": 2676.87,
-   "chg": -0.00383
+   "last": 2688.78,
+   "chg": 0.00445
   },
   {
    "id": "VIX",
    "name": "VIX",
-   "last": 17.35,
-   "chg": -0.0023
+   "last": 15.68,
+   "chg": -0.09625
   },
   {
    "id": "TNX",
    "name": "10Y yield",
-   "last": 5.011,
-   "chg": 0.0002
+   "last": 5.028,
+   "chg": 0.00339
   },
   {
    "id": "CL-F",
    "name": "Crude oil",
-   "last": 84.49,
-   "chg": 0.03453
+   "last": 81.23,
+   "chg": -0.03687
   },
   {
    "id": "GC-F",
    "name": "Gold",
-   "last": 3613.3,
-   "chg": -0.00622
+   "last": 3638.5,
+   "chg": 0.00865
   },
   {
    "id": "BTC-USD",
    "name": "Bitcoin",
-   "last": 47733.63,
-   "chg": 0.06113
+   "last": 46916.87,
+   "chg": -0.02203
   }
  ],
- "past": []
+ "past": [
+  {
+   "date": "2026-12-22",
+   "session": "close",
+   "mood": "down",
+   "headline": "Chip stocks drag the Nasdaq down 1.1% after the House passes new curbs on AI chip exports to China",
+   "headlineTh": "หุ้นชิปฉุด Nasdaq ลง 1.1% หลังสภาผู้แทนฯ ผ่านมาตรการคุมการส่งออกชิป AI ไปจีน"
+  }
+ ]
 }
