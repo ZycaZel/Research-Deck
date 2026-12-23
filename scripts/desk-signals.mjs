@@ -41,8 +41,10 @@ for (const f of await readdir(`${dir}/prices`)) {
   const plan = P ? { dir: P.dir, entry: +P.entry.toFixed(4), stop: +P.stop.toFixed(4), t1: +P.t1.toFixed(4), t2: +P.t2.toFixed(4), rr: +P.rr.toFixed(2), dist: +(P.entry / price - 1).toFixed(4), atEntry: P.now || (lowNow <= P.entry && highNow >= P.entry) } : null;
   const nx = scores[sym]?.next; let earn = null;
   if (nx?.date) { const days = Math.round((new Date(nx.date + 'T12:00:00Z') - new Date(last + 'T12:00:00Z')) / 864e5); if (days >= 0 && days <= 14) earn = { date: nx.date, days }; }
-  rows.push({ sym, name: names[sym]?.name || scores[sym]?.name || '', sector: names[sym]?.sector || '', price: +price.toFixed(4), chg: p.c.length > 1 ? +(price / p.c[p.c.length - 2] - 1).toFixed(4) : 0, date: last, trend: S.trend, ev, plan, agree: checks.filter(Boolean).length, n: checks.length, state: suite[sym]?.state || null, earn });
+  // the buy (demand) or sell (supply) zone, and whether the latest day traded inside it
+  const z = S.zone ? { dir: S.zone.dir, lo: +S.zone.lo.toFixed(4), hi: +S.zone.hi.toFixed(4), inside: lowNow <= S.zone.hi && highNow >= S.zone.lo, dist: +((S.zone.dir === 1 ? S.zone.hi : S.zone.lo) / price - 1).toFixed(4) } : null;
+  rows.push({ sym, zone: z, name: names[sym]?.name || scores[sym]?.name || '', sector: names[sym]?.sector || '', price: +price.toFixed(4), chg: p.c.length > 1 ? +(price / p.c[p.c.length - 2] - 1).toFixed(4) : 0, date: last, trend: S.trend, ev, plan, agree: checks.filter(Boolean).length, n: checks.length, state: suite[sym]?.state || null, earn });
 }
 rows.sort((a, b) => a.sym.localeCompare(b.sym));
 await writeFile(`${dir}/desk.json`, JSON.stringify({ asof: new Date().toISOString(), date, rows }));
-console.log(`Desk scan signals: ${rows.length} stocks, ${rows.filter((r) => r.plan && r.plan.dir === 1 && r.plan.atEntry).length} long plans at entry, ${rows.filter((r) => r.ev.length).length} with a trend break in the last 5 days.`);
+console.log(`Desk scan signals: ${rows.length} stocks, ${rows.filter((r) => r.zone && r.zone.dir === 1 && r.zone.inside).length} in a buy zone, ${rows.filter((r) => r.plan && r.plan.dir === 1 && r.plan.atEntry).length} long plans at entry, ${rows.filter((r) => r.ev.length).length} with a trend break in the last 5 days.`);
