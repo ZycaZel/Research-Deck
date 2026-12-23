@@ -112,6 +112,22 @@
    "mcap": 12781486605.759998,
    "note": "bah-shortlist-2026-12-22",
    "credit": "Zyca"
+  },
+  {
+   "date": "2026-12-23",
+   "sym": "GD",
+   "name": "General Dynamics Corporation",
+   "theme": "Defense and business jets",
+   "one": "One of the largest US defense contractors (nuclear submarines, Abrams tanks, munitions, IT services) plus Gulfstream business jets; Q3 2026 revenue rose 12.9% and the backlog reached a record $220 billion.",
+   "oneTh": "หนึ่งในผู้รับเหมากลาโหมรายใหญ่ที่สุดของสหรัฐฯ (เรือดำน้ำนิวเคลียร์ รถถัง Abrams อาวุธ บริการไอที) พร้อมเครื่องบินธุรกิจ Gulfstream รายได้ไตรมาส 3 ปี 2026 เพิ่ม 12.9% และงานในมือสูงสุดเป็นประวัติการณ์ $220 พันล้าน",
+   "why": "General Dynamics is a direct peer of Lockheed Martin (LMT), which you follow. It also reported a record $220 billion backlog in October after a quarter of very large submarine orders, which makes it a useful case of how big defense contractors turn long contracts into steady earnings.",
+   "whyTh": "General Dynamics เป็นคู่แข่งโดยตรงของ Lockheed Martin (LMT) ที่คุณติดตามอยู่ และในเดือนตุลาคมรายงานงานในมือสูงสุดเป็นประวัติการณ์ $220 พันล้าน หลังได้คำสั่งซื้อเรือดำน้ำก้อนใหญ่มาก จึงเป็นกรณีศึกษาที่ดีว่าผู้รับเหมากลาโหมรายใหญ่เปลี่ยนสัญญาระยะยาวเป็นกำไรที่สม่ำเสมอได้อย่างไร",
+   "verdict": "Worth a deeper look. It is a steady, cash-generating defense company with a record backlog and falling debt, and its Gulfstream business adds growth outside defense. The questions to study are whether submarine margins can rise as production speeds up and how much good news is already in a price near the 52-week high. Not a recommendation to buy or sell.",
+   "verdictTh": "น่าศึกษาต่อ เป็นบริษัทกลาโหมที่มั่นคง สร้างเงินสดได้ดี มีงานในมือสูงสุดเป็นประวัติการณ์และหนี้ลดลง และธุรกิจ Gulfstream ช่วยเพิ่มการเติบโตนอกเหนือจากกลาโหม คำถามที่ควรศึกษาคือมาร์จิ้นเรือดำน้ำจะสูงขึ้นได้หรือไม่เมื่อการผลิตเร่งขึ้น และราคาที่ใกล้จุดสูงสุดในรอบ 52 สัปดาห์สะท้อนข่าวดีไปแล้วมากแค่ไหน ไม่ใช่คำแนะนำให้ซื้อหรือขาย",
+   "price": 378.31,
+   "mcap": 102228331351.79,
+   "note": "gd-shortlist-2026-12-23",
+   "credit": "Zyca"
   }
  ]
 }
