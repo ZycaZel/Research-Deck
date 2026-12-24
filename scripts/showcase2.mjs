@@ -94,6 +94,41 @@ function corrMatrix(list, a, b) {
   console.log(`Seasonality: ${Object.keys(out).length} stocks, early-vs-late month correlation ${r2(pearson(splitX, splitY))}.`);
 }
 
+// ---------- Stock DNA ----------
+// 12 traits per stock, each scaled 0 to 1 against the other desk stocks (null when we have no data):
+// trend, 1-year return, swing size, link to the market, nearness to the 1-year high, upside to fair value,
+// moat, clean books, leadership, insider buying, results-day shock, price against peers.
+async function dna(shockRows) {
+  let scores = {}, suite = {}, ins = {};
+  try { scores = JSON.parse(await readFile(`${dir}/scores.json`, 'utf8')).rows || {}; } catch {}
+  try { for (const r of JSON.parse(await readFile(`${dir}/suite.json`, 'utf8')).rows || []) suite[r.sym] = r; } catch {}
+  try { for (const b of JSON.parse(await readFile(`${dir}/insiders.json`, 'utf8')).buys || []) { const k = String(b.t).replace(/\./g, '-'); ins[k] = (ins[k] || 0) + (b.usd || 0); } } catch {}
+  let gal = null; try { gal = JSON.parse(await readFile(`${dir}/galaxy.json`, 'utf8')); } catch {}
+  const shock = new Map((shockRows || []).map((r) => [r.s, r.med]));
+  const sr = []; for (let i = ND - 251; i < ND; i++) sr.push(Math.log(spy.c[i] / spy.c[i - 1]));
+  const raw = {};
+  for (const s of syms) { const a = A[s]; if (!a[ND - 252]) continue; const r = []; for (let i = ND - 251; i < ND; i++) r.push(a[i] && a[i - 1] ? Math.log(a[i] / a[i - 1]) : 0);
+    const m = r.reduce((x, y) => x + y, 0) / r.length, sd = Math.sqrt(r.reduce((x, y) => x + (y - m) ** 2, 0) / r.length);
+    let cv = 0, vs = 0; const ms = sr.reduce((x, y) => x + y, 0) / sr.length; for (let i = 0; i < r.length; i++) { cv += (r[i] - m) * (sr[i] - ms); vs += (sr[i] - ms) ** 2; }
+    const hi = Math.max(...a.slice(ND - 252)), sc = scores[s] || {}, st = suite[s]?.state;
+    raw[s] = { trend: st ? { strong: 1, recovering: 0.7, fading: 0.4, weak: 0.1 }[st] : null, ret: a[ND - 1] / a[ND - 252] - 1, swing: sd * Math.sqrt(252), beta: cv / vs, high: a[ND - 1] / hi,
+      value: sc.dcf?.base > 0 && sc.price > 0 ? sc.dcf.base / sc.price - 1 : null, moat: sc.moat ?? null, clean: sc.flags != null ? 1 - sc.flags / 10 : null, lead: sc.lead ?? null,
+      ins: ins[s] || 0, shock: shock.get(s) ?? null, peers: sc.val ? { Cheap: 0.9, Fair: 0.55, Expensive: 0.2 }[sc.val] ?? null : null };
+  }
+  const keys = ['trend', 'ret', 'swing', 'beta', 'high', 'value', 'moat', 'clean', 'lead', 'ins', 'shock', 'peers'];
+  const pct = {}; for (const k of ['ret', 'swing', 'beta', 'high', 'value', 'shock']) { const v = Object.values(raw).map((x) => x[k]).filter((x) => x != null).sort((p, q) => p - q); pct[k] = (x) => (x == null ? null : v.filter((y) => y <= x).length / v.length); }
+  const out = {};
+  for (const [s, x] of Object.entries(raw)) {
+    const t = [x.trend, pct.ret(x.ret), pct.swing(x.swing), pct.beta(x.beta), pct.high(x.high), pct.value(x.value), x.moat != null ? x.moat / 5 : null, x.clean, x.lead != null ? x.lead / 5 : null, x.ins > 0 ? Math.min(1, Math.log10(x.ins / 1e4) / 4) : 0, pct.shock(x.shock), x.peers];
+    const gi = gal ? gal.syms.indexOf(s) : -1;
+    out[s] = { n: meta[s]?.name || '', sec: meta[s]?.sector || '', cl: gi >= 0 ? gal.cl[gi] : -1, t: t.map((v) => (v == null ? null : r2(Math.max(0, Math.min(1, v))))),
+      raw: [st2(x.trend), r4(x.ret), r4(x.swing), r2(x.beta), r4(x.high), x.value != null ? r4(x.value) : null, x.moat, x.clean != null ? r2(x.clean * 10) : null, x.lead, Math.round(x.ins), x.shock, x.peers] };
+  }
+  function st2(v) { return v; }
+  await writeFile(`${dir}/dna.json`, JSON.stringify({ asof: D[ND - 1], keys, stocks: out }));
+  console.log(`Stock DNA: ${Object.keys(out).length} stocks.`);
+}
+
 // ---------- Earnings shock meter ----------
 {
   let earn = null;
@@ -108,5 +143,7 @@ function corrMatrix(list, a, b) {
       const nx = scores[s]?.next; rows.push({ s, name: meta[s]?.name || '', med: r4(med), up: ev.filter((e) => e.m > 0).length, n: ev.length, ev, next: nx?.date && /result|earning/i.test(nx.title || '') ? nx.date : null }); }
     await writeFile(`${dir}/shock.json`, JSON.stringify({ asof: D[ND - 1], rows, test: { n: ftN, further: r2(ft / ftN), reversed: r2(rev / ftN) } }));
     console.log(`Earnings shock: ${rows.length} stocks; after a 3%+ first-day move, it went further by day 5 ${Math.round((ft / ftN) * 100)}% of the time and reversed ${Math.round((rev / ftN) * 100)}%.`);
+    await dna(rows);
   }
+  if (!earn) { let rows = []; try { rows = JSON.parse(await readFile(`${dir}/shock.json`, 'utf8')).rows; } catch {} await dna(rows); }
 }

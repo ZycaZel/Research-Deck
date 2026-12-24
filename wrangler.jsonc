@@ -5,7 +5,7 @@
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
   // Files are served directly; /api/* always goes to worker.js (sign-in, sync, journal, notifications).
-  "assets": { "directory": "./_site", "binding": "ASSETS", "not_found_handling": "404-page", "run_worker_first": ["/api/*"] },
+  "assets": { "directory": "./_site", "binding": "ASSETS", "not_found_handling": "404-page", "run_worker_first": ["/api/*", "/s/*"] },
   // Your private data (drawings, plans, journal, settings, notification subscriptions): one SQLite Durable Object.
   "durable_objects": { "bindings": [{ "name": "STORE", "class_name": "Store" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Store"] }],

@@ -49,10 +49,15 @@ jobs:
           node scripts/money.mjs data || echo "Follow the money failed."
           node scripts/xray.mjs data || echo "Filing X-ray failed."
           node scripts/promises.mjs data || echo "Said vs did failed."
-          if [ -n "$(git status --porcelain data/prices data/latest-prices.json data/signals.json data/suite.json data/rules.json data/insiders.json data/markets-now.json data/drivers.json data/patterns.json data/calendar.json data/desk.json data/rotation.json data/money.json data/xray.json data/promises.json)" ]; then
+          # Galaxy, crashes, mood, seasons, earnings shocks and Stock DNA from the fresh prices; then today's big
+          # movers (needs galaxy.json) and any new annual reports for "Who depends on whom".
+          node scripts/showcase2.mjs data || echo "Showcase data failed."
+          node scripts/why.mjs data || echo "Why did it move failed."
+          node scripts/chain.mjs data || echo "Who depends on whom failed."
+          if [ -n "$(git status --porcelain data/prices data/latest-prices.json data/signals.json data/suite.json data/rules.json data/insiders.json data/markets-now.json data/drivers.json data/patterns.json data/calendar.json data/desk.json data/rotation.json data/money.json data/xray.json data/promises.json data/galaxy.json data/crash.json data/mood.json data/season.json data/shock.json data/dna.json data/why.json data/chain.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/prices data/latest-prices.json data/signals.json data/suite.json data/desk.json data/rules.json data/insiders.json data/markets-now.json data/drivers.json data/patterns.json data/calendar.json data/rotation.json data/money.json data/xray.json data/promises.json
+            git add data/prices data/latest-prices.json data/signals.json data/suite.json data/desk.json data/rules.json data/insiders.json data/markets-now.json data/drivers.json data/patterns.json data/calendar.json data/rotation.json data/money.json data/xray.json data/promises.json data/galaxy.json data/crash.json data/mood.json data/season.json data/shock.json data/dna.json data/why.json data/chain.json
             git commit -m "Update prices $(date -u +%Y-%m-%d)"
             git pull --rebase --autostash origin main
             git push origin HEAD:main

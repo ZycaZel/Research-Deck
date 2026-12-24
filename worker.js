@@ -136,12 +136,30 @@ async function intraday(url, ctx) {
 
 const store = (env) => env.STORE.get(env.STORE.idFromName('main'));
 
+// Share links: /s/NVDA shows the stock's DNA card as the link preview (LINE, Facebook, X read these tags),
+// then sends people straight on to the stock's page in the app.
+const escH = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+async function shareStock(url, env) {
+  const raw = decodeURIComponent(url.pathname.slice(3)).replace(/\/+$/, '').toUpperCase(), sym = raw.replace(/\./g, '-');
+  if (!/^[A-Z0-9-]{1,12}$/.test(sym)) return Response.redirect(url.origin + '/', 302);
+  let t = null; try { const r = await env.ASSETS.fetch(new Request(url.origin + '/data/index.json')); if (r.ok) t = (await r.json()).tickers.find((x) => String(x.sym).replace(/\./g, '-') === sym); } catch {}
+  let img = url.origin + '/og/stocks/' + sym + '.jpg'; try { const r = await env.ASSETS.fetch(new Request(img, { method: 'HEAD' })); if (!r.ok) img = url.origin + '/og/home.jpg'; } catch { img = url.origin + '/og/home.jpg'; }
+  const show = sym.replace(/-BK$/, '.BK').replace(/^(\d{4})-T$/, '$1.T'), title = show + (t ? ' · ' + t.name : '') + ' | Research Desk', desc = (t && t.one) || 'Research, charts and honest tests for every stock on the desk.', dest = url.origin + '/#' + (t ? t.id || sym : sym);
+  const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escH(title)}</title>
+<meta name="description" content="${escH(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Research Desk"><meta property="og:title" content="${escH(title)}"><meta property="og:description" content="${escH(desc)}">
+<meta property="og:url" content="${escH(url.origin + '/s/' + show)}"><meta property="og:image" content="${escH(img)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${escH(title)}"><meta name="twitter:description" content="${escH(desc)}"><meta name="twitter:image" content="${escH(img)}">
+<meta http-equiv="refresh" content="0;url=${escH(dest)}"></head><body style="background:#0b0c0f;color:#ece8df;font-family:sans-serif"><p><a style="color:#f2b23a" href="${escH(dest)}">Open ${escH(show)} on Research Desk</a></p><script>location.replace(${JSON.stringify(dest)})</script></body></html>`;
+  return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname === '/api/live') return live(url, ctx);
     if (url.pathname === '/api/quotes') return quotes(url, ctx);
     if (url.pathname === '/api/intraday') return intraday(url, ctx);
+    if (url.pathname.startsWith('/s/')) return shareStock(url, env);
     if (url.pathname.startsWith('/api/')) {
       if (!env.STORE) return json({ error: 'Storage is not set up on this copy of the site.' }, 501);
       return store(env).fetch(request);

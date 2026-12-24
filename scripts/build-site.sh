@@ -5,7 +5,7 @@
 set -euo pipefail
 rm -rf _site
 mkdir -p _site
-cp -r index.html lib data reports icons manifest.webmanifest sw.js _site/
+cp -r index.html lib data reports icons og manifest.webmanifest sw.js _site/
 # give each deploy a fresh offline cache
 sed -i "s/__BUILD__/$(date -u +%Y%m%d%H%M%S)/" _site/sw.js
 node scripts/split-library.mjs _site/data
@@ -14,6 +14,8 @@ node scripts/split-library.mjs _site/data
 sed -i 's#<head>#<head><meta name="static-host" content="1">#' _site/index.html
 # visitor counter on every report page (the app loads it from index.html)
 for f in _site/reports/*.html; do sed -i 's#</body>#<script src="../lib/hit.js" defer></script></body>#' "$f"; done
+# link-preview tags (pictures from scripts/og-cards.cjs)
+node scripts/og-meta.mjs _site || echo "Link previews failed."
 rm -f _site/data/library.json
 if [ "${SKIP_PRICES:-}" != "1" ]; then
   node scripts/fetch-prices.mjs _site/data/prices || echo "Price refresh failed; keeping saved prices."
