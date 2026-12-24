@@ -23,6 +23,7 @@ node scripts/latest-prices.mjs _site/data
 node scripts/suite-signals.mjs _site/data || echo "Trend suite signals failed; keeping the saved file."
 node scripts/desk-signals.mjs _site/data || echo "Desk scan signals failed; keeping the saved file."
 node scripts/twins.mjs _site/data || echo "Chart twins failed."
+node scripts/showcase2.mjs _site/data || echo "Showcase data (galaxy, crashes, mood, seasons, earnings shocks) failed; keeping the saved files."
 node scripts/rules.mjs _site/data || echo "Rule scoreboard failed; keeping the saved file."
 node scripts/patterns.mjs _site/data || echo "Pattern checker failed; keeping the saved file."
 node scripts/insiders.mjs _site/data || echo "Insider data failed; keeping the saved file."
