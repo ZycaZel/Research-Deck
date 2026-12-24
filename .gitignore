@@ -5,3 +5,7 @@ node_modules/
 _site/
 .wrangler/
 .dev.vars
+
+# Chart twins files are rebuilt from prices on every deploy
+data/twins/
+data/twins.json

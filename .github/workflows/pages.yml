@@ -43,10 +43,16 @@ jobs:
           node scripts/patterns.mjs data || echo "Pattern checker failed."
           node scripts/insiders.mjs data || echo "Insider data failed."
           node scripts/calendar.mjs data || echo "Calendar failed."
-          if [ -n "$(git status --porcelain data/prices data/latest-prices.json data/signals.json data/suite.json data/rules.json data/insiders.json data/markets-now.json data/drivers.json data/patterns.json data/calendar.json)" ]; then
+          # Showcase pages: Rotation radar (weekly fund strength), Follow the money (13F), Filing X-ray (10-Q/10-K
+          # word changes) and Said vs did (revenue promises). The SEC ones only download filings they have not seen.
+          node scripts/rotation.mjs data || echo "Rotation radar failed."
+          node scripts/money.mjs data || echo "Follow the money failed."
+          node scripts/xray.mjs data || echo "Filing X-ray failed."
+          node scripts/promises.mjs data || echo "Said vs did failed."
+          if [ -n "$(git status --porcelain data/prices data/latest-prices.json data/signals.json data/suite.json data/rules.json data/insiders.json data/markets-now.json data/drivers.json data/patterns.json data/calendar.json data/desk.json data/rotation.json data/money.json data/xray.json data/promises.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/prices data/latest-prices.json data/signals.json data/suite.json data/desk.json data/rules.json data/insiders.json data/markets-now.json data/drivers.json data/patterns.json data/calendar.json
+            git add data/prices data/latest-prices.json data/signals.json data/suite.json data/desk.json data/rules.json data/insiders.json data/markets-now.json data/drivers.json data/patterns.json data/calendar.json data/rotation.json data/money.json data/xray.json data/promises.json
             git commit -m "Update prices $(date -u +%Y-%m-%d)"
             git pull --rebase --autostash origin main
             git push origin HEAD:main
