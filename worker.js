@@ -136,6 +136,52 @@ async function intraday(url, ctx) {
 
 const store = (env) => env.STORE.get(env.STORE.idFromName('main'));
 
+// Smart money radar (reports/flows.html): where money is moving between sectors today, estimated from
+// 5-minute prices and volume of sector and theme funds. Nothing here is real order data: "flow" is price x volume
+// on up bars minus down bars, and "relative volume" compares today's volume so far with the same point of the
+// previous four sessions.
+export const FLOW_U = [['XLK', 'Technology'], ['XLF', 'Financials'], ['XLE', 'Energy'], ['XLV', 'Health care'], ['XLI', 'Industrials'], ['XLY', 'Consumer discretionary'], ['XLP', 'Consumer staples'], ['XLU', 'Utilities'], ['XLB', 'Materials'], ['XLRE', 'Real estate'], ['XLC', 'Communication'], ['SMH', 'Semiconductors'], ['IGV', 'Software'], ['XBI', 'Biotech'], ['KRE', 'Regional banks'], ['IWM', 'Small caps'], ['GLD', 'Gold'], ['TLT', 'Long bonds']];
+const nyDay = (t) => new Date(t * 1000).toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+async function chart5(sym) {
+  try { const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${sym}?range=5d&interval=5m`, { headers: { 'user-agent': 'Mozilla/5.0' } }); if (!r.ok) return null; const res = (await r.json())?.chart?.result?.[0]; if (!res?.timestamp) return null;
+    const q = res.indicators.quote[0], bars = res.timestamp.map((t, k) => [t, q.open[k], q.high[k], q.low[k], q.close[k], q.volume[k] || 0]).filter((b) => b[4] != null && b[1] != null);
+    const days = new Map(); for (const b of bars) { const d = nyDay(b[0]); if (!days.has(d)) days.set(d, []); days.get(d).push(b); }
+    return { days: [...days.entries()], meta: res.meta };
+  } catch { return null; }
+}
+export async function computeFlows() {
+  const all = await Promise.all([['SPY', 'S&P 500'], ...FLOW_U].map(async ([s, n]) => [s, n, await chart5(s)]));
+  const spy = all[0][2]; if (!spy || spy.days.length < 2) return { ok: false, error: 'Price service did not answer.' };
+  const per = spy.meta?.currentTradingPeriod?.regular, now = Date.now() / 1000, open = !!(per && now >= per.start && now < per.end);
+  const [date, sb] = spy.days[spy.days.length - 1], sPrev = spy.days[spy.days.length - 2][1].slice(-1)[0][4], sNow = sb[sb.length - 1][4], spyChg = sNow / sPrev - 1;
+  const sT = sb.map((b) => b[0]), sC = sb.map((b) => b[4]);
+  const sByT = { get: (t) => { let lo = 0, hi = sT.length - 1, r = -1; while (lo <= hi) { const m = (lo + hi) >> 1; if (sT[m] <= t) { r = m; lo = m + 1; } else hi = m - 1; } return r >= 0 ? sC[r] : null; } };
+  const rows = [];
+  for (const [s, name, c] of all.slice(1)) {
+    if (!c || c.days.length < 2) continue; const di = c.days.findIndex(([d]) => d === date); if (di < 1) continue;
+    const bars = c.days[di][1], prev = c.days[di - 1][1].slice(-1)[0][4], last = bars[bars.length - 1][4], k = bars.length, chg = last / prev - 1;
+    const cum = (bb, n) => bb.slice(0, n).reduce((a, b) => a + b[5], 0), past = c.days.slice(0, di).map(([, bb]) => bb).filter((bb) => bb.length >= k).slice(-4);
+    const base = past.length ? past.reduce((a, bb) => a + cum(bb, k), 0) / past.length : 0, rvol = base > 0 ? cum(bars, k) / base : null;
+    let flow = 0; for (let i = 0; i < k; i++) { const pc = i ? bars[i - 1][4] : prev, tp = (bars[i][2] + bars[i][3] + bars[i][4]) / 3; flow += Math.sign(bars[i][4] - pc) * tp * bars[i][5]; }
+    const j = Math.max(0, k - 7), sj = sByT.get(bars[j][0]), sl = sByT.get(bars[k - 1][0]);
+    const rel30 = sj && sl ? (last / bars[j][4] - 1) - (sl / sj - 1) : null;
+    const path = bars.filter((_, i) => i % 3 === 0 || i === k - 1).map((b) => { const sp = sByT.get(b[0]); return sp ? Math.round(((b[4] / prev - 1) - (sp / sPrev - 1)) * 1e4) / 1e4 : null; });
+    const rel = chg - spyChg, state = rel >= 0.004 && rvol >= 1.3 && flow > 0 ? 'in' : rel <= -0.004 && rvol >= 1.3 && flow < 0 ? 'out' : 'flat';
+    rows.push({ s, name, chg: +chg.toFixed(4), rel: +rel.toFixed(4), rvol: rvol != null ? +rvol.toFixed(2) : null, flow: Math.round(flow), rel30: rel30 != null ? +rel30.toFixed(4) : null, state, path });
+  }
+  const score = (r) => Math.abs(r.rel) * (r.rvol || 1);
+  const to = rows.filter((r) => r.state === 'in').sort((a, b) => score(b) - score(a)), from = rows.filter((r) => r.state === 'out').sort((a, b) => score(b) - score(a));
+  return { ok: true, at: Date.now(), date, open, bars: sb.length, spy: { chg: +spyChg.toFixed(4) }, rows, to: to.map((r) => r.s), from: from.map((r) => r.s) };
+}
+async function flows(env, ctx) {
+  const key = new Request('https://flows.cache/v1'), cache = caches.default, hit = await cache.match(key); if (hit) return hit;
+  const out = await computeFlows();
+  if (env.STORE) { try { out.events = await store(env).flowEvents(); } catch { out.events = []; } }
+  const resp = new Response(JSON.stringify(out), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=60' } });
+  if (out.ok) ctx.waitUntil(cache.put(key, resp.clone()));
+  return resp;
+}
+
 // Share links: /s/NVDA shows the stock's DNA card as the link preview (LINE, Facebook, X read these tags),
 // then sends people straight on to the stock's page in the app.
 const escH = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
@@ -159,6 +205,7 @@ export default {
     if (url.pathname === '/api/live') return live(url, ctx);
     if (url.pathname === '/api/quotes') return quotes(url, ctx);
     if (url.pathname === '/api/intraday') return intraday(url, ctx);
+    if (url.pathname === '/api/flows') return flows(env, ctx);
     if (url.pathname.startsWith('/s/')) return shareStock(url, env);
     if (url.pathname.startsWith('/api/')) {
       if (!env.STORE) return json({ error: 'Storage is not set up on this copy of the site.' }, 501);
@@ -175,6 +222,7 @@ export default {
     if (event.cron === '45 21 * * MON-FRI' && env.STORE) ctx.waitUntil(store(env).earningsAlerts().then((r) => console.log('earnings: ' + JSON.stringify(r))).catch((e) => console.log('earnings failed: ' + e.message)));
     if (event.cron === BRIEF_CRON && env.STORE) ctx.waitUntil(store(env).signalAlerts().catch((e) => console.log('signals failed: ' + e.message)).then(() => store(env).morningBrief()).then((r) => console.log('brief: ' + JSON.stringify(r).slice(0, 300))).catch((e) => console.log('brief failed: ' + e.message)));
     if (event.cron === ALERT_CRON && env.STORE) ctx.waitUntil(store(env).checkAlerts().then((r) => console.log('alerts: ' + JSON.stringify(r))).catch((e) => console.log('alerts failed: ' + e.message)));
+    if (event.cron === ALERT_CRON && env.STORE) ctx.waitUntil(store(env).rotationAlerts().then((r) => console.log('rotation: ' + JSON.stringify(r))).catch((e) => console.log('rotation failed: ' + e.message)));
   },
 };
 
@@ -218,7 +266,7 @@ export class Store extends DurableObject {
   }
   get(k, d = null) { const r = this.sql.exec('SELECT v FROM kv WHERE k=?', k).toArray()[0]; return r ? JSON.parse(r.v) : d; }
   put(k, v) { this.sql.exec('INSERT INTO kv (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', k, JSON.stringify(v)); }
-  settings() { const s = { discord: '', account: null, movePct: 5, ...this.get('settings', {}) }; s.push = { drawings: true, plans: true, breakouts: true, moves: true, fair: true, brief: true, signals: true, zones: true, earnings: true, insiders: true, fear: true, god: true, ...(s.push || {}) }; return s; }
+  settings() { const s = { discord: '', account: null, movePct: 5, ...this.get('settings', {}) }; s.push = { drawings: true, plans: true, breakouts: true, moves: true, fair: true, brief: true, signals: true, zones: true, earnings: true, insiders: true, fear: true, god: true, rotation: true, ...(s.push || {}) }; return s; }
 
   async vapid() {
     let v = this.get('vapid');
@@ -522,6 +570,22 @@ export class Store extends DurableObject {
   async asset(path) { try { const r = await this.env.ASSETS.fetch('https://assets.local/' + path); return r.ok ? await r.json() : null; } catch { return null; } }
 
   // Checks every drawing with an alert, every price plan, big daily moves, fair-value levels and today's ZycaScan breakouts.
+  // Sector rotation alerts (kind "rotation"): during the US session, once at least 45 minutes have traded, when one
+  // fund group is clearly taking money (beating the S&P 500 on heavy volume) while another is losing it.
+  // At most one alert per pair a day and three a day in all. Events are kept for the Smart money radar page.
+  async rotationAlerts() {
+    const f = await computeFlows(); if (!f.ok || !f.open || f.bars < 9 || !f.to.length || !f.from.length) return { sent: 0, why: f.ok ? 'no rotation' : f.error };
+    const ev = this.get('flowEvents', { date: '', list: [] }); if (ev.date !== f.date) { ev.date = f.date; ev.list = []; }
+    const R = Object.fromEntries(f.rows.map((r) => [r.s, r])), a = R[f.from[0]], b = R[f.to[0]], key = a.s + '>' + b.s;
+    if (ev.list.some((e) => e.key === key) || ev.list.length >= 3) return { sent: 0, why: 'already sent' };
+    const pc = (x) => (x >= 0 ? '+' : '−') + Math.abs(x * 100).toFixed(1) + '%';
+    const e = { key, at: Date.now(), from: a.s, to: b.s, fromName: a.name, toName: b.name, fromRel: a.rel, toRel: b.rel, fromRv: a.rvol, toRv: b.rvol };
+    ev.list.push(e); this.put('flowEvents', ev);
+    const r = await this.notify([{ kind: 'rotation', title: `Money rotating: ${a.name} → ${b.name}`, body: `${b.s} ${pc(b.rel)} vs the S&P 500 on ${b.rvol}x usual volume; ${a.s} ${pc(a.rel)} on ${a.rvol}x. Estimated from prices and volume.`, url: '/reports/flows.html', tag: 'rotation-' + key }]);
+    return { sent: r.sent, event: e };
+  }
+  async flowEvents() { const ev = this.get('flowEvents', { date: '', list: [] }); return ev.list.map((e) => ({ ...e, date: ev.date })); }
+
   async checkAlerts(opt = {}) {
     const now = Date.now(), state = this.get('alertState', {}), events = [];
     const drawings = this.sql.exec('SELECT * FROM drawings').toArray().map((r) => ({ sym: r.sym, list: JSON.parse(r.data).filter((d) => d.alert && ['trend', 'ray', 'hline', 'rect'].includes(d.type)) })).filter((x) => x.list.length);
