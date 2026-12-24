@@ -1,105 +1,116 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "session": "close",
- "asof": "2026-12-23T21:51Z",
+ "asof": "2026-12-24T21:51Z",
  "mood": "up",
- "headline": "Tech rebounds and the Dow closes back above 50,000, shrugging off a slightly hot inflation report",
- "headlineTh": "หุ้นเทคฟื้นตัว และ Dow ปิดเหนือ 50,000 อีกครั้ง แม้รายงานเงินเฟ้อจะร้อนกว่าคาดเล็กน้อย",
+ "headline": "A thin Christmas Eve half-day ends higher as the US and China extend their trade truce",
+ "headlineTh": "ตลาดครึ่งวันช่วงคริสต์มาสอีฟที่ซื้อขายเบาบางปิดบวก หลังสหรัฐฯ และจีนขยายข้อตกลงพักรบทางการค้า",
  "points": [
   {
-   "t": "The S&P 500 rose about 0.8% to 7,378, the Nasdaq about 1.1% and the Dow about 0.6% to 50,106, its first close above 50,000 since Dec 9.",
-   "tTh": "S&P 500 ขึ้นราว 0.8% เป็น 7,378 Nasdaq ขึ้นราว 1.1% และ Dow ขึ้นราว 0.6% เป็น 50,106 ปิดเหนือ 50,000 ครั้งแรกนับตั้งแต่ 9 ธ.ค."
+   "t": "The S&P 500 rose about 0.7% to 7,431, its highest close since Nov. 13; the Nasdaq gained about 0.6% and the Dow about 0.9% to 50,539. Trading stopped at 1 p.m. New York time.",
+   "tTh": "S&P 500 ขึ้นราว 0.7% เป็น 7,431 ปิดสูงสุดนับตั้งแต่ 13 พ.ย. Nasdaq ขึ้นราว 0.6% และ Dow ขึ้นราว 0.9% เป็น 50,539 การซื้อขายหยุดเวลา 13.00 น. ตามเวลานิวยอร์ก"
   },
   {
-   "t": "Chip stocks won back part of Tuesday's export-curb losses: Nvidia rose about 4.4%, Broadcom about 2.7% and AMD about 2.5%; Anthropic (ANT) jumped about 11%.",
-   "tTh": "หุ้นชิปฟื้นคืนบางส่วนจากการร่วงเมื่อวันอังคารจากมาตรการคุมการส่งออก Nvidia ขึ้นราว 4.4% Broadcom ราว 2.7% และ AMD ราว 2.5% ส่วน Anthropic (ANT) พุ่งราว 11%"
+   "t": "The main lift came from the US and China agreeing to extend their trade truce by six months, plus gains in the biggest tech companies.",
+   "tTh": "แรงหนุนหลักมาจากสหรัฐฯ และจีนตกลงขยายข้อตกลงพักรบทางการค้าออกไปอีกหกเดือน บวกกับหุ้นเทคโนโลยีรายใหญ่ที่ปรับขึ้น"
   },
   {
-   "t": "Morning data showed core PCE inflation at 3.4% from a year earlier, a touch above most forecasts; futures dipped before the open, but stocks rose through the day.",
-   "tTh": "ข้อมูลช่วงเช้าแสดงเงินเฟ้อ PCE พื้นฐานที่ 3.4% จากปีก่อน สูงกว่าคาดการณ์ส่วนใหญ่เล็กน้อย ฟิวเจอร์สอ่อนตัวก่อนตลาดเปิด แต่หุ้นปรับขึ้นตลอดวัน"
+   "t": "Volume was very light, about 10.4 billion shares against a 20-day average of about 18.6 billion, so the moves carry less weight than on a normal day. For the week the S&P 500 rose about 1.8% and the Dow about 2%.",
+   "tTh": "วอลุ่มเบามาก ราว 10.4 พันล้านหุ้น เทียบค่าเฉลี่ย 20 วันราว 18.6 พันล้านหุ้น การเคลื่อนไหวจึงมีน้ำหนักน้อยกว่าวันปกติ ทั้งสัปดาห์ S&P 500 ขึ้นราว 1.8% และ Dow ราว 2%"
   },
   {
-   "t": "Oil fell about 3.7% to about $81 a barrel, lifting airline shares; the VIX fear gauge dropped to about 15.7 and the 10-year yield stayed near 5.0%.",
-   "tTh": "น้ำมันลดลงราว 3.7% เหลือราว $81 ต่อบาร์เรล หนุนหุ้นสายการบิน ดัชนีความกลัว VIX ลดลงเหลือราว 15.7 และผลตอบแทนพันธบัตร 10 ปีทรงตัวใกล้ 5.0%"
+   "t": "The VIX fear gauge eased to about 14.8, the 10-year Treasury yield stayed near 5.0%, oil held near $81 a barrel and gold rose about 0.8% to about $3,647.",
+   "tTh": "ดัชนีความกลัว VIX ลดลงเหลือราว 14.8 ผลตอบแทนพันธบัตร 10 ปีทรงตัวใกล้ 5.0% น้ำมันทรงตัวใกล้ $81 ต่อบาร์เรล และทองคำขึ้นราว 0.8% เป็นราว $3,647"
+  },
+  {
+   "t": "Among Research Deck stocks, FibroBiologics (+45%), Agility Robotics (+22%), Ondas (+9%), X-Energy (+9%) and IREN (+8%) led, while WhiteFiber (−11%), Sky Quarry (−10%) and T1 Energy (−5%) fell (our price data).",
+   "tTh": "ในหุ้นของ Research Deck หุ้นที่นำคือ FibroBiologics (+45%) Agility Robotics (+22%) Ondas (+9%) X-Energy (+9%) และ IREN (+8%) ส่วน WhiteFiber (−11%) Sky Quarry (−10%) และ T1 Energy (−5%) ปรับลง (จากข้อมูลราคาของเรา)"
   }
  ],
- "watch": "Thin holiday trading this week, whether the chip rebound holds, and how the hotter inflation reading feeds into expectations of a Fed hike in January.",
- "watchTh": "การซื้อขายเบาบางช่วงวันหยุดสัปดาห์นี้ การฟื้นตัวของหุ้นชิปจะยืนได้หรือไม่ และเงินเฟ้อที่ร้อนขึ้นจะส่งผลต่อความคาดหวังการขึ้นดอกเบี้ยของเฟดในเดือนมกราคมอย่างไร",
+ "watch": "US markets are closed on Friday, Dec. 25, and reopen on Monday, Dec. 28, with the rest of the year's thin holiday trading.",
+ "watchTh": "ตลาดสหรัฐฯ ปิดวันศุกร์ที่ 25 ธ.ค. และเปิดอีกครั้งวันจันทร์ที่ 28 ธ.ค. โดยช่วงที่เหลือของปีจะเป็นการซื้อขายช่วงวันหยุดที่เบาบาง",
  "sources": [
   [
-   "Stocks close higher: Nvidia bounces 4.4% and the Dow is back above 50,000 (The Company Chronicle, AP-based)",
-   "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains (The Spokesman-Review, Reuters), Dec 24, 2026",
+   "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
   ],
   [
-   "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges (Yahoo Finance)",
-   "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+   "S&P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve (MLQ.ai), Dec 24, 2026",
+   "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
   ],
   [
-   "Stock market news for Dec. 23, 2026 (CNBC)",
-   "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+   "New York stocks end higher on Christmas Eve; three major indexes post weekly gains (Bloomingbit), Dec 24, 2026",
+   "https://en.bloomingbit.io/feed/news/127311"
   ],
   [
-   "Personal Income and Outlays, November 2026 (BEA)",
-   "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   "Yahoo Finance index, yield, oil and gold closes, Dec 24, 2026",
+   "https://finance.yahoo.com/quote/%5EGSPC/"
   ]
  ],
  "moves": [
   {
    "id": "SPY",
    "name": "S&P 500",
-   "last": 7378.44,
-   "chg": 0.00825
+   "last": 7430.93,
+   "chg": 0.00711
   },
   {
    "id": "QQQ",
    "name": "Nasdaq",
-   "last": 25028.96,
-   "chg": 0.01144
+   "last": 25187.15,
+   "chg": 0.00632
   },
   {
    "id": "YM-F",
    "name": "Dow",
-   "last": 50106.46,
-   "chg": 0.00653
+   "last": 50539.15,
+   "chg": 0.00864
   },
   {
    "id": "RTY-F",
    "name": "Russell 2000",
-   "last": 2688.78,
-   "chg": 0.00445
+   "last": 2701.4,
+   "chg": 0.00469
   },
   {
    "id": "VIX",
    "name": "VIX",
-   "last": 15.68,
-   "chg": -0.09625
+   "last": 14.82,
+   "chg": -0.05485
   },
   {
    "id": "TNX",
    "name": "10Y yield",
    "last": 5.028,
-   "chg": 0.00339
+   "chg": 0
   },
   {
    "id": "CL-F",
    "name": "Crude oil",
-   "last": 81.23,
-   "chg": -0.03687
+   "last": 80.93,
+   "chg": -0.00443
   },
   {
    "id": "GC-F",
    "name": "Gold",
-   "last": 3638.5,
-   "chg": 0.00865
+   "last": 3646.7,
+   "chg": 0.00777
   },
   {
    "id": "BTC-USD",
    "name": "Bitcoin",
-   "last": 46916.87,
-   "chg": -0.02203
+   "last": 48468.71,
+   "chg": 0.03124
   }
  ],
  "past": [
+  {
+   "date": "2026-12-23",
+   "session": "close",
+   "mood": "up",
+   "headline": "Tech rebounds and the Dow closes back above 50,000, shrugging off a slightly hot inflation report",
+   "headlineTh": "หุ้นเทคฟื้นตัว และ Dow ปิดเหนือ 50,000 อีกครั้ง แม้รายงานเงินเฟ้อจะร้อนกว่าคาดเล็กน้อย"
+  },
   {
    "date": "2026-12-22",
    "session": "close",
