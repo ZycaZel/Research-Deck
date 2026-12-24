@@ -1689,6 +1689,35 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "ETN",
+   "sym": "ETN",
+   "name": "Eaton Corporation plc",
+   "sector": "Electrical equipment for data centers, grids and aircraft",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Global power-management company (switchgear, transformers, UPS, cooling for data centers, utility gear and aircraft systems); Q3 2026 sales rose 28% with record orders and backlog, but the stock is about 27% below its August high on AI-spending worries.",
+   "bull": [
+    "Data center orders and backlog",
+    "Grid and utility spending",
+    "Mobility separation (about $1.1 billion of cash expected) and debt paydown"
+   ],
+   "bear": [
+    "A slowdown in AI data center spending",
+    "Higher debt after acquisitions",
+    "A high valuation that falls when growth expectations cool, as in late 2026",
+    "Execution while expanding factory capacity"
+   ],
+   "watch": [
+    "Q4 2026 results and 2027 guidance (around Feb 2, 2027)",
+    "Data center orders and backlog",
+    "Closing of the Mobility combination with Dana (expected Q1 2027)"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-24"
+  },
+  {
    "id": "ETR",
    "sym": "ETR",
    "name": "Entergy Corporation",
@@ -4646,6 +4675,22 @@
    "updated": "2026-12-21"
   },
   {
+   "id": "TMC",
+   "sym": "TMC",
+   "name": "TMC the metals company Inc.",
+   "sector": "Deep-sea critical minerals",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Developer of deep-sea polymetallic nodules (nickel, copper, cobalt, manganese) in the Pacific's Clarion-Clipperton Zone; seeking the first US commercial recovery permit from NOAA, with no revenue yet.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-24"
+  },
+  {
    "id": "TOP-BK",
    "sym": "TOP.BK",
    "name": "Thai Oil PCL",
@@ -5262,22 +5307,6 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
-  },
-  {
-   "id": "TMC",
-   "sym": "TMC",
-   "name": "TMC the metals company Inc.",
-   "sector": "Deep-sea critical minerals",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Developer of deep-sea polymetallic nodules (nickel, copper, cobalt, manganese) in the Pacific's Clarion-Clipperton Zone; seeking the first US commercial recovery permit from NOAA, with no revenue yet.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-24"
   }
  ],
  "notes": [
@@ -40380,6 +40409,229 @@
     }
    ],
    "updated": "2026-12-24"
+  },
+  {
+   "id": "etn-research-2026-12",
+   "title": "Eaton Corporation plc (ETN): beginner research report",
+   "date": "2026-12-24",
+   "author": "Claude, equity research (watchlist addition)",
+   "source": "",
+   "summary": "Global power-management company (switchgear, transformers, UPS, cooling for data centers, utility gear and aircraft systems); Q3 2026 sales rose 28% with record orders and backlog, but the stock is about 27% below its August high on AI-spending worries.",
+   "body": "Educational research written for beginners. It is not a recommendation to buy or sell.\n## At a glance (facts)\n- Price $335.89 on 2026-12-23; 52-week range $301.43 to $478.00\n- Change over 1 year +4%; since Dec 31, 2025 +5%\n- Market value $130.49 billion; enterprise value $150.60 billion (market value plus debt minus cash)\n- Revenue, last 4 quarters to 2026-09-30: $31.98 billion; latest quarter $8.95 billion\n- Margins, last 4 quarters: gross 35%, operating 17%; net income $3.90 billion; free cash flow $3.79 billion\n- Cash and short-term investments $818 million; total debt $20.92 billion (latest balance sheet 2026-09-30)\nMarket data from Yahoo Finance, retrieved Dec 14, 2026. Market value uses the latest reported share count.\n## Business model\nEaton makes the equipment that moves and protects electricity: switchgear, circuit breakers, transformers, uninterruptible power supplies, power distribution and, since buying Boyd Thermal, liquid cooling for data centers. It sells to data centers, utilities, factories, commercial buildings and homes. Its Aerospace segment makes fuel, hydraulic and power systems for aircraft. It is spinning its vehicle (Mobility) business off into a combination with Dana, expected to close in early 2027.\n## Revenue streams\n- Electrical Americas (about half of sales): data centers, utilities, buildings and industry\n- Electrical Global: the same markets outside the Americas, plus Boyd Thermal liquid cooling\n- Aerospace: aircraft fuel, hydraulic and electrical systems and aftermarket parts\n- Mobility (vehicle parts), to be combined with Dana in early 2027\n## Industry trends\n- AI data centers need far more power equipment and cooling\n- Utilities and factories are upgrading and expanding the grid\n- Aircraft production and defense spending are rising\n## Competitors\nCompetes with Schneider Electric, ABB, Siemens, Vertiv, Hubbell and GE Vernova; large installed base and long customer relationships in data centers and utilities.\n## Financial performance (reported facts)\n- Q3 2026: record sales of $8.9 billion, up 28% (19% organic); record segment margin of 25.3% [1]\n- Rolling 12-month organic orders up 39% in Electrical Americas, 51% in Electrical Global and 20% in Aerospace [1]\n- Backlog up 46% in Electrical and 33% in Aerospace from a year earlier [1]\n- 2026 guidance raised: organic growth 13% to 15%, adjusted EPS $13.70 to $13.80 [1]\n- Citadel Advisors raised its Eaton shares from about 167,000 at Jun 30 to about 983,000 at Sep 30, 2026, per its 13F filings [3]\n## Valuation\n- Price to sales 4.1x; enterprise value to sales 4.7x\n- Price to earnings 33.5x\n- Price to free cash flow 34.4x\n**Analyst view (interpretation):** At $335.89 (Dec 23) and about 390 million diluted shares, Eaton is worth about $131 billion, about 24 times the midpoint of 2026 adjusted EPS guidance. Debt rose to about $20 billion after the Boyd Thermal and Ultra PCS deals, against about $0.8 billion of cash.\n## Growth drivers\n- Data center orders and backlog\n- Grid and utility spending\n- Mobility separation (about $1.1 billion of cash expected) and debt paydown\n## Risks\n- A slowdown in AI data center spending\n- Higher debt after acquisitions\n- A high valuation that falls when growth expectations cool, as in late 2026\n- Execution while expanding factory capacity\n## Bull, base and bear cases (assumptions, not forecasts)\n- **Bull:** Data center and grid demand keeps orders growing, margins keep rising past 25%, the Dana deal closes on time and debt falls, and the stock regains its premium.\n- **Base:** Organic growth stays in the low teens, adjusted EPS grows mid-teens, and the stock tracks earnings.\n- **Bear:** Hyperscalers cut AI spending, orders slow, and the valuation shrinks further toward industrial peers.\n## Research summary\nA high-quality electrical equipment maker riding data center, grid and aerospace demand, with record orders and margins. The stock has fallen about 27% from its high on worries about AI spending, not on its own results; debt and AI-capex risk are the main things to weigh.\n## What to watch\n- Q4 2026 results and 2027 guidance (around Feb 2, 2027)\n- Data center orders and backlog\n- Closing of the Mobility combination with Dana (expected Q1 2027)\n## Facts vs. assumptions\nFacts: the numbers under At a glance, Financial performance and Valuation, each from Yahoo Finance data or the dated sources below. Assumptions: the analyst view, the bull, base and bear cases, and any calculation marked as one. Company targets (guidance) are management statements, not facts about the future.\n## Sources\n- [1] Eaton reports record third quarter 2026 results (SEC 8-K, Exhibit 99), 2026-11-03: https://www.sec.gov/Archives/edgar/data/1551182/000155118226000037/etn09302026exhibit99.htm\n- [2] Eaton advances 2030 growth strategy with announcement to combine Mobility Group with Dana (SEC 8-K, Exhibit 99.1), 2026-06-11: https://www.sec.gov/Archives/edgar/data/1551182/000095014226001733/eh260792115_ex9901.htm\n- [3] Citadel Advisors Form 13F for Q3 2026 (SEC), 2026-11-16: https://www.sec.gov/Archives/edgar/data/1423053/000110465926128228/0001104659-26-128228-index.htm\n- [4] Did Eaton stock fall alone or with its group? (Trefis), 2026-11-25: https://www.trefis.com/stock/etn/articles/629006/did-eaton-stock-fall-alone-or-with-its-group/2026-11-25\n- Market data: Yahoo Finance chart and fundamentals data, retrieved 2026-12-14",
+   "tickers": [
+    "ETN"
+   ],
+   "sectors": [
+    "Electrical equipment for data centers, grids and aircraft"
+   ],
+   "takes": [
+    {
+     "sym": "ETN",
+     "t": "A high-quality electrical equipment maker riding data center, grid and aerospace demand, with record orders and margins. The stock has fallen about 27% from its high on worries about AI spending, not on its own results; debt and AI-capex risk are the main things to weigh."
+    }
+   ],
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "etn-earnings-call-latest",
+   "title": "Eaton Corporation plc (ETN): latest earnings call review",
+   "date": "2026-12-14",
+   "author": "Claude, earnings call review",
+   "source": "",
+   "summary": "Record sales of $8.9 billion, up 28%, with 19% organic growth above the high end of guidance [1]",
+   "body": "Educational review of the latest earnings call. It is not a recommendation to buy or sell.\n## Call at a glance\n- Call / report: Q3 2026 (quarter to Sep 30, 2026), reported Nov 3, 2026\n- Guidance direction: n/a\n## 5 biggest takeaways\n- 1. Record sales of $8.9 billion, up 28%, with 19% organic growth above the high end of guidance [1]\n- 2. Record segment margin of 25.3%; Electrical Americas margin up 230 basis points from the prior quarter to 29.8% [1]\n- 3. Rolling orders up 39% (Electrical Americas), 51% (Electrical Global) and 20% (Aerospace) [1]\n- 4. 2026 organic growth guidance raised to 13% to 15%; adjusted EPS $13.70 to $13.80 [1]\n- 5. Agreed to buy COL Group to add European medium-voltage capacity for data centers and utilities [1]\n## Revenue\nOrganic growth 19%, acquisitions 8% (Boyd Thermal, Ultra PCS), currency 1% [1].\n## Margins\nSegment margin 25.3%, up 30 basis points from a year earlier [1].\n## Guidance\n2026: organic growth 13% to 15%, segment margin 24.1% to 24.5%, adjusted EPS $13.70 to $13.80; Q4: adjusted EPS $4.05 to $4.15 [1].\n## Management tone (interpretation)\nConfident; focused on adding capacity to meet demand (interpretation).\n## Analyst concerns\nManagement called data centers, distributed IT and commercial aerospace its strongest markets [1][4].\n## Positive surprises\n- Growth and margins above guidance\n- Record orders and backlog\n- Guidance raised\n## Negative surprises\n- Debt about $20 billion after deals\n- Aerospace margin down 100 basis points\n## What investors should watch next\n- Q4 results and 2027 outlook\n- Dana deal closing\n- Data center order trend\n## Key metrics\n| Metric | Latest | Prior | Change | Why it matters |\n|---|---|---|---|---|\n| Revenue (vs prior quarter, 2026-06-30) | $8.95B | $8.53B | +5% | Shows whether demand grew from the prior quarter |\n| Gross margin (vs prior quarter) | 34.7% | 33.5% | +1.2 pts | Pricing power and production costs |\n| Operating margin (vs prior quarter) | 17.8% | 16.3% | +1.4 pts | How much revenue becomes operating profit |\n| Net income (vs prior quarter) | $1.08B | $821.0M | +$257.0M | Bottom-line profit; can include one-time items |\n| Free cash flow (vs prior quarter) | $1.03B | $874.0M | +$160.0M | Cash left after capital spending |\n| Sales (Q3) | $8.9B | $7.0B | +28% | 19% organic |\n| Segment margin | 25.3% | 25.0% | +0.3 pts | Record |\n| Electrical backlog | up 46% y/y | — | — | Strong demand |\nRows labelled \"vs prior quarter\" are calculated from Yahoo Finance quarterly data (retrieved Dec 14, 2026); other rows come from the company's reported results and call coverage in the sources below.\n## Facts vs. interpretation\nFacts: reported numbers, guidance and quoted analyst questions, each tied to a dated source. Interpretation: management tone and any item marked as an assumption. Where a full transcript was not available, analyst concerns are drawn from call coverage and say so.\n## Sources\n- [1] Eaton reports record third quarter 2026 results (SEC 8-K, Exhibit 99), 2026-11-03: https://www.sec.gov/Archives/edgar/data/1551182/000155118226000037/etn09302026exhibit99.htm\n- [2] Eaton advances 2030 growth strategy with announcement to combine Mobility Group with Dana (SEC 8-K, Exhibit 99.1), 2026-06-11: https://www.sec.gov/Archives/edgar/data/1551182/000095014226001733/eh260792115_ex9901.htm\n- [3] Citadel Advisors Form 13F for Q3 2026 (SEC), 2026-11-16: https://www.sec.gov/Archives/edgar/data/1423053/000110465926128228/0001104659-26-128228-index.htm\n- [4] Did Eaton stock fall alone or with its group? (Trefis), 2026-11-25: https://www.trefis.com/stock/etn/articles/629006/did-eaton-stock-fall-alone-or-with-its-group/2026-11-25",
+   "tickers": [
+    "ETN"
+   ],
+   "sectors": [
+    "Electrical equipment for data centers, grids and aircraft"
+   ],
+   "takes": [
+    {
+     "sym": "ETN",
+     "t": "Latest call: Record sales of $8.9 billion, up 28%, with 19% organic growth above the high end of guidance [1]"
+    }
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "etn-forensic-red-flags",
+   "title": "Eaton Corporation plc (ETN): forensic red-flag review",
+   "date": "2026-12-15",
+   "author": "Claude, forensic review",
+   "source": "",
+   "summary": "Forensic red flag score 1/10 (Low). Biggest concern: debt.",
+   "body": "Forensic red-flag review. It looks for warning signs in reported numbers and public records; it is not a recommendation to buy or sell, and a flag is not proof of wrongdoing.\n## Overall red flag score\n- **1 / 10 (Low)**\n- Biggest concern: Debt (severity 2/5): Long-term debt rose to about $17.8 billion at Sep 30, 2026 from about $8.8 billion at the end of 2025 (about $20.1 billion including short-term debt), after the Boyd Thermal and Ultra PCS acquisitions.\n## Concerns found\n| Category | Severity | Finding | Why it matters | Evidence |\n|---|---|---|---|---|\n| Debt | 2/5 Watch | Long-term debt rose to about $17.8 billion at Sep 30, 2026 from about $8.8 billion at the end of 2025 (about $20.1 billion including short-term debt), after the Boyd Thermal and Ultra PCS acquisitions. | Higher debt reduces flexibility if data center demand slows; the planned $1.1 billion from the Dana deal is meant to help pay it down. | [1] |\n## Categories with no flag\nNo flag found in: Revenue quality, Margins, Cash flow, Dilution, Customer concentration, Accounting, Legal, Management language.\nInsider activity was not checked for this stock: Form 4 trade data was not available through the data sources used, so the absence of a flag here means \"not checked\", not \"clean\".\n## How this score works\nEach concern gets a severity from 1 (minor) to 5 (severe). The overall score starts at 1 and adds points for the worst concern in each of ten categories (5 = 2.2, 4 = 1.4, 3 = 0.7, 2 = 0.25, 1 = 0.1), capped at 10. Any severe (5) concern sets a floor of 7, and any serious (4) concern a floor of 5. Quantitative tests use Yahoo Finance quarterly data retrieved Dec 15, 2026, which can lag or differ from company filings; qualitative items come from dated news, filings and call coverage, and allegations by short sellers or plaintiffs are labelled as unproven.\n## Sources\n- [1] Eaton reports record third quarter 2026 results (SEC 8-K, Exhibit 99), 2026-11-03: https://www.sec.gov/Archives/edgar/data/1551182/000155118226000037/etn09302026exhibit99.htm",
+   "tickers": [
+    "ETN"
+   ],
+   "sectors": [
+    "Electrical equipment for data centers, grids and aircraft"
+   ],
+   "takes": [
+    {
+     "sym": "ETN",
+     "t": "Red flag score 1/10 (Low)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etn-moat-analysis",
+   "title": "Eaton Corporation plc (ETN): competitive moat analysis",
+   "date": "2026-12-15",
+   "author": "Claude, moat analysis",
+   "source": "",
+   "summary": "Moat 4.2/5 (Wide), trend expanding. Strongest advantage: Global scale in electrical equipment",
+   "body": "Competitive moat analysis: how well the company is protected from competitors. It is not a recommendation to buy or sell.\n## Moat at a glance\n- **Moat strength: 4.2 / 5 (Wide)**, the average of its five strongest moat sources\n- **Trend: Expanding**. Scale, specification into customer designs and a strong distribution network give Eaton a wide moat, now strengthened by data center demand and the Boyd Thermal cooling purchase.\n- Average across all ten sources: 3.4 / 5\n## Moat scores (1 = none, 5 = very strong)\n| Source | Score | Reason |\n|---|---|---|\n| Brand | 4 | Trusted name in power equipment |\n| Network effects | 2 | Some service network effects |\n| Switching costs | 4 | Equipment is specified into building and data center designs |\n| Cost advantage | 3 | Large factories and purchasing |\n| Scale | 5 | One of a handful of global players |\n| IP | 3 | Patents and know-how in power and cooling |\n| Distribution | 4 | Deep distributor and contractor network |\n| Regulation | 3 | Safety certifications and standards |\n| Data | 2 | Some connected-equipment data |\n| Customer loyalty | 4 | Long relationships with data center and utility customers |\n## Strongest advantages\n- Global scale in electrical equipment\n- Designed into data center and utility projects\n## Biggest threats\n- Capacity race with Schneider, ABB and Siemens\n- AI spending cycle\n## Compared with competitors\nEaton earns segment margins (25%) at the top of the electrical peer group with Schneider and ABB, above Hubbell and Emerson.\n| Company | Revenue (TTM) | Gross margin | Operating margin |\n|---|---|---|---|\n| Eaton Corporation plc (ETN) | $32.0B | 35% | 17% |\n| Vertiv Holdings Co (VRT) | $13.1B | 38% | 20% |\n| Hubbell Incorporated (HUBB) | $6.6B | 35% | 20% |\n| GE Vernova Inc. (GEV) | $44.0B | 22% | 6% |\n| Emerson Electric Co. (EMR) | $19.0B | 53% | 21% |\nPeer figures: Yahoo Finance, latest four quarters or latest fiscal year, retrieved Dec 15, 2026; revenue shown in each company's reporting currency. Margins are a rough proxy for pricing power, and business mixes differ.\n## How the moat was scored\nEach of ten moat sources is scored 1 to 5 from the company's reported results, competitive position and dated sources below. Overall strength is the average of the five strongest sources, because a moat only needs a few strong sources to protect profits. Wide = 4.0 or more, Narrow = 3.0 to 3.9, Weak = 2.0 to 2.9, None = below 2.0. Scores and trends are analytical judgments, not facts.\n## Sources\n- [1] Eaton reports record third quarter 2026 results (SEC 8-K, Exhibit 99), 2026-11-03: https://www.sec.gov/Archives/edgar/data/1551182/000155118226000037/etn09302026exhibit99.htm",
+   "tickers": [
+    "ETN"
+   ],
+   "sectors": [
+    "Electrical equipment for data centers, grids and aircraft"
+   ],
+   "takes": [
+    {
+     "sym": "ETN",
+     "t": "Moat wide (4.2/5), expanding"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etn-valuation-comps",
+   "title": "Eaton Corporation plc (ETN): valuation versus peers",
+   "date": "2026-12-15",
+   "author": "Claude, valuation comparison",
+   "source": "",
+   "summary": "Fair versus VRT, HUBB, GEV, EMR. At $335.89 Eaton trades at about 24 times the midpoint of 2026 adjusted EPS guidance ($13.70 to $13.80), down from well over 30 times at its August high.",
+   "body": "Valuation comparison with sector competitors. It is not a recommendation to buy or sell.\n## Verdict versus peers\n- **Fair** versus the peer group\nAt $335.89 Eaton trades at about 24 times the midpoint of 2026 adjusted EPS guidance ($13.70 to $13.80), down from well over 30 times at its August high. That is below Vertiv and GE Vernova but above Hubbell and Emerson. Organic growth guided at 13% to 15% with record backlog supports a premium, while about $20 billion of debt and AI-spending risk argue for caution.\n## Comparison table\n| Company | Market cap | Revenue growth | Gross margin | Operating margin | P/E | Run-rate P/E | EV/Revenue | EV/EBITDA | Price/FCF |\n|---|---|---|---|---|---|---|---|---|---|\n| **Eaton plc (ETN)** | $123.3B | 28% | 35% | 17% | 31.6x | 28.6x | 4.5x | 20.7x | 32.5x |\n| Vertiv Co (VRT) | $65.7B | 61% | 38% | 20% | 31.3x | 21.5x | 5.0x | 21.1x | 21.1x |\n| Hubbell Incorporated (HUBB) | $22.4B | 25% | 35% | 20% | 24.7x | 21.4x | 4.2x | 17.0x | 24.2x |\n| GE Vernova (GEV) | $186.2B | 27% | 22% | 6% | 18.0x | 36.1x | 3.9x | 40.5x | 10.9x |\n| Emerson Electric Co. (EMR) | $91.6B | n/m | 53% | 21% | 34.0x | 30.5x | 5.4x | 18.0x | 25.9x |\n| Peer median | $78.6B | 27% | 37% | 20% | 28.0x | 26.0x | 4.6x | 19.6x | 22.6x |\n## What has to be true to justify the price\n- Organic growth in the low teens in 2027\n- Segment margins hold near 25%\n- Dana deal closes and cash pays down debt\n## What could make the multiple expand\n- Data center orders keep accelerating\n- Margin expansion\n## What could make the multiple contract\n- AI capex slowdown\n- Valuation compression\n## How to read this\nMarket cap in US dollars at the latest close. Revenue growth is the latest quarter versus the same quarter a year earlier. Margins, P/E, EV/EBITDA and price/free cash flow use the last four reported quarters (GAAP). Run-rate P/E annualizes the latest quarter's profit and is used as a forward-looking proxy because analyst estimates were not available from the data source; a consensus forward P/E is shown only where a dated source was found. n/m = not meaningful (losses, negative cash flow or missing data). P/E is also shown as n/m when the company has an operating loss of more than 5% of revenue, because any net profit then comes from one-off items such as investment or warrant gains. † = market value or EV/EBITDA cross-checked against and taken from Yahoo Finance's own ratio because the raw share count or EBITDA looked inconsistent (often foreign listings). Source: Yahoo Finance prices and fundamentals, retrieved Dec 15, 2026; foreign peers converted at Yahoo exchange rates.",
+   "tickers": [
+    "ETN"
+   ],
+   "sectors": [
+    "Electrical equipment for data centers, grids and aircraft"
+   ],
+   "takes": [
+    {
+     "sym": "ETN",
+     "t": "Valuation vs peers: fair"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etn-dcf",
+   "title": "Eaton Corporation plc (ETN): DCF bear, base and bull cases",
+   "date": "2026-12-15",
+   "author": "Claude, DCF scenarios",
+   "source": "",
+   "summary": "Base case $228 per share vs $317 (−28%); bear $98.28, bull $432.  At today's price the base case implies about 7.9% a year.",
+   "body": "Discounted cash flow (DCF) scenarios. Assumptions are judgments, not forecasts, and this is not a recommendation to buy or sell.\n## Result at a glance\n- **Base case $228 per share** versus a price of $317 (−28%). Bear $98.28, bull $432.\n- **What the price implies:** if the base case plays out, buying at $317 would earn about **7.9% a year**, against the 9.5% return this DCF requires.\n## Starting point (last four quarters)\n| Item | Value |\n|---|---|\n| Revenue | $32.0B |\n| Revenue growth (latest quarter vs a year earlier) | 28% |\n| Operating margin (GAAP) | 17.0% |\n| Reported tax rate | 21% |\n| Capex (% of sales) | 3.0% |\n| Depreciation and amortization (% of sales) | 4.0% |\n| Working capital (% of sales) | 7% |\n| Free cash flow | $3.8B |\n| Net cash (debt) | −$19.3B |\n| Beta (2 years, weekly) | 1.24 |\n## Assumptions\n| Assumption | Bear | Base | Bull |\n|---|---|---|---|\n| Revenue growth (yr 1 → yr 5 → terminal) | 4% → 3% (yr 5) → 2.0% | 12% → 6% (yr 5) → 2.5% | 18% → 8% (yr 5) → 3.0% |\n| Operating margin | 16.0% by yr 5 | 20.0% by yr 5 | 23.0% by yr 5 |\n| Tax rate | 19% | 19% | 19% |\n| Capex | 3.0% of sales by yr 5 | 3.0% of sales by yr 5 | 3.0% of sales by yr 5 |\n| Working capital (per $1 of added sales) | 7¢ | 7¢ | 7¢ |\n| Discount rate | 10.5% | 9.5% | 8.5% |\n| Terminal growth | 2.0% | 2.5% | 3.0% |\n## Free cash flow and value\n| | Bear | Base | Bull |\n|---|---|---|---|\n| Revenue, year 5 | $38.0B | $49.2B | $58.8B |\n| Revenue, year 10 | $42.8B | $59.5B | $75.0B |\n| Free cash flow, year 1 | $4.8B | $5.2B | $5.5B |\n| Free cash flow, year 5 | $5.2B | $8.3B | $11.2B |\n| Free cash flow, year 10 | $5.9B | $10.1B | $14.6B |\n| Enterprise value | $57.6B | $108.2B | $187.5B |\n| Equity value | $38.3B | $88.9B | $168.2B |\n| **Value per share** | **$98.28** (−69%) | **$228** (−28%) | **$432** (+36%) |\n## Why these assumptions\n- **Revenue:** Revenue over four quarters about $32B, up 28% with acquisitions; organic guidance 13% to 15% for 2026. Base 12% next year fading to 6% (the Mobility spin-off lowers reported revenue but raises growth and margins); bear 4%; bull 18%.\n- **Margins:** Operating margin about 17% reported (segment margin 25% before corporate costs and amortization). Base 20%; bear 16%; bull 23%.\n- **Tax rate:** reported 21% over the last four quarters; base 19% (US federal 21% plus state and foreign mix, adjusted for the company's history), bear 19%, bull 19%. Tax is charged only in profitable years; past losses are not credited, which is slightly conservative.\n- **Capex:** About 3% of sales as factory capacity expands.\n- **Working capital:** each extra $1 of sales ties up about 7¢ in the base case (7¢ bear, 7¢ bull), based on working capital of about 7% of sales today.\n- **Free cash flow:** after-tax operating profit plus depreciation, minus capex and working capital. Stock-based pay is treated as a real cost (it is already inside GAAP operating profit). Last four quarters: $3.8B; base case year 1 $5.2B, year 10 $10.1B.\n- **Discount rate:** cost of equity = 10-year Treasury 4.9% + adjusted beta 1.16 × 4.5% market premium = 10.1%; blended with after-tax debt cost (debt is 14% of capital) = 9.4%, rounded to 9.5%. Minimum 7.5%. Bear adds 1 point (more risk), bull subtracts 1 point.\n- **Terminal growth:** 2% bear, 2.5% base, 3% bull, close to long-run inflation plus real growth and below the discount rate. The terminal value is about 55% of the base-case value, so long-run assumptions matter a lot.\n- **Other:** About $20B of debt against $0.8B of cash after the Boyd Thermal and Ultra PCS deals; about $1.1B expected from the Dana transaction is not counted.\n## Sensitivity: base-case value per share\nRows are discount rates, columns are terminal growth rates. Price today: $317.\n| Discount rate | g 1.5% | g 2.0% | g 2.5% | g 3.0% | g 3.5% |\n|---|---|---|---|---|---|\n| 7.5% | $301 (−5%) | $322 (+1%) | $346 (+9%) | $376 (+19%) | $414 (+30%) |\n| 8.5% | $248 (−22%) | $261 (−18%) | $277 (−13%) | $296 (−7%) | $319 (+0%) |\n| **9.5%** | $208 (−35%) | $217 (−32%) | $228 (−28%) | $241 (−24%) | $256 (−19%) |\n| 10.5% | $177 (−44%) | $184 (−42%) | $191 (−40%) | $200 (−37%) | $210 (−34%) |\n| 11.5% | $152 (−52%) | $157 (−50%) | $163 (−49%) | $169 (−47%) | $177 (−44%) |\n## How to read this\nTen-year projection of free cash flow to the whole company, discounted to today, plus a terminal value for the years after (year-10 cash flow growing at the terminal rate forever). Net cash is added (net debt subtracted) to get equity value, divided by today's share count. Future share sales are not modeled separately: the DCF already subtracts the cash burn they would fund, but selling shares at low prices would reduce per-share value further. Starting data: Yahoo Finance, last four reported quarters, retrieved Dec 15, 2026; beta from two years of weekly prices versus the S&P 500.",
+   "tickers": [
+    "ETN"
+   ],
+   "sectors": [
+    "Electrical equipment for data centers, grids and aircraft"
+   ],
+   "takes": [
+    {
+     "sym": "ETN",
+     "t": "DCF base $228 vs price $317 (−28%)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etn-catalysts",
+   "title": "Eaton Corporation plc (ETN): catalyst calendar, next 12 months",
+   "date": "2026-12-15",
+   "author": "Claude, catalyst calendar",
+   "source": "",
+   "summary": "6 catalysts over the next 12 months. Next 3 months: Feb 2, 2027 (est.): Results: Q4 2026 and 2027 guidance; Mar 2027: Mobility Group combination with Dana closes (expected Q1 2027).",
+   "body": "Catalyst calendar for the next 12 months (Dec 15, 2026 to Dec 15, 2027). Dates marked \"est.\" are estimated from the company's usual reporting pattern. It is not a recommendation to buy or sell.\n## Key dates at a glance\n- **Next 3 months:** Feb 2, 2027 (est.): Results: Q4 2026 and 2027 guidance; Mar 2027: Mobility Group combination with Dana closes (expected Q1 2027)\n- **3–6 months:** May 4, 2027 (est.): Q1 2027 results\n- **6–12 months:** Aug 3, 2027 (est.): Q2 2027 results; Nov 2, 2027 (est.): Q3 2027 results\n- **Ongoing:** During 2027: Hyperscaler capital spending plans for 2027\n## Full calendar\n| When | Window | Type | Catalyst | Impact | Upside risk | Downside risk | Confidence | Source |\n|---|---|---|---|---|---|---|---|---|\n| Feb 2, 2027 (est.) | Next 3 months | Earnings | Results: Q4 2026 and 2027 guidance | High | 2027 guidance for double-digit organic growth and continued order strength. | Slower data center orders or weaker 2027 guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Mar 2027 | Next 3 months | Corporate | Mobility Group combination with Dana closes (expected Q1 2027) | Medium | Closes on time; about $1.1 billion of cash for debt paydown. | Delays or a weaker valuation. | Medium: company plan | Company commentary (our earnings-call note) |\n| May 4, 2027 (est.) | 3–6 months | Earnings | Q1 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Aug 3, 2027 (est.) | 6–12 months | Earnings | Q2 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| Nov 2, 2027 (est.) | 6–12 months | Earnings | Q3 2027 results | Medium | Earnings in line with guidance. | A miss or lower guidance. | Medium: estimated date | Estimated from the company's usual reporting pattern |\n| During 2027 | Ongoing | Industry | Hyperscaler capital spending plans for 2027 | High | Spending plans rise again. | Cuts to AI data center budgets. | Medium: industry | Company commentary (our earnings-call note) |\n## Market-wide events that also matter\n- Fed decisions (Jan 27, Mar 17, Apr 28, Jun 9, Jul 28, Sep 15 and Nov 17, 2027), monthly inflation and jobs reports, and the Q4 2026 earnings season (mid-January to early March). See the macro calendar in the full report.\n## How to read this\nImpact is how much the event could move the stock (High, Medium, Low). Confidence covers whether the event happens when listed: High = fixed or confirmed date; Medium = company guidance or usual pattern; Low = possible but unscheduled. Upside and downside describe what a good or bad outcome would look like. Earnings dates are estimated from each company's last report date until the company confirms them.",
+   "tickers": [
+    "ETN"
+   ],
+   "sectors": [
+    "Electrical equipment for data centers, grids and aircraft"
+   ],
+   "takes": [
+    {
+     "sym": "ETN",
+     "t": "Next: Feb 2, 2027 (est.): Results: Q4 2026 and 2027 guidance"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etn-leadership",
+   "title": "Eaton Corporation plc (ETN): leadership evaluation",
+   "date": "2026-12-15",
+   "author": "Claude, leadership evaluation",
+   "source": "",
+   "summary": "Average 3.3/5 across twelve areas. Acts like long-term owners: Partly. CEO Paulo Ruiz is reshaping the portfolio toward Electrical and Aerospace (Boyd Thermal, Ultra PCS, COL Group, and the Mobility combination with Dana) and keeps beating guidance. The deals have raised debt to about $20 billion.",
+   "body": "Leadership evaluation: twelve areas scored 1 to 5 (5 = best). It is not a recommendation to buy or sell.\n## Verdict\n- **Acts like long-term owners: Partly.** CEO Paulo Ruiz is reshaping the portfolio toward Electrical and Aerospace (Boyd Thermal, Ultra PCS, COL Group, and the Mobility combination with Dana) and keeps beating guidance. The deals have raised debt to about $20 billion.\n- **Average score: 3.3 / 5.** Confidence in this assessment: Medium.\n- **People:** CEO Paulo Ruiz.\n## Scores\n| Area | Score | Why |\n|---|---|---|\n| CEO track record | 4 / 5 | Clear 2030 strategy and portfolio focus. |\n| CFO credibility | 3 / 5 | No notable issues found. |\n| Guidance accuracy | 4 / 5 | Beat the high end of Q3 guidance and raised the outlook. |\n| Transparency | 3 / 5 | Adequate disclosure. |\n| Capital allocation | 3 / 5 | Heavy acquisition spending lifted debt. |\n| Acquisitions | 4 / 5 | Bought Boyd Thermal and Ultra PCS; agreed to buy COL Group; spinning off Mobility. |\n| Buybacks | 3 / 5 | No meaningful buybacks. |\n| Dilution | 3 / 5 | No major dilution found. |\n| Insider ownership | 3 / 5 | Ownership not unusual either way. |\n| Compensation | 3 / 5 | No notable issues found. |\n| Board quality | 3 / 5 | No notable issues found. |\n| Communication style | 4 / 5 | Detailed guidance and segment disclosure. |\n## Strongest and weakest areas\n- **Strongest:** CEO track record (4), Guidance accuracy (4), Acquisitions (4)\n- **Weakest:** CFO credibility (3), Transparency (3), Capital allocation (3)\n## How to read this\nScores are analytical judgments from company filings, earnings calls, insider-trading records and dated news reviewed in our other notes. Insider ownership and pay are scored from available disclosures and stock-pay intensity rather than a full proxy-statement review, so treat those two areas as approximate. \"Acts like long-term owners\" weighs capital allocation, dilution, insider buying or selling and how candidly management communicates. Sources: Our earnings-call and research notes; company filings.",
+   "tickers": [
+    "ETN"
+   ],
+   "sectors": [
+    "Electrical equipment for data centers, grids and aircraft"
+   ],
+   "takes": [
+    {
+     "sym": "ETN",
+     "t": "Leadership 3.3/5; owner mindset: Partly"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etn-committee-debate",
+   "title": "Eaton Corporation plc (ETN): investment committee debate",
+   "date": "2026-12-15",
+   "author": "Claude, simulated committee debate",
+   "source": "",
+   "summary": "Bull versus bear on growth, valuation, quality, risks, financials, management and catalysts. Judge: bull has the stronger evidence (3 topics bull, 0 bear).",
+   "body": "A simulated investment committee debate built from our research reports. The analysts are fictional; their arguments use the figures and sources in our notes. It is not a recommendation to buy or sell.\n## Opening statements\n- **Bull analyst:** Data center and grid demand keeps orders growing, margins keep rising past 25%, the Dana deal closes on time and debt falls, and the stock regains its premium. Key drivers: Data center orders and backlog; Grid and utility spending; Mobility separation (about $1.1 billion of cash expected) and debt paydown.\n- **Bear analyst:** Hyperscalers cut AI spending, orders slow, and the valuation shrinks further toward industrial peers. Key risks: A slowdown in AI data center spending; Higher debt after acquisitions; A high valuation that falls when growth expectations cool, as in late 2026.\n## 1. Growth\n- **Bull:** Revenue grew 28% in the latest quarter versus a year earlier, with $32.0B over the last four quarters. Main driver: Data center orders and backlog.\n- **Bear:** Even our base case has growth fading from 12% to 6% by year 5, and the bear case starts at 4%. Main risk: A slowdown in AI data center spending.\n## 2. Valuation\n- **Bull:** Versus peers, the stock looks fair: At $335.89 Eaton trades at about 24 times the midpoint of 2026 adjusted EPS guidance ($13.70 to $13.80), down from well over 30 times at its August high. That is below Vertiv and GE Vernova but above Hubbell and Emerson. Organic growth guided at 13% to 15% with record backlog supports a premium, while about $20 billion of debt and AI-spending risk argue for caution. Our DCF bull case is $432 per share against $336 today.\n- **Bear:** The DCF base case is $228 per share, -32% versus the price, and buying today would earn about 7.9% a year if it plays out, against the 9.5% required. The bear case is $98.28. What could compress the multiple: AI capex slowdown.\n## 3. Business quality\n- **Bull:** Moat 4.2/5 with an expanding trend. Strongest sources: scale (5/5: One of a handful of global players) and brand (4/5). Key advantage: Global scale in electrical equipment.\n- **Bear:** Weak spots are network effects (2/5) and data (2/5). Biggest threat: Capacity race with Schneider, ABB and Siemens. Eaton earns segment margins (25%) at the top of the electrical peer group with Schneider and ABB, above Hubbell and Emerson.\n## 4. Risks\n- **Bull:** The forensic red-flag score is 1/10 (low). No serious accounting or legal flags were found.\n- **Bear:** The biggest concern is debt (severity 2/5): Long-term debt rose to about $17.8 billion at Sep 30, 2026 from about $8.8 billion at the end of 2025 (about $20.1 billion including short-term debt), after the Boyd Thermal and Ultra PCS acquisitions.\n## 5. Financials\n- **Bull:** Free cash flow was $3.8B over four quarters with a 17% operating margin; cash of $818M against debt of $20.9B.\n- **Bear:** The weak spot is net debt of $20.1B.\n## 6. Management\n- **Bull:** Leadership averages 3.3/5. Strongest: CEO track record (4/5: Clear 2030 strategy and portfolio focus).\n- **Bear:** Do they act like long-term owners? Our answer is partly, and the weakest area is CFO credibility (3/5: No notable issues found).\n## 7. Upcoming catalysts\n- **Bull:** Results: Q4 2026 and 2027 guidance (Feb 2, 2027): 2027 guidance for double-digit organic growth and continued order strength. Hyperscaler capital spending plans for 2027 (2027): Spending plans rise again.\n- **Bear:** Results: Q4 2026 and 2027 guidance: Slower data center orders or weaker 2027 guidance. Hyperscaler capital spending plans for 2027: Cuts to AI data center budgets.\n## Judge's summary\n- **Verdict: The bull has the stronger evidence** (3 topics favor the bull, 0 topics the bear, 4 even).\n| Topic | Edge | Deciding fact |\n|---|---|---|\n| Growth | Bull | Revenue growth 28% (latest quarter vs a year ago) |\n| Valuation | Even | DCF base $228 vs price $336; peer verdict fair |\n| Business quality | Bull | Moat 4.2/5, expanding |\n| Risks | Bull | Forensic score 1/10 |\n| Financials | Even | Free cash flow $3.8B; net cash −$20.1B |\n| Management | Even | Leadership 3.3/5; owner mindset: partly |\n| Catalysts | Even | 2 high-impact events in the next 12 months |\n- **What is uncertain:** Valuation is highly sensitive: the DCF base ranges from $163 to $346 per share across discount rates of 11.5% to 7.5%, and about 55% of the value comes after year 10. The key assumption behind the current price: Organic growth in the low teens in 2027.\n- **What to verify next:** In the next report: Q4 2026 results and 2027 guidance (around Feb 2, 2027). The debt flag in the latest 10-Q or 10-K. Insider ownership and executive pay in the next proxy statement (our scores there are approximate). The date of the next earnings report (Q4 2026 and 2027 guidance); our Feb 2, 2027 date is an estimate.\n## How to read this\nThe bull and bear are fictional analysts arguing from the same facts in our reports (peer valuation, DCF scenarios, moat scores, forensic red flags, leadership scores and the catalyst calendar). The judge marks which side each topic favors using simple, consistent rules and counts them; a stock can have strong evidence on both sides. Not a recommendation to buy or sell.",
+   "tickers": [
+    "ETN"
+   ],
+   "sectors": [
+    "Electrical equipment for data centers, grids and aircraft"
+   ],
+   "takes": [
+    {
+     "sym": "ETN",
+     "t": "Committee debate: bull (3-0)"
+    }
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "etn-beginner-guide",
+   "bodyTh": "คู่มือภาษาง่าย ๆ สำหรับนักลงทุนมือใหม่ นำตัวเลขจากงานวิจัยของเรามาอธิบายทีละตัวด้วยคำที่เข้าใจง่าย ไม่ใช่คำแนะนำให้ซื้อหรือขาย (ส่วนที่อธิบายธุรกิจของหุ้นตัวนี้ยังเป็นภาษาอังกฤษ)\n## สรุปในหนึ่งประโยค\nGlobal power-management company (switchgear, transformers, UPS, cooling for data centers, utility gear and aircraft systems); Q3 2026 sales rose 28% with record orders and backlog, but the stock is about 27% below its August high on AI-spending worries.\n## บริษัททำอะไร\nEaton makes the electrical gear that powers and protects data centers, factories, buildings and the grid, plus systems for aircraft.\n## หาเงินอย่างไร\nIt sells switchgear, breakers, transformers, backup power and cooling to data centers, utilities and builders, often through distributors, and earns more from service and parts.\nแหล่งรายได้หลัก:\n- Electrical Americas (about half of sales): data centers, utilities, buildings and industry\n- Electrical Global: the same markets outside the Americas, plus Boyd Thermal liquid cooling\n- Aerospace: aircraft fuel, hydraulic and electrical systems and aftermarket parts\n- Mobility (vehicle parts), to be combined with Dana in early 2027\n## ทำไมนักลงทุนสนใจ\nAI data centers need huge amounts of power equipment, and Eaton's orders and backlog are at records; the stock fell about 27% from its high on worries that AI spending could slow, and its debt rose after acquisitions.\n## อะไรที่อาจไปได้ดี\nData center and grid demand keeps orders growing, margins keep rising past 25%, the Dana deal closes on time and debt falls, and the stock regains its premium.\n- Data center orders and backlog\n- Grid and utility spending\n- Mobility separation (about $1.1 billion of cash expected) and debt paydown\n## อะไรที่อาจผิดพลาด\nHyperscalers cut AI spending, orders slow, and the valuation shrinks further toward industrial peers.\n- A slowdown in AI data center spending\n- Higher debt after acquisitions\n- A high valuation that falls when growth expectations cool, as in late 2026\n## ทำกำไรได้ไหม\n- **อัตรากำไรขั้นต้น 35%:** ทุกยอดขาย 100 ดอลลาร์ เหลือประมาณ $35 หลังหักต้นทุนการผลิตสินค้าโดยตรง\n- **อัตรากำไรจากการดำเนินงาน 17%:** หลังจ่ายค่าพนักงาน งานวิจัย และสำนักงานแล้ว ทุกยอดขาย 100 ดอลลาร์ เป็นกำไรประมาณ $17\n- **กระแสเงินสดอิสระ $3.8B** ในสี่ไตรมาสล่าสุด คือเงินสดที่เหลือหลังจ่ายทุกอย่างรวมถึงอุปกรณ์ใหม่ เป็นบวกถือว่าดี: ธุรกิจเลี้ยงตัวเองได้\n**ควรรู้:** ใช่ ทำกำไรและสร้างเงินสดได้จริง\n## กำลังเติบโตไหม\nยอดขายสี่ไตรมาสล่าสุดรวม $32.0B ไตรมาสล่าสุดยอดขายเพิ่มขึ้น 28% เทียบกับไตรมาสเดียวกันของปีก่อน\n**ควรรู้:** เป็นการเติบโตที่ดี บริษัทใหญ่หลายแห่งโตไม่ถึง 10% ต่อปี\nกรณีฐานของเราสมมติว่าโต 12% ในปีหน้า และ 6% ในปีที่ 5\n## หนี้และเงินสด: ปลอดภัยแค่ไหน\nเงินสดและเงินลงทุนระยะสั้น: $818M หนี้: $20.9B\nมีหนี้มากกว่าเงินสด หนี้เท่ากับกระแสเงินสดอิสระประมาณ 5.5 ปี โดยทั่วไปต่ำกว่า 3 ปีถือว่าสบาย จึงค่อนข้างหนัก\n## มูลค่า: ราคาสมเหตุสมผลไหม\nราคาหุ้นประมาณ $336 มูลค่าทั้งบริษัทประมาณ $123.3B\n- **P/E (ราคาต่อกำไร) ประมาณ 32:** จ่ายประมาณ 32 ดอลลาร์ต่อกำไรปีละ 1 ดอลลาร์ บริษัทใหญ่ในสหรัฐฯ มักซื้อขายแถว 20 เท่า จึงสูงกว่าเฉลี่ย นักลงทุนมักยอมจ่ายแพงเมื่อคาดว่าจะโตแรง หรือเมื่อกำไรปัจจุบันต่ำชั่วคราว\n- **เทียบกับบริษัทคล้ายกัน (เหมาะสม):** At $335.89 Eaton trades at about 24 times the midpoint of 2026 adjusted EPS guidance ($13.70 to $13.80), down from well over 30 times at its August high. That is below Vertiv and GE Vernova but above Hubbell and Emerson. Organic growth guided at 13% to 15% with record backlog supports a premium, while about $20 billion of debt and AI-spending risk argue for caution.\n- **แบบจำลองกระแสเงินสด (DCF):** DCF ประเมินมูลค่าวันนี้จากเงินสดที่บริษัทอาจสร้างได้ในอนาคต กรณีฐานของเราคือ $228 ต่อหุ้น ต่างจากราคา -32% ช่วงมูลค่าอยู่ระหว่าง $98.28 (กรณีแย่) ถึง $432 (กรณีดี)\n## ความเสี่ยงหลัก\n1. A slowdown in AI data center spending\n2. Higher debt after acquisitions\n3. A high valuation that falls when growth expectations cool, as in late 2026\nภัยคุกคามจากคู่แข่งที่ใหญ่ที่สุด: Capacity race with Schneider, ABB and Siemens\n## เช็กลิสต์สำหรับมือใหม่\n| คำถาม | คำตอบ | เหตุผล |\n|---|---|---|\n| เข้าใจง่าย | ใช่ | Electrical equipment is easy to picture; the harder part is judging how long the data center boom lasts. |\n| การเงินแข็งแรง | บางส่วน | สร้างเงินสดได้ แต่หนี้ ($20.9B) ค่อนข้างสูงเมื่อเทียบกับกระแสเงินสด |\n| กำลังเติบโต | ใช่ | ยอดขายไตรมาสล่าสุดโต 28% เทียบกับปีก่อน |\n| ราคาสมเหตุสมผล | บางส่วน | มูลค่ากรณีฐานของเรา ($228) ต่ำกว่าราคา ($336) ตลาดคาดหวังมากกว่ากรณีฐานของเรา |\n| เข้าใจความเสี่ยง | ใช่ | สัญญาณอันตรายน้อย (คะแนน 1/10) ทำความเข้าใจความเสี่ยง 3 ข้อด้านบน |\n| ต้องศึกษาเพิ่ม | ใช่ | ตรวจดู: Q4 2026 results and 2027 guidance (around Feb 2, 2027) in the next report; Hyperscaler capital spending plans for 2027 (2027) |\n**สรุป:** ผ่านชัดเจน 3 จาก 5 ข้อ มีจุดแข็งจริง แต่ยังมีคำถามสำคัญอย่างน้อยหนึ่งข้อ\n## คำศัพท์ในหน้านี้\n- **อัตรากำไร (margin):** สัดส่วนที่บริษัทเก็บไว้ได้จากทุกยอดขาย 100 ดอลลาร์ ในแต่ละขั้น\n- **กระแสเงินสดอิสระ (free cash flow):** เงินสดที่เหลือหลังดำเนินธุรกิจและซื้ออุปกรณ์\n- **P/E:** ราคาหุ้นหารด้วยกำไรต่อหุ้น\n- **DCF:** แบบจำลองที่แปลงเงินสดในอนาคตเป็นมูลค่าวันนี้\n- **การเพิ่มจำนวนหุ้น (dilution):** เมื่อบริษัทออกหุ้นใหม่ หุ้นเดิมแต่ละหุ้นจะเป็นเจ้าของบริษัทในสัดส่วนที่เล็กลง\nไม่ใช่คำแนะนำให้ซื้อหรือขาย ตัวเลขมาจากงบการเงินผ่าน Yahoo Finance และงานวิจัยของเรา ข้อความบางส่วน (ความเสี่ยง ปัจจัยขับเคลื่อน และผลการตรวจสอบ) ยังเป็นภาษาอังกฤษตามต้นฉบับ",
+   "summaryTh": "บทเรียนภาษาง่าย: บริษัททำอะไร หาเงินอย่างไร กำไร การเติบโต หนี้ มูลค่า และความเสี่ยงหลัก พร้อมเช็กลิสต์สำหรับมือใหม่ (ผ่านชัดเจน 3 จาก 5 ข้อ)",
+   "title": "Eaton Corporation plc (ETN): beginner's guide",
+   "date": "2026-12-16",
+   "author": "Claude, beginner investing guide",
+   "source": "",
+   "summary": "Plain-language lesson: what it does, how it makes money, profitability, growth, debt, valuation and top risks, with a beginner checklist (3 of 5 clear yes).",
+   "body": "A plain-language guide for new investors. It takes the numbers from our research notes and explains each one in simple words. It is not a recommendation to buy or sell.\n## In one sentence\nGlobal power-management company (switchgear, transformers, UPS, cooling for data centers, utility gear and aircraft systems); Q3 2026 sales rose 28% with record orders and backlog, but the stock is about 27% below its August high on AI-spending worries.\n## What it does\nEaton makes the electrical gear that powers and protects data centers, factories, buildings and the grid, plus systems for aircraft.\n## How it makes money\nIt sells switchgear, breakers, transformers, backup power and cooling to data centers, utilities and builders, often through distributors, and earns more from service and parts.\nMain sources of revenue:\n- Electrical Americas (about half of sales): data centers, utilities, buildings and industry\n- Electrical Global: the same markets outside the Americas, plus Boyd Thermal liquid cooling\n- Aerospace: aircraft fuel, hydraulic and electrical systems and aftermarket parts\n- Mobility (vehicle parts), to be combined with Dana in early 2027\n## Why investors care\nAI data centers need huge amounts of power equipment, and Eaton's orders and backlog are at records; the stock fell about 27% from its high on worries that AI spending could slow, and its debt rose after acquisitions. A bigger trend behind it: AI data centers need far more power equipment and cooling.\n## What could go right\nData center and grid demand keeps orders growing, margins keep rising past 25%, the Dana deal closes on time and debt falls, and the stock regains its premium.\n- Data center orders and backlog\n- Grid and utility spending\n- Mobility separation (about $1.1 billion of cash expected) and debt paydown\n## What could go wrong\nHyperscalers cut AI spending, orders slow, and the valuation shrinks further toward industrial peers.\n- A slowdown in AI data center spending\n- Higher debt after acquisitions\n- A high valuation that falls when growth expectations cool, as in late 2026\n## Profitability: does it make money?\n- **Gross margin 35%:** out of every $100 of sales, about $35 is left after paying the direct cost of making what it sells.\n- **Operating margin 17%:** after also paying for staff, research and offices, about $17 of every $100 of sales is profit.\n- **Free cash flow $3.8B** over the last four quarters. This is the cash left after paying for everything, including new equipment. Positive is good: the business pays for itself.\n**Good to know:** Yes, it makes a profit and real cash.\n## Growth: is it getting bigger?\nSales were $32.0B over the last four quarters. In the latest quarter, sales grew 28% compared with the same quarter a year earlier.\n**Good to know:** that is healthy growth. Many large companies grow less than 10% a year.\nOur base-case forecast assumes growth of 12% next year and 6% by year 5.\n## Debt and cash: how safe is it?\nCash and short-term investments: $818M. Debt: $20.9B.\nIt owes more than it holds in cash. Its debt equals about 5.5 years of free cash flow; under 3 years is usually comfortable, so this is on the heavy side.\n## Valuation: is the price fair?\nThe share price is about $336, so the whole company is valued at about $123.3B.\n- **P/E (price to earnings) about 32:** you pay about $32 for each $1 of yearly profit. A typical large US company has often traded around 20, so this is above average. Investors usually pay more only when they expect strong growth, or when today's profit is temporarily low.\n- **Compared with similar companies (fair):** At $335.89 Eaton trades at about 24 times the midpoint of 2026 adjusted EPS guidance ($13.70 to $13.80), down from well over 30 times at its August high. That is below Vertiv and GE Vernova but above Hubbell and Emerson. Organic growth guided at 13% to 15% with record backlog supports a premium, while about $20 billion of debt and AI-spending risk argue for caution.\n- **Our cash-flow model (DCF):** a DCF estimates what a company is worth today from the cash it could produce in future. Our base case is $228 per share, -32% versus the price. The range runs from $98.28 (bear) to $432 (bull).\n## Top risks\n1. A slowdown in AI data center spending\n2. Higher debt after acquisitions\n3. A high valuation that falls when growth expectations cool, as in late 2026\nBiggest competitive threat: Capacity race with Schneider, ABB and Siemens.\n## Beginner checklist\n| Question | Answer | Why |\n|---|---|---|\n| Easy to understand | Yes | Electrical equipment is easy to picture; the harder part is judging how long the data center boom lasts. |\n| Financially strong | Partly | It makes cash, but debt ($20.9B) is large compared with its cash flow. |\n| Growing | Yes | Sales grew 28% in the latest quarter versus a year earlier. |\n| Reasonably valued | Partly | Our base-case value ($228) is below the price ($336), so the market expects more than our base case. |\n| Risks understood | Yes | Few red flags (forensic score 1/10). Learn the three risks above. |\n| Needs more research | Yes | Check: Q4 2026 results and 2027 guidance (around Feb 2, 2027) in the next report; Hyperscaler capital spending plans for 2027 (2027). |\n**Bottom line:** 3 of 5 checks are a clear yes. It has real strengths, but at least one important question is open.\n## Words used here\n- **Margin:** the share of each $100 of sales the company keeps at a given step.\n- **Free cash flow:** cash left after running the business and buying equipment.\n- **P/E:** share price divided by profit per share.\n- **DCF:** a model that turns forecast future cash into a value today.\n- **Dilution:** when a company issues new shares, so each existing share owns a smaller slice.\nNot a recommendation to buy or sell. Numbers come from company filings via Yahoo Finance and our research notes.",
+   "tickers": [
+    "ETN"
+   ],
+   "sectors": [
+    "Electrical equipment for data centers, grids and aircraft"
+   ],
+   "takes": [
+    {
+     "sym": "ETN",
+     "t": "Beginner checklist: 3 of 5 clear yes",
+     "tTh": "เช็กลิสต์มือใหม่: ผ่านชัดเจน 3 จาก 5 ข้อ"
+    }
+   ],
+   "updated": "2026-12-16"
   }
  ]
 }
