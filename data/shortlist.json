@@ -128,6 +128,22 @@
    "mcap": 102228331351.79,
    "note": "gd-shortlist-2026-12-23",
    "credit": "Zyca"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "MCHP",
+   "name": "Microchip Technology Incorporated",
+   "theme": "Microcontrollers and chips for industry, cars and data centers",
+   "one": "One of the biggest makers of microcontrollers (the small chips that run cars, factories, appliances and data center gear); revenue rose 42% to $1.62 billion in the September 2026 quarter as a chip downturn ended, and the CEO just bought about $2 million of stock.",
+   "oneTh": "หนึ่งในผู้ผลิตไมโครคอนโทรลเลอร์รายใหญ่ที่สุด (ชิปเล็กๆ ที่ควบคุมรถยนต์ โรงงาน เครื่องใช้ไฟฟ้า และอุปกรณ์ในดาต้าเซ็นเตอร์) รายได้ไตรมาสกันยายน 2026 เพิ่ม 42% เป็น $1.62 พันล้านเมื่อขาลงของอุตสาหกรรมชิปจบลง และ CEO เพิ่งซื้อหุ้นราว $2 ล้าน",
+   "why": "CEO Steve Sanghi bought 31,000 shares on Dec 18, 2026 at about $63.60 to $63.80 (about $2 million), ZycaAlgo flagged it as insider buying, and ZycaScan saw a 20-day breakout on Dec 23. Microchip is also a peer of Lattice (LSCC) and Everspin (MRAM), which you follow. Revenue is up 42% from a year ago, yet the stock is about 35% below its 52-week high.",
+   "whyTh": "CEO Steve Sanghi ซื้อหุ้น 31,000 หุ้นเมื่อ 18 ธ.ค. 2026 ที่ราคาราว $63.60 ถึง $63.80 (ราว $2 ล้าน) ZycaAlgo ระบุว่าเป็นการซื้อของผู้บริหาร และ ZycaScan พบการทะลุกรอบ 20 วันเมื่อ 23 ธ.ค. Microchip ยังเป็นคู่แข่งของ Lattice (LSCC) และ Everspin (MRAM) ที่คุณติดตาม รายได้เพิ่ม 42% จากปีก่อน แต่หุ้นยังต่ำกว่าจุดสูงสุดในรอบ 52 สัปดาห์ราว 35%",
+   "verdict": "Worth a deeper look. Revenue is recovering strongly, the CEO is buying, and the stock trades well below its 2026 high. The questions to study are how much of the rebound is lasting demand rather than restocking, and how quickly cash flow can bring down the debt. Not a recommendation to buy or sell.",
+   "verdictTh": "น่าศึกษาต่อ รายได้ฟื้นตัวแรง CEO กำลังซื้อหุ้น และหุ้นซื้อขายต่ำกว่าจุดสูงสุดในปี 2026 มาก คำถามที่ควรศึกษาคือการฟื้นตัวเป็นความต้องการที่ยั่งยืนแค่ไหนเทียบกับการเติมสต็อก และกระแสเงินสดจะลดหนี้ได้เร็วเพียงใด ไม่ใช่คำแนะนำให้ซื้อหรือขาย",
+   "price": 66.845,
+   "mcap": 36378615846.8,
+   "note": "mchp-shortlist-2026-12-24",
+   "credit": "Zyca"
   }
  ]
 }

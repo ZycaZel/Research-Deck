@@ -2883,6 +2883,35 @@
    "updated": "2026-12-16"
   },
   {
+   "id": "MCHP",
+   "sym": "MCHP",
+   "name": "Microchip Technology Incorporated",
+   "sector": "Microcontrollers and chips for industry, cars and data centers",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "One of the biggest makers of microcontrollers (the small chips that run cars, factories, appliances and data center gear); revenue rose 42% to $1.62 billion in the September 2026 quarter as a chip downturn ended, and the CEO just bought about $2 million of stock.",
+   "bull": [
+    "Industrial and automotive demand recovery after the 2024 to 2025 inventory glut",
+    "Data center chips: PCIe Gen6 switch and retimer design wins grew to 24 from 12 in a quarter",
+    "Margin recovery: non-GAAP operating margin reached 39.5% in the September 2026 quarter"
+   ],
+   "bear": [
+    "Cyclical demand: chip orders can fall fast if customers have too much stock",
+    "About $5.5 billion of long-term debt against $457 million of cash",
+    "The stock fell 10% on Nov 6, 2026 after a cautious December-quarter outlook"
+   ],
+   "watch": [
+    "Q3 fiscal 2027 results and March-quarter outlook (expected early February 2027)",
+    "Book-to-bill and lead times (signs of lasting demand or a restocking peak)",
+    "Debt reduction and further insider buying"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "shortlist": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
    "id": "META",
    "sym": "META",
    "name": "Meta Platforms, Inc.",
@@ -40285,6 +40314,31 @@
     }
    ],
    "updated": "2026-12-23"
+  },
+  {
+   "id": "mchp-shortlist-2026-12-24",
+   "title": "Microchip Technology Incorporated (MCHP): daily shortlist pick",
+   "date": "2026-12-24",
+   "author": "Pick by Zyca",
+   "source": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000061/exhibit991q2fy27.htm",
+   "summary": "One of the biggest makers of microcontrollers (the small chips that run cars, factories, appliances and data center gear); revenue rose 42% to $1.62 billion in the September 2026 quarter as a chip downturn ended, and the CEO just bought about $2 million of stock.",
+   "summaryTh": "หนึ่งในผู้ผลิตไมโครคอนโทรลเลอร์รายใหญ่ที่สุด (ชิปเล็กๆ ที่ควบคุมรถยนต์ โรงงาน เครื่องใช้ไฟฟ้า และอุปกรณ์ในดาต้าเซ็นเตอร์) รายได้ไตรมาสกันยายน 2026 เพิ่ม 42% เป็น $1.62 พันล้านเมื่อขาลงของอุตสาหกรรมชิปจบลง และ CEO เพิ่งซื้อหุ้นราว $2 ล้าน",
+   "body": "Daily shortlist pick by Zyca. Educational, not a recommendation to buy or sell.\n## Why we picked it\nCEO Steve Sanghi bought 31,000 shares on Dec 18, 2026 at about $63.60 to $63.80 (about $2 million), ZycaAlgo flagged it as insider buying, and ZycaScan saw a 20-day breakout on Dec 23. Microchip is also a peer of Lattice (LSCC) and Everspin (MRAM), which you follow. Revenue is up 42% from a year ago, yet the stock is about 35% below its 52-week high.\n## At a glance (numbers)\n- Price $66.84 (2026-12-24); 52-week range $55.44 to $102.92; 1-year change +2%\n- Market value $36.4B\n- Revenue, last 4 quarters $5.6B\n- Operating margin 22%; free cash flow $1.5B\n- Cash $457M; debt $5.6B\n- P/E about 43\n## What it does\nMicrochip sells tens of thousands of small, cheap chips that act as the brains of everyday electronic products: microcontrollers, analog chips, memory, timing and connectivity parts. Customers design them into products that stay in production for many years. It is also growing in data centers (PCIe switches and retimers that move data between AI chips) and in aerospace and defense.\n## How it makes money\nIt sells chips to thousands of manufacturers directly and through distributors. Because its parts are designed into long-lived products and are expensive to replace, sales are sticky and margins high: non-GAAP gross margin was 66.5% last quarter. Most chips are made in its own factories.\n## Why investors care\nAfter a deep inventory downturn in 2024 and 2025, demand has come back: September 2026 quarter revenue rose 42% and beat the top of guidance, bookings stay above shipments, and lead times are lengthening. The CEO, who rejoined to fix the company, is buying shares with his own money.\n## What could go right\nThe industrial and automotive recovery keeps going, data center wins (24 PCIe Gen6 designs so far) turn into revenue, margins climb back toward past peaks, and strong cash flow pays down the $5.5 billion of debt.\n- Industrial and automotive demand recovery after the 2024 to 2025 inventory glut\n- Data center chips: PCIe Gen6 switch and retimer design wins grew to 24 from 12 in a quarter\n- Margin recovery: non-GAAP operating margin reached 39.5% in the September 2026 quarter\n## What could go wrong\nThe rebound is mostly customers restocking and fades in 2027, cars and factories slow, and the stock stays stuck as investors pay less for each dollar of earnings, as they did in 2026.\n- Cyclical demand: chip orders can fall fast if customers have too much stock\n- About $5.5 billion of long-term debt against $457 million of cash\n- The stock fell 10% on Nov 6, 2026 after a cautious December-quarter outlook\n## Valuation\nAt about $67 and roughly 551 million diluted shares, Microchip is worth about $37 billion. Using the latest quarter, annual revenue is running at about $6.5 billion and non-GAAP earnings at about $3.90 a share, so the price is roughly 17 times run-rate adjusted earnings. Free cash flow was $894 million in the first half of fiscal 2027. The quarterly dividend is 45.5 cents (about 2.7% a year).\n## Coming up\n- **2027-02-04:** Q3 fiscal 2027 results (date estimated from the company's usual early-February timing)\n## Our take\nWorth a deeper look. Revenue is recovering strongly, the CEO is buying, and the stock trades well below its 2026 high. The questions to study are how much of the rebound is lasting demand rather than restocking, and how quickly cash flow can bring down the debt. Not a recommendation to buy or sell.\n## What to watch\n- Q3 fiscal 2027 results and March-quarter outlook (expected early February 2027)\n- Book-to-bill and lead times (signs of lasting demand or a restocking peak)\n- Debt reduction and further insider buying\n## Sources\n- [1] Microchip Technology announces financial results for second quarter of fiscal year 2027 (SEC 8-K, Exhibit 99.1), 2026-11-05: https://www.sec.gov/Archives/edgar/data/827054/000082705426000061/exhibit991q2fy27.htm\n- [2] Form 4: Steve Sanghi open-market purchase of Microchip shares (SEC), 2026-12-21: https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/0001181928-26-000044-index.htm\n- [3] What sent Microchip stock lower? (Trefis), 2026-11-07: https://www.trefis.com/stock/mchp/articles/623729/what-sent-microchip-stock-lower/2026-11-07\n- [4] ZycaAlgo insider-buy scan, 2026-12-21: https://zyca-algo.vercel.app/watchlist.html\nNumbers from Yahoo Finance (free, unofficial) on 2026-12-24. Not investment advice.",
+   "bodyTh": "หุ้นคัดเลือกประจำวันโดย Zyca เพื่อการศึกษา ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## ทำไมเราเลือกตัวนี้\nCEO Steve Sanghi ซื้อหุ้น 31,000 หุ้นเมื่อ 18 ธ.ค. 2026 ที่ราคาราว $63.60 ถึง $63.80 (ราว $2 ล้าน) ZycaAlgo ระบุว่าเป็นการซื้อของผู้บริหาร และ ZycaScan พบการทะลุกรอบ 20 วันเมื่อ 23 ธ.ค. Microchip ยังเป็นคู่แข่งของ Lattice (LSCC) และ Everspin (MRAM) ที่คุณติดตาม รายได้เพิ่ม 42% จากปีก่อน แต่หุ้นยังต่ำกว่าจุดสูงสุดในรอบ 52 สัปดาห์ราว 35%\n## ภาพรวม (ตัวเลข)\n- ราคา $66.84 (2026-12-24) ช่วง 52 สัปดาห์ $55.44 ถึง $102.92 เปลี่ยนแปลง 1 ปี +2%\n- มูลค่าตลาด $36.4B\n- รายได้ 4 ไตรมาสล่าสุด $5.6B\n- อัตรากำไรจากการดำเนินงาน 22%; กระแสเงินสดอิสระ $1.5B\n- เงินสด $457M; หนี้ $5.6B\n- P/E ประมาณ 43 เท่า\n## บริษัททำอะไร\nMicrochip ขายชิปขนาดเล็กราคาถูกหลายหมื่นแบบที่ทำหน้าที่เป็นสมองของสินค้าอิเล็กทรอนิกส์ในชีวิตประจำวัน ทั้งไมโครคอนโทรลเลอร์ ชิปอนาล็อก หน่วยความจำ ชิปจับเวลา และชิปการเชื่อมต่อ ลูกค้าออกแบบชิปเหล่านี้ลงในสินค้าที่ผลิตต่อเนื่องหลายปี บริษัทยังเติบโตในดาต้าเซ็นเตอร์ (สวิตช์และรีไทเมอร์ PCIe ที่ส่งข้อมูลระหว่างชิป AI) และด้านการบินและกลาโหม\n## หาเงินอย่างไร\nบริษัทขายชิปให้ผู้ผลิตหลายพันรายทั้งโดยตรงและผ่านตัวแทนจำหน่าย เพราะชิปถูกออกแบบลงในสินค้าที่ใช้ยาวนานและเปลี่ยนได้ยาก ยอดขายจึงเหนียวแน่นและมาร์จิ้นสูง อัตรากำไรขั้นต้นแบบ non-GAAP อยู่ที่ 66.5% ในไตรมาสล่าสุด ชิปส่วนใหญ่ผลิตในโรงงานของบริษัทเอง\n## ทำไมนักลงทุนสนใจ\nหลังขาลงจากสินค้าคงคลังล้นในปี 2024 และ 2025 ความต้องการกลับมาแล้ว รายได้ไตรมาสกันยายน 2026 เพิ่ม 42% และสูงกว่าเป้าบนสุด คำสั่งซื้อยังมากกว่าการส่งมอบ และระยะเวลารอสินค้ายาวขึ้น CEO ที่กลับมาเพื่อแก้ปัญหาบริษัทกำลังซื้อหุ้นด้วยเงินตัวเอง\n## อะไรที่อาจไปได้ดี\nการฟื้นตัวของอุตสาหกรรมและยานยนต์ยังต่อเนื่อง งานออกแบบในดาต้าเซ็นเตอร์ (PCIe Gen6 24 งานจนถึงตอนนี้) กลายเป็นรายได้ มาร์จิ้นไต่กลับไปใกล้จุดสูงสุดในอดีต และกระแสเงินสดที่แข็งแรงช่วยลดหนี้ $5.5 พันล้าน\n- การฟื้นตัวของความต้องการด้านอุตสาหกรรมและยานยนต์หลังสินค้าคงคลังล้นในปี 2024 ถึง 2025\n- ชิปดาต้าเซ็นเตอร์: งานออกแบบสวิตช์และรีไทเมอร์ PCIe Gen6 เพิ่มเป็น 24 จาก 12 ในไตรมาสเดียว\n- มาร์จิ้นฟื้นตัว: อัตรากำไรจากการดำเนินงานแบบ non-GAAP ถึง 39.5% ในไตรมาสกันยายน 2026\n## อะไรที่อาจผิดพลาด\nการฟื้นตัวส่วนใหญ่มาจากลูกค้าเติมสต็อกและจะจางลงในปี 2027 รถยนต์และโรงงานชะลอตัว และหุ้นยังไปไหนไม่ได้เพราะนักลงทุนให้มูลค่าต่อกำไรต่ำลงเหมือนในปี 2026\n- ความต้องการเป็นวัฏจักร: คำสั่งซื้อชิปอาจลดลงเร็วหากลูกค้ามีสต็อกมากเกินไป\n- หนี้ระยะยาวราว $5.5 พันล้าน เทียบกับเงินสด $457 ล้าน\n- หุ้นลดลง 10% เมื่อ 6 พ.ย. 2026 หลังให้แนวโน้มไตรมาสธันวาคมอย่างระมัดระวัง\n## มูลค่า\nที่ราว $67 และหุ้นปรับลดราว 551 ล้านหุ้น Microchip มีมูลค่าราว $37 พันล้าน ตามไตรมาสล่าสุด รายได้ต่อปีอยู่ราว $6.5 พันล้าน และกำไรแบบ non-GAAP ราว $3.90 ต่อหุ้น ราคาจึงอยู่ราว 17 เท่าของกำไรปรับปรุงตามอัตราปัจจุบัน กระแสเงินสดอิสระครึ่งแรกปีงบ 2027 อยู่ที่ $894 ล้าน ปันผลรายไตรมาส 45.5 เซนต์ (ราว 2.7% ต่อปี)\n## เหตุการณ์ที่กำลังจะมา\n- **2027-02-04:** ผลประกอบการไตรมาส 3 ปีงบ 2027 (วันที่ประมาณจากช่วงต้นเดือนกุมภาพันธ์ตามปกติของบริษัท)\n## มุมมองของเรา\nน่าศึกษาต่อ รายได้ฟื้นตัวแรง CEO กำลังซื้อหุ้น และหุ้นซื้อขายต่ำกว่าจุดสูงสุดในปี 2026 มาก คำถามที่ควรศึกษาคือการฟื้นตัวเป็นความต้องการที่ยั่งยืนแค่ไหนเทียบกับการเติมสต็อก และกระแสเงินสดจะลดหนี้ได้เร็วเพียงใด ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## สิ่งที่ต้องติดตาม\n- ผลประกอบการไตรมาส 3 ปีงบ 2027 และแนวโน้มไตรมาสมีนาคม (คาดว่าต้นเดือนกุมภาพันธ์ 2027)\n- อัตราส่วนคำสั่งซื้อต่อการส่งมอบและระยะเวลารอสินค้า (สัญญาณของความต้องการที่ยั่งยืนหรือจุดสูงสุดของการเติมสต็อก)\n- การลดหนี้และการซื้อหุ้นเพิ่มของผู้บริหาร\n## แหล่งข้อมูล\n- [1] Microchip Technology announces financial results for second quarter of fiscal year 2027 (SEC 8-K, Exhibit 99.1), 2026-11-05: https://www.sec.gov/Archives/edgar/data/827054/000082705426000061/exhibit991q2fy27.htm\n- [2] Form 4: Steve Sanghi open-market purchase of Microchip shares (SEC), 2026-12-21: https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/0001181928-26-000044-index.htm\n- [3] What sent Microchip stock lower? (Trefis), 2026-11-07: https://www.trefis.com/stock/mchp/articles/623729/what-sent-microchip-stock-lower/2026-11-07\n- [4] ZycaAlgo insider-buy scan, 2026-12-21: https://zyca-algo.vercel.app/watchlist.html\nตัวเลขจาก Yahoo Finance (ฟรี ไม่เป็นทางการ) วันที่ 2026-12-24 ไม่ใช่คำแนะนำการลงทุน",
+   "tickers": [
+    "MCHP"
+   ],
+   "sectors": [
+    "Microcontrollers and chips for industry, cars and data centers"
+   ],
+   "takes": [
+    {
+     "sym": "MCHP",
+     "t": "Shortlist pick: One of the biggest makers of microcontrollers (the small chips that run cars, factories, appliances and data center gear); revenue rose 42% to $1.62 billion in the September 2026 quarter as a chip downturn ended, and the CEO just bought about $2 million of stock.",
+     "tTh": "หุ้นคัดเลือก: หนึ่งในผู้ผลิตไมโครคอนโทรลเลอร์รายใหญ่ที่สุด (ชิปเล็กๆ ที่ควบคุมรถยนต์ โรงงาน เครื่องใช้ไฟฟ้า และอุปกรณ์ในดาต้าเซ็นเตอร์) รายได้ไตรมาสกันยายน 2026 เพิ่ม 42% เป็น $1.62 พันล้านเมื่อขาลงของอุตสาหกรรมชิปจบลง และ CEO เพิ่งซื้อหุ้นราว $2 ล้าน"
+    }
+   ],
+   "updated": "2026-12-24"
   }
  ]
 }
