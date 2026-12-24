@@ -5262,6 +5262,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "TMC",
+   "sym": "TMC",
+   "name": "TMC the metals company Inc.",
+   "sector": "Deep-sea critical minerals",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Developer of deep-sea polymetallic nodules (nickel, copper, cobalt, manganese) in the Pacific's Clarion-Clipperton Zone; seeking the first US commercial recovery permit from NOAA, with no revenue yet.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-24"
   }
  ],
  "notes": [
