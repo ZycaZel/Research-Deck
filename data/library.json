@@ -1,6 +1,38 @@
 {
  "tickers": [
   {
+   "id": "6268-T",
+   "sym": "6268.T",
+   "name": "Nabtesco Corporation",
+   "sector": "Japan (TSE): robot parts",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Japanese maker of precision reduction (RV) gears, the leading heavy-duty gearbox in industrial robot arms, plus train doors, aircraft parts and construction-machine hydraulics.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "6324-T",
+   "sym": "6324.T",
+   "name": "Harmonic Drive Systems Inc.",
+   "sector": "Japan (TSE): robot parts",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Japanese maker of strain-wave (harmonic) gears and actuators, the precision gearboxes in robot joints; record orders in 2026, with humanoid-robot parts planned for 2027.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-24"
+  },
+  {
    "id": "AAOI",
    "sym": "AAOI",
    "name": "Applied Optoelectronics, Inc.",
@@ -4557,6 +4589,35 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "SNY",
+   "sym": "SNY",
+   "name": "Sanofi",
+   "sector": "Big pharma rebuilding for life after its best-selling drug",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "French drugmaker whose eczema and asthma drug Dupixent is growing fast (€5.7 billion in Q3 2026, up 35%); it is spending $41 billion on Insmed and reshaping itself around immunology, rare diseases and vaccines before Dupixent loses patent protection in the next decade.",
+   "bull": [
+    "Dupixent growth: €5.7 billion in Q3 2026, up 34.8%",
+    "New launches up 31.4% to €1.4 billion (ALTUVIIIO, Ayvakit, Rezurock)",
+    "Insmed's respiratory medicines once the purchase closes"
+   ],
+   "bear": [
+    "Heavy reliance on one drug before its patents expire",
+    "A $41 billion cash deal adds debt and integration work",
+    "Vaccine sales fell 6.6% in Q3 2026 on weaker flu and RSV sales"
+   ],
+   "watch": [
+    "Q4 2026 results and 2027 guidance (expected late January or early February 2027)",
+    "Closing of the Insmed acquisition and the debt taken on",
+    "Dupixent sales and the timing of its patent expiry"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "shortlist": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
    "id": "SOXX",
    "sym": "SOXX",
    "name": "iShares Semiconductor ETF",
@@ -4657,6 +4718,22 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-19"
+  },
+  {
+   "id": "TKR",
+   "sym": "TKR",
+   "name": "The Timken Company",
+   "sector": "Bearings and motion parts",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "US maker of bearings and power-transmission parts; its Cone Drive unit makes harmonic gears aimed at humanoid robots, medical and aerospace.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-24"
   },
   {
    "id": "TLN",
@@ -5307,54 +5384,6 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
-  },
-  {
-   "id": "6324-T",
-   "sym": "6324.T",
-   "name": "Harmonic Drive Systems Inc.",
-   "sector": "Japan (TSE): robot parts",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Japanese maker of strain-wave (harmonic) gears and actuators, the precision gearboxes in robot joints; record orders in 2026, with humanoid-robot parts planned for 2027.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-24"
-  },
-  {
-   "id": "6268-T",
-   "sym": "6268.T",
-   "name": "Nabtesco Corporation",
-   "sector": "Japan (TSE): robot parts",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Japanese maker of precision reduction (RV) gears, the leading heavy-duty gearbox in industrial robot arms, plus train doors, aircraft parts and construction-machine hydraulics.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-24"
-  },
-  {
-   "id": "TKR",
-   "sym": "TKR",
-   "name": "The Timken Company",
-   "sector": "Bearings and motion parts",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "US maker of bearings and power-transmission parts; its Cone Drive unit makes harmonic gears aimed at humanoid robots, medical and aerospace.",
-   "bull": [],
-   "bear": [],
-   "watch": [],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-24"
   }
  ],
  "notes": [
@@ -40756,6 +40785,31 @@
     }
    ],
    "updated": "2026-12-24"
+  },
+  {
+   "id": "sny-shortlist-2026-12-25",
+   "title": "Sanofi (SNY): daily shortlist pick",
+   "date": "2026-12-25",
+   "author": "Pick by Zyca",
+   "source": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "summary": "French drugmaker whose eczema and asthma drug Dupixent is growing fast (€5.7 billion in Q3 2026, up 35%); it is spending $41 billion on Insmed and reshaping itself around immunology, rare diseases and vaccines before Dupixent loses patent protection in the next decade.",
+   "summaryTh": "บริษัทยาฝรั่งเศสที่ยา Dupixent สำหรับโรคผิวหนังอักเสบและหอบหืดกำลังเติบโตเร็ว (€5.7 พันล้านในไตรมาส 3 ปี 2026 เพิ่ม 35%) กำลังใช้เงิน $41 พันล้านซื้อ Insmed และปรับโครงสร้างไปที่ภูมิคุ้มกันวิทยา โรคหายาก และวัคซีน ก่อนที่ Dupixent จะหมดการคุ้มครองสิทธิบัตรในทศวรรษหน้า",
+   "body": "Daily shortlist pick by Zyca. Educational, not a recommendation to buy or sell.\n## Why we picked it\nSanofi is a peer of Novo Nordisk (NVO), which you follow, and it has a lot of fresh, checkable news: a $41 billion deal to buy Insmed (Nov 24, 2026), a new strategy from a new CEO (Dec 9) and a deal handing 20 older medicines to Cheplapharm (Dec 17). Its US shares rose about 16% from Nov 23 to Dec 24, unusual for a company announcing a large purchase.\n## At a glance (numbers)\n- Price $54.19 (2026-12-25); 52-week range $39.12 to $54.65; 1-year change +12%\n- Market value $64.9B\n- Revenue, last 4 quarters $51.2B\n- Operating margin 23%; free cash flow $9.0B\n- Cash $6.4B; debt $21.3B\n- P/E about 15\n## What it does\nSanofi makes medicines and vaccines sold worldwide. Its biggest product is Dupixent, an injection for eczema, asthma and other allergy-driven diseases, developed with Regeneron. It also sells vaccines (flu, a shot that protects babies from RSV), insulins and medicines for rare diseases. Each US share (ADS) equals half of a Sanofi share traded in Paris.\n## How it makes money\nIt earns money selling prescription medicines and vaccines to health systems, insurers and governments. New patented medicines carry high margins until their patents expire and cheaper copies arrive, so the company has to keep replacing older products with new ones.\n## Why investors care\nSales grew 14.3% at constant currency in Q3 2026 and the company raised its 2026 guidance. But Dupixent is now about 40% of quarterly sales, and the CEO says the whole company is focused on protecting earnings when Dupixent loses exclusivity over the next decade. The Insmed purchase is the biggest step in that plan.\n## What could go right\nDupixent keeps growing for years, Insmed's lung-disease drugs (Brinsupri and Arikayce) and the pipeline fill the gap later, the R&D reset makes research more productive, and the stock stays cheap relative to its earnings while the progressive dividend continues.\n- Dupixent growth: €5.7 billion in Q3 2026, up 34.8%\n- New launches up 31.4% to €1.4 billion (ALTUVIIIO, Ayvakit, Rezurock)\n- Insmed's respiratory medicines once the purchase closes\n## What could go wrong\nThe $41 billion deal adds debt and integration risk, Insmed's drugs grow slower than hoped, new medicines fail in trials, and when Dupixent's patents expire earnings drop faster than new products can replace them. Vaccine sales are already falling.\n- Heavy reliance on one drug before its patents expire\n- A $41 billion cash deal adds debt and integration work\n- Vaccine sales fell 6.6% in Q3 2026 on weaker flu and RSV sales\n## Valuation\nAt $54.19 per US share (Dec 24, 2026), one Paris share costs about $108, or about €101. Business earnings per share were €7.52 in the first nine months of 2026, so the price is roughly 10 times this year's business earnings at the current pace. Free cash flow was €7.0 billion in nine months. The company says it will keep a progressive dividend.\n## Coming up\n- **2027-01-29:** Q4 2026 results and 2027 guidance (date estimated from Sanofi's usual late-January timing)\n## Our take\nWorth a deeper look. The core business is growing fast and the stock is priced modestly against its earnings, but the story now depends on whether the Insmed purchase and the new strategy can replace Dupixent's profits in the 2030s. Questions to study: how much debt the deal adds, when Dupixent's key patents expire, and how fast Brinsupri is selling. Not a recommendation to buy or sell.\n## What to watch\n- Q4 2026 results and 2027 guidance (expected late January or early February 2027)\n- Closing of the Insmed acquisition and the debt taken on\n- Dupixent sales and the timing of its patent expiry\n## Sources\n- [1] Q3 2026: double-digit growth in sales and business EPS; FY 2026 guidance upgraded (Sanofi press release, SEC 6-K), 2026-10-30: https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm\n- [2] Sanofi to acquire Insmed in strategic step that strengthens long-term future (SEC 6-K, Exhibit 99.1), 2026-11-24: https://www.sec.gov/Archives/edgar/data/1121404/000119312526473314/d130092dex991.htm\n- [3] Sanofi announces focused strategy to deliver profitable, long-term growth (SEC 6-K, Exhibit 99.1), 2026-12-09: https://www.sec.gov/Archives/edgar/data/1121404/000119312526491732/d98484dex991.htm\n- [4] Sanofi and Cheplapharm sign strategic partnership agreement for mature medicines (SEC 6-K, Exhibit 99.1), 2026-12-21: https://www.sec.gov/Archives/edgar/data/1121404/000119312526504391/d247711dex991.htm\nNumbers from Yahoo Finance (free, unofficial) on 2026-12-25. Not investment advice.",
+   "bodyTh": "หุ้นคัดเลือกประจำวันโดย Zyca เพื่อการศึกษา ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## ทำไมเราเลือกตัวนี้\nSanofi เป็นคู่แข่งของ Novo Nordisk (NVO) ที่คุณติดตาม และมีข่าวใหม่ที่ตรวจสอบได้มาก: ดีลซื้อ Insmed มูลค่า $41 พันล้าน (24 พ.ย. 2026) กลยุทธ์ใหม่จาก CEO คนใหม่ (9 ธ.ค.) และดีลโอนยาเก่า 20 ตัวให้ Cheplapharm (17 ธ.ค.) หุ้นในสหรัฐฯ ขึ้นราว 16% ระหว่าง 23 พ.ย. ถึง 24 ธ.ค. ซึ่งไม่ค่อยเกิดกับบริษัทที่ประกาศซื้อกิจการขนาดใหญ่\n## ภาพรวม (ตัวเลข)\n- ราคา $54.19 (2026-12-25) ช่วง 52 สัปดาห์ $39.12 ถึง $54.65 เปลี่ยนแปลง 1 ปี +12%\n- มูลค่าตลาด $64.9B\n- รายได้ 4 ไตรมาสล่าสุด $51.2B\n- อัตรากำไรจากการดำเนินงาน 23%; กระแสเงินสดอิสระ $9.0B\n- เงินสด $6.4B; หนี้ $21.3B\n- P/E ประมาณ 15 เท่า\n## บริษัททำอะไร\nSanofi ผลิตยาและวัคซีนขายทั่วโลก ผลิตภัณฑ์ใหญ่ที่สุดคือ Dupixent ยาฉีดสำหรับผิวหนังอักเสบ หอบหืด และโรคที่เกิดจากภูมิแพ้อื่นๆ พัฒนาร่วมกับ Regeneron บริษัทยังขายวัคซีน (ไข้หวัดใหญ่ และวัคซีนป้องกัน RSV ในทารก) อินซูลิน และยารักษาโรคหายาก หุ้นในสหรัฐฯ (ADS) หนึ่งหน่วยเท่ากับครึ่งหุ้นของ Sanofi ที่ซื้อขายในปารีส\n## หาเงินอย่างไร\nบริษัทหารายได้จากการขายยาตามใบสั่งแพทย์และวัคซีนให้ระบบสาธารณสุข บริษัทประกัน และรัฐบาล ยาใหม่ที่มีสิทธิบัตรมีมาร์จิ้นสูงจนกว่าสิทธิบัตรจะหมดและมียาเลียนแบบราคาถูกเข้ามา บริษัทจึงต้องหาผลิตภัณฑ์ใหม่มาแทนของเก่าอยู่เสมอ\n## ทำไมนักลงทุนสนใจ\nยอดขายไตรมาส 3 ปี 2026 เติบโต 14.3% ที่อัตราแลกเปลี่ยนคงที่ และบริษัทปรับเพิ่มคาดการณ์ปี 2026 แต่ Dupixent คิดเป็นราว 40% ของยอดขายรายไตรมาสแล้ว และ CEO บอกว่าทั้งบริษัทมุ่งปกป้องกำไรเมื่อ Dupixent หมดสิทธิ์ผูกขาดในทศวรรษหน้า การซื้อ Insmed คือก้าวใหญ่ที่สุดของแผนนี้\n## อะไรที่อาจไปได้ดี\nDupixent ยังเติบโตต่อหลายปี ยาโรคปอดของ Insmed (Brinsupri และ Arikayce) และยาในไปป์ไลน์เข้ามาเติมช่องว่างภายหลัง การรีเซ็ตงานวิจัยทำให้ R&D มีประสิทธิภาพขึ้น และหุ้นยังถูกเมื่อเทียบกับกำไรขณะที่นโยบายปันผลเพิ่มขึ้นต่อเนื่องยังคงอยู่\n- การเติบโตของ Dupixent: €5.7 พันล้านในไตรมาส 3 ปี 2026 เพิ่ม 34.8%\n- ยาเปิดตัวใหม่เพิ่ม 31.4% เป็น €1.4 พันล้าน (ALTUVIIIO, Ayvakit, Rezurock)\n- ยารักษาโรคทางเดินหายใจของ Insmed เมื่อการซื้อกิจการเสร็จสิ้น\n## อะไรที่อาจผิดพลาด\nดีล $41 พันล้านเพิ่มหนี้และความเสี่ยงในการรวมกิจการ ยาของ Insmed โตช้ากว่าที่หวัง ยาใหม่ล้มเหลวในการทดลอง และเมื่อสิทธิบัตร Dupixent หมด กำไรลดเร็วกว่าที่ผลิตภัณฑ์ใหม่จะมาแทนได้ ยอดขายวัคซีนก็กำลังลดลงอยู่แล้ว\n- พึ่งพายาตัวเดียวสูงก่อนสิทธิบัตรหมด\n- ดีลเงินสด $41 พันล้านเพิ่มหนี้และงานรวมกิจการ\n- ยอดขายวัคซีนลดลง 6.6% ในไตรมาส 3 ปี 2026 จากยอดขายไข้หวัดใหญ่และ RSV ที่อ่อนลง\n## มูลค่า\nที่ $54.19 ต่อหุ้นในสหรัฐฯ (24 ธ.ค. 2026) หุ้นปารีสหนึ่งหุ้นมีราคาราว $108 หรือราว €101 กำไรต่อหุ้นแบบ business ในเก้าเดือนแรกของปี 2026 อยู่ที่ €7.52 ราคาจึงอยู่ราว 10 เท่าของกำไรแบบ business ปีนี้ตามอัตราปัจจุบัน กระแสเงินสดอิสระเก้าเดือนอยู่ที่ €7.0 พันล้าน และบริษัทบอกว่าจะคงนโยบายปันผลเพิ่มขึ้นต่อเนื่อง\n## เหตุการณ์ที่กำลังจะมา\n- **2027-01-29:** ผลประกอบการไตรมาส 4 ปี 2026 และคาดการณ์ปี 2027 (วันที่ประมาณจากช่วงปลายเดือนมกราคมตามปกติของ Sanofi)\n## มุมมองของเรา\nน่าศึกษาต่อ ธุรกิจหลักเติบโตเร็วและหุ้นมีราคาไม่แพงเมื่อเทียบกับกำไร แต่เรื่องราวตอนนี้ขึ้นอยู่กับว่าการซื้อ Insmed และกลยุทธ์ใหม่จะแทนกำไรของ Dupixent ในทศวรรษ 2030 ได้หรือไม่ คำถามที่ควรศึกษา: ดีลนี้เพิ่มหนี้เท่าไร สิทธิบัตรหลักของ Dupixent หมดเมื่อไร และ Brinsupri ขายได้เร็วแค่ไหน ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## สิ่งที่ต้องติดตาม\n- ผลประกอบการไตรมาส 4 ปี 2026 และคาดการณ์ปี 2027 (คาดว่าปลายมกราคมหรือต้นกุมภาพันธ์ 2027)\n- การปิดดีลซื้อ Insmed และหนี้ที่เพิ่มขึ้น\n- ยอดขาย Dupixent และกำหนดเวลาที่สิทธิบัตรหมด\n## แหล่งข้อมูล\n- [1] Q3 2026: double-digit growth in sales and business EPS; FY 2026 guidance upgraded (Sanofi press release, SEC 6-K), 2026-10-30: https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm\n- [2] Sanofi to acquire Insmed in strategic step that strengthens long-term future (SEC 6-K, Exhibit 99.1), 2026-11-24: https://www.sec.gov/Archives/edgar/data/1121404/000119312526473314/d130092dex991.htm\n- [3] Sanofi announces focused strategy to deliver profitable, long-term growth (SEC 6-K, Exhibit 99.1), 2026-12-09: https://www.sec.gov/Archives/edgar/data/1121404/000119312526491732/d98484dex991.htm\n- [4] Sanofi and Cheplapharm sign strategic partnership agreement for mature medicines (SEC 6-K, Exhibit 99.1), 2026-12-21: https://www.sec.gov/Archives/edgar/data/1121404/000119312526504391/d247711dex991.htm\nตัวเลขจาก Yahoo Finance (ฟรี ไม่เป็นทางการ) วันที่ 2026-12-25 ไม่ใช่คำแนะนำการลงทุน",
+   "tickers": [
+    "SNY"
+   ],
+   "sectors": [
+    "Big pharma rebuilding for life after its best-selling drug"
+   ],
+   "takes": [
+    {
+     "sym": "SNY",
+     "t": "Shortlist pick: French drugmaker whose eczema and asthma drug Dupixent is growing fast (€5.7 billion in Q3 2026, up 35%); it is spending $41 billion on Insmed and reshaping itself around immunology, rare diseases and vaccines before Dupixent loses patent protection in the next decade.",
+     "tTh": "หุ้นคัดเลือก: บริษัทยาฝรั่งเศสที่ยา Dupixent สำหรับโรคผิวหนังอักเสบและหอบหืดกำลังเติบโตเร็ว (€5.7 พันล้านในไตรมาส 3 ปี 2026 เพิ่ม 35%) กำลังใช้เงิน $41 พันล้านซื้อ Insmed และปรับโครงสร้างไปที่ภูมิคุ้มกันวิทยา โรคหายาก และวัคซีน ก่อนที่ Dupixent จะหมดการคุ้มครองสิทธิบัตรในทศวรรษหน้า"
+    }
+   ],
+   "updated": "2026-12-25"
   }
  ]
 }
