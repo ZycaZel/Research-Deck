@@ -1,6 +1,7 @@
 // Smoke test for the built site in _site/: every page loads on desktop and phone
 // with no script errors, no sideways scrolling and its main content present.
 // Run after `SKIP_PRICES=1 bash scripts/build-site.sh`:  node tests/smoke.cjs
+// or, about three times faster, the same checks in four parts at once:  bash tests/smoke-all.sh
 const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -48,10 +49,14 @@ const server = http.createServer((req, res) => {
     ['/#n-' + note.id, 'note', '#view'], ['/#n-' + longest.id, 'note with the longest link', '#view'], ['/#markets', 'markets', '#mkGroups'], ['/#NQ-F', 'market NQ-F', '#cbox'], ['/#RSP-SPY', 'market RSP/SPY', '#hbtest'],
     ...reports.map((f) => ['/reports/' + f, 'report ' + f, 'main, body']),
   ];
+  const [part, parts] = (process.env.SMOKE_PART || '0/1').split('/').map(Number);   // e.g. 2/4 = every fourth page load, starting at the third
+  let k = 0, done = 0;
   const browser = await chromium.launch();
   for (const [vp, opts] of [['desktop', { viewport: { width: 1280, height: 900 } }], ['phone', devices['iPhone 12']]]) {
     const ctx = await browser.newContext(opts);
     for (const [url, name, sel] of pages) {
+      if (k++ % parts !== part) continue;
+      done++;
       const page = await ctx.newPage();
       const errs = [];
       page.on('pageerror', (e) => errs.push(e.message));
@@ -73,7 +78,7 @@ const server = http.createServer((req, res) => {
   }
   await browser.close();
   server.close();
-  console.log(`${pages.length} pages × 2 viewports checked.`);
+  console.log(parts > 1 ? `Part ${part + 1} of ${parts}: ${done} of ${pages.length * 2} page loads checked.` : `${pages.length} pages × 2 viewports checked.`);
   if (fail.length) { console.error('FAILED:\n- ' + fail.join('\n- ')); process.exit(1); }
   console.log('All good.');
 })();
