@@ -3661,6 +3661,35 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "NXPI",
+   "sym": "NXPI",
+   "name": "NXP Semiconductors N.V.",
+   "sector": "Car and factory chips recovering after a downturn",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Dutch-American chipmaker whose largest market is cars (55% of sales), now growing again after a weak 2025: Q3 2026 revenue rose 19% to $3.79 billion and it guided Q4 up 12-18% from a year earlier.",
+   "bull": [
+    "Automotive revenue: $2.07 billion in Q3 2026, up 13% from a year earlier",
+    "Industrial & IoT up 39% and communication infrastructure up 54% in Q3 2026",
+    "A new $5 billion buyback on top of $1.3 billion left under the old one"
+   ],
+   "bear": [
+    "Car production and inventory cycles; 55% of revenue is automotive",
+    "Competition from Chinese chipmakers in older chip types",
+    "Guarantee of up to about $480 million for the VSMC factory venture's loan"
+   ],
+   "watch": [
+    "Q4 2026 results and Q1 2027 guidance (Yahoo Finance lists about Feb 1, 2027)",
+    "Automotive revenue growth and channel inventory (11 weeks in Q3 2026)",
+    "Progress of the VSMC chip factory in Singapore"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "shortlist": "2026-12-26",
+   "updated": "2026-12-26"
+  },
+  {
    "id": "OIH",
    "sym": "OIH",
    "name": "VanEck Oil Services ETF",
@@ -40835,6 +40864,31 @@
     }
    ],
    "updated": "2026-12-25"
+  },
+  {
+   "id": "nxpi-shortlist-2026-12-26",
+   "title": "NXP Semiconductors N.V. (NXPI): daily shortlist pick",
+   "date": "2026-12-26",
+   "author": "Pick by Zyca",
+   "source": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm",
+   "summary": "Dutch-American chipmaker whose largest market is cars (55% of sales), now growing again after a weak 2025: Q3 2026 revenue rose 19% to $3.79 billion and it guided Q4 up 12-18% from a year earlier.",
+   "summaryTh": "ผู้ผลิตชิปดัตช์-อเมริกันที่ตลาดใหญ่ที่สุดคือรถยนต์ (55% ของยอดขาย) กลับมาเติบโตอีกครั้งหลังปี 2025 ที่อ่อนแอ: รายได้ไตรมาส 3 ปี 2026 เพิ่ม 19% เป็น $3.79 พันล้าน และคาดการณ์ไตรมาส 4 เพิ่ม 12-18% จากปีก่อน",
+   "body": "Daily shortlist pick by Zyca. Educational, not a recommendation to buy or sell.\n## Why we picked it\nNXP is a peer of three chip stocks on the desk: indie Semiconductor (INDI), SEALSQ (LAES) and Lattice (LSCC). It is the much larger, profitable version of the car-chip story INDI tells, with fresh, checkable numbers: revenue up 19% in Q3 2026, a new $5 billion buyback (Oct 27), €1 billion of new bonds (Nov 17) and a $480 million loan guarantee for its Singapore chip-factory venture (Dec 7).\n## At a glance (numbers)\n- Price $267.52 (2026-12-26); 52-week range $187.39 to $332.67; 1-year change +20%\n- Market value $67.4B\n- Revenue, last 4 quarters $13.8B; latest quarter +19% versus a year earlier\n- Operating margin 29%; free cash flow $3.3B\n- Cash $3.6B; debt $11.0B\n- P/E about 21\n## What it does\nNXP designs and makes chips that act as the small brains and senses inside cars, factory machines, payment cards, phones and network equipment. In a car, its chips run things like radar, battery management, keyless entry and the computers that tie the car's systems together. It is based in Eindhoven in the Netherlands, with a second head office in Austin, Texas, and its shares trade on Nasdaq.\n## How it makes money\nIt sells chips to car-parts makers, carmakers, industrial companies and phone and network firms, often through distributors. Car chips are designed in years before a model launches and then sold for the life of that model, so wins today turn into sales for many years.\n## Why investors care\nCar and factory chips went through a long slump as customers worked off extra stock; NXP's revenue fell 3% in 2025 to $12.27 billion. In 2026 sales have turned up each quarter, margins are rising and the company is returning cash. Whether this is the start of a full recovery or a short bounce matters for every car-chip stock on the desk.\n## What could go right\nThe car-chip recovery continues, cars use more chips as they become software-defined and electric, industrial and data-center sales keep growing fast, margins keep expanding, and the $5 billion buyback shrinks the share count.\n- Automotive revenue: $2.07 billion in Q3 2026, up 13% from a year earlier\n- Industrial & IoT up 39% and communication infrastructure up 54% in Q3 2026\n- A new $5 billion buyback on top of $1.3 billion left under the old one\n## What could go wrong\nCar production weakens again, especially in Europe and China, customers build up too much stock and order less, Chinese chipmakers take share in older chip types, and new debt plus a $480 million guarantee add risk if the Singapore factory venture struggles.\n- Car production and inventory cycles; 55% of revenue is automotive\n- Competition from Chinese chipmakers in older chip types\n- Guarantee of up to about $480 million for the VSMC factory venture's loan\n## Valuation\nAt $267.52 (Dec 24, 2026) and about 254 million diluted shares, NXP is worth about $68 billion. The company's Q4 2026 guidance midpoint is $4.36 of adjusted earnings per share ($3.57 on a reported basis); four quarters at that pace is about $17.40, roughly 15 times. Free cash flow was $1.21 billion in Q3 alone, and the dividend of $1.014 a quarter is about a 1.5% yield before the 15% Dutch withholding tax. Net debt is about 1.3 times a year of operating profit before depreciation.\n## Coming up\n- **2027-01-07:** Quarterly dividend of $1.014 per share paid (record date was Dec 9, 2026)\n- **2027-02-01:** Q4 2026 results and Q1 2027 guidance (date from Yahoo Finance's calendar; confirm with NXP)\n## Our take\nWorth a deeper look. Growth has clearly returned after the 2025 slump, margins are high and cash flow is strong, and the price is moderate for a chip company. The key question is whether car demand holds up into 2027. Questions to study: how much of the rebound is customers restocking rather than real demand, how the Chinese market is behaving, and how fast industrial and data-center sales keep growing. Not a recommendation to buy or sell.\n## What to watch\n- Q4 2026 results and Q1 2027 guidance (Yahoo Finance lists about Feb 1, 2027)\n- Automotive revenue growth and channel inventory (11 weeks in Q3 2026)\n- Progress of the VSMC chip factory in Singapore\n## Sources\n- [1] NXP Semiconductors reports third quarter 2026 results; announces $5 billion increase in share repurchase authorization (SEC 8-K, Exhibit 99.1), 2026-10-27: https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm\n- [2] NXP guarantee agreement for the VSMC joint venture's Singapore loan (SEC 8-K), 2026-12-11: https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/nxpi-20261207.htm\n- [3] NXP Semiconductors announces quarterly dividend (SEC 8-K, Exhibit 99.1), 2026-11-19: https://www.sec.gov/Archives/edgar/data/1413447/000141344726000062/dividendpr111926.htm\n- [4] Underwriting agreement for €500 million 4.625% notes due 2034 and €500 million 4.875% notes due 2037 (SEC 8-K), 2026-11-18: https://www.sec.gov/Archives/edgar/data/1413447/000119312526467184/d151014d8k.htm\n- [5] NXP reports FY 2025 revenue at $12.27 billion, down 3% year on year (S&P Global AutoTechInsight), 2026-02: https://autotechinsight.spglobal.com/news/5286457/nxp-reports-fy-2025-revenue-at-1227-billion-down-3-yoy\nNumbers from Yahoo Finance (free, unofficial) on 2026-12-26. Not investment advice.",
+   "bodyTh": "หุ้นคัดเลือกประจำวันโดย Zyca เพื่อการศึกษา ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## ทำไมเราเลือกตัวนี้\nNXP เป็นคู่แข่งของหุ้นชิปสามตัวบนเดสก์: indie Semiconductor (INDI), SEALSQ (LAES) และ Lattice (LSCC) เป็นเวอร์ชันที่ใหญ่กว่าและทำกำไรได้ของเรื่องราวชิปรถยนต์แบบ INDI และมีตัวเลขใหม่ที่ตรวจสอบได้: รายได้ไตรมาส 3 ปี 2026 เพิ่ม 19% โครงการซื้อหุ้นคืนใหม่ $5 พันล้าน (27 ต.ค.) หุ้นกู้ใหม่ €1 พันล้าน (17 พ.ย.) และการค้ำประกันเงินกู้ $480 ล้านให้กิจการร่วมค้าโรงงานชิปในสิงคโปร์ (7 ธ.ค.)\n## ภาพรวม (ตัวเลข)\n- ราคา $267.52 (2026-12-26) ช่วง 52 สัปดาห์ $187.39 ถึง $332.67 เปลี่ยนแปลง 1 ปี +20%\n- มูลค่าตลาด $67.4B\n- รายได้ 4 ไตรมาสล่าสุด $13.8B; ไตรมาสล่าสุดโต +19% เทียบปีก่อน\n- อัตรากำไรจากการดำเนินงาน 29%; กระแสเงินสดอิสระ $3.3B\n- เงินสด $3.6B; หนี้ $11.0B\n- P/E ประมาณ 21 เท่า\n## บริษัททำอะไร\nNXP ออกแบบและผลิตชิปที่ทำหน้าที่เป็นสมองและประสาทสัมผัสเล็กๆ ในรถยนต์ เครื่องจักรในโรงงาน บัตรชำระเงิน โทรศัพท์ และอุปกรณ์เครือข่าย ในรถยนต์ ชิปของบริษัทควบคุมเรดาร์ การจัดการแบตเตอรี่ กุญแจไร้สาย และคอมพิวเตอร์ที่เชื่อมระบบต่างๆ ของรถ บริษัทตั้งอยู่ที่เมือง Eindhoven ประเทศเนเธอร์แลนด์ มีสำนักงานใหญ่แห่งที่สองที่ Austin รัฐเท็กซัส และหุ้นซื้อขายใน Nasdaq\n## หาเงินอย่างไร\nบริษัทขายชิปให้ผู้ผลิตชิ้นส่วนรถยนต์ ค่ายรถ บริษัทอุตสาหกรรม และบริษัทโทรศัพท์และเครือข่าย ส่วนใหญ่ผ่านตัวแทนจำหน่าย ชิปรถยนต์ถูกออกแบบเข้าไปหลายปีก่อนรถรุ่นนั้นเปิดตัว แล้วขายไปตลอดอายุของรุ่น ดีลที่ชนะวันนี้จึงกลายเป็นยอดขายไปอีกหลายปี\n## ทำไมนักลงทุนสนใจ\nชิปรถยนต์และโรงงานผ่านช่วงซบเซายาวนานเพราะลูกค้าต้องระบายสต็อกส่วนเกิน รายได้ของ NXP ลดลง 3% ในปี 2025 เหลือ $12.27 พันล้าน ในปี 2026 ยอดขายเพิ่มขึ้นทุกไตรมาส มาร์จิ้นสูงขึ้น และบริษัทคืนเงินสดให้ผู้ถือหุ้น การฟื้นตัวนี้เป็นจุดเริ่มต้นของการฟื้นเต็มรูปแบบหรือแค่การเด้งระยะสั้น มีผลกับหุ้นชิปรถยนต์ทุกตัวบนเดสก์\n## อะไรที่อาจไปได้ดี\nการฟื้นตัวของชิปรถยนต์ดำเนินต่อ รถใช้ชิปมากขึ้นเมื่อกลายเป็นรถที่ควบคุมด้วยซอฟต์แวร์และรถไฟฟ้า ยอดขายกลุ่มอุตสาหกรรมและดาต้าเซ็นเตอร์ยังโตเร็ว มาร์จิ้นขยายต่อ และการซื้อหุ้นคืน $5 พันล้านลดจำนวนหุ้น\n- รายได้กลุ่มรถยนต์: $2.07 พันล้านในไตรมาส 3 ปี 2026 เพิ่ม 13% จากปีก่อน\n- กลุ่มอุตสาหกรรมและ IoT เพิ่ม 39% และโครงสร้างพื้นฐานการสื่อสารเพิ่ม 54% ในไตรมาส 3 ปี 2026\n- โครงการซื้อหุ้นคืนใหม่ $5 พันล้าน นอกเหนือจาก $1.3 พันล้านที่เหลือจากโครงการเดิม\n## อะไรที่อาจผิดพลาด\nการผลิตรถอ่อนตัวอีกครั้ง โดยเฉพาะในยุโรปและจีน ลูกค้าสต็อกมากเกินไปแล้วสั่งน้อยลง ผู้ผลิตชิปจีนแย่งส่วนแบ่งในชิปรุ่นเก่า และหนี้ใหม่บวกการค้ำประกัน $480 ล้านเพิ่มความเสี่ยงหากกิจการร่วมค้าโรงงานในสิงคโปร์มีปัญหา\n- วัฏจักรการผลิตรถและสต็อกสินค้า รายได้ 55% มาจากรถยนต์\n- การแข่งขันจากผู้ผลิตชิปจีนในชิปรุ่นเก่า\n- การค้ำประกันเงินกู้ของกิจการร่วมค้าโรงงาน VSMC สูงสุดราว $480 ล้าน\n## มูลค่า\nที่ $267.52 (24 ธ.ค. 2026) และหุ้นราว 254 ล้านหุ้นแบบ diluted NXP มีมูลค่าราว $68 พันล้าน คาดการณ์ไตรมาส 4 ปี 2026 ของบริษัทที่ค่ากลางคือกำไรต่อหุ้นแบบปรับปรุง $4.36 (แบบรายงาน $3.57) สี่ไตรมาสในอัตรานี้คือราว $17.40 หรือราว 15 เท่า กระแสเงินสดอิสระไตรมาส 3 อย่างเดียวคือ $1.21 พันล้าน และปันผล $1.014 ต่อไตรมาสคิดเป็นอัตราผลตอบแทนราว 1.5% ก่อนหักภาษี ณ ที่จ่ายของเนเธอร์แลนด์ 15% หนี้สุทธิราว 1.3 เท่าของกำไรจากการดำเนินงานก่อนค่าเสื่อมหนึ่งปี\n## เหตุการณ์ที่กำลังจะมา\n- **2027-01-07:** จ่ายปันผลรายไตรมาส $1.014 ต่อหุ้น (วันบันทึกรายชื่อคือ 9 ธ.ค. 2026)\n- **2027-02-01:** ผลประกอบการไตรมาส 4 ปี 2026 และคาดการณ์ไตรมาส 1 ปี 2027 (วันที่จากปฏิทิน Yahoo Finance ควรตรวจสอบกับ NXP)\n## มุมมองของเรา\nน่าศึกษาต่อ การเติบโตกลับมาชัดเจนหลังช่วงซบเซาปี 2025 มาร์จิ้นสูงและกระแสเงินสดแข็งแรง และราคาไม่แพงสำหรับบริษัทชิป คำถามสำคัญคือความต้องการรถยนต์จะยังดีในปี 2027 หรือไม่ คำถามที่ควรศึกษา: การฟื้นตัวมาจากลูกค้าเติมสต็อกมากแค่ไหนเทียบกับความต้องการจริง ตลาดจีนเป็นอย่างไร และยอดขายกลุ่มอุตสาหกรรมและดาต้าเซ็นเตอร์จะโตต่อเร็วแค่ไหน ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## สิ่งที่ต้องติดตาม\n- ผลประกอบการไตรมาส 4 ปี 2026 และคาดการณ์ไตรมาส 1 ปี 2027 (Yahoo Finance ระบุราว 1 ก.พ. 2027)\n- การเติบโตของรายได้กลุ่มรถยนต์และสต็อกในช่องทางจำหน่าย (11 สัปดาห์ในไตรมาส 3 ปี 2026)\n- ความคืบหน้าของโรงงานชิป VSMC ในสิงคโปร์\n## แหล่งข้อมูล\n- [1] NXP Semiconductors reports third quarter 2026 results; announces $5 billion increase in share repurchase authorization (SEC 8-K, Exhibit 99.1), 2026-10-27: https://www.sec.gov/Archives/edgar/data/1413447/000141344726000057/nxp3q26exhibit991.htm\n- [2] NXP guarantee agreement for the VSMC joint venture's Singapore loan (SEC 8-K), 2026-12-11: https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/nxpi-20261207.htm\n- [3] NXP Semiconductors announces quarterly dividend (SEC 8-K, Exhibit 99.1), 2026-11-19: https://www.sec.gov/Archives/edgar/data/1413447/000141344726000062/dividendpr111926.htm\n- [4] Underwriting agreement for €500 million 4.625% notes due 2034 and €500 million 4.875% notes due 2037 (SEC 8-K), 2026-11-18: https://www.sec.gov/Archives/edgar/data/1413447/000119312526467184/d151014d8k.htm\n- [5] NXP reports FY 2025 revenue at $12.27 billion, down 3% year on year (S&P Global AutoTechInsight), 2026-02: https://autotechinsight.spglobal.com/news/5286457/nxp-reports-fy-2025-revenue-at-1227-billion-down-3-yoy\nตัวเลขจาก Yahoo Finance (ฟรี ไม่เป็นทางการ) วันที่ 2026-12-26 ไม่ใช่คำแนะนำการลงทุน",
+   "tickers": [
+    "NXPI"
+   ],
+   "sectors": [
+    "Car and factory chips recovering after a downturn"
+   ],
+   "takes": [
+    {
+     "sym": "NXPI",
+     "t": "Shortlist pick: Dutch-American chipmaker whose largest market is cars (55% of sales), now growing again after a weak 2025: Q3 2026 revenue rose 19% to $3.79 billion and it guided Q4 up 12-18% from a year earlier.",
+     "tTh": "หุ้นคัดเลือก: ผู้ผลิตชิปดัตช์-อเมริกันที่ตลาดใหญ่ที่สุดคือรถยนต์ (55% ของยอดขาย) กลับมาเติบโตอีกครั้งหลังปี 2025 ที่อ่อนแอ: รายได้ไตรมาส 3 ปี 2026 เพิ่ม 19% เป็น $3.79 พันล้าน และคาดการณ์ไตรมาส 4 เพิ่ม 12-18% จากปีก่อน"
+    }
+   ],
+   "updated": "2026-12-26"
   }
  ]
 }

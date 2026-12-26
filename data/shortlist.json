@@ -160,6 +160,22 @@
    "mcap": 64923342040.149994,
    "note": "sny-shortlist-2026-12-25",
    "credit": "Zyca"
+  },
+  {
+   "date": "2026-12-26",
+   "sym": "NXPI",
+   "name": "NXP Semiconductors N.V.",
+   "theme": "Car and factory chips recovering after a downturn",
+   "one": "Dutch-American chipmaker whose largest market is cars (55% of sales), now growing again after a weak 2025: Q3 2026 revenue rose 19% to $3.79 billion and it guided Q4 up 12-18% from a year earlier.",
+   "oneTh": "ผู้ผลิตชิปดัตช์-อเมริกันที่ตลาดใหญ่ที่สุดคือรถยนต์ (55% ของยอดขาย) กลับมาเติบโตอีกครั้งหลังปี 2025 ที่อ่อนแอ: รายได้ไตรมาส 3 ปี 2026 เพิ่ม 19% เป็น $3.79 พันล้าน และคาดการณ์ไตรมาส 4 เพิ่ม 12-18% จากปีก่อน",
+   "why": "NXP is a peer of three chip stocks on the desk: indie Semiconductor (INDI), SEALSQ (LAES) and Lattice (LSCC). It is the much larger, profitable version of the car-chip story INDI tells, with fresh, checkable numbers: revenue up 19% in Q3 2026, a new $5 billion buyback (Oct 27), €1 billion of new bonds (Nov 17) and a $480 million loan guarantee for its Singapore chip-factory venture (Dec 7).",
+   "whyTh": "NXP เป็นคู่แข่งของหุ้นชิปสามตัวบนเดสก์: indie Semiconductor (INDI), SEALSQ (LAES) และ Lattice (LSCC) เป็นเวอร์ชันที่ใหญ่กว่าและทำกำไรได้ของเรื่องราวชิปรถยนต์แบบ INDI และมีตัวเลขใหม่ที่ตรวจสอบได้: รายได้ไตรมาส 3 ปี 2026 เพิ่ม 19% โครงการซื้อหุ้นคืนใหม่ $5 พันล้าน (27 ต.ค.) หุ้นกู้ใหม่ €1 พันล้าน (17 พ.ย.) และการค้ำประกันเงินกู้ $480 ล้านให้กิจการร่วมค้าโรงงานชิปในสิงคโปร์ (7 ธ.ค.)",
+   "verdict": "Worth a deeper look. Growth has clearly returned after the 2025 slump, margins are high and cash flow is strong, and the price is moderate for a chip company. The key question is whether car demand holds up into 2027. Questions to study: how much of the rebound is customers restocking rather than real demand, how the Chinese market is behaving, and how fast industrial and data-center sales keep growing. Not a recommendation to buy or sell.",
+   "verdictTh": "น่าศึกษาต่อ การเติบโตกลับมาชัดเจนหลังช่วงซบเซาปี 2025 มาร์จิ้นสูงและกระแสเงินสดแข็งแรง และราคาไม่แพงสำหรับบริษัทชิป คำถามสำคัญคือความต้องการรถยนต์จะยังดีในปี 2027 หรือไม่ คำถามที่ควรศึกษา: การฟื้นตัวมาจากลูกค้าเติมสต็อกมากแค่ไหนเทียบกับความต้องการจริง ตลาดจีนเป็นอย่างไร และยอดขายกลุ่มอุตสาหกรรมและดาต้าเซ็นเตอร์จะโตต่อเร็วแค่ไหน ไม่ใช่คำแนะนำให้ซื้อหรือขาย",
+   "price": 267.52,
+   "mcap": 67429215349.759995,
+   "note": "nxpi-shortlist-2026-12-26",
+   "credit": "Zyca"
   }
  ]
 }
