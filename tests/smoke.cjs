@@ -39,10 +39,13 @@ const server = http.createServer((req, res) => {
   const base = `http://localhost:${server.address().port}`;
   const idx = j('index.json');
   const note = idx.notes.find((n) => n.id.endsWith('-research-2026-12')) || idx.notes[0];
+  // the note with the longest link, which is the one most likely to push a phone page sideways
+  const linkLen = (n) => Math.max(0, ...((n.body || '').match(/https?:\/\/\S+/g) || []).map((u) => u.length));
+  const longest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'library.json'), 'utf8')).notes.reduce((a, b) => (linkLen(b) > linkLen(a) ? b : a));
   const reports = fs.readdirSync(path.join(ROOT, 'reports')).filter((f) => f.endsWith('.html'));
   const pages = [
     ['/', 'home', '#view'], ['/#VRT', 'ticker VRT', '#fvbox'], ['/#MOG-A', 'ticker MOG-A', '#fvbox'], ['/#QMCO', 'ticker QMCO', '#fvbox'],
-    ['/#n-' + note.id, 'note', '#view'], ['/#markets', 'markets', '#mkGroups'], ['/#NQ-F', 'market NQ-F', '#cbox'],
+    ['/#n-' + note.id, 'note', '#view'], ['/#n-' + longest.id, 'note with the longest link', '#view'], ['/#markets', 'markets', '#mkGroups'], ['/#NQ-F', 'market NQ-F', '#cbox'],
     ...reports.map((f) => ['/reports/' + f, 'report ' + f, 'main, body']),
   ];
   const browser = await chromium.launch();
