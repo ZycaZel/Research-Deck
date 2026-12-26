@@ -50,10 +50,21 @@ for (const s of [...list].filter(Boolean).sort()) {
   }
   await new Promise((r) => setTimeout(r, 400));
 }
-// markets worked out from two others (gold in baht = gold futures x USD/THB x k), on the days both have
+// markets worked out from two others on the days both have: a product (gold in baht = gold futures x USD/THB x k)
+// or, with div, a ratio (RSP/SPY). A ratio's true high and low of the day are not known, so its candle spans the
+// open, the close, high/high and low/low, as chart sites do.
 for (const m of SYN) {
   try {
     const [A, B] = await Promise.all(m.syn.map(async (id) => JSON.parse(await readFile(`${out}/${id}.json`, 'utf8'))));
+    if (m.div) {
+      const at = new Map(B.d.map((d, i) => [d, i])), R = [];
+      A.d.forEach((d, i) => { const j = at.get(d); if (j == null) return; const q = ['o', 'h', 'l', 'c'].map((k) => A[k][i] / B[k][j]); if (q.every((x) => x > 0 && isFinite(x))) R.push([d, q[0], Math.max(...q), Math.min(...q), q[3]]); });
+      if (R.length < 2) throw new Error('no shared days');
+      const col = (k) => R.map((r) => +r[k].toFixed(5));
+      await writeFile(`${out}/${m.id}.json`, JSON.stringify({ sym: m.id, d: R.map((r) => r[0]), o: col(1), h: col(2), l: col(3), c: col(4), v: R.map(() => 0), updated: A.updated, source: 'Worked out from Yahoo Finance prices' }));
+      console.log(`${m.id}: ${R.length} days worked out from ${m.syn.join(' divided by ')}`);
+      continue;
+    }
     const fx = new Map(B.d.map((d, i) => [d, B.c[i]])), keep = A.d.map((d, i) => (fx.has(d) ? i : -1)).filter((i) => i >= 0);
     const f = (arr) => keep.map((i) => +(arr[i] * fx.get(A.d[i]) * m.k).toFixed(2));
     await writeFile(`${out}/${m.id}.json`, JSON.stringify({ sym: m.id, d: keep.map((i) => A.d[i]), o: f(A.o), h: f(A.h), l: f(A.l), c: f(A.c), v: keep.map(() => 0), updated: A.updated, source: 'Worked out from Yahoo Finance prices' }));

@@ -233,7 +233,8 @@ function json(data, status = 200) {
 }
 const sha256 = async (s) => b64u(await crypto.subtle.digest('SHA-256', te.encode(s)));
 const SYM = /^\^?[A-Z0-9][A-Z0-9.\-=]{0,14}$/;
-const fmt = (p) => '$' + (Math.abs(p) >= 1 ? p.toFixed(2) : p.toPrecision(3));
+const RATIO = { 'RSP-SPY': ['RSP', 'SPY'] };   // markets worked out as one price divided by another (lib/markets.js)
+const fmt = (p) => '$' + (Math.abs(p) >= 1 ? p.toFixed(2) : p.toPrecision(3)), money = fmt;
 
 // NYSE trading days: weekdays minus exchange holidays (2025-2028).
 const HOLIDAYS = new Set(['2025-01-01', '2025-01-09', '2025-01-20', '2025-02-17', '2025-04-18', '2025-05-26', '2025-06-19', '2025-07-04', '2025-09-01', '2025-11-27', '2025-12-25',
@@ -509,6 +510,8 @@ export class Store extends DurableObject {
   }
 
   async spark(syms) {
+    // worked-out ratios (RSP/SPY) have no price of their own: ask for both halves and divide
+    const ratios = syms.filter((x) => RATIO[x]); syms = [...new Set([...syms.filter((x) => !RATIO[x]), ...ratios.flatMap((x) => RATIO[x])])];
     // saved symbols may use '-' before an exchange suffix (GLOBAL-BK); Yahoo wants a dot (GLOBAL.BK)
     const ysym = (x) => x.replace(/-(BK|T|L|HK|TO|AX|SI|KS|NS)$/, '.$1'), back = new Map(syms.map((x) => [ysym(x), x]));
     syms = [...back.keys()];
@@ -525,6 +528,7 @@ export class Store extends DurableObject {
         }
       } catch {}
     }));
+    for (const x of ratios) { const [a, b] = RATIO[x].map((s) => out[s]); if (a?.price > 0 && b?.price > 0 && a.prev > 0 && b.prev > 0) out[x] = { price: a.price / b.price, prev: a.prev / b.prev, time: Math.min(a.time, b.time) }; }
     return out;
   }
   // Buy signals from the stock-page rules, computed each evening after the close by ZycaScan (fresh prices)
@@ -598,14 +602,15 @@ export class Store extends DurableObject {
       state[key] = { side, at: prev?.side === side ? prev.at : now, fired };
       if (prev && prev.side !== side && ev && now - fired > 60 * 60e3) { events.push(ev); state[key].fired = now; }
     };
-    for (const { sym, list } of drawings) {
-      const q = quotes[sym]; if (!q) continue;
+    for (const { sym: key, list } of drawings) {
+      const q = quotes[key]; if (!q) continue;
+      const sym = RATIO[key] ? RATIO[key].join('/') : key, fmt = RATIO[key] ? (p) => p.toFixed(4) : money;
       const today = nyDate(q.time || now), price = q.price;
       for (const d of list) {
         const name = { trend: 'trend line', ray: 'ray', hline: 'line', rect: 'zone' }[d.type];
         if (d.type === 'rect') {
           const lo = Math.min(d.pts[0].p, d.pts[1].p), hi = Math.max(d.pts[0].p, d.pts[1].p), side = price < lo ? 'below' : price > hi ? 'above' : 'in';
-          cross('d:' + d.id, side, side === 'in' ? { kind: 'drawings', sym, title: `${sym} entered your zone ${fmt(lo)}–${fmt(hi)}`, body: `Now ${fmt(price)}.`, url: '/#' + sym, tag: 'd' + d.id } : { kind: 'drawings', sym, title: `${sym} left your zone ${side === 'above' ? 'upward' : 'downward'}`, body: `Now ${fmt(price)}; zone ${fmt(lo)}–${fmt(hi)}.`, url: '/#' + sym, tag: 'd' + d.id });
+          cross('d:' + d.id, side, side === 'in' ? { kind: 'drawings', sym, title: `${sym} entered your zone ${fmt(lo)}–${fmt(hi)}`, body: `Now ${fmt(price)}.`, url: '/#' + key, tag: 'd' + d.id } : { kind: 'drawings', sym, title: `${sym} left your zone ${side === 'above' ? 'upward' : 'downward'}`, body: `Now ${fmt(price)}; zone ${fmt(lo)}–${fmt(hi)}.`, url: '/#' + key, tag: 'd' + d.id });
           continue;
         }
         let level;
@@ -617,7 +622,7 @@ export class Store extends DurableObject {
           if (!(level > 0)) continue;
         }
         const side = price >= level ? 'above' : 'below';
-        cross('d:' + d.id, side, { kind: 'drawings', sym, title: `${sym} crossed ${side} your ${name}`, body: `Now ${fmt(price)}; ${name} at ${fmt(level)}${d.label ? ' (' + d.label + ')' : ''}.`, url: '/#' + sym, tag: 'd' + d.id });
+        cross('d:' + d.id, side, { kind: 'drawings', sym, title: `${sym} crossed ${side} your ${name}`, body: `Now ${fmt(price)}; ${name} at ${fmt(level)}${d.label ? ' (' + d.label + ')' : ''}.`, url: '/#' + key, tag: 'd' + d.id });
       }
     }
     for (const p of plans) {
