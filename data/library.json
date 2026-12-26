@@ -1296,6 +1296,22 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "CCET-BK",
+   "sym": "CCET.BK",
+   "name": "Cal-Comp Electronics (Thailand) PCL",
+   "sector": "Thailand (SET)",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Contract electronics manufacturer that builds printers, storage products and other devices for global brands; Taiwan's Kinpo Electronics owns about half.",
+   "bull": [],
+   "bear": [],
+   "watch": [],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-26"
+  },
+  {
    "id": "CHG-BK",
    "sym": "CHG.BK",
    "name": "Chularat Hospital PCL",
