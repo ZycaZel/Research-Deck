@@ -25,8 +25,15 @@ try {
 } catch (e) { fail.push('data file error: ' + e.message); }
 
 // ---- tiny static server with the same clean-URL behaviour as Cloudflare
+let live = false;   // when true, /api/quotes answers like worker.js: at most 200 stocks per request (A to Z), here all up 10% just now
 const server = http.createServer((req, res) => {
-  let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  const u = new URL(req.url, 'http://x');
+  if (live && u.pathname === '/api/quotes') {
+    const syms = [...new Set((u.searchParams.get('syms') || '').split(','))].sort().slice(0, 200);
+    res.writeHead(200, { 'content-type': 'application/json' });
+    return res.end(JSON.stringify({ ok: true, quotes: Object.fromEntries(syms.map((s) => [s, { price: 11, prev: 10, time: Date.now() }])) }));
+  }
+  let p = decodeURIComponent(u.pathname);
   let f = path.join(ROOT, p);
   if (p.endsWith('/')) f = path.join(f, 'index.html');
   if (!fs.existsSync(f) && fs.existsSync(f + '.html')) f += '.html';
@@ -75,6 +82,24 @@ const server = http.createServer((req, res) => {
       await page.close();
     }
     await ctx.close();
+  }
+  // every stock must get its live price, however long the watchlist grows
+  // (on 28 Dec 2026 the heatmap asked for 223 stocks in one request, and the last 23 kept an old price)
+  if (part === 0) {
+    live = true;
+    for (const [f, sel] of [['heatmap', '.t span'], ['grid', '.card .top span span:last-child']]) {
+      const page = await browser.newPage();
+      try {
+        await page.goto(`${base}/reports/${f}.html`, { waitUntil: 'load', timeout: 30000 });
+        await page.waitForTimeout(1500);
+        const r = await page.evaluate((s) => ({ all: [...document.querySelectorAll(s)].map((e) => e.innerText), head: document.getElementById('asof').innerText }), sel);
+        const old = r.all.filter((x) => x !== '+10.0%').length, n = j('suite.json').rows.length;
+        check(r.all.length === n && !old, `report ${f}: ${old} of ${r.all.length} stocks did not get the live price (${n} expected)`);
+        check(r.head.includes('Live'), `report ${f}: not marked as live (${r.head})`);
+      } catch (e) { fail.push(`report ${f} live prices: ${e.message}`); }
+      await page.close();
+    }
+    live = false;
   }
   await browser.close();
   server.close();

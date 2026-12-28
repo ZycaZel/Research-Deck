@@ -68,7 +68,7 @@ const PUB=/\/reports\//.test(location.pathname),DATA=PUB?'../data/':'https://raw
 if(!PUB)document.querySelector('.back').href='./';
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pct=x=>x==null?'–':(x>=0?'+':'')+(x*100).toFixed(1)+'%';
-const usd=(x,sy)=>x==null?'–':(/-BK$/.test(sy||'')?'฿':'$')+(x>=1?x.toFixed(2):x.toPrecision(3));
+const usd=(x,sy)=>x==null?'–':(/-BK$/.test(sy||'')?'฿':/-T$/.test(sy||'')?'¥':'$')+(x>=1?x.toFixed(2):x.toPrecision(3));
 const fd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'})};
 const STATE={strong:'Strong',fading:'Fading',recovering:'Recovering',weak:'Weak'};
 let J=null,tab='zone-in';
