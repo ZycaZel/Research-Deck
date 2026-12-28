@@ -594,7 +594,7 @@ export class Store extends DurableObject {
     const now = Date.now(), state = this.get('alertState', {}), events = [];
     const drawings = this.sql.exec('SELECT * FROM drawings').toArray().map((r) => ({ sym: r.sym, list: JSON.parse(r.data).filter((d) => d.alert && ['trend', 'ray', 'hline', 'rect'].includes(d.type)) })).filter((x) => x.list.length);
     const plans = this.sql.exec('SELECT * FROM plans').toArray().map((r) => ({ sym: r.sym, ...JSON.parse(r.data) })).filter((p) => p.alert !== false);
-    const scores = (await this.asset('data/scores.json'))?.rows || {};
+    const sj = await this.asset('data/scores.json'), scores = sj?.rows || {}, fvm = sj?.model ? sj.model + ':' : ''; // new fair values start fresh, so a model change never looks like a price crossing
     const syms = [...new Set([...drawings.map((x) => x.sym), ...plans.map((x) => x.sym), ...Object.keys(scores)])].slice(0, 300);
     const quotes = await this.spark(syms);
     const cross = (key, side, ev) => { // fire on a change of side, at most once an hour per line
@@ -639,7 +639,7 @@ export class Store extends DurableObject {
       const day = nyDate(q.time || now), ch = q.price / q.prev - 1, key = 'mv:' + s + ':' + day;
       if (Math.abs(ch) >= thr && !state[key]) { state[key] = { side: 'fired', at: now }; moves.push({ s, ch, price: q.price }); }
       const fv = scores[s]?.dcf?.base;
-      if (fv > 0) { const near = q.price <= fv * 1.10; cross('fv:' + s, near ? 'near' : 'far', near ? { kind: 'fair', sym: s, title: `${s} is ${q.price <= fv ? 'below' : 'within 10% of'} our fair value`, body: `Now ${fmt(q.price)}; base-case fair value ${fmt(fv)} (DCF scenarios).`, url: '/#' + s, tag: 'fv' + s } : null); }
+      if (fv > 0) { const near = q.price <= fv * 1.10; cross('fv:' + fvm + s, near ? 'near' : 'far', near ? { kind: 'fair', sym: s, title: `${s} is ${q.price <= fv ? 'below' : 'within 10% of'} our fair value`, body: `Now ${fmt(q.price)}; base-case fair value ${fmt(fv)} (DCF scenarios).`, url: '/#' + s, tag: 'fv' + s } : null); }
     }
     moves.sort((a, b) => Math.abs(b.ch) - Math.abs(a.ch));
     const pc = (x) => (x >= 0 ? '+' : '−') + Math.abs(x * 100).toFixed(1) + '%';
