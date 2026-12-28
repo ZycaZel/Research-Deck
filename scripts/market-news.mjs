@@ -4,7 +4,7 @@
 //   node scripts/market-news.mjs input.json
 //
 // input.json (written by the daily research session, see research-deck-private/pipeline/market_news/PLAYBOOK.md):
-//   { "date": "2026-12-22", "session": "pre-market" | "close", "mood": "down" | "up" | "mixed",
+//   { "date": "2026-12-22", "session": "pre-market" | "midday" | "close", "mood": "down" | "up" | "mixed",
 //     "headline": "...", "headlineTh": "...", "points": [{ "t": "...", "tTh": "..." }, ...],
 //     "watch": "...", "watchTh": "...", "sources": [["title", "https://..."], ...] }
 // The previous days' headlines are kept (last 10) so the box can show a short history.
@@ -15,7 +15,7 @@ const inp = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 
 const fail = (m) => { console.error('ERROR: ' + m); process.exit(1); };
 if (!/^\d{4}-\d{2}-\d{2}$/.test(inp.date || '')) fail('date must be YYYY-MM-DD');
-if (!['pre-market', 'close'].includes(inp.session)) fail('session must be "pre-market" or "close"');
+if (!['pre-market', 'midday', 'close'].includes(inp.session)) fail('session must be "pre-market", "midday" or "close"');
 if (!['down', 'up', 'mixed'].includes(inp.mood)) fail('mood must be down, up or mixed');
 for (const k of ['headline', 'headlineTh']) if (!inp[k] || inp[k].length > 200) fail(`${k} is missing or longer than 200 characters`);
 if (!Array.isArray(inp.points) || inp.points.length < 2 || inp.points.length > 6) fail('give 2 to 6 points');
@@ -25,7 +25,7 @@ for (const s of inp.sources) if (!Array.isArray(s) || !/^https:\/\//.test(s[1] |
 const all = [inp.headline, ...inp.points.map((p) => p.t), inp.watch || ''].join(' ');
 if (/\b(you should|we recommend|time to (buy|sell)|buy now|sell now|price target of)\b/i.test(all)) fail('advice wording is not allowed');
 
-// The moves: futures before the US open, the cash indexes after the close.
+// The moves: futures before the US open, the cash indexes during trading and after the close.
 const SYM = inp.session === 'pre-market'
   ? [['ES-F', 'ES=F', 'S&P 500 futures'], ['NQ-F', 'NQ=F', 'Nasdaq 100 futures'], ['YM-F', 'YM=F', 'Dow futures']]
   : [['SPY', '^GSPC', 'S&P 500'], ['QQQ', '^IXIC', 'Nasdaq'], ['YM-F', '^DJI', 'Dow'], ['RTY-F', '^RUT', 'Russell 2000']];

@@ -1,109 +1,112 @@
 {
- "date": "2026-12-24",
- "session": "close",
- "asof": "2026-12-24T21:51Z",
- "mood": "up",
- "headline": "A thin Christmas Eve half-day ends higher as the US and China extend their trade truce",
- "headlineTh": "ตลาดครึ่งวันช่วงคริสต์มาสอีฟที่ซื้อขายเบาบางปิดบวก หลังสหรัฐฯ และจีนขยายข้อตกลงพักรบทางการค้า",
+ "date": "2026-12-28",
+ "session": "midday",
+ "asof": "2026-12-28T16:42Z",
+ "mood": "down",
+ "headline": "Stocks slip as a China chip export bill heads into law and the US strikes Cuba",
+ "headlineTh": "หุ้นสหรัฐฯ ย่อตัว หลังร่างกฎหมายคุมส่งออกชิปไปจีนกำลังจะมีผลเป็นกฎหมาย และสหรัฐฯ โจมตีคิวบา",
  "points": [
   {
-   "t": "The S&P 500 rose about 0.7% to 7,431, its highest close since Nov. 13; the Nasdaq gained about 0.6% and the Dow about 0.9% to 50,539. Trading stopped at 1 p.m. New York time.",
-   "tTh": "S&P 500 ขึ้นราว 0.7% เป็น 7,431 ปิดสูงสุดนับตั้งแต่ 13 พ.ย. Nasdaq ขึ้นราว 0.6% และ Dow ขึ้นราว 0.9% เป็น 50,539 การซื้อขายหยุดเวลา 13.00 น. ตามเวลานิวยอร์ก"
+   "t": "Just before noon in New York the S&P 500 was down about 0.5%, the Nasdaq about 0.8% and the Dow about 0.2%. The VIX fear gauge rose to about 16, still a calm level.",
+   "tTh": "ช่วงก่อนเที่ยงตามเวลานิวยอร์ก S&P 500 ลงราว 0.5% Nasdaq ราว 0.8% และ Dow ราว 0.2% ดัชนีความกลัว VIX ขึ้นมาราว 16 ซึ่งยังเป็นระดับสงบ"
   },
   {
-   "t": "The main lift came from the US and China agreeing to extend their trade truce by six months, plus gains in the biggest tech companies.",
-   "tTh": "แรงหนุนหลักมาจากสหรัฐฯ และจีนตกลงขยายข้อตกลงพักรบทางการค้าออกไปอีกหกเดือน บวกกับหุ้นเทคโนโลยีรายใหญ่ที่ปรับขึ้น"
+   "t": "President Trump said he will let a bill that tightens exports of advanced AI chips to China become law without his signature. Chip stocks fell: Micron was down about 3%, AMD about 2% and Nvidia about 1%.",
+   "tTh": "ประธานาธิบดีทรัมป์บอกว่าจะปล่อยให้ร่างกฎหมายที่คุมการส่งออกชิป AI ขั้นสูงไปจีนเข้มขึ้นมีผลเป็นกฎหมายโดยไม่ลงนาม หุ้นชิปปรับลง Micron ลงราว 3% AMD ราว 2% และ Nvidia ราว 1%"
   },
   {
-   "t": "Volume was very light, about 10.4 billion shares against a 20-day average of about 18.6 billion, so the moves carry less weight than on a normal day. For the week the S&P 500 rose about 1.8% and the Dow about 2%.",
-   "tTh": "วอลุ่มเบามาก ราว 10.4 พันล้านหุ้น เทียบค่าเฉลี่ย 20 วันราว 18.6 พันล้านหุ้น การเคลื่อนไหวจึงมีน้ำหนักน้อยกว่าวันปกติ ทั้งสัปดาห์ S&P 500 ขึ้นราว 1.8% และ Dow ราว 2%"
+   "t": "Rare earth and other critical mineral stocks rose, as investors worried that China could answer with new limits on its exports: Critical Metals was up about 19%, USA Rare Earth about 8% and MP Materials about 1%. China had not announced new limits in the reports we found.",
+   "tTh": "หุ้นแร่หายากและแร่สำคัญปรับขึ้น เพราะนักลงทุนกังวลว่าจีนอาจตอบโต้ด้วยการจำกัดการส่งออก Critical Metals ขึ้นราว 19% USA Rare Earth ราว 8% และ MP Materials ราว 1% ในรายงานที่เราพบ จีนยังไม่ได้ประกาศข้อจำกัดใหม่"
   },
   {
-   "t": "The VIX fear gauge eased to about 14.8, the 10-year Treasury yield stayed near 5.0%, oil held near $81 a barrel and gold rose about 0.8% to about $3,647.",
-   "tTh": "ดัชนีความกลัว VIX ลดลงเหลือราว 14.8 ผลตอบแทนพันธบัตร 10 ปีทรงตัวใกล้ 5.0% น้ำมันทรงตัวใกล้ $81 ต่อบาร์เรล และทองคำขึ้นราว 0.8% เป็นราว $3,647"
-  },
-  {
-   "t": "Among Research Deck stocks, FibroBiologics (+45%), Agility Robotics (+22%), Ondas (+9%), X-Energy (+9%) and IREN (+8%) led, while WhiteFiber (−11%), Sky Quarry (−10%) and T1 Energy (−5%) fell (our price data).",
-   "tTh": "ในหุ้นของ Research Deck หุ้นที่นำคือ FibroBiologics (+45%) Agility Robotics (+22%) Ondas (+9%) X-Energy (+9%) และ IREN (+8%) ส่วน WhiteFiber (−11%) Sky Quarry (−10%) และ T1 Energy (−5%) ปรับลง (จากข้อมูลราคาของเรา)"
+   "t": "A US strike on Cuba also made investors more careful. Even so, oil fell about 1.8% to about $79.50 a barrel and gold fell about 1.2% to about $3,600.",
+   "tTh": "การโจมตีคิวบาของสหรัฐฯ ทำให้นักลงทุนระวังตัวมากขึ้นด้วย แต่น้ำมันกลับลงราว 1.8% มาที่ราว $79.50 ต่อบาร์เรล และทองคำลงราว 1.2% มาที่ราว $3,600"
   }
  ],
- "watch": "US markets are closed on Friday, Dec. 25, and reopen on Monday, Dec. 28, with the rest of the year's thin holiday trading.",
- "watchTh": "ตลาดสหรัฐฯ ปิดวันศุกร์ที่ 25 ธ.ค. และเปิดอีกครั้งวันจันทร์ที่ 28 ธ.ค. โดยช่วงที่เหลือของปีจะเป็นการซื้อขายช่วงวันหยุดที่เบาบาง",
+ "watch": "Any reply from China on rare earth exports, and the Federal Reserve's meeting minutes on Wednesday, Dec. 30 at 2 p.m. New York time.",
+ "watchTh": "ท่าทีของจีนเรื่องการส่งออกแร่หายาก และรายงานการประชุมของธนาคารกลางสหรัฐฯ วันพุธที่ 30 ธ.ค. เวลา 14.00 น. ตามเวลานิวยอร์ก",
  "sources": [
   [
-   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains (The Spokesman-Review, Reuters), Dec 24, 2026",
-   "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+   "Yahoo Finance: Dow, S&P 500, Nasdaq slip following US strike on Cuba",
+   "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
   ],
   [
-   "S&P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve (MLQ.ai), Dec 24, 2026",
-   "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
+   "Kitco: Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
+   "https://www.kitco.com/news/off-the-wire/2026-12-28/wall-st-set-lower-open-china-ai-chip-bill-cuba-strikes-rattle"
   ],
   [
-   "New York stocks end higher on Christmas Eve; three major indexes post weekly gains (Bloomingbit), Dec 24, 2026",
-   "https://en.bloomingbit.io/feed/news/127311"
+   "24/7 Wall St.: MP Materials and USA Rare Earth rise after Trump's chip bill decision",
+   "https://247wallst.com/investing/2026/12/28/mp-materials-climbs-5-and-usa-rare-earth-jumps-10-after-trump-says-hell-let-the-china-chip-export-bill-become-law-without-his-signature/"
   ],
   [
-   "Yahoo Finance index, yield, oil and gold closes, Dec 24, 2026",
-   "https://finance.yahoo.com/quote/%5EGSPC/"
+   "WTVB: US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
+   "https://wtvbam.com/2026/12/28/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite/"
   ]
  ],
  "moves": [
   {
    "id": "SPY",
    "name": "S&P 500",
-   "last": 7430.93,
-   "chg": 0.00711
+   "last": 7396.61,
+   "chg": -0.00462
   },
   {
    "id": "QQQ",
    "name": "Nasdaq",
-   "last": 25187.15,
-   "chg": 0.00632
+   "last": 24980.54,
+   "chg": -0.0082
   },
   {
    "id": "YM-F",
    "name": "Dow",
-   "last": 50539.15,
-   "chg": 0.00864
+   "last": 50440.92,
+   "chg": -0.00194
   },
   {
    "id": "RTY-F",
    "name": "Russell 2000",
-   "last": 2701.4,
-   "chg": 0.00469
+   "last": 2690.57,
+   "chg": -0.00401
   },
   {
    "id": "VIX",
    "name": "VIX",
-   "last": 14.82,
-   "chg": -0.05485
+   "last": 16.19,
+   "chg": 0.09244
   },
   {
    "id": "TNX",
    "name": "10Y yield",
-   "last": 5.028,
-   "chg": 0
+   "last": 5.024,
+   "chg": -0.0008
   },
   {
    "id": "CL-F",
    "name": "Crude oil",
-   "last": 80.93,
-   "chg": -0.00443
+   "last": 79.49,
+   "chg": -0.01779
   },
   {
    "id": "GC-F",
    "name": "Gold",
-   "last": 3646.7,
-   "chg": 0.00777
+   "last": 3602.5,
+   "chg": -0.01212
   },
   {
    "id": "BTC-USD",
    "name": "Bitcoin",
-   "last": 48468.71,
-   "chg": 0.03124
+   "last": 48346.66,
+   "chg": -0.01817
   }
  ],
  "past": [
+  {
+   "date": "2026-12-24",
+   "session": "close",
+   "mood": "up",
+   "headline": "A thin Christmas Eve half-day ends higher as the US and China extend their trade truce",
+   "headlineTh": "ตลาดครึ่งวันช่วงคริสต์มาสอีฟที่ซื้อขายเบาบางปิดบวก หลังสหรัฐฯ และจีนขยายข้อตกลงพักรบทางการค้า"
+  },
   {
    "date": "2026-12-23",
    "session": "close",

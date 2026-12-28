@@ -112,6 +112,7 @@ try {
   const trendBy = (p) => {
     const m = new Map(); if (!p || p.c.length < 60) return m;
     const r = calc(p); let g = []; try { g = gateOf({ ...p, v: p.v || p.c.map(() => 0) }).gate; } catch {}
+    try { const G = gateOf({ ...p, v: p.v || p.c.map(() => 0) }), j = p.c.length - 1; m.last = [r.e3[j], G.e13[j], G.e34[j]].map((x) => +x.toPrecision(8)); } catch {}
     p.d.forEach((d, i) => { if (r.e3[i] == null) return; const up = p.c[i] > r.e3[i]; m.set(d, { s: up && g[i] === 1 ? 1 : !up && g[i] === -1 ? -1 : 0, up, g: g[i] ?? 0, c: p.c[i] }); });
     return m;
   };
@@ -131,7 +132,9 @@ try {
   }
   const wx = hist.at(-1) || null;
   if (wx) { let k = hist.length - 1; while (k > 0 && hist[k - 1].light === wx.light) k--; wx.since = hist[k].d; wx.days = hist.length - k; }
-  await writeFile(`${dir}/markets-now.json`, JSON.stringify({ asof: new Date().toISOString(), rows: out, weather: wx, wxh: hist.map((h) => [h.d, h.light, h.score]) }));
+  await writeFile(`${dir}/markets-now.json`, JSON.stringify({ asof: new Date().toISOString(), rows: out, weather: wx, wxh: hist.map((h) => [h.d, h.light, h.score]),
+    // for the live reading in lib/markets.js: 50, 13 and 34-day EMAs of SPY and QQQ, and every stock's 50-day EMA, as of the last close
+    wl: { spy: SP.last || null, qqq: QQ.last || null, br: rows.filter((x) => x.lv[2] != null).map((x) => [x.sym, x.lv[2]]) } }));
   console.log(`market weather: ${wx ? wx.light + ' (' + wx.score + ') since ' + wx.since : 'n/a'}`);
 
   // What moves each stock: correlation of daily moves over the past year with the S&P 500, Nasdaq 100,
