@@ -13,14 +13,15 @@ import { DurableObject } from 'cloudflare:workers';
 import { b64u, encryptPush, vapidHeader } from './push.js';
 
 const REPO = 'ZycaZel/ZycaScan';
-// cron expression (UTC, must match wrangler.jsonc) -> workflow files to start
+// cron expressions (UTC). They must match wrangler.jsonc exactly: tests/crons.mjs checks every one of them.
+const ALERT_CRON = '*/5 3-9,13-21 * * MON-FRI';   // Bangkok session (Thai stocks) and the US session
+// cron expression -> workflow files to start
 const JOBS = {
-  '*/5 13-21 * * MON-FRI': ['breakouts.yml'],   // every 5 minutes through the New York session
+  [ALERT_CRON]: ['breakouts.yml'],               // every 5 minutes, New York session only (see scheduled())
   '45 21 * * MON-FRI': ['nightly.yml', 'ZycaZel/Research-Deck:pages.yml'],  // after the close: scan, and save closing prices
   '10 23 * * MON-FRI': ['research_alerts.yml'],  // after Research Deck saves closing prices
   '0 13 * * SUN': ['weekly.yml'],                // Sunday recap (8 pm Thailand)
 };
-const ALERT_CRON = '*/5 3-9,13-21 * * MON-FRI';   // Bangkok session (Thai stocks) and the US session
 const BRIEF_CRON = '0 0 * * TUE-SAT';   // 7:00 am Bangkok, after each US trading day
 
 // file is a workflow in ZycaScan, or "owner/repo:file.yml" for another repository
@@ -214,11 +215,13 @@ export default {
     return env.ASSETS.fetch(request);
   },
   async scheduled(event, env, ctx) {
-    const files = JOBS[event.cron] || [];
+    // the alert timer also runs in Bangkok hours, when there is no US breakout scan to start
+    const bangkok = event.cron === ALERT_CRON && new Date(event.scheduledTime || Date.now()).getUTCHours() < 13;
+    const files = bangkok ? [] : JOBS[event.cron] || [];
     if (files.length) {
       if (!env.GH_DISPATCH_TOKEN) console.log('GH_DISPATCH_TOKEN is not set; skipping ' + files.join(', '));
       else ctx.waitUntil(Promise.all(files.map((f) => dispatch(env, f))));
-    } else console.log(`no workflow for cron "${event.cron}"`);
+    }
     if (event.cron === '45 21 * * MON-FRI' && env.STORE) ctx.waitUntil(store(env).earningsAlerts().then((r) => console.log('earnings: ' + JSON.stringify(r))).catch((e) => console.log('earnings failed: ' + e.message)));
     if (event.cron === BRIEF_CRON && env.STORE) ctx.waitUntil(store(env).signalAlerts().catch((e) => console.log('signals failed: ' + e.message)).then(() => store(env).morningBrief()).then((r) => console.log('brief: ' + JSON.stringify(r).slice(0, 300))).catch((e) => console.log('brief failed: ' + e.message)));
     if (event.cron === ALERT_CRON && env.STORE) ctx.waitUntil(store(env).checkAlerts().then((r) => console.log('alerts: ' + JSON.stringify(r))).catch((e) => console.log('alerts failed: ' + e.message)));
@@ -476,6 +479,7 @@ export class Store extends DurableObject {
     const st = this.settings(), vapid = await this.vapid(), subject = st.origin || 'https://research-deck.zycaresearch.workers.dev';
     // Thai (SET) stocks are priced in baht
     for (const e of events) if (/[.-]BK$/i.test(e.sym || '')) { e.title = String(e.title).replace(/\$/g, '฿'); e.body = String(e.body || '').replace(/\$/g, '฿'); }
+      else if (/[.-]T$/.test(e.sym || '')) { e.title = String(e.title).replace(/\$/g, '¥'); e.body = String(e.body || '').replace(/\$/g, '¥'); }   // Tokyo stocks in yen
     const want = events.filter((e) => e.kind === 'test' || st.push[e.kind] !== false);
     let sent = 0, failed = 0, removed = 0;
     if (want.length) {
@@ -595,7 +599,9 @@ export class Store extends DurableObject {
     const drawings = this.sql.exec('SELECT * FROM drawings').toArray().map((r) => ({ sym: r.sym, list: JSON.parse(r.data).filter((d) => d.alert && ['trend', 'ray', 'hline', 'rect'].includes(d.type)) })).filter((x) => x.list.length);
     const plans = this.sql.exec('SELECT * FROM plans').toArray().map((r) => ({ sym: r.sym, ...JSON.parse(r.data) })).filter((p) => p.alert !== false);
     const sj = await this.asset('data/scores.json'), scores = sj?.rows || {}, fvm = sj?.model ? sj.model + ':' : ''; // new fair values start fresh, so a model change never looks like a price crossing
-    const syms = [...new Set([...drawings.map((x) => x.sym), ...plans.map((x) => x.sym), ...Object.keys(scores)])].slice(0, 300);
+    // big-move alerts cover every stock in the library, not only the ones with the ten reports
+    const all = [...new Set([...Object.keys(scores), ...((await this.asset('data/index.json'))?.tickers || []).map((t) => String(t.sym).replace(/\./g, '-'))])];
+    const syms = [...new Set([...drawings.map((x) => x.sym), ...plans.map((x) => x.sym), ...all])].slice(0, 500);
     const quotes = await this.spark(syms);
     const cross = (key, side, ev) => { // fire on a change of side, at most once an hour per line
       const prev = state[key], fired = prev?.fired || 0;
@@ -634,7 +640,7 @@ export class Store extends DurableObject {
     // big daily moves and fair-value levels for every stock in Research Deck
     const st0 = this.settings(), thr = (st0.movePct || 5) / 100;
     const moves = [];
-    for (const s of Object.keys(scores)) {
+    for (const s of all) {
       const q = quotes[s]; if (!q || !q.prev) continue;
       const day = nyDate(q.time || now), ch = q.price / q.prev - 1, key = 'mv:' + s + ':' + day;
       if (Math.abs(ch) >= thr && !state[key]) { state[key] = { side: 'fired', at: now }; moves.push({ s, ch, price: q.price }); }

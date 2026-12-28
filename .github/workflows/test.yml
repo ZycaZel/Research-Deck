@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Check the Worker's timers
+        run: node tests/crons.mjs
       - name: Build the site (saved prices)
         run: SKIP_PRICES=1 bash scripts/build-site.sh
       - name: Install a browser for testing
