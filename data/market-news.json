@@ -1,102 +1,114 @@
 {
  "date": "2026-12-28",
- "session": "midday",
- "asof": "2026-12-28T16:42Z",
+ "session": "close",
+ "asof": "2026-12-28T21:53Z",
  "mood": "down",
- "headline": "Stocks slip as a China chip export bill heads into law and the US strikes Cuba",
- "headlineTh": "หุ้นสหรัฐฯ ย่อตัว หลังร่างกฎหมายคุมส่งออกชิปไปจีนกำลังจะมีผลเป็นกฎหมาย และสหรัฐฯ โจมตีคิวบา",
+ "headline": "Stocks slip after US strikes on Cuba, but chip stocks recover and rare earth names jump",
+ "headlineTh": "หุ้นสหรัฐฯ ย่อเล็กน้อยหลังสหรัฐฯ โจมตีคิวบา แต่หุ้นชิปฟื้นกลับมา และหุ้นแร่หายากพุ่งแรง",
  "points": [
   {
-   "t": "Just before noon in New York the S&P 500 was down about 0.5%, the Nasdaq about 0.8% and the Dow about 0.2%. The VIX fear gauge rose to about 16, still a calm level.",
-   "tTh": "ช่วงก่อนเที่ยงตามเวลานิวยอร์ก S&P 500 ลงราว 0.5% Nasdaq ราว 0.8% และ Dow ราว 0.2% ดัชนีความกลัว VIX ขึ้นมาราว 16 ซึ่งยังเป็นระดับสงบ"
+   "t": "The S&P 500 fell about 0.2% to 7,419, the Nasdaq about 0.4% to 25,091 and the Dow about 0.1% to 50,482. The S&P 500 had been down about 0.5% at midday and won part of it back. It ended just below Thursday's close, its highest in over a month.",
+   "tTh": "S&P 500 ลงราว 0.2% เป็น 7,419 Nasdaq ลงราว 0.4% เป็น 25,091 และ Dow ลงราว 0.1% เป็น 50,482 ช่วงกลางวัน S&P 500 เคยลงราว 0.5% ก่อนฟื้นกลับมาบางส่วน และปิดต่ำกว่าวันพฤหัสฯ เพียงเล็กน้อย ซึ่งวันนั้นปิดสูงสุดในรอบกว่าหนึ่งเดือน"
   },
   {
-   "t": "President Trump said he will let a bill that tightens exports of advanced AI chips to China become law without his signature. Chip stocks fell: Micron was down about 3%, AMD about 2% and Nvidia about 1%.",
-   "tTh": "ประธานาธิบดีทรัมป์บอกว่าจะปล่อยให้ร่างกฎหมายที่คุมการส่งออกชิป AI ขั้นสูงไปจีนเข้มขึ้นมีผลเป็นกฎหมายโดยไม่ลงนาม หุ้นชิปปรับลง Micron ลงราว 3% AMD ราว 2% และ Nvidia ราว 1%"
+   "t": "The main reason was a US military strike on Cuba's drone and missile program. Cruise lines fell (Norwegian −3%, Royal Caribbean −2%), and the biggest tech names slipped too: Tesla −2%, Meta −1.1% and Alphabet −0.9%.",
+   "tTh": "สาเหตุหลักคือสหรัฐฯ โจมตีทางทหารต่อโครงการโดรนและขีปนาวุธของคิวบา หุ้นเรือสำราญปรับลง (Norwegian −3% Royal Caribbean −2%) และหุ้นเทคโนโลยีรายใหญ่ก็ย่อลงด้วย Tesla −2% Meta −1.1% และ Alphabet −0.9%"
   },
   {
-   "t": "Rare earth and other critical mineral stocks rose, as investors worried that China could answer with new limits on its exports: Critical Metals was up about 19%, USA Rare Earth about 8% and MP Materials about 1%. China had not announced new limits in the reports we found.",
-   "tTh": "หุ้นแร่หายากและแร่สำคัญปรับขึ้น เพราะนักลงทุนกังวลว่าจีนอาจตอบโต้ด้วยการจำกัดการส่งออก Critical Metals ขึ้นราว 19% USA Rare Earth ราว 8% และ MP Materials ราว 1% ในรายงานที่เราพบ จีนยังไม่ได้ประกาศข้อจำกัดใหม่"
+   "t": "Chip stocks opened lower because President Trump said he will let a bill that tightens chip exports to China become law without his signature. Most then recovered. The main chip index ended up about 0.8%, led by the companies that make chip-making machines: ASML +4% and Lam Research +4%. Nvidia ended flat and Micron fell 1.8%.",
+   "tTh": "หุ้นชิปเปิดลง เพราะประธานาธิบดีทรัมป์บอกว่าจะปล่อยให้ร่างกฎหมายคุมการส่งออกชิปไปจีนมีผลเป็นกฎหมายโดยไม่ลงนาม แต่ส่วนใหญ่ฟื้นกลับมา ดัชนีหุ้นชิปหลักปิดบวกราว 0.8% นำโดยผู้ผลิตเครื่องจักรทำชิป ASML +4% และ Lam Research +4% ส่วน Nvidia ปิดทรงตัว และ Micron ลง 1.8%"
   },
   {
-   "t": "A US strike on Cuba also made investors more careful. Even so, oil fell about 1.8% to about $79.50 a barrel and gold fell about 1.2% to about $3,600.",
-   "tTh": "การโจมตีคิวบาของสหรัฐฯ ทำให้นักลงทุนระวังตัวมากขึ้นด้วย แต่น้ำมันกลับลงราว 1.8% มาที่ราว $79.50 ต่อบาร์เรล และทองคำลงราว 1.2% มาที่ราว $3,600"
+   "t": "Rare earth and critical mineral stocks jumped on worry that China could answer with limits on its own exports: Critical Metals +19%, TMC +18%, United States Antimony +14% and USA Rare Earth +13%, but MP Materials only +1%. China has warned of countermeasures; we found no report of new mineral limits.",
+   "tTh": "หุ้นแร่หายากและแร่สำคัญพุ่งขึ้น เพราะกังวลว่าจีนอาจตอบโต้ด้วยการจำกัดการส่งออกของตัวเอง Critical Metals +19% TMC +18% United States Antimony +14% และ USA Rare Earth +13% แต่ MP Materials ขึ้นแค่ราว 1% จีนเตือนว่าจะมีมาตรการตอบโต้ แต่เรายังไม่พบรายงานการจำกัดแร่รอบใหม่"
+  },
+  {
+   "t": "The VIX fear gauge rose to about 15.4, still calm. The 10-year Treasury yield stayed near 5.0%, US oil fell about 1% to about $80 a barrel and gold fell about 1.1% to about $3,607.",
+   "tTh": "ดัชนีความกลัว VIX ขึ้นมาราว 15.4 ซึ่งยังสงบ ผลตอบแทนพันธบัตร 10 ปีทรงตัวใกล้ 5.0% น้ำมันสหรัฐฯ ลงราว 1% เหลือราว $80 ต่อบาร์เรล และทองคำลงราว 1.1% เหลือราว $3,607"
+  },
+  {
+   "t": "Other big moves among Research Deck stocks: Velo3D +14% and Energy Fuels +6%, while FibroBiologics (−27%), Ideal Power (−14%), Butterfly Network (−12%) and Agility Robotics (−11%) fell. FibroBiologics and Agility had both jumped on Thursday (our price data).",
+   "tTh": "หุ้นอื่นใน Research Deck ที่ขยับแรง: Velo3D +14% และ Energy Fuels +6% ส่วน FibroBiologics (−27%) Ideal Power (−14%) Butterfly Network (−12%) และ Agility Robotics (−11%) ปรับลง โดย FibroBiologics และ Agility เพิ่งพุ่งขึ้นเมื่อวันพฤหัสฯ (จากข้อมูลราคาของเรา)"
   }
  ],
- "watch": "Any reply from China on rare earth exports, and the Federal Reserve's meeting minutes on Wednesday, Dec. 30 at 2 p.m. New York time.",
- "watchTh": "ท่าทีของจีนเรื่องการส่งออกแร่หายาก และรายงานการประชุมของธนาคารกลางสหรัฐฯ วันพุธที่ 30 ธ.ค. เวลา 14.00 น. ตามเวลานิวยอร์ก",
+ "watch": "Any reply from China on rare earth exports, and the Federal Reserve's meeting minutes on Wednesday, Dec. 30 at 2 p.m. New York time. US markets are closed on Friday, Jan. 1.",
+ "watchTh": "ท่าทีของจีนเรื่องการส่งออกแร่หายาก และรายงานการประชุมของธนาคารกลางสหรัฐฯ วันพุธที่ 30 ธ.ค. เวลา 14.00 น. ตามเวลานิวยอร์ก ตลาดสหรัฐฯ ปิดวันศุกร์ที่ 1 ม.ค.",
  "sources": [
   [
-   "Yahoo Finance: Dow, S&P 500, Nasdaq slip following US strike on Cuba",
-   "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+   "How major US stock indexes fared Monday 12/28/2026 (AP via Yahoo Finance)",
+   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
   ],
   [
-   "Kitco: Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
-   "https://www.kitco.com/news/off-the-wire/2026-12-28/wall-st-set-lower-open-china-ai-chip-bill-cuba-strikes-rattle"
+   "US stocks slip following US strikes on Cuba, pullback in big tech stocks (AP via Local 10), Dec 28, 2026",
+   "https://www.local10.com/business/2026/12/28/us-stocks-lower-following-us-strikes-on-cuba-pullback-in-big-tech-stocks/"
   ],
   [
-   "24/7 Wall St.: MP Materials and USA Rare Earth rise after Trump's chip bill decision",
-   "https://247wallst.com/investing/2026/12/28/mp-materials-climbs-5-and-usa-rare-earth-jumps-10-after-trump-says-hell-let-the-china-chip-export-bill-become-law-without-his-signature/"
+   "Rare earth stocks jump as Trump says he will let China chip bill become law (Investing.com), Dec 28, 2026",
+   "https://www.investing.com/news/stock-market-news/rare-earth-stocks-jump-as-trump-says-he-will-let-china-chip-bill-become-law-5104747"
   ],
   [
-   "WTVB: US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
-   "https://wtvbam.com/2026/12/28/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite/"
+   "Chip toolmakers were marked down before the open on the China export law. By afternoon they were higher (FinancialMarkets.com)",
+   "https://www.financialmarkets.com/article/chip-toolmakers-were-marked-down-before-the-open-on-the-china-export-law-by-afte"
+  ],
+  [
+   "Yahoo Finance index, yield, oil, gold and stock closes, Dec 28, 2026",
+   "https://finance.yahoo.com/quote/%5EGSPC/"
   ]
  ],
  "moves": [
   {
    "id": "SPY",
    "name": "S&P 500",
-   "last": 7396.61,
-   "chg": -0.00462
+   "last": 7418.97,
+   "chg": -0.00161
   },
   {
    "id": "QQQ",
    "name": "Nasdaq",
-   "last": 24980.54,
-   "chg": -0.0082
+   "last": 25090.63,
+   "chg": -0.00383
   },
   {
    "id": "YM-F",
    "name": "Dow",
-   "last": 50440.92,
-   "chg": -0.00194
+   "last": 50481.92,
+   "chg": -0.00113
   },
   {
    "id": "RTY-F",
    "name": "Russell 2000",
-   "last": 2690.57,
-   "chg": -0.00401
+   "last": 2692.19,
+   "chg": -0.00341
   },
   {
    "id": "VIX",
    "name": "VIX",
-   "last": 16.19,
-   "chg": 0.09244
+   "last": 15.43,
+   "chg": 0.04116
   },
   {
    "id": "TNX",
    "name": "10Y yield",
-   "last": 5.024,
-   "chg": -0.0008
+   "last": 5.036,
+   "chg": 0.00159
   },
   {
    "id": "CL-F",
    "name": "Crude oil",
-   "last": 79.49,
-   "chg": -0.01779
+   "last": 80.11,
+   "chg": -0.01013
   },
   {
    "id": "GC-F",
    "name": "Gold",
-   "last": 3602.5,
-   "chg": -0.01212
+   "last": 3606.2,
+   "chg": -0.01111
   },
   {
    "id": "BTC-USD",
    "name": "Bitcoin",
-   "last": 48346.66,
-   "chg": -0.01817
+   "last": 48593.89,
+   "chg": -0.01315
   }
  ],
  "past": [
