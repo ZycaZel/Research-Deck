@@ -70,10 +70,12 @@ function corrMatrix(list, a, b) {
   for (let t = START; t < ND; t++) { let n = 0, ab = 0, hi = 0, lo = 0, up = 0;
     for (const s of syms) { const a = A[s]; if (!a[t - 252] || !a[t]) continue; n++; let m = 0; for (let k = t - 49; k <= t; k++) m += a[k]; m /= 50; if (a[t] > m) ab++; let mx = 0, mn = Infinity; for (let k = t - 252; k < t; k++) { if (a[k] > mx) mx = a[k]; if (a[k] < mn) mn = a[k]; } if (a[t] >= mx) hi++; if (a[t] <= mn) lo++; if (a[t] > a[t - 1]) up++; }
     if (n >= 30) rows.push([D[t], r2(spy.c[t]), r4(ab / n), r4(hi / n), r4(lo / n), r4(up / n), n]); }
+  // for the page's live reading: per stock, the sum of its last 49 closes, the one-year high and low, and the last close
+  const live = {}; for (const s of syms) { const a = A[s]; if (!a[ND - 252] || !a[ND - 1]) continue; const y = a.slice(ND - 252, ND).filter((x) => x); live[s] = [r4(a.slice(ND - 49, ND).reduce((p, q) => p + q, 0)), Math.max(...y), Math.min(...y), a[ND - 1]]; }
   // honest test: S&P 500 over the next 20 trading days, by how many stocks were above their 50-day average
   const fwd = (k) => { const i = D.indexOf(rows[k][0]); return i + 20 < ND ? spy.c[i + 20] / spy.c[i] - 1 : null; };
   const grp = (f) => { const v = rows.map((r, k) => (f(r[2]) ? fwd(k) : null)).filter((x) => x != null); return v.length ? { n: v.length, up: r2(v.filter((x) => x > 0).length / v.length), avg: r4(v.reduce((a, b) => a + b, 0) / v.length) } : null; };
-  await writeFile(`${dir}/mood.json`, JSON.stringify({ asof: D[ND - 1], cols: ['date', 'spy', 'above50', 'highs', 'lows', 'upDay', 'n'], rows: rows.slice(-520), test: { low: grp((x) => x < 0.25), mid: grp((x) => x >= 0.25 && x <= 0.75), high: grp((x) => x > 0.75), all: grp(() => true) } }));
+  await writeFile(`${dir}/mood.json`, JSON.stringify({ asof: D[ND - 1], cols: ['date', 'spy', 'above50', 'highs', 'lows', 'upDay', 'n'], rows: rows.slice(-520), live, test: { low: grp((x) => x < 0.25), mid: grp((x) => x >= 0.25 && x <= 0.75), high: grp((x) => x > 0.75), all: grp(() => true) } }));
   console.log(`Mood ring: ${rows.length} days.`);
 }
 
