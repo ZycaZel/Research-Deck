@@ -9,6 +9,8 @@ cp -r index.html lib data reports icons og manifest.webmanifest sw.js _site/
 # give each deploy a fresh offline cache
 sed -i "s/__BUILD__/$(date -u +%Y%m%d%H%M%S)/" _site/sw.js
 node scripts/split-library.mjs _site/data
+# "Famous investors" on every stock page: one small file per stock from data/wall and data/dated.json
+node scripts/who.mjs _site/data || echo "Famous investors box failed."
 # Static hosts (Cloudflare, GitHub Pages) have no api/ functions: tell the app not to call them,
 # and drop the full library.json (the app loads data/index.json plus data/notes/<id>.json).
 sed -i 's#<head>#<head><meta name="static-host" content="1">#' _site/index.html

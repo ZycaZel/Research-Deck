@@ -137,6 +137,25 @@ const server = http.createServer((req, res) => {
     } catch (e) { fail.push(`wall: ${e.message}`); }
     await ctx.close();
   }
+  // the "Famous investors" box on stock pages: right count, both languages, and an honest line when nobody big holds the stock
+  if (part === 2 % parts) {
+    const I = j('wall/index.json'), S = j('wall/stocks.json'), W = (s) => j(`who/${s}.json`), ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    const page = await ctx.newPage(), errs = [];
+    page.on('pageerror', (e) => errs.push(e.message));
+    try {
+      for (const s of ['NVDA', 'AAPL', 'PLTR']) check(W(s).hold === S[s][1].filter(([r, w]) => w > 0 && I.funds[r].f).length && W(s).hold > 5, `who: ${s} counts ${W(s).hold} holders`);
+      check(!fs.existsSync(path.join(ROOT, 'data', 'who', 'BOTZ.json')) || W('BOTZ').hold + W('BOTZ').big > 0, 'who: a fund page would say that nobody holds it');
+      const none = j('index.json').tickers.map((t) => t.sym).find((s) => fs.existsSync(path.join(ROOT, 'data', 'who', s + '.json')) && !W(s).hold && !W(s).big && !W(s).e.length);
+      await page.goto(`${base}/#NVDA`, { waitUntil: 'load', timeout: 30000 }); await page.waitForSelector('#whobox .who-r', { timeout: 8000 });
+      const r = await page.evaluate(() => [document.querySelectorAll('.who-s i').length, document.querySelector('#whobox').innerText, document.documentElement.scrollWidth <= innerWidth + 1]);
+      check(r[0] === W('NVDA').of && r[1].includes(`${W('NVDA').hold} of the ${W('NVDA').of}`), `who: the NVDA box shows ${r[0]} stripes`); check(r[2], 'who: the NVDA page scrolls sideways on a phone');
+      await page.evaluate(() => document.querySelector('.rd-lang').click()); await page.waitForTimeout(300);
+      check(/นักลงทุนดัง/.test(await page.locator('#whobox').innerText()), 'who: the box does not switch to Thai');
+      if (none) { await page.evaluate((s) => { location.hash = '#' + s; }, none); await page.waitForSelector('#whobox:not([hidden]) p', { timeout: 8000 }); check((await page.locator('#whobox').innerText()).includes(none), `who: ${none} has no line about holders`); }
+      check(!errs.length, 'who: ' + errs[0]);
+    } catch (e) { fail.push(`who: ${e.message}`); }
+    await ctx.close();
+  }
   // a shortlist stock's page must be in Thai when the site is in Thai
   if (part === 0) {
     const pick = j('shortlist.json').picks.reduce((x, y) => (y.date > x.date ? y : x));

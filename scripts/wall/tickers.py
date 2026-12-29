@@ -215,12 +215,28 @@ def pretty(s):
     s = re.sub(r'(?<=\w )(Of|And|The|For|In|De)(?= \w)', lambda m: m[1].lower(), ' '.join(out))
     return re.sub(r'\b(Inc|Corp|Ltd|Co)\b\.?$', '', re.sub(r',?\s+(Inc|Corp|Corporation|Ltd|Limited|Co|Company|Plc|N\.?V\.?|S\.?A\.?|Holdings|Hldgs)\.?$', '', s, flags=re.I)).strip(' ,&') or s
 
+def official(asof, cache):
+    # The SEC's failed-delivery files (twice a month) pair every traded CUSIP with its ticker: {cusip: [tickers, newest first]}
+    import io, zipfile
+    f = f'{cache}/cusip-{asof}.json'
+    if os.path.exists(f): return json.load(open(f))
+    L = re.findall(r'href="([^"]*cnsfails(\d{6}[ab])[^"]*\.zip)"', get('https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data').decode('utf8', 'ignore')); o = {}
+    for u, d in sorted(set(L), key=lambda x: x[1], reverse=True):
+        if d < asof[:7].replace('-', ''): break
+        z = zipfile.ZipFile(io.BytesIO(urllib.request.urlopen(urllib.request.Request('https://www.sec.gov' + u, headers={'User-Agent': UA}), timeout=120).read()))
+        for r in z.read(z.namelist()[0]).decode('latin1').split('\n')[1:]:
+            r = r.split('|')
+            if len(r) > 4 and re.fullmatch(r'[A-Z]{1,5}', r[2]) and r[2] not in o.setdefault(r[1], []): o[r[1]].append(r[2])
+    if o: json.dump(o, open(f, 'w'))
+    return o
 def tickers(ids, name, cls, price, asof, cache):
     ct = json.loads(get('https://www.sec.gov/files/company_tickers.json')).values(); by = {}; byc = {}; title = {}
     for r in ct: by.setdefault(norm(r['title']), []).append(r['cik_str']); byc.setdefault(r['cik_str'], []).append(r['ticker']); title[r['cik_str']] = r['title']
     try: known = json.load(open('data/cusip-map.json'))['map']
     except Exception: known = {}
-    keys = sorted(by); cand = {}; bag = {}; exact = set()
+    try: sec = official(asof, cache)
+    except Exception as e: print('no CUSIP list:', e); sec = {}
+    tt = {r['ticker']: r['title'] for r in ct}; keys = sorted(by); cand = {}; alone = {}; bag = {}; exact = set()
     for k, c in by.items(): bag.setdefault(' '.join(sorted(k.split())), []).extend(c)
     import bisect
     for i in ids:
@@ -237,7 +253,11 @@ def tickers(ids, name, cls, price, asof, cache):
                     if len(q) >= 7 and q in by and len(by[q]) == 1: L = by[q]
         c = [(t, title[x]) for x in dict.fromkeys(L) for t in byc[x]]
         if i in known: c.insert(0, (known[i], next((title[r['cik_str']] for r in ct if r['ticker'] == known[i]), name[i])))
-        if c: cand[i] = c[:8]
+        alone[i] = c[0] if len(c) == 1 and i in exact else None
+        for t in sec.get(i, []):
+            for x in [t] + ([t[:-1] + '-' + t[-1]] if len(t) > 2 and t[-1] in 'ABCK' else []):
+                if x not in [y for y, _ in c]: c.append((x, tt.get(x, '')))
+        if c: cand[i] = c[:12]
     need = sorted({t for c in cand.values() for t, _ in c}); f = f'{cache}/px-{asof}.json'
     try: px = json.load(open(f))
     except Exception: px = {}
@@ -253,7 +273,7 @@ def tickers(ids, name, cls, price, asof, cache):
     with ThreadPoolExecutor(4) as P:
         for o in P.map(spark, [miss[i:i + 20] for i in range(0, len(miss), 20)]): px.update(o)
     json.dump(px, open(f, 'w'))
-    TK, NM = {}, {}
+    TK, NM = {}, {}; full = lambda i: pretty(name[i]) + ((' (' + cls[i].title() + ')') if re.search(r'\b(TR|TRUST|FDS?|FUNDS?|ETFS?)\b', name[i]) and i not in ETF else '')
     for i in ids:
         p = price.get(i, (None,))[0]; best = None
         for t, ti in cand.get(i, []):
@@ -264,9 +284,9 @@ def tickers(ids, name, cls, price, asof, cache):
                 r = p / y   # a split after the quarter ended: Yahoo's old prices are already divided by it
                 if best is None and r > 1.4 and min(abs(r / f - 1) for f in (1.5, 2, 3, 4, 5, 6, 7, 8, 10, 15, 20, 25, 30, 50)) < .012: best = (.5, t, ti)
         c = cand.get(i, [])
-        if not best and c and (i in ETF or i in HAND or (len(c) == 1 and i in exact and px.get(c[0][0]) is None)): best = (1, *c[0])   # bought out or renamed since: no price to compare with
-        if best: TK[i] = best[1]; NM[i] = best[2] if i in ETF or i in HAND else NICE.get(best[1]) or pretty(best[2])
-        else: NM[i] = pretty(name[i]) + ((' (' + cls[i].title() + ')') if re.search(r'\b(TR|TRUST|FDS?|FUNDS?|ETF)\b', name[i]) and i not in ETF else '')
+        if not best and c and (i in ETF or i in HAND or (alone.get(i) and all(px.get(t) is None for t, _ in c))): best = (1, *(alone.get(i) or c[0]))   # bought out or renamed since: no price to compare with
+        if best: TK[i] = best[1]; NM[i] = best[2] if i in ETF or i in HAND else NICE.get(best[1]) or (pretty(best[2]) if best[2] else full(i))
+        else: NM[i] = full(i)
     used = {}   # two securities can't share one ticker: keep the one most funds hold (the other is usually a mistyped code)
     for i, t in list(TK.items()):
         e = -price[i][1]
