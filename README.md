@@ -49,6 +49,7 @@ Edits made on the website are stored in Redis on top of `data/library.json`. Use
 | `data/prices/*.json` | Price snapshots, used when live prices can't be loaded |
 | `api/prices.js` | Fetches five years of daily prices for any ticker from Yahoo Finance, cached for 15 minutes |
 | `scripts/yahoo.mjs` | Shared code that fetches daily prices from Yahoo Finance |
+| `scripts/wall/dated.py` | Trades with exact dates (SEC Form 4 and Schedule 13D/13G) for the funds on The Wall Street 100; `.github/workflows/dated.yml` runs it on weekdays |
 | `scripts/fetch-prices.mjs` | Refreshes `data/prices/` for every ticker in the library and watchlist |
 | `.github/workflows/pages.yml` | Builds and deploys GitHub Pages, refreshes prices every weekday |
 | `api/library.js` | Reads edits from Upstash Redis and saves them after checking `ADMIN_PASSWORD` |

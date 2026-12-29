@@ -25,7 +25,8 @@ jobs:
           if [ -n "$(git status --porcelain data/wall)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A data/wall
+            python3 scripts/wall/dated.py --full || echo "Dated trades failed; the daily run tries again."   # new funds need their history
+            git add -A data/wall data/dated.json data/dated-latest.json
             git commit -m "New quarter for the Wall Street 100 $(date -u +%Y-%m-%d)"
             git pull --rebase --autostash origin main
             git push origin HEAD:main

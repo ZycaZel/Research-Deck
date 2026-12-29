@@ -1,0 +1,35 @@
+# Trades with exact dates (scripts/wall/dated.py -> data/dated.json, data/dated-latest.json): big funds file Form 4 and
+# Schedule 13D/13G with the SEC until 10 pm New York time. This reads the new ones after that. The saved commit starts the site build.
+name: dated
+on:
+  schedule:
+    - cron: '37 3 * * 2-6'    # after the filing day ends in New York
+    - cron: '7 23 * * 1-5'    # same evening, most reports are in by then
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dated
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the new reports
+        run: |
+          python3 scripts/wall/dated.py
+          if [ -n "$(git status --porcelain data/dated.json data/dated-latest.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/dated.json data/dated-latest.json
+            git commit -m "Latest dated trades $(date -u +%Y-%m-%d)"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          else
+            echo "Nothing new."
+          fi

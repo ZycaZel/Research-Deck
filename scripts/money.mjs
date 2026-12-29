@@ -8,7 +8,7 @@ const dir = process.argv[2] || 'data', arg = (k) => { const i = process.argv.ind
 const CACHE = arg('--cache'), NAMES = arg('--names');
 const UA = process.env.SEC_UA || 'ResearchDesk-filing-reader/1.0 (research@example.org)';
 export const FUNDS = [
-  [1067983, 'Berkshire Hathaway', 'Warren Buffett'], [1423053, 'Citadel Advisors', 'Ken Griffin'], [1350694, 'Bridgewater Associates', 'Ray Dalio founded'],
+  [1067983, 'Berkshire Hathaway', 'Greg Abel'], [1423053, 'Citadel Advisors', 'Ken Griffin'], [1350694, 'Bridgewater Associates', 'Ray Dalio founded'],
   [1037389, 'Renaissance Technologies', 'quant'], [1167483, 'Tiger Global', 'Chase Coleman'], [1029160, 'Soros Fund Management', 'George Soros founded'],
   [1536411, 'Duquesne Family Office', 'Stanley Druckenmiller'], [1656456, 'Appaloosa', 'David Tepper'], [1135730, 'Coatue', 'Philippe Laffont'],
   [1040273, 'Third Point', 'Dan Loeb'], [1103804, 'Viking Global', 'Andreas Halvorsen'], [1061165, 'Lone Pine Capital', 'Stephen Mandel founded'],

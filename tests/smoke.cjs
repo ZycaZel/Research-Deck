@@ -121,10 +121,17 @@ const server = http.createServer((req, res) => {
       const held = await page.evaluate(() => [+document.querySelector('#note').innerText.match(/มีผู้ถือ (\d+)/)[1], document.querySelectorAll('.pc').length]);
       check(held[0] > 0 && held[0] <= held[1] && held[1] <= 100, `wall: stock finder says ${held[0]} holders on ${held[1]} cards`);
       await page.click('.pc'); await page.waitForSelector('.tiles');
+      // trades with exact dates: the newest list, and a fund's own tab
+      const DL = j('dated-latest.json'), DA = j('dated.json'), bad = DA.t.filter((g) => !g[2].length || g[2].some((d) => !/^20\d\d-\d\d-\d\d$/.test(d[0]) || d[0] > DA.asof || d[0] > d[3] || d[2] <= 0 || Math.abs(d[1] * d[2]) > 2e10 || (d[1] > 0) !== (g[2][0][1] > 0)) || new Set(g[2].map((d) => d[0])).size !== g[2].length);
+      check(DA.t.length > 500 && !bad.length, `dated trades: ${DA.t.length} runs, ${bad.length} look wrong, first ${JSON.stringify(bad[0])}`);
+      check(DL.e.length && DL.e.every((e) => 'bsnudo'.includes(e.k) && e.b >= DL.from && e.b <= DL.asof && I.funds.some((f) => f.id === e.f)), 'dated trades: the newest list looks wrong');
+      check(await page.locator('#dl .dt').count() >= Math.min(8, DL.e.length), 'wall: the newest dated trades do not show');
       for (const t of ['o', 'a', 'v', 'h']) { await page.click(`[data-tab=${t}]`); check((await page.locator('#tb').innerText()).trim().length > 20, `wall: tab ${t} is empty`); }
       check(/[\u0E00-\u0E7F]/.test(await page.locator('.say').innerText()), 'wall: the portfolio summary is not in Thai');
       check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'wall: a portfolio scrolls sideways on a phone');
       await page.goBack(); await page.waitForSelector('.pc');
+      await page.evaluate((id) => { location.hash = '#' + id; }, DA.t[0][0]); await page.waitForSelector('.tiles'); await page.click('[data-tab=d]'); await page.waitForSelector('#dr .dt', { timeout: 8000 });
+      check(/[\u0E00-\u0E7F]/.test(await page.locator('#dr .dt').first().innerText()), 'wall: dated trades are not in Thai');
       await page.goto(`${base}/reports/wall.html?old#1`); await page.waitForSelector('.pc', { timeout: 8000 });   // an old link to a fund that left the wall
       check(!errs.length, 'wall: ' + errs[0]);
     } catch (e) { fail.push(`wall: ${e.message}`); }

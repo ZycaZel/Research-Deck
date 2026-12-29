@@ -1,7 +1,7 @@
 """Who is on the wall. FAMOUS: 100 well-known investors (name shown = founder or best-known manager), picked by hand.
 BIG: display names and types for the biggest managers; anyone new in the top 100 falls back to the name in the filing.
 FAMILY: several filing numbers that belong together (added up). BEFORE: older filing number of the same fund."""
-FAMOUS = [l.split('|') for l in '''1067983|Berkshire Hathaway|Warren Buffett|value
+FAMOUS = [l.split('|') for l in '''1067983|Berkshire Hathaway|Greg Abel, after Buffett|value
 2026053|Pershing Square|Bill Ackman|activist
 1647251|TCI Fund|Chris Hohn|activist
 1061768|Baupost Group|Seth Klarman|value
@@ -210,3 +210,6 @@ BIG = {int(l.split('|')[0]): l.split('|')[1:] for l in '''2012383|BlackRock|inde
 1566475|Cerity Partners|manager
 916542|Acadian|quant
 92230|Truist|bank'''.split('\n')}
+# Trades with exact dates (dated.py): filing numbers of the people or sister companies that report for the same fund. Shown as "reported by ...".
+ALSO = {1056831: [1096344, 1214344], 1009207: [1009268], 1535472: [1307631], 807249: [1185533], 1065521: [1755163, 1755143, 1805808], 1166559: [902012],
+        1138995: [1228603], 1562087: [1211060], 936753: [938885], 909661: [1040153]}
