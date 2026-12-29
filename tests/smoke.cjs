@@ -101,6 +101,21 @@ const server = http.createServer((req, res) => {
     }
     live = false;
   }
+  // a shortlist stock's page must be in Thai when the site is in Thai
+  if (part === 0) {
+    const pick = j('shortlist.json').picks.reduce((x, y) => (y.date > x.date ? y : x));
+    const ctx = await browser.newContext();
+    await ctx.addInitScript(() => localStorage.setItem('rd-lang', 'th'));
+    const page = await ctx.newPage();
+    try {
+      await page.goto(`${base}/#${pick.sym}`, { waitUntil: 'load', timeout: 30000 });
+      await page.waitForTimeout(2500);
+      const li = await page.evaluate(() => [...document.querySelectorAll('.cases li, p.lead')].map((e) => e.innerText));
+      const en = li.filter((x) => !/[\u0E00-\u0E7F]/.test(x));
+      check(li.length > 3 && !en.length, `Thai page for ${pick.sym}: ${en.length} of ${li.length} lines are still in English`);
+    } catch (e) { fail.push(`Thai page for ${pick.sym}: ${e.message}`); }
+    await ctx.close();
+  }
   await browser.close();
   server.close();
   console.log(parts > 1 ? `Part ${part + 1} of ${parts}: ${done} of ${pages.length * 2} page loads checked.` : `${pages.length} pages × 2 viewports checked.`);

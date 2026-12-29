@@ -932,6 +932,7 @@ async function start(){
  const merge=(base,over)=>{const m=new Map();for(const x of base||[])if(x?.id)m.set(x.id,x);for(const [id,x] of Object.entries(over||{})){if(x?.deleted)m.delete(id);else m.set(id,{...x,id})}return m};
  const tk=merge((lib?.tickers||[]).filter(t=>t?.sym).map(t=>({...t,id:tid(t.sym)})),rem?.tickers);
  T=new Map([...tk.values()].map(x=>{const sym=x.sym||x.id;return [tid(sym),{...x,sym,id:tid(sym)}]}));
+ window.RD_TX=Object.assign({},...[...T.values()].map(t=>t.th||{})); // Thai for stock cards, read by the language switch
  N=merge(lib?.notes,rem?.notes);
  document.documentElement.classList.toggle('ro',!remote);
  got.t=got.n=true;failed=!lib&&!rem;render();
@@ -964,7 +965,7 @@ const D={"← Reports": "← รายงาน", "Reports": "รายงาน
 Object.assign(D,window.RD_TH||{}); // a page can set its own Thai for a short word, e.g. Strong for a trend
 const orig=new WeakMap();let th=false;
 const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','CODE','PRE']);
-function tr(s){const k=s.trim();if(!k)return null;if(D[k])return s.replace(k,D[k]);for(const [re,rep] of P){if(re.test(k))return s.replace(k,k.replace(re,rep))}return null}
+function tr(s){const k=s.trim();if(!k)return null;if(D[k])return s.replace(k,D[k]);const x=window.RD_TX&&window.RD_TX[k];if(x)return s.replace(k,()=>x);for(const [re,rep] of P){if(re.test(k))return s.replace(k,k.replace(re,rep))}return null}
 function walk(root,on){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&!SKIP.has(n.parentElement.tagName)&&!n.parentElement.closest('.rd-lang')?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT});
  const L=[];while(w.nextNode())L.push(w.currentNode);
  for(const n of L){if(on){if(orig.has(n))continue;const t=tr(n.nodeValue);if(t!=null){orig.set(n,n.nodeValue);n.nodeValue=t}}else if(orig.has(n)){n.nodeValue=orig.get(n);orig.delete(n)}}

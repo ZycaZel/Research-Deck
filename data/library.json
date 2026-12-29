@@ -1004,7 +1004,20 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-22",
-   "updated": "2026-12-22"
+   "updated": "2026-12-22",
+   "th": {
+    "Government technology and defense IT": "เทคโนโลยีภาครัฐและไอทีด้านกลาโหม",
+    "A large US government technology contractor (cyber, AI, defense software and consulting) whose profits are growing even as civil-agency revenue shrinks; the stock has rebounded about 80% from its 52-week low.": "ผู้รับเหมาด้านเทคโนโลยีรายใหญ่ของรัฐบาลสหรัฐฯ (ไซเบอร์ AI ซอฟต์แวร์ด้านกลาโหม และที่ปรึกษา) กำไรเติบโตแม้รายได้จากหน่วยงานพลเรือนลดลง ราคาหุ้นฟื้นขึ้นมาราว 80% จากจุดต่ำสุดในรอบ 52 สัปดาห์",
+    "National security revenue: $2.08 billion in the Sep 2026 quarter, up slightly from a year earlier": "รายได้ด้านความมั่นคง: $2.08 พันล้านในไตรมาสกันยายน 2026 เพิ่มขึ้นเล็กน้อยจากปีก่อน",
+    "Backlog of $40.9 billion (up 1.9%) and a 1.5x quarterly book-to-bill ratio": "งานในมือ $40.9 พันล้าน (เพิ่ม 1.9%) และอัตราส่วนงานใหม่ต่อรายได้ 1.5 เท่าในไตรมาส",
+    "Defense tech purchases: Ultra I&C Mission Solutions ($720 million) and Defy Security": "การซื้อกิจการเทคโนโลยีกลาโหม: Ultra I&C Mission Solutions ($720 ล้าน) และ Defy Security",
+    "Civil and commercial revenue fell 15% to $702 million; guidance expects a low double-digit civil decline for fiscal 2027": "รายได้พลเรือนและเชิงพาณิชย์ลดลง 15% เหลือ $702 ล้าน และเป้าปีงบ 2027 คาดว่าจะลดลงระดับเลขสองหลักต้นๆ",
+    "Dependence on US federal budgets, shutdowns and contract timing": "พึ่งพางบประมาณรัฐบาลกลางสหรัฐฯ การปิดทำการของรัฐ และจังหวะการให้สัญญา",
+    "More debt: long-term debt rose to $4.39 billion while cash fell to $334 million after the acquisitions": "หนี้เพิ่มขึ้น: หนี้ระยะยาวขึ้นเป็น $4.39 พันล้าน ขณะที่เงินสดลดเหลือ $334 ล้านหลังการซื้อกิจการ",
+    "Q3 fiscal 2027 results and any guidance change (expected late January 2027)": "ผลประกอบการไตรมาส 3 ปีงบ 2027 และการเปลี่ยนแปลงเป้า (คาดว่าปลายเดือนมกราคม 2027)",
+    "Civil revenue trend and new contract awards (book-to-bill)": "แนวโน้มรายได้พลเรือนและสัญญาใหม่ (อัตราส่วนงานใหม่ต่อรายได้)",
+    "US federal budget and appropriations timing": "จังหวะงบประมาณและการอนุมัติงบของรัฐบาลกลางสหรัฐฯ"
+   }
   },
   {
    "id": "BB",
@@ -1323,7 +1336,20 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-17",
+   "th": {
+    "Cooling for AI data centers": "ระบบทำความเย็นสำหรับศูนย์ข้อมูล AI",
+    "One of the world's largest heating, air-conditioning and refrigeration makers, now winning big AI data center cooling orders, with the stock near a 52-week low after a $3.1 billion write-down of its European heat pump business.": "หนึ่งในผู้ผลิตระบบทำความร้อน เครื่องปรับอากาศ และระบบทำความเย็นรายใหญ่ที่สุดของโลก ตอนนี้ได้คำสั่งซื้อระบบระบายความร้อนสำหรับดาต้าเซ็นเตอร์ AI จำนวนมาก แต่ราคาหุ้นอยู่ใกล้จุดต่ำสุดในรอบ 52 สัปดาห์ หลังตัดลดมูลค่าธุรกิจปั๊มความร้อนในยุโรป 3,100 ล้านดอลลาร์",
+    "Data center cooling orders (up about 300% in Q3 2026; over $3 billion year to date)": "คำสั่งซื้อระบบระบายความร้อนดาต้าเซ็นเตอร์ (เพิ่มราว 300% ในไตรมาส 3 ปี 2026 และเกิน 3,000 ล้านดอลลาร์ตั้งแต่ต้นปี)",
+    "Recovery in US residential air conditioning and heat pumps": "การฟื้นตัวของเครื่องปรับอากาศและปั๊มความร้อนสำหรับบ้านในสหรัฐฯ",
+    "Aftermarket service and share buybacks": "ธุรกิจบริการหลังการขายและการซื้อหุ้นคืน",
+    "Weak European heat pump market (the $3.1 billion goodwill write-down)": "ตลาดปั๊มความร้อนในยุโรปอ่อนแอ (การตัดลดค่าความนิยม 3,100 ล้านดอลลาร์)",
+    "Housing and interest-rate cycle in US residential HVAC": "วัฏจักรตลาดบ้านและอัตราดอกเบี้ยที่กระทบธุรกิจ HVAC สำหรับบ้านในสหรัฐฯ",
+    "Tariffs and input costs; about $12 billion of debt": "ภาษีนำเข้าและต้นทุนวัตถุดิบ รวมถึงหนี้ราว 12,000 ล้านดอลลาร์",
+    "Q4 2026 results and 2027 outlook (early February 2027, estimated)": "ผลประกอบการไตรมาส 4 ปี 2026 และแนวโน้มปี 2027 (ต้นเดือนกุมภาพันธ์ 2027 โดยประมาณ)",
+    "Data center orders and the conversion of the hyperscale agreement": "คำสั่งซื้อดาต้าเซ็นเตอร์และการเปลี่ยนสัญญาไฮเปอร์สเกลเป็นยอดขาย",
+    "European heat pump demand and margins": "ความต้องการปั๊มความร้อนและมาร์จิ้นในยุโรป"
+   }
   },
   {
    "id": "CBRS",
@@ -1395,7 +1421,21 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-28",
-   "updated": "2026-12-28"
+   "updated": "2026-12-28",
+   "th": {
+    "Uranium mines and almost half of a nuclear reactor company": "เหมืองยูเรเนียม และหุ้นเกือบครึ่งของบริษัทเตาปฏิกรณ์นิวเคลียร์",
+    "One of the world's largest uranium producers and 49% owner of reactor maker Westinghouse. Uranium prices are up from a year ago, but its profit is down, and price ceilings in many of its contracts limit how much it gains when prices rise.": "หนึ่งในผู้ผลิตยูเรเนียมรายใหญ่ที่สุดของโลก และถือหุ้น 49% ใน Westinghouse ผู้ออกแบบเตาปฏิกรณ์นิวเคลียร์ ราคายูเรเนียมสูงกว่าปีก่อน แต่กำไรของบริษัทลดลง และเพดานราคาในสัญญาหลายฉบับจำกัดประโยชน์ที่บริษัทจะได้เมื่อราคาขึ้น",
+    "Long-term uranium prices averaged US$96.50 a pound at the end of September 2026, up US$13.50 in a year": "ราคายูเรเนียมสัญญาระยะยาวเฉลี่ย US$96.50 ต่อปอนด์ ณ สิ้นเดือนกันยายน 2026 เพิ่มขึ้น US$13.50 ในหนึ่งปี",
+    "Contracts already signed cover an average of about 28 million pounds a year from 2026 to 2030": "สัญญาที่เซ็นแล้วครอบคลุมเฉลี่ยราว 28 ล้านปอนด์ต่อปี ตั้งแต่ปี 2026 ถึง 2030",
+    "Westinghouse: a US$17.5 billion conditional US government loan package for parts for up to 10 reactors, and a confidential filing for a stock market listing (July 31, 2026)": "Westinghouse: วงเงินกู้แบบมีเงื่อนไข US$17.5 พันล้านจากรัฐบาลสหรัฐฯ สำหรับชิ้นส่วนเตาปฏิกรณ์สูงสุด 10 เตา และการยื่นเอกสารแบบไม่เปิดเผยเพื่อเข้าตลาดหุ้น (31 ก.ค. 2026)",
+    "Price ceilings in many current contracts: if uranium rose by US$5 a pound, Cameco says its 2026 adjusted profit would fall by about C$7 million, because it also buys uranium to deliver to customers": "สัญญาปัจจุบันหลายฉบับมีเพดานราคา: ถ้ายูเรเนียมขึ้น US$5 ต่อปอนด์ Cameco ระบุว่ากำไรแบบปรับปรุงปี 2026 จะลดลงราว C$7 ล้าน เพราะบริษัทต้องซื้อยูเรเนียมบางส่วนมาส่งลูกค้าด้วย",
+    "Rising costs: it raised its 2026 cost estimate to C$67-70 a pound, from C$63-67.50": "ต้นทุนเพิ่มขึ้น: บริษัทปรับประมาณการต้นทุนปี 2026 เป็น C$67-70 ต่อปอนด์ จากเดิม C$63-67.50",
+    "It can sell up to US$1 billion of new shares at market prices (program renewed Nov 5, 2026), which would make each existing share a smaller slice": "บริษัทออกหุ้นใหม่ขายที่ราคาตลาดได้สูงสุด US$1 พันล้าน (ต่ออายุโครงการเมื่อ 5 พ.ย. 2026) ซึ่งจะทำให้หุ้นเดิมแต่ละหุ้นมีส่วนแบ่งเล็กลง",
+    "Fourth-quarter results and the first 2027 targets for production and cost, expected in mid-February 2027 (last year's were on Feb 13; the date is not confirmed)": "ผลประกอบการไตรมาส 4 และเป้าหมายการผลิตและต้นทุนปี 2027 คาดกลางเดือนกุมภาพันธ์ 2027 (ปีที่แล้วประกาศ 13 ก.พ. ยังไม่ยืนยันวันที่)",
+    "Whether the Key Lake mill is back to normal after its long repair shutdown": "โรงแต่งแร่ Key Lake กลับมาเป็นปกติหลังหยุดซ่อมยาวหรือไม่",
+    "Whether South Korea makes the US$10 billion advance payment for US reactors that was expected by the end of 2026": "เกาหลีใต้จะจ่ายเงินล่วงหน้า US$10 พันล้านสำหรับเตาปฏิกรณ์ในสหรัฐฯ ซึ่งคาดไว้ภายในสิ้นปี 2026 หรือไม่",
+    "A public filing or a date for the Westinghouse stock market listing": "เอกสารฉบับเปิดเผยหรือกำหนดวันที่ Westinghouse จะเข้าตลาดหุ้น"
+   }
   },
   {
    "id": "CGON",
@@ -1425,7 +1465,21 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-29",
-   "updated": "2026-12-29"
+   "updated": "2026-12-29",
+   "th": {
+    "A bladder cancer drug that could help patients keep their bladder": "ยามะเร็งกระเพาะปัสสาวะที่อาจช่วยให้ผู้ป่วยไม่ต้องตัดกระเพาะปัสสาวะ",
+    "A drug developer with one main product, a bladder cancer treatment that cut the risk of the cancer coming back by 68% in a large final-stage trial. It has no approved drug yet, but it has about $984 million to pay for the wait.": "บริษัทพัฒนายาที่มีสินค้าหลักตัวเดียว คือยารักษามะเร็งกระเพาะปัสสาวะ ซึ่งลดความเสี่ยงที่มะเร็งจะกลับมาได้ 68% ในการทดลองขั้นสุดท้ายขนาดใหญ่ ยังไม่มียาที่ได้รับอนุมัติ แต่มีเงินราว $984 ล้านไว้ใช้ระหว่างรอ",
+    "Final-stage trial (PIVOT-006): 68% lower risk of the cancer returning, with no severe side effects linked to the drug (Nov 16, 2026)": "การทดลองขั้นสุดท้าย (PIVOT-006): ความเสี่ยงที่มะเร็งกลับมาลดลง 68% โดยไม่มีผลข้างเคียงรุนแรงจากยา (16 พ.ย. 2026)",
+    "In an earlier trial of 110 patients whose usual treatment had failed, 75.5% had no sign of cancer at some point and 41.8% were still clear after two years": "การทดลองก่อนหน้ากับผู้ป่วย 110 คนที่การรักษาปกติไม่ได้ผลแล้ว 75.5% ตรวจไม่พบมะเร็งในช่วงใดช่วงหนึ่ง และ 41.8% ยังไม่พบหลังผ่านไปสองปี",
+    "Cash of $984.5 million at Sep 30, 2026, against about $17 million a month used by the business this year": "เงินสด $984.5 ล้าน ณ 30 ก.ย. 2026 เทียบกับที่ธุรกิจใช้ราว $17 ล้านต่อเดือนในปีนี้",
+    "Timing: on Nov 6 the company still expected to finish its first FDA application in 2026; ten days later it said March 2027, because it is adding a second group of patients after FDA feedback": "เรื่องเวลา: วันที่ 6 พ.ย. บริษัทยังบอกว่าจะยื่นขออนุมัติชุดแรกเสร็จในปี 2026 แต่สิบวันต่อมาเปลี่ยนเป็นมีนาคม 2027 เพราะเพิ่มผู้ป่วยอีกกลุ่มตามความเห็นของ FDA",
+    "Competition: on Dec 3, 2026 Johnson & Johnson said its own bladder drug passed a final-stage trial in some of the same patients, those whose tumors have a certain gene change. CGON fell 8.5% that day, one day after showing its full results; we can't say which mattered more": "คู่แข่ง: วันที่ 3 ธ.ค. 2026 Johnson & Johnson ประกาศว่ายารักษามะเร็งกระเพาะปัสสาวะของตนผ่านการทดลองขั้นสุดท้ายในผู้ป่วยบางส่วนที่ซ้อนกัน คือกลุ่มที่ก้อนมะเร็งมียีนเปลี่ยนแปลงบางแบบ วันนั้น CGON ลง 8.5% ซึ่งเป็นหนึ่งวันหลังบริษัทเปิดผลทดลองฉบับเต็ม เราบอกไม่ได้ว่าเรื่องไหนมีผลมากกว่า",
+    "More new shares: the number of shares grew about 11% in the first nine months of 2026, and about $500 million of its $1.05 billion share-sale program was still unused at Sep 30": "หุ้นใหม่เพิ่ม: จำนวนหุ้นเพิ่มราว 11% ในเก้าเดือนแรกของปี 2026 และโครงการขายหุ้น $1.05 พันล้านยังเหลือวงเงินราว $500 ล้าน ณ 30 ก.ย.",
+    "Whether the first FDA application is finished by the end of March 2027, as now planned": "การยื่นขออนุมัติชุดแรกต่อ FDA จะเสร็จภายในสิ้นเดือนมีนาคม 2027 ตามแผนใหม่หรือไม่",
+    "The second application, for the 50,000-patient group, planned for the second quarter of 2027": "การยื่นชุดที่สอง สำหรับผู้ป่วยกลุ่ม 50,000 คน ซึ่งวางแผนไว้ในไตรมาส 2 ปี 2027",
+    "Full trial results for Johnson & Johnson's rival drug, expected at a future medical meeting": "ผลทดลองฉบับเต็มของยาคู่แข่งจาก Johnson & Johnson ที่คาดว่าจะเปิดในงานประชุมแพทย์ครั้งต่อไป",
+    "The appeal by ANI Pharmaceuticals, which wants 5% of the drug's sales. CG Oncology won in court in July 2025, and ANI appealed in August 2026": "คดีอุทธรณ์ของ ANI Pharmaceuticals ที่ต้องการส่วนแบ่ง 5% ของยอดขายยา CG Oncology ชนะคดีเมื่อกรกฎาคม 2025 และ ANI ยื่นอุทธรณ์ในเดือนสิงหาคม 2026"
+   }
   },
   {
    "id": "CHG-BK",
@@ -1852,7 +1906,20 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-19",
-   "updated": "2026-12-19"
+   "updated": "2026-12-19",
+   "th": {
+    "Bank turnaround (Washington DC area)": "ธนาคารที่กำลังฟื้นตัว (แถบวอชิงตัน ดี.ซี.)",
+    "A Washington DC-area business bank in a turnaround under a new CEO, cleaning up commercial real estate loans; it trades at roughly three-quarters of tangible book value, and insiders bought shares in November 2026.": "ธนาคารธุรกิจในเขตวอชิงตัน ดี.ซี. ที่กำลังฟื้นฟูกิจการภายใต้ซีอีโอคนใหม่ และกำลังจัดการสินเชื่ออสังหาริมทรัพย์เชิงพาณิชย์ หุ้นซื้อขายราวสามในสี่ของมูลค่าทางบัญชีสุทธิ และผู้บริหารซื้อหุ้นเพิ่มในเดือนพฤศจิกายน 2026",
+    "Fewer problem loans and lower loan-loss provisions": "หนี้เสียลดลงและการตั้งสำรองต่ำลง",
+    "Cheaper deposit funding lifting the net interest margin": "ต้นทุนเงินฝากที่ถูกลงช่วยเพิ่มส่วนต่างอัตราดอกเบี้ย",
+    "Loan and deposit growth in 2027 under the new CEO": "การเติบโตของสินเชื่อและเงินฝากในปี 2027 ภายใต้ซีอีโอคนใหม่",
+    "Office and commercial real estate loan losses (non-performing assets rose to $166 million in Q3 2026)": "ความเสียหายจากสินเชื่ออาคารสำนักงานและอสังหาฯ เชิงพาณิชย์ (สินทรัพย์ด้อยคุณภาพเพิ่มเป็น 166 ล้านดอลลาร์ในไตรมาส 3 ปี 2026)",
+    "Falling core earnings: pre-provision net revenue dropped to $23.8 million from $29.1 million": "กำไรหลักลดลง: กำไรก่อนตั้งสำรองลดเหลือ 23.8 ล้านดอลลาร์ จาก 29.1 ล้านดอลลาร์",
+    "Dividend cut to $0.01 a quarter; possible need for more capital": "เงินปันผลถูกลดเหลือ 0.01 ดอลลาร์ต่อไตรมาส และอาจต้องเพิ่มทุน",
+    "Q4 2026 results (around late January 2027, estimated)": "ผลประกอบการไตรมาส 4 ปี 2026 (ราวปลายเดือนมกราคม 2027 โดยประมาณ)",
+    "Non-performing assets and new problem-loan inflows": "สินทรัพย์ด้อยคุณภาพและหนี้เสียใหม่ที่เพิ่มเข้ามา",
+    "Pre-provision net revenue and deposit costs": "กำไรก่อนตั้งสำรองและต้นทุนเงินฝาก"
+   }
   },
   {
    "id": "ERII",
@@ -2170,7 +2237,20 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-23",
-   "updated": "2026-12-23"
+   "updated": "2026-12-23",
+   "th": {
+    "Defense and business jets": "กลาโหมและเครื่องบินเจ็ตธุรกิจ",
+    "One of the largest US defense contractors (nuclear submarines, Abrams tanks, munitions, IT services) plus Gulfstream business jets; Q3 2026 revenue rose 12.9% and the backlog reached a record $220 billion.": "หนึ่งในผู้รับเหมากลาโหมรายใหญ่ที่สุดของสหรัฐฯ (เรือดำน้ำนิวเคลียร์ รถถัง Abrams อาวุธ บริการไอที) พร้อมเครื่องบินธุรกิจ Gulfstream รายได้ไตรมาส 3 ปี 2026 เพิ่ม 12.9% และงานในมือสูงสุดเป็นประวัติการณ์ $220 พันล้าน",
+    "Submarine production for the Navy (Marine Systems revenue up 21% in Q3 2026)": "การผลิตเรือดำน้ำให้กองทัพเรือ (รายได้ Marine Systems เพิ่ม 21% ในไตรมาส 3 ปี 2026)",
+    "Gulfstream jet deliveries (40 in Q3, 119 in nine months) and aerospace orders (book-to-bill 1.4x)": "การส่งมอบเครื่องบิน Gulfstream (40 ลำในไตรมาส 3 และ 119 ลำในเก้าเดือน) และคำสั่งซื้อด้านการบิน (อัตราส่วนคำสั่งซื้อต่อรายได้ 1.4 เท่า)",
+    "Munitions and IT services demand from higher defense budgets": "ความต้องการอาวุธและบริการไอทีจากงบกลาโหมที่สูงขึ้น",
+    "Thin, uneven margins on submarine work (7.9% in Q3 2026)": "มาร์จิ้นงานเรือดำน้ำบางและไม่สม่ำเสมอ (7.9% ในไตรมาส 3 ปี 2026)",
+    "Business jet demand can fall sharply in a recession": "ความต้องการเครื่องบินธุรกิจอาจลดลงแรงในช่วงเศรษฐกิจถดถอย",
+    "Dependence on US defense budgets and the timing of large contracts": "พึ่งพางบกลาโหมสหรัฐฯ และจังหวะของสัญญาขนาดใหญ่",
+    "Q4 2026 results and 2027 outlook (expected late January 2027)": "ผลประกอบการไตรมาส 4 ปี 2026 และแนวโน้มปี 2027 (คาดว่าปลายเดือนมกราคม 2027)",
+    "Marine Systems margins and submarine delivery pace": "มาร์จิ้น Marine Systems และความเร็วในการส่งมอบเรือดำน้ำ",
+    "CEO handover: Danny Deep becomes CEO on Jan 1, 2027": "การเปลี่ยน CEO: Danny Deep รับตำแหน่ง CEO วันที่ 1 ม.ค. 2027"
+   }
   },
   {
    "id": "GE",
@@ -2228,7 +2308,20 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-16",
-   "updated": "2026-12-16"
+   "updated": "2026-12-16",
+   "th": {
+    "Power equipment and grid": "อุปกรณ์ไฟฟ้าและโครงข่ายไฟฟ้า",
+    "The world's largest maker of gas turbines plus grid equipment and wind, with a record $197 billion backlog driven by AI data center power demand; the stock is about 40% below its high after wind-business worries.": "ผู้ผลิตกังหันก๊าซรายใหญ่ที่สุดในโลก พร้อมอุปกรณ์โครงข่ายไฟฟ้าและกังหันลม มีงานในมือสูงเป็นประวัติการณ์ 197,000 ล้านดอลลาร์จากความต้องการไฟฟ้าของดาต้าเซ็นเตอร์ AI ราคาหุ้นต่ำกว่าจุดสูงสุดราว 40% จากความกังวลเรื่องธุรกิจพลังงานลม",
+    "Gas turbine orders and slot reservations (122 GW in backlog and reservations after Q3 2026)": "คำสั่งซื้อและการจองคิวกังหันก๊าซ (122 GW ในงานในมือและการจองหลังไตรมาส 3 ปี 2026)",
+    "Grid equipment (electrification) demand": "ความต้องการอุปกรณ์โครงข่ายไฟฟ้า",
+    "Higher prices and service margins on the installed base": "ราคาที่สูงขึ้นและอัตรากำไรจากงานบริการ",
+    "Wind business losses and project problems": "การขาดทุนและปัญหาโครงการในธุรกิจพลังงานลม",
+    "Execution risk ramping turbine production": "ความเสี่ยงในการเร่งกำลังการผลิตกังหัน",
+    "Valuation depends on years of strong demand": "มูลค่าหุ้นขึ้นอยู่กับความต้องการที่แข็งแรงต่อเนื่องหลายปี",
+    "Q4 2026 results and 2027 guidance (late January)": "ผลประกอบการไตรมาส 4 ปี 2026 และแนวโน้มปี 2027 (ปลายมกราคม)",
+    "Gas turbine pricing and slot reservations": "ราคากังหันก๊าซและการจองคิว",
+    "Wind segment losses": "การขาดทุนของธุรกิจพลังงานลม"
+   }
   },
   {
    "id": "GLOBAL-BK",
@@ -2346,7 +2439,20 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-20",
-   "updated": "2026-12-20"
+   "updated": "2026-12-20",
+   "th": {
+    "Regional bank (Midwest and South)": "ธนาคารภูมิภาค (มิดเวสต์และภาคใต้)",
+    "One of the largest US regional banks, now bigger after buying Cadence and Veritex; the stock is down about 25% in a year and near its low after a reported cyber breach, while two directors bought shares in October.": "หนึ่งในธนาคารระดับภูมิภาคที่ใหญ่ที่สุดของสหรัฐ ใหญ่ขึ้นอีกหลังซื้อ Cadence และ Veritex หุ้นลดลงราว 25% ในหนึ่งปี และอยู่ใกล้จุดต่ำสุดหลังมีรายงานการถูกเจาะระบบ ขณะที่กรรมการสองคนซื้อหุ้นในเดือนตุลาคม",
+    "Net interest income and margin (3.25% in Q3 2026, expected to stay roughly stable)": "รายได้ดอกเบี้ยสุทธิและส่วนต่างดอกเบี้ย (3.25% ในไตรมาส 3 ปี 2026 คาดว่าจะทรงตัว)",
+    "Cadence merger savings: planned cost cuts achieved, revenue gains ahead of plan (company)": "ผลจากการควบรวม Cadence: ลดต้นทุนได้ตามแผน รายได้เพิ่มเร็วกว่าแผน (ตามที่บริษัทระบุ)",
+    "Credit quality: net charge-offs 0.31% and nonperforming assets 0.90% in Q3 2026": "คุณภาพสินเชื่อ: หนี้สูญสุทธิ 0.31% และสินทรัพย์ด้อยคุณภาพ 0.90% ในไตรมาส 3 ปี 2026",
+    "The reported cyber breach: what was taken and the cost to the bank": "รายงานการถูกเจาะระบบ: ข้อมูลอะไรถูกขโมย และต้นทุนต่อธนาคาร",
+    "Rising loan losses if the economy weakens": "หนี้เสียที่เพิ่มขึ้นหากเศรษฐกิจอ่อนแอ",
+    "Bank stocks in a downturn (the KBW bank index was about 21% below its August high)": "หุ้นธนาคารอยู่ในขาลง (ดัชนีธนาคาร KBW ต่ำกว่าจุดสูงสุดเดือนสิงหาคมราว 21%)",
+    "Updates on the cyber incident investigation": "ความคืบหน้าการสอบสวนเหตุไซเบอร์",
+    "Q4 2026 results and 2027 outlook (around late January)": "ผลประกอบการไตรมาส 4 ปี 2026 และแนวโน้มปี 2027 (ราวปลายเดือนมกราคม)",
+    "Net charge-offs and nonperforming assets": "หนี้สูญสุทธิและสินทรัพย์ด้อยคุณภาพ"
+   }
   },
   {
    "id": "HD",
@@ -2867,7 +2973,20 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-21",
-   "updated": "2026-12-21"
+   "updated": "2026-12-21",
+   "th": {
+    "Holding company (insurance, pipelines, hotels)": "บริษัทโฮลดิ้ง (ประกันภัย ท่อส่งก๊าซ โรงแรม)",
+    "A family-run holding company that owns most of insurer CNA, all of the Boardwalk natural gas pipelines and Loews Hotels; trading close to book value after a CNA reserve charge, while it keeps buying back its own shares.": "บริษัทโฮลดิ้งที่ครอบครัวควบคุม ถือหุ้นส่วนใหญ่ในบริษัทประกันภัย CNA ถือท่อส่งก๊าซธรรมชาติ Boardwalk ทั้งหมด และ Loews Hotels ราคาหุ้นใกล้มูลค่าทางบัญชีหลัง CNA ตั้งสำรองเพิ่ม ขณะที่บริษัทยังซื้อหุ้นคืนต่อเนื่อง",
+    "CNA's underwriting results (combined ratio) and investment income": "ผลการรับประกันภัยของ CNA (อัตราส่วนรวม) และรายได้จากการลงทุน",
+    "Boardwalk pipeline growth from gas demand for power and data centers": "การเติบโตของท่อส่งก๊าซ Boardwalk จากความต้องการก๊าซเพื่อผลิตไฟฟ้าและศูนย์ข้อมูล",
+    "Share buybacks: 1.6 million shares for $167 million in Q3 2026": "การซื้อหุ้นคืน: 1.6 ล้านหุ้น มูลค่า $167 ล้าน ในไตรมาส 3 ปี 2026",
+    "Long-term care insurance reserves at CNA (a closed but long-lived book)": "เงินสำรองประกันการดูแลระยะยาวของ CNA (กลุ่มกรมธรรม์ที่ปิดขายแล้วแต่มีอายุยาว)",
+    "Catastrophe losses and softer insurance pricing": "ความเสียหายจากภัยพิบัติและราคาเบี้ยประกันที่อ่อนลง",
+    "Family control: outside shareholders have little influence": "การควบคุมโดยครอบครัว: ผู้ถือหุ้นภายนอกมีเสียงน้อย",
+    "Q4 2026 results (early February 2027): CNA combined ratio and catastrophe losses": "ผลประกอบการไตรมาส 4 ปี 2026 (ต้นเดือนกุมภาพันธ์ 2027): อัตราส่วนรวมและความเสียหายจากภัยพิบัติของ CNA",
+    "Pace of share buybacks against book value": "จังหวะการซื้อหุ้นคืนเทียบกับมูลค่าทางบัญชี",
+    "Boardwalk growth projects tied to power and data center gas demand": "โครงการขยายของ Boardwalk ที่เชื่อมกับความต้องการก๊าซของโรงไฟฟ้าและศูนย์ข้อมูล"
+   }
   },
   {
    "bear": [
@@ -2946,7 +3065,21 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-27",
-   "updated": "2026-12-27"
+   "updated": "2026-12-27",
+   "th": {
+    "Lasers and light switches for AI data centers": "เลเซอร์และสวิตช์แสงสำหรับศูนย์ข้อมูล AI",
+    "Maker of lasers and light-based parts for AI data centers with revenue up 136.5% last quarter; Marvell has agreed to buy it for 4.5 Marvell shares each, with closing expected in the first half of 2028.": "ผู้ผลิตเลเซอร์และชิ้นส่วนที่ส่งข้อมูลด้วยแสงสำหรับดาต้าเซ็นเตอร์ AI รายได้ไตรมาสล่าสุดโต 136.5% และ Marvell ตกลงซื้อบริษัทโดยแลก 1 หุ้นเป็นหุ้น Marvell 4.5 หุ้น คาดว่าจะปิดดีลในครึ่งแรกของปี 2028",
+    "December-quarter guidance of $1.575-1.625 billion, about 27% above the September quarter at the midpoint": "คาดการณ์ไตรมาสธันวาคม $1.575-1.625 พันล้าน ค่ากลางสูงกว่าไตรมาสกันยายนราว 27%",
+    "A second big win for optics placed next to the chip, backed by purchase commitments of more than $5 billion": "งานใหญ่ชิ้นที่สองสำหรับชิ้นส่วนแสงที่วางติดกับชิป มีข้อผูกพันการซื้อมากกว่า $5 พันล้านรองรับ",
+    "Optical circuit switches: more than $108 million of revenue in the September quarter, up from more than $25 million two quarters earlier": "สวิตช์แสง: รายได้มากกว่า $108 ล้านในไตรมาสกันยายน จากมากกว่า $25 ล้านเมื่อสองไตรมาสก่อน",
+    "The deal needs approval in the US, China and other countries; the US regulator (FTC) asked for a deeper review on Dec 21, 2026": "ดีลต้องได้รับอนุมัติในสหรัฐฯ จีน และประเทศอื่น โดยหน่วยงานสหรัฐฯ (FTC) ขอตรวจสอบเชิงลึกเมื่อ 21 ธ.ค. 2026",
+    "The offer is a fixed number of Marvell shares with no price floor: it was worth about $1,132 a share when agreed and about $723 on Dec 24": "ข้อเสนอเป็นจำนวนหุ้น Marvell ที่ตายตัวและไม่มีราคาขั้นต่ำ: ตอนตกลงกันมีค่าราว $1,132 ต่อหุ้น และเหลือราว $723 ในวันที่ 24 ธ.ค.",
+    "Two customers were 48% of revenue, and about 13% of sales ship to China": "ลูกค้าสองรายคิดเป็น 48% ของรายได้ และราว 13% ของยอดขายส่งไปจีน",
+    "December-quarter results, expected in early February 2027 (a third-party calendar lists Feb 2; not confirmed by the company)": "ผลประกอบการไตรมาสธันวาคม คาดต้นเดือนกุมภาพันธ์ 2027 (ปฏิทินของบุคคลที่สามระบุ 2 ก.พ. บริษัทยังไม่ยืนยัน)",
+    "Shareholder votes at both Lumentum and Marvell on Feb 9, 2027": "การลงมติของผู้ถือหุ้นทั้ง Lumentum และ Marvell วันที่ 9 ก.พ. 2027",
+    "News from the FTC review and from China's regulator": "ข่าวจากการตรวจสอบของ FTC และหน่วยงานกำกับของจีน",
+    "Marvell's share price, because the offer moves with it": "ราคาหุ้น Marvell เพราะมูลค่าข้อเสนอขยับตาม"
+   }
   },
   {
    "id": "LLY",
@@ -3188,7 +3321,20 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-24",
-   "updated": "2026-12-24"
+   "updated": "2026-12-24",
+   "th": {
+    "Microcontrollers and chips for industry, cars and data centers": "ไมโครคอนโทรลเลอร์และชิปสำหรับอุตสาหกรรม รถยนต์ และศูนย์ข้อมูล",
+    "One of the biggest makers of microcontrollers (the small chips that run cars, factories, appliances and data center gear); revenue rose 42% to $1.62 billion in the September 2026 quarter as a chip downturn ended, and the CEO just bought about $2 million of stock.": "หนึ่งในผู้ผลิตไมโครคอนโทรลเลอร์รายใหญ่ที่สุด (ชิปเล็กๆ ที่ควบคุมรถยนต์ โรงงาน เครื่องใช้ไฟฟ้า และอุปกรณ์ในดาต้าเซ็นเตอร์) รายได้ไตรมาสกันยายน 2026 เพิ่ม 42% เป็น $1.62 พันล้านเมื่อขาลงของอุตสาหกรรมชิปจบลง และ CEO เพิ่งซื้อหุ้นราว $2 ล้าน",
+    "Industrial and automotive demand recovery after the 2024 to 2025 inventory glut": "การฟื้นตัวของความต้องการด้านอุตสาหกรรมและยานยนต์หลังสินค้าคงคลังล้นในปี 2024 ถึง 2025",
+    "Data center chips: PCIe Gen6 switch and retimer design wins grew to 24 from 12 in a quarter": "ชิปดาต้าเซ็นเตอร์: งานออกแบบสวิตช์และรีไทเมอร์ PCIe Gen6 เพิ่มเป็น 24 จาก 12 ในไตรมาสเดียว",
+    "Margin recovery: non-GAAP operating margin reached 39.5% in the September 2026 quarter": "มาร์จิ้นฟื้นตัว: อัตรากำไรจากการดำเนินงานแบบ non-GAAP ถึง 39.5% ในไตรมาสกันยายน 2026",
+    "Cyclical demand: chip orders can fall fast if customers have too much stock": "ความต้องการเป็นวัฏจักร: คำสั่งซื้อชิปอาจลดลงเร็วหากลูกค้ามีสต็อกมากเกินไป",
+    "About $5.5 billion of long-term debt against $457 million of cash": "หนี้ระยะยาวราว $5.5 พันล้าน เทียบกับเงินสด $457 ล้าน",
+    "The stock fell 10% on Nov 6, 2026 after a cautious December-quarter outlook": "หุ้นลดลง 10% เมื่อ 6 พ.ย. 2026 หลังให้แนวโน้มไตรมาสธันวาคมอย่างระมัดระวัง",
+    "Q3 fiscal 2027 results and March-quarter outlook (expected early February 2027)": "ผลประกอบการไตรมาส 3 ปีงบ 2027 และแนวโน้มไตรมาสมีนาคม (คาดว่าต้นเดือนกุมภาพันธ์ 2027)",
+    "Book-to-bill and lead times (signs of lasting demand or a restocking peak)": "อัตราส่วนคำสั่งซื้อต่อการส่งมอบและระยะเวลารอสินค้า (สัญญาณของความต้องการที่ยั่งยืนหรือจุดสูงสุดของการเติมสต็อก)",
+    "Debt reduction and further insider buying": "การลดหนี้และการซื้อหุ้นเพิ่มของผู้บริหาร"
+   }
   },
   {
    "id": "META",
@@ -3733,7 +3879,20 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-18",
+   "th": {
+    "Data storage for AI": "ที่เก็บข้อมูลสำหรับ AI",
+    "A large enterprise data storage company riding AI demand: record quarterly revenue up 35% and all-flash sales up 45%, with a raised outlook, though rising memory chip costs are squeezing gross margins.": "บริษัทระบบจัดเก็บข้อมูลองค์กรรายใหญ่ที่ได้ประโยชน์จากความต้องการ AI รายได้รายไตรมาสสูงสุดเป็นประวัติการณ์ เพิ่มขึ้น 35% ยอดขาย all-flash เพิ่ม 45% และปรับเพิ่มคาดการณ์ทั้งปี แต่ต้นทุนชิปหน่วยความจำที่สูงขึ้นกำลังกดอัตรากำไรขั้นต้น",
+    "All-flash storage demand from AI projects (up 45% in Q2 fiscal 2027)": "ความต้องการระบบ all-flash จากโครงการ AI (เพิ่ม 45% ในไตรมาส 2 ปีงบประมาณ 2027)",
+    "Cloud storage services through Amazon, Microsoft and Google (up 19%)": "บริการจัดเก็บข้อมูลบนคลาวด์ผ่าน Amazon, Microsoft และ Google (เพิ่ม 19%)",
+    "Support and subscription revenue on a large installed base": "รายได้จากบริการและสมาชิกรายปีบนฐานลูกค้าขนาดใหญ่",
+    "Rising memory chip costs squeezing gross margins (management expects more pressure in Q3)": "ต้นทุนชิปหน่วยความจำที่สูงขึ้นกดอัตรากำไรขั้นต้น (ผู้บริหารคาดว่าจะถูกกดดันเพิ่มในไตรมาส 3)",
+    "A cyclical slowdown after a strong AI buying year": "การชะลอตัวตามวัฏจักรหลังปีที่ซื้อเพื่อ AI อย่างหนัก",
+    "Competition from Pure Storage, Dell and cloud-native storage": "การแข่งขันจาก Pure Storage, Dell และระบบจัดเก็บข้อมูลบนคลาวด์",
+    "Q3 fiscal 2027 results (late February 2027, estimated)": "ผลประกอบการไตรมาส 3 ปีงบประมาณ 2027 (ปลายเดือนกุมภาพันธ์ 2027 โดยประมาณ)",
+    "Product gross margin versus memory chip costs": "อัตรากำไรขั้นต้นของสินค้าเทียบกับต้นทุนชิปหน่วยความจำ",
+    "All-flash growth and AI deal count": "การเติบโตของ all-flash และจำนวนดีล AI"
+   }
   },
   {
    "id": "NU",
@@ -3933,7 +4092,20 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-26",
-   "updated": "2026-12-26"
+   "updated": "2026-12-26",
+   "th": {
+    "Car and factory chips recovering after a downturn": "ชิปสำหรับรถยนต์และโรงงานที่กำลังฟื้นจากช่วงขาลง",
+    "Dutch-American chipmaker whose largest market is cars (55% of sales), now growing again after a weak 2025: Q3 2026 revenue rose 19% to $3.79 billion and it guided Q4 up 12-18% from a year earlier.": "ผู้ผลิตชิปดัตช์-อเมริกันที่ตลาดใหญ่ที่สุดคือรถยนต์ (55% ของยอดขาย) กลับมาเติบโตอีกครั้งหลังปี 2025 ที่อ่อนแอ: รายได้ไตรมาส 3 ปี 2026 เพิ่ม 19% เป็น $3.79 พันล้าน และคาดการณ์ไตรมาส 4 เพิ่ม 12-18% จากปีก่อน",
+    "Automotive revenue: $2.07 billion in Q3 2026, up 13% from a year earlier": "รายได้กลุ่มรถยนต์: $2.07 พันล้านในไตรมาส 3 ปี 2026 เพิ่ม 13% จากปีก่อน",
+    "Industrial & IoT up 39% and communication infrastructure up 54% in Q3 2026": "กลุ่มอุตสาหกรรมและ IoT เพิ่ม 39% และโครงสร้างพื้นฐานการสื่อสารเพิ่ม 54% ในไตรมาส 3 ปี 2026",
+    "A new $5 billion buyback on top of $1.3 billion left under the old one": "โครงการซื้อหุ้นคืนใหม่ $5 พันล้าน นอกเหนือจาก $1.3 พันล้านที่เหลือจากโครงการเดิม",
+    "Car production and inventory cycles; 55% of revenue is automotive": "วัฏจักรการผลิตรถและสต็อกสินค้า รายได้ 55% มาจากรถยนต์",
+    "Competition from Chinese chipmakers in older chip types": "การแข่งขันจากผู้ผลิตชิปจีนในชิปรุ่นเก่า",
+    "Guarantee of up to about $480 million for the VSMC factory venture's loan": "การค้ำประกันเงินกู้ของกิจการร่วมค้าโรงงาน VSMC สูงสุดราว $480 ล้าน",
+    "Q4 2026 results and Q1 2027 guidance (Yahoo Finance lists about Feb 1, 2027)": "ผลประกอบการไตรมาส 4 ปี 2026 และคาดการณ์ไตรมาส 1 ปี 2027 (Yahoo Finance ระบุราว 1 ก.พ. 2027)",
+    "Automotive revenue growth and channel inventory (11 weeks in Q3 2026)": "การเติบโตของรายได้กลุ่มรถยนต์และสต็อกในช่องทางจำหน่าย (11 สัปดาห์ในไตรมาส 3 ปี 2026)",
+    "Progress of the VSMC chip factory in Singapore": "ความคืบหน้าของโรงงานชิป VSMC ในสิงคโปร์"
+   }
   },
   {
    "id": "OIH",
@@ -4919,7 +5091,20 @@
    "buy": 0,
    "stop": 0,
    "shortlist": "2026-12-25",
-   "updated": "2026-12-25"
+   "updated": "2026-12-25",
+   "th": {
+    "Big pharma rebuilding for life after its best-selling drug": "บริษัทยาใหญ่ที่กำลังปรับตัวหลังยาขายดีที่สุดหมดยุค",
+    "French drugmaker whose eczema and asthma drug Dupixent is growing fast (€5.7 billion in Q3 2026, up 35%); it is spending $41 billion on Insmed and reshaping itself around immunology, rare diseases and vaccines before Dupixent loses patent protection in the next decade.": "บริษัทยาฝรั่งเศสที่ยา Dupixent สำหรับโรคผิวหนังอักเสบและหอบหืดกำลังเติบโตเร็ว (€5.7 พันล้านในไตรมาส 3 ปี 2026 เพิ่ม 35%) กำลังใช้เงิน $41 พันล้านซื้อ Insmed และปรับโครงสร้างไปที่ภูมิคุ้มกันวิทยา โรคหายาก และวัคซีน ก่อนที่ Dupixent จะหมดการคุ้มครองสิทธิบัตรในทศวรรษหน้า",
+    "Dupixent growth: €5.7 billion in Q3 2026, up 34.8%": "การเติบโตของ Dupixent: €5.7 พันล้านในไตรมาส 3 ปี 2026 เพิ่ม 34.8%",
+    "New launches up 31.4% to €1.4 billion (ALTUVIIIO, Ayvakit, Rezurock)": "ยาเปิดตัวใหม่เพิ่ม 31.4% เป็น €1.4 พันล้าน (ALTUVIIIO, Ayvakit, Rezurock)",
+    "Insmed's respiratory medicines once the purchase closes": "ยารักษาโรคทางเดินหายใจของ Insmed เมื่อการซื้อกิจการเสร็จสิ้น",
+    "Heavy reliance on one drug before its patents expire": "พึ่งพายาตัวเดียวสูงก่อนสิทธิบัตรหมด",
+    "A $41 billion cash deal adds debt and integration work": "ดีลเงินสด $41 พันล้านเพิ่มหนี้และงานรวมกิจการ",
+    "Vaccine sales fell 6.6% in Q3 2026 on weaker flu and RSV sales": "ยอดขายวัคซีนลดลง 6.6% ในไตรมาส 3 ปี 2026 จากยอดขายไข้หวัดใหญ่และ RSV ที่อ่อนลง",
+    "Q4 2026 results and 2027 guidance (expected late January or early February 2027)": "ผลประกอบการไตรมาส 4 ปี 2026 และคาดการณ์ปี 2027 (คาดว่าปลายมกราคมหรือต้นกุมภาพันธ์ 2027)",
+    "Closing of the Insmed acquisition and the debt taken on": "การปิดดีลซื้อ Insmed และหนี้ที่เพิ่มขึ้น",
+    "Dupixent sales and the timing of its patent expiry": "ยอดขาย Dupixent และกำหนดเวลาที่สิทธิบัตรหมด"
+   }
   },
   {
    "id": "SOXX",
