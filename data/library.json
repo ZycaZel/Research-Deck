@@ -350,6 +350,34 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "ALM",
+   "sym": "ALM",
+   "name": "Almonty Industries Inc.",
+   "sector": "Tungsten mining",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Mines tungsten in South Korea and Portugal; its big Sangdong mine in Korea started running around the clock in December 2026.",
+   "bull": [
+    "Sangdong mine is running, with a 21-year customer contract",
+    "New US defense rule from January 2027 favors tungsten mined outside China",
+    "Low expected cost: about $127 a unit in the 2025 mine study"
+   ],
+   "bear": [
+    "The stock depends heavily on tungsten staying near record prices",
+    "Cash is matched by about $900 million of debt",
+    "Official reserves last about 14 years, against a 21-year contract"
+   ],
+   "watch": [
+    "Plant speed at Sangdong (about 55% of design in December)",
+    "First US-style annual report, likely March 2027",
+    "European tungsten prices"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-28"
+  },
+  {
    "id": "ALMU",
    "sym": "ALMU",
    "name": "Aeluma, Inc.",
@@ -500,6 +528,34 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "AMRZ",
+   "sym": "AMRZ",
+   "name": "Amrize",
+   "sector": "Crushed stone and building materials",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Makes cement, crushed stone and roofing in the US and Canada; split off from Holcim in June 2025.",
+   "bull": [
+    "About 19 times adjusted earnings, far below Vulcan and Martin Marietta",
+    "Rock price per ton up 6.9% last quarter",
+    "Elliott, Harris Associates and company insiders have all been buying"
+   ],
+   "bear": [
+    "2026 profit forecast cut twice, from 8-11% growth to none",
+    "Accounting controls still rated not effective",
+    "Roofing profit down 15% in the first nine months of 2026"
+   ],
+   "watch": [
+    "February results and the 2027 forecast",
+    "Whether the annual report says the accounting weakness is fixed",
+    "What Elliott asks for"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-28"
   },
   {
    "id": "AMTM",
@@ -1342,6 +1398,36 @@
    "updated": "2026-12-28"
   },
   {
+   "id": "CGON",
+   "sym": "CGON",
+   "name": "CG Oncology, Inc.",
+   "sector": "A bladder cancer drug that could help patients keep their bladder",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "A drug developer with one main product, a bladder cancer treatment that cut the risk of the cancer coming back by 68% in a large final-stage trial. It has no approved drug yet, but it has about $984 million to pay for the wait.",
+   "bull": [
+    "Final-stage trial (PIVOT-006): 68% lower risk of the cancer returning, with no severe side effects linked to the drug (Nov 16, 2026)",
+    "In an earlier trial of 110 patients whose usual treatment had failed, 75.5% had no sign of cancer at some point and 41.8% were still clear after two years",
+    "Cash of $984.5 million at Sep 30, 2026, against about $17 million a month used by the business this year"
+   ],
+   "bear": [
+    "Timing: on Nov 6 the company still expected to finish its first FDA application in 2026; ten days later it said March 2027, because it is adding a second group of patients after FDA feedback",
+    "Competition: on Dec 3, 2026 Johnson & Johnson said its own bladder drug passed a final-stage trial in some of the same patients, those whose tumors have a certain gene change. CGON fell 8.5% that day, one day after showing its full results; we can't say which mattered more",
+    "More new shares: the number of shares grew about 11% in the first nine months of 2026, and about $500 million of its $1.05 billion share-sale program was still unused at Sep 30"
+   ],
+   "watch": [
+    "Whether the first FDA application is finished by the end of March 2027, as now planned",
+    "The second application, for the 50,000-patient group, planned for the second quarter of 2027",
+    "Full trial results for Johnson & Johnson's rival drug, expected at a future medical meeting",
+    "The appeal by ANI Pharmaceuticals, which wants 5% of the drug's sales. CG Oncology won in court in July 2025, and ANI appealed in August 2026"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "shortlist": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
    "id": "CHG-BK",
    "sym": "CHG.BK",
    "name": "Chularat Hospital PCL",
@@ -1532,6 +1618,34 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-15"
+  },
+  {
+   "id": "CRML",
+   "sym": "CRML",
+   "name": "Critical Metals Corp.",
+   "sector": "Rare earths",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Early-stage company that owns the Tanbreez rare earth project in Greenland; no mine or mining sales yet.",
+   "bull": [
+    "Owns 100% of Tanbreez since November 2026",
+    "About $264.5 million of cash after the European Lithium merger",
+    "About 27% of its rare earths are the scarcer heavy kind"
+   ],
+   "bear": [
+    "Low-grade rock (about 0.38%) and no official reserves",
+    "Velta deal could add shares with no upper limit",
+    "No funding yet to build the mine"
+   ],
+   "watch": [
+    "Approval to run the pilot plant, early 2027",
+    "Final share count from the Velta deal",
+    "Full study, last quarter of 2027"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-28"
   },
   {
    "bear": [
@@ -3119,6 +3233,34 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-19"
+  },
+  {
+   "id": "MLM",
+   "sym": "MLM",
+   "name": "Martin Marietta Materials",
+   "sector": "Crushed stone and building materials",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Sells crushed stone, sand and gravel, and became a top US lime producer with a $12.9 billion deal in August 2026.",
+   "bull": [
+    "Quarries near cities have few rivals, with about 85 years of rock left",
+    "Lime deal adds a second business serving steel and water plants",
+    "January price increases aim for mid to high single-digit growth in 2027"
+   ],
+   "bear": [
+    "Debt jumped to $12.8 billion, about 4 times yearly profit by our estimate",
+    "Gross profit per ton fell 17% last quarter",
+    "About 34 times adjusted earnings leaves little room for bad news"
+   ],
+   "watch": [
+    "February results and whether January price increases stick",
+    "Debt moving toward the 2.5 times goal",
+    "US road programs: short extension ends March 19, 2027"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-28"
   },
   {
    "id": "MNTS",
@@ -5276,6 +5418,34 @@
    "updated": "2026-12-15"
   },
   {
+   "id": "VMC",
+   "sym": "VMC",
+   "name": "Vulcan Materials",
+   "sector": "Crushed stone and building materials",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "The biggest US seller of crushed stone, sand and gravel, with enough rock for about 73 years.",
+   "bull": [
+    "Price per ton up 5% last quarter after adjusting for product mix",
+    "Cash profit per ton rose 20% from 2023 to 2025",
+    "Modest debt: 1.9 times yearly profit"
+   ],
+   "bear": [
+    "Tons sold are barely growing",
+    "Still follows the building cycle: the stock lost 78% from 2007 to 2011",
+    "About 34 times adjusted earnings is a high price tag"
+   ],
+   "watch": [
+    "February results and the 2027 plan",
+    "Cash profit per ton: can it pass $12?",
+    "US road programs: short extension ends March 19, 2027"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-28"
+  },
+  {
    "id": "VOYG",
    "sym": "VOYG",
    "name": "Voyager Technologies, Inc.",
@@ -5603,146 +5773,6 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
-  },
-  {
-   "id": "ALM",
-   "sym": "ALM",
-   "name": "Almonty Industries Inc.",
-   "sector": "Tungsten mining",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Mines tungsten in South Korea and Portugal; its big Sangdong mine in Korea started running around the clock in December 2026.",
-   "bull": [
-    "Sangdong mine is running, with a 21-year customer contract",
-    "New US defense rule from January 2027 favors tungsten mined outside China",
-    "Low expected cost: about $127 a unit in the 2025 mine study"
-   ],
-   "bear": [
-    "The stock depends heavily on tungsten staying near record prices",
-    "Cash is matched by about $900 million of debt",
-    "Official reserves last about 14 years, against a 21-year contract"
-   ],
-   "watch": [
-    "Plant speed at Sangdong (about 55% of design in December)",
-    "First US-style annual report, likely March 2027",
-    "European tungsten prices"
-   ],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-28"
-  },
-  {
-   "id": "CRML",
-   "sym": "CRML",
-   "name": "Critical Metals Corp.",
-   "sector": "Rare earths",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Early-stage company that owns the Tanbreez rare earth project in Greenland; no mine or mining sales yet.",
-   "bull": [
-    "Owns 100% of Tanbreez since November 2026",
-    "About $264.5 million of cash after the European Lithium merger",
-    "About 27% of its rare earths are the scarcer heavy kind"
-   ],
-   "bear": [
-    "Low-grade rock (about 0.38%) and no official reserves",
-    "Velta deal could add shares with no upper limit",
-    "No funding yet to build the mine"
-   ],
-   "watch": [
-    "Approval to run the pilot plant, early 2027",
-    "Final share count from the Velta deal",
-    "Full study, last quarter of 2027"
-   ],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-28"
-  },
-  {
-   "id": "MLM",
-   "sym": "MLM",
-   "name": "Martin Marietta Materials",
-   "sector": "Crushed stone and building materials",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Sells crushed stone, sand and gravel, and became a top US lime producer with a $12.9 billion deal in August 2026.",
-   "bull": [
-    "Quarries near cities have few rivals, with about 85 years of rock left",
-    "Lime deal adds a second business serving steel and water plants",
-    "January price increases aim for mid to high single-digit growth in 2027"
-   ],
-   "bear": [
-    "Debt jumped to $12.8 billion, about 4 times yearly profit by our estimate",
-    "Gross profit per ton fell 17% last quarter",
-    "About 34 times adjusted earnings leaves little room for bad news"
-   ],
-   "watch": [
-    "February results and whether January price increases stick",
-    "Debt moving toward the 2.5 times goal",
-    "US road programs: short extension ends March 19, 2027"
-   ],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-28"
-  },
-  {
-   "id": "VMC",
-   "sym": "VMC",
-   "name": "Vulcan Materials",
-   "sector": "Crushed stone and building materials",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "The biggest US seller of crushed stone, sand and gravel, with enough rock for about 73 years.",
-   "bull": [
-    "Price per ton up 5% last quarter after adjusting for product mix",
-    "Cash profit per ton rose 20% from 2023 to 2025",
-    "Modest debt: 1.9 times yearly profit"
-   ],
-   "bear": [
-    "Tons sold are barely growing",
-    "Still follows the building cycle: the stock lost 78% from 2007 to 2011",
-    "About 34 times adjusted earnings is a high price tag"
-   ],
-   "watch": [
-    "February results and the 2027 plan",
-    "Cash profit per ton: can it pass $12?",
-    "US road programs: short extension ends March 19, 2027"
-   ],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-28"
-  },
-  {
-   "id": "AMRZ",
-   "sym": "AMRZ",
-   "name": "Amrize",
-   "sector": "Crushed stone and building materials",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Makes cement, crushed stone and roofing in the US and Canada; split off from Holcim in June 2025.",
-   "bull": [
-    "About 19 times adjusted earnings, far below Vulcan and Martin Marietta",
-    "Rock price per ton up 6.9% last quarter",
-    "Elliott, Harris Associates and company insiders have all been buying"
-   ],
-   "bear": [
-    "2026 profit forecast cut twice, from 8-11% growth to none",
-    "Accounting controls still rated not effective",
-    "Roofing profit down 15% in the first nine months of 2026"
-   ],
-   "watch": [
-    "February results and the 2027 forecast",
-    "Whether the annual report says the accounting weakness is fixed",
-    "What Elliott asks for"
-   ],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-28"
   }
  ],
  "notes": [
@@ -42491,6 +42521,31 @@
     }
    ],
    "updated": "2026-12-28"
+  },
+  {
+   "id": "cgon-shortlist-2026-12-29",
+   "title": "CG Oncology, Inc. (CGON): daily shortlist pick",
+   "date": "2026-12-29",
+   "author": "Pick by Zyca",
+   "source": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_1.htm",
+   "summary": "A drug developer with one main product, a bladder cancer treatment that cut the risk of the cancer coming back by 68% in a large final-stage trial. It has no approved drug yet, but it has about $984 million to pay for the wait.",
+   "summaryTh": "บริษัทพัฒนายาที่มีสินค้าหลักตัวเดียว คือยารักษามะเร็งกระเพาะปัสสาวะ ซึ่งลดความเสี่ยงที่มะเร็งจะกลับมาได้ 68% ในการทดลองขั้นสุดท้ายขนาดใหญ่ ยังไม่มียาที่ได้รับอนุมัติ แต่มีเงินราว $984 ล้านไว้ใช้ระหว่างรอ",
+   "body": "Daily shortlist pick by Zyca. Educational, not a recommendation to buy or sell.\n## Why we picked it\nTwo reasons. CG Oncology competes with ImmunityBio (IBRX), which is on the desk. And its chief executive bought shares on the open market twice, on November 18 and December 3, 2026, for about $4.1 million in total. Insiders sell for many reasons, but buying with their own money is rarer, so it is worth asking what is going on.\n## At a glance (numbers)\n- Price $75.11 (2026-12-28); 52-week range $39.86 to $93.70; 1-year change +88%\n- Market value $6.7B\n- Revenue, last 4 quarters $6M\n- Operating margin -4294%; free cash flow -$189M\n- Cash $984M; debt $9M\n## What it does\nMost bladder cancers are found early, before they grow into the bladder's muscle. Doctors remove the tumor, but it often comes back. When the usual treatment (called BCG) stops working, the next step can be removing the whole bladder. CG Oncology's drug, cretostimogene, is a modified virus. A nurse or doctor puts it into the bladder through a thin tube. It is designed to grow inside cancer cells, kill them, and wake up the immune system. The company is testing it in several groups of patients, but the FDA (the US drug regulator) has not approved it.\n## How it makes money\nIt does not earn money from its drug yet. Its only real revenue, $3.8 million in the first nine months of 2026, comes from a small factory it owns that fills vials for other drug companies. In the same period it lost $196 million, mostly on trials and staff. It pays for this by selling new shares: 6.9 million of them in those nine months, at an average of $57.56, which raised $391 million. If the drug is approved, sales would come mainly from US urology clinics.\n## Why investors care\nIn November 2026 the drug passed a final-stage trial of 367 patients. After one year, 75.1% of treated patients were still free of cancer, against 41.7% of patients who were only monitored. No patient had a severe side effect linked to the drug. The company estimates that this group has about 50,000 patients in the US, and that no drug is approved to prevent the cancer from returning after their surgery. But the same announcement moved its first application to the FDA from the end of 2026 to March 2027.\n## What could go right\nBoth applications go in on time in the first half of 2027, the FDA approves the drug for a wide group of patients, and doctors like it because it is given much like the treatment they already use. The $984 million in cash, which the company says lasts through 2029, would cover the launch without a rush for more money.\n- Final-stage trial (PIVOT-006): 68% lower risk of the cancer returning, with no severe side effects linked to the drug (Nov 16, 2026)\n- In an earlier trial of 110 patients whose usual treatment had failed, 75.5% had no sign of cancer at some point and 41.8% were still clear after two years\n- Cash of $984.5 million at Sep 30, 2026, against about $17 million a month used by the business this year\n## What could go wrong\nThe FDA asks for more data, approves a narrower group, or takes longer. Johnson & Johnson, a far bigger company, gets there with its own drug. At about $6.7 billion, the share price already assumes a lot of success, and a company with one main drug has little to fall back on.\n- Timing: on Nov 6 the company still expected to finish its first FDA application in 2026; ten days later it said March 2027, because it is adding a second group of patients after FDA feedback\n- Competition: on Dec 3, 2026 Johnson & Johnson said its own bladder drug passed a final-stage trial in some of the same patients, those whose tumors have a certain gene change. CGON fell 8.5% that day, one day after showing its full results; we can't say which mattered more\n- More new shares: the number of shares grew about 11% in the first nine months of 2026, and about $500 million of its $1.05 billion share-sale program was still unused at Sep 30\n## Valuation\nAt $75.11 (Dec 28, 2026) and 89.3 million shares, CG Oncology is worth about $6.7 billion. Take away the cash, about $11 a share, and buyers are paying about $5.7 billion for a drug that is not approved yet. There is no profit to compare with, so look at what similar drugs sell today. In the third quarter of 2026, ImmunityBio's Anktiva sold $48.7 million, UroGen's Zusduri $68.0 million, and Johnson & Johnson's Inlexzo a little over $90 million. Together that is about $207 million in a quarter, or roughly $830 million a year. So CG Oncology alone is valued at about 8 times the yearly sales of all three. Those drugs are still growing fast, but it shows how much success is already in the price. The stock is up 88% in a year and about 20% below its highest close of $93.70 on December 2.\n## Coming up\n- **2027-02:** Fourth-quarter results and an update on the FDA applications (last year's came on Feb 27; the date is not confirmed)\n- **2027-03-31:** Planned completion of the first FDA application, for patients whose usual treatment stopped working. By normal FDA review times, a decision could come between late 2027 and early 2028 (our estimate)\n- **2027-06:** Planned second FDA application, for medium-risk patients after surgery (company target: second quarter of 2027)\n## Our take\nWorth a deeper look. A clear win in a large trial and three years of cash are rare for a company this size, and 2027 brings two FDA applications that will test the story. The price is the hard part, because it already assumes approval and good sales. Questions to study: how wide a group of patients will the FDA allow; how does the drug compare with Johnson & Johnson's once full results are out; and how many clinics would switch from what they use now. Insider activity points both ways: the chief executive bought, while a former president, who left on June 30, 2026, filed notices to sell up to about 786,000 shares, worth about $59 million, between July and September. Not a recommendation to buy or sell.\n## What to watch\n- Whether the first FDA application is finished by the end of March 2027, as now planned\n- The second application, for the 50,000-patient group, planned for the second quarter of 2027\n- Full trial results for Johnson & Johnson's rival drug, expected at a future medical meeting\n- The appeal by ANI Pharmaceuticals, which wants 5% of the drug's sales. CG Oncology won in court in July 2025, and ANI appealed in August 2026\n## Sources\n- [1] CG Oncology: final-stage trial results and new FDA application dates (SEC 8-K, Exhibit 99.1), 2026-11-16: https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_1.htm\n- [2] CG Oncology investor presentation: earlier trial results (SEC 8-K, Exhibit 99.2), 2026-11-16: https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_2.htm\n- [3] CG Oncology third quarter 2026 results (SEC 8-K, Exhibit 99.1), 2026-11-06: https://www.sec.gov/Archives/edgar/data/1991792/000199179226000011/cgon-20261106x8kexx991.htm\n- [4] CG Oncology quarterly report: share sales, cash use, factory revenue and the ANI lawsuit (SEC 10-Q), 2026-11-06: https://www.sec.gov/Archives/edgar/data/1991792/000199179226000012/ck0001991792-20260930.htm\n- [5] Chief executive's share purchase on Dec 3 (SEC Form 4), 2026-12-03: https://www.sec.gov/Archives/edgar/data/1991792/000119312526486989/ownership.xml\n- [6] Chief executive's share purchase on Nov 18 (SEC Form 4), 2026-11-18: https://www.sec.gov/Archives/edgar/data/1991792/000119312526467162/ownership.xml\n- [7] CG Oncology president to leave on June 30 (SEC 8-K), 2026-05-26: https://www.sec.gov/Archives/edgar/data/1991792/000119312526237908/ck0001991792-20260520.htm\n- [8] Example of the notices to sell shares (SEC Form 144; 23 filed from July to September), 2026-09-21: https://www.sec.gov/Archives/edgar/data/1991792/000195004726009691/0001950047-26-009691-index.htm\n- [9] Full one-year trial results (CG Oncology release via GlobeNewswire, read through a search summary), 2026-12-04: https://www.globenewswire.com/news-release/2026/12/04/3415908/0/en/late-breaking-cretostimogene-grenadenorepvec-data-at-the-society-of-urologic-oncology-s-annual-meeting-continue-to-reinforce-its-potential-as-a-backbone-therapy-across-the-nmibc-di.html\n- [10] Johnson & Johnson's rival drug passes its final-stage trial (company release, read through a search summary), 2026-12-03: https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-idrs-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer\n- [11] ImmunityBio third quarter 2026: Anktiva sales (SEC 8-K, Exhibit 99.1), 2026-11-09: https://www.sec.gov/Archives/edgar/data/1326110/000132611026000097/ibrx-2026119x8kexhibit991.htm\n- [12] UroGen third quarter 2026: Zusduri sales (SEC 8-K, Exhibit 99.1), 2026-11-04: https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm\n- [13] Johnson & Johnson third-quarter call: Inlexzo sales of a little over $90 million (transcript, read through a search summary), 2026-10-13: https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-said-q3-160303117.html\nNumbers from Yahoo Finance (free, unofficial) on 2026-12-29. Not investment advice.",
+   "bodyTh": "หุ้นคัดเลือกประจำวันโดย Zyca เพื่อการศึกษา ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## ทำไมเราเลือกตัวนี้\nมีสองเหตุผล CG Oncology เป็นคู่แข่งของ ImmunityBio (IBRX) ที่อยู่บนเดสก์ และประธานเจ้าหน้าที่บริหารซื้อหุ้นในตลาดสองครั้ง เมื่อ 18 พ.ย. และ 3 ธ.ค. 2026 รวมราว $4.1 ล้าน คนวงในขายหุ้นได้หลายเหตุผล แต่การซื้อด้วยเงินตัวเองเกิดไม่บ่อย จึงน่าลองดูว่าเกิดอะไรขึ้น\n## ภาพรวม (ตัวเลข)\n- ราคา $75.11 (2026-12-28) ช่วง 52 สัปดาห์ $39.86 ถึง $93.70 เปลี่ยนแปลง 1 ปี +88%\n- มูลค่าตลาด $6.7B\n- รายได้ 4 ไตรมาสล่าสุด $6M\n- อัตรากำไรจากการดำเนินงาน -4294%; กระแสเงินสดอิสระ -$189M\n- เงินสด $984M; หนี้ $9M\n## บริษัททำอะไร\nมะเร็งกระเพาะปัสสาวะส่วนใหญ่ตรวจพบตั้งแต่ระยะแรก ก่อนลามเข้าชั้นกล้ามเนื้อ หมอจะผ่าเอาก้อนออก แต่มักกลับมาอีก ถ้าการรักษาปกติ (เรียกว่า BCG) ไม่ได้ผลแล้ว ขั้นต่อไปอาจต้องตัดกระเพาะปัสสาวะทิ้งทั้งหมด ยาของ CG Oncology ชื่อ cretostimogene เป็นไวรัสที่ดัดแปลงแล้ว พยาบาลหรือหมอใส่ยาเข้ากระเพาะปัสสาวะผ่านสายเล็กๆ ยาถูกออกแบบให้เพิ่มจำนวนในเซลล์มะเร็ง ฆ่าเซลล์นั้น และปลุกภูมิคุ้มกัน บริษัทกำลังทดสอบกับผู้ป่วยหลายกลุ่ม แต่ FDA (หน่วยงานกำกับยาของสหรัฐฯ) ยังไม่ได้อนุมัติ\n## หาเงินอย่างไร\nบริษัทยังไม่มีรายได้จากยา รายได้หลักตอนนี้ $3.8 ล้านในเก้าเดือนแรกของปี 2026 มาจากโรงงานเล็กๆ ที่บริษัทเป็นเจ้าของ ซึ่งรับบรรจุยาให้บริษัทอื่น ช่วงเดียวกันบริษัทขาดทุน $196 ล้าน ส่วนใหญ่เป็นค่าทดลองยาและพนักงาน เงินที่ใช้มาจากการขายหุ้นใหม่ 6.9 ล้านหุ้นในเก้าเดือนนั้น ราคาเฉลี่ย $57.56 ได้เงิน $391 ล้าน ถ้ายาได้รับอนุมัติ ยอดขายจะมาจากคลินิกทางเดินปัสสาวะในสหรัฐฯ เป็นหลัก\n## ทำไมนักลงทุนสนใจ\nในเดือนพฤศจิกายน 2026 ยาผ่านการทดลองขั้นสุดท้ายกับผู้ป่วย 367 คน หลังหนึ่งปี ผู้ป่วยที่ได้ยา 75.1% ยังไม่มีมะเร็งกลับมา เทียบกับ 41.7% ของกลุ่มที่แค่ติดตามอาการ และไม่มีใครมีผลข้างเคียงรุนแรงจากยา บริษัทประเมินว่าผู้ป่วยกลุ่มนี้ในสหรัฐฯ มีราว 50,000 คน และยังไม่มียาที่อนุมัติให้ใช้ป้องกันมะเร็งกลับมาหลังผ่าตัด แต่ประกาศฉบับเดียวกันก็เลื่อนการยื่นขออนุมัติครั้งแรกต่อ FDA จากปลายปี 2026 เป็นมีนาคม 2027\n## อะไรที่อาจไปได้ดี\nยื่นขออนุมัติได้ครบทั้งสองชุดตามเวลาในครึ่งแรกของปี 2027 FDA อนุมัติให้ใช้กับผู้ป่วยกลุ่มกว้าง และหมอชอบใช้เพราะวิธีให้ยาคล้ายกับที่ทำอยู่แล้ว เงินสด $984 ล้านที่บริษัทบอกว่าพอใช้ถึงสิ้นปี 2029 ช่วยให้เริ่มขายยาได้โดยไม่ต้องรีบหาเงินเพิ่ม\n- การทดลองขั้นสุดท้าย (PIVOT-006): ความเสี่ยงที่มะเร็งกลับมาลดลง 68% โดยไม่มีผลข้างเคียงรุนแรงจากยา (16 พ.ย. 2026)\n- การทดลองก่อนหน้ากับผู้ป่วย 110 คนที่การรักษาปกติไม่ได้ผลแล้ว 75.5% ตรวจไม่พบมะเร็งในช่วงใดช่วงหนึ่ง และ 41.8% ยังไม่พบหลังผ่านไปสองปี\n- เงินสด $984.5 ล้าน ณ 30 ก.ย. 2026 เทียบกับที่ธุรกิจใช้ราว $17 ล้านต่อเดือนในปีนี้\n## อะไรที่อาจผิดพลาด\nFDA ขอข้อมูลเพิ่ม อนุมัติให้ใช้กับผู้ป่วยกลุ่มแคบกว่าที่หวัง หรือใช้เวลานานกว่าเดิม Johnson & Johnson ซึ่งใหญ่กว่ามากนำยาของตัวเองเข้าตลาดได้ มูลค่าราว $6.7 พันล้านสะท้อนความสำเร็จไว้มากแล้ว และบริษัทที่มียาหลักตัวเดียวก็แทบไม่มีอะไรมารองรับถ้าพลาด\n- เรื่องเวลา: วันที่ 6 พ.ย. บริษัทยังบอกว่าจะยื่นขออนุมัติชุดแรกเสร็จในปี 2026 แต่สิบวันต่อมาเปลี่ยนเป็นมีนาคม 2027 เพราะเพิ่มผู้ป่วยอีกกลุ่มตามความเห็นของ FDA\n- คู่แข่ง: วันที่ 3 ธ.ค. 2026 Johnson & Johnson ประกาศว่ายารักษามะเร็งกระเพาะปัสสาวะของตนผ่านการทดลองขั้นสุดท้ายในผู้ป่วยบางส่วนที่ซ้อนกัน คือกลุ่มที่ก้อนมะเร็งมียีนเปลี่ยนแปลงบางแบบ วันนั้น CGON ลง 8.5% ซึ่งเป็นหนึ่งวันหลังบริษัทเปิดผลทดลองฉบับเต็ม เราบอกไม่ได้ว่าเรื่องไหนมีผลมากกว่า\n- หุ้นใหม่เพิ่ม: จำนวนหุ้นเพิ่มราว 11% ในเก้าเดือนแรกของปี 2026 และโครงการขายหุ้น $1.05 พันล้านยังเหลือวงเงินราว $500 ล้าน ณ 30 ก.ย.\n## มูลค่า\nที่ $75.11 (28 ธ.ค. 2026) และหุ้น 89.3 ล้านหุ้น CG Oncology มีมูลค่าราว $6.7 พันล้าน หักเงินสดราว $11 ต่อหุ้นออก ผู้ซื้อกำลังจ่ายราว $5.7 พันล้านให้ยาที่ยังไม่ได้รับอนุมัติ บริษัทยังไม่มีกำไรให้เทียบ จึงลองดูว่ายาที่คล้ายกันขายได้เท่าไร ในไตรมาส 3 ปี 2026 Anktiva ของ ImmunityBio ขายได้ $48.7 ล้าน Zusduri ของ UroGen $68.0 ล้าน และ Inlexzo ของ Johnson & Johnson มากกว่า $90 ล้านเล็กน้อย รวมกันราว $207 ล้านต่อไตรมาส หรือประมาณ $830 ล้านต่อปี แปลว่า CG Oncology บริษัทเดียวมีมูลค่าราว 8 เท่าของยอดขายต่อปีของยาทั้งสามตัวรวมกัน ยาเหล่านั้นยังโตเร็ว แต่ก็แสดงให้เห็นว่าราคาหุ้นรวมความสำเร็จไว้มากแค่ไหน หุ้นขึ้น 88% ในหนึ่งปี และต่ำกว่าราคาปิดสูงสุด $93.70 เมื่อ 2 ธ.ค. ราว 20%\n## เหตุการณ์ที่กำลังจะมา\n- **2027-02:** ผลประกอบการไตรมาส 4 และความคืบหน้าการยื่นขออนุมัติต่อ FDA (ปีที่แล้วประกาศ 27 ก.พ. ยังไม่ยืนยันวันที่)\n- **2027-03-31:** กำหนดยื่นเอกสารขออนุมัติชุดแรกต่อ FDA ให้ครบ สำหรับผู้ป่วยที่การรักษาปกติไม่ได้ผลแล้ว ตามเวลาพิจารณาปกติของ FDA ผลอาจออกช่วงปลายปี 2027 ถึงต้นปี 2028 (เราประเมินเอง)\n- **2027-06:** กำหนดยื่นขออนุมัติชุดที่สองต่อ FDA สำหรับผู้ป่วยความเสี่ยงปานกลางหลังผ่าตัด (เป้าของบริษัทคือไตรมาส 2 ปี 2027)\n## มุมมองของเรา\nน่าศึกษาต่อ ชัยชนะที่ชัดเจนในการทดลองขนาดใหญ่และเงินสดที่ใช้ได้อีกสามปีหาได้ไม่ง่ายสำหรับบริษัทขนาดนี้ และปี 2027 จะมีการยื่นขออนุมัติต่อ FDA สองครั้งที่จะพิสูจน์เรื่องนี้ ส่วนที่ยากคือราคา เพราะรวมทั้งการอนุมัติและยอดขายที่ดีไว้แล้ว คำถามที่ควรศึกษา: FDA จะอนุญาตให้ใช้กับผู้ป่วยกว้างแค่ไหน ยานี้เทียบกับของ Johnson & Johnson เป็นอย่างไรเมื่อผลฉบับเต็มออกมา และจะมีคลินิกกี่แห่งเปลี่ยนจากวิธีที่ใช้อยู่ การซื้อขายของคนวงในชี้ไปคนละทาง ประธานเจ้าหน้าที่บริหารซื้อ ขณะที่อดีตประธานบริษัทซึ่งออกไปเมื่อ 30 มิ.ย. 2026 ยื่นแจ้งขายหุ้นสูงสุดราว 786,000 หุ้น มูลค่าราว $59 ล้าน ระหว่างกรกฎาคมถึงกันยายน ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## สิ่งที่ต้องติดตาม\n- การยื่นขออนุมัติชุดแรกต่อ FDA จะเสร็จภายในสิ้นเดือนมีนาคม 2027 ตามแผนใหม่หรือไม่\n- การยื่นชุดที่สอง สำหรับผู้ป่วยกลุ่ม 50,000 คน ซึ่งวางแผนไว้ในไตรมาส 2 ปี 2027\n- ผลทดลองฉบับเต็มของยาคู่แข่งจาก Johnson & Johnson ที่คาดว่าจะเปิดในงานประชุมแพทย์ครั้งต่อไป\n- คดีอุทธรณ์ของ ANI Pharmaceuticals ที่ต้องการส่วนแบ่ง 5% ของยอดขายยา CG Oncology ชนะคดีเมื่อกรกฎาคม 2025 และ ANI ยื่นอุทธรณ์ในเดือนสิงหาคม 2026\n## แหล่งข้อมูล\n- [1] CG Oncology: final-stage trial results and new FDA application dates (SEC 8-K, Exhibit 99.1), 2026-11-16: https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_1.htm\n- [2] CG Oncology investor presentation: earlier trial results (SEC 8-K, Exhibit 99.2), 2026-11-16: https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_2.htm\n- [3] CG Oncology third quarter 2026 results (SEC 8-K, Exhibit 99.1), 2026-11-06: https://www.sec.gov/Archives/edgar/data/1991792/000199179226000011/cgon-20261106x8kexx991.htm\n- [4] CG Oncology quarterly report: share sales, cash use, factory revenue and the ANI lawsuit (SEC 10-Q), 2026-11-06: https://www.sec.gov/Archives/edgar/data/1991792/000199179226000012/ck0001991792-20260930.htm\n- [5] Chief executive's share purchase on Dec 3 (SEC Form 4), 2026-12-03: https://www.sec.gov/Archives/edgar/data/1991792/000119312526486989/ownership.xml\n- [6] Chief executive's share purchase on Nov 18 (SEC Form 4), 2026-11-18: https://www.sec.gov/Archives/edgar/data/1991792/000119312526467162/ownership.xml\n- [7] CG Oncology president to leave on June 30 (SEC 8-K), 2026-05-26: https://www.sec.gov/Archives/edgar/data/1991792/000119312526237908/ck0001991792-20260520.htm\n- [8] Example of the notices to sell shares (SEC Form 144; 23 filed from July to September), 2026-09-21: https://www.sec.gov/Archives/edgar/data/1991792/000195004726009691/0001950047-26-009691-index.htm\n- [9] Full one-year trial results (CG Oncology release via GlobeNewswire, read through a search summary), 2026-12-04: https://www.globenewswire.com/news-release/2026/12/04/3415908/0/en/late-breaking-cretostimogene-grenadenorepvec-data-at-the-society-of-urologic-oncology-s-annual-meeting-continue-to-reinforce-its-potential-as-a-backbone-therapy-across-the-nmibc-di.html\n- [10] Johnson & Johnson's rival drug passes its final-stage trial (company release, read through a search summary), 2026-12-03: https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-idrs-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer\n- [11] ImmunityBio third quarter 2026: Anktiva sales (SEC 8-K, Exhibit 99.1), 2026-11-09: https://www.sec.gov/Archives/edgar/data/1326110/000132611026000097/ibrx-2026119x8kexhibit991.htm\n- [12] UroGen third quarter 2026: Zusduri sales (SEC 8-K, Exhibit 99.1), 2026-11-04: https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm\n- [13] Johnson & Johnson third-quarter call: Inlexzo sales of a little over $90 million (transcript, read through a search summary), 2026-10-13: https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-said-q3-160303117.html\nตัวเลขจาก Yahoo Finance (ฟรี ไม่เป็นทางการ) วันที่ 2026-12-29 ไม่ใช่คำแนะนำการลงทุน",
+   "tickers": [
+    "CGON"
+   ],
+   "sectors": [
+    "A bladder cancer drug that could help patients keep their bladder"
+   ],
+   "takes": [
+    {
+     "sym": "CGON",
+     "t": "Shortlist pick: A drug developer with one main product, a bladder cancer treatment that cut the risk of the cancer coming back by 68% in a large final-stage trial. It has no approved drug yet, but it has about $984 million to pay for the wait.",
+     "tTh": "หุ้นคัดเลือก: บริษัทพัฒนายาที่มีสินค้าหลักตัวเดียว คือยารักษามะเร็งกระเพาะปัสสาวะ ซึ่งลดความเสี่ยงที่มะเร็งจะกลับมาได้ 68% ในการทดลองขั้นสุดท้ายขนาดใหญ่ ยังไม่มียาที่ได้รับอนุมัติ แต่มีเงินราว $984 ล้านไว้ใช้ระหว่างรอ"
+    }
+   ],
+   "updated": "2026-12-29"
   }
  ]
 }

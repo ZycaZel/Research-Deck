@@ -50,7 +50,10 @@ let LT=null,LA=0;async function live(){clearTimeout(LT);LA=Date.now();await load
 document.addEventListener('visibilitychange',()=>{if(J&&document.visibilityState==='visible'&&Date.now()-LA>55e3)live()});
 function liveState(lv,x){if(!lv)return null;let[e12,e26,e50,A,pc,e34]=lv;if(e12==null||e26==null||e50==null||!A||!pc)return null;e12=x*2/13+e12*11/13;e26=x*2/27+e26*25/27;e50=x*2/51+e50*49/51;A=(A*13+Math.abs(x-pc))/14;const m=Math.max(-45,Math.min(45,(e12-e26)/A*25)),below=x<e50,rising=m>0,rb=e34!=null?x*2/35+e34*33/35:null;return {st:below?(rising?'recovering':'weak'):(rising?'strong':'fading'),mom:+m.toFixed(1),gap:rb?x/rb-1:null}}
 // each stock with today's price: day change, state, momentum and the last point of the mini chart move with it (same rules as Trend signals)
-const rowsNow=()=>J.rows.map(r=>{const q=quote(r);if(!q||lday(q.time,r.sym)<=r.date)return r;const L=liveState(r.lv,q.price);return {...r,price:q.price,chg:q.price/q.prev-1,state:L?L.st:r.state,mom:L?L.mom:r.mom,spark:r.spark?.length?[...r.spark.slice(1),q.price]:r.spark}});
+const rowsNow=()=>J.rows.map(r=>{const q=quote(r);if(!q)return r;
+ // the saved row is already from this day (a stock added while the market was open, or an evening refresh): only the price can still move
+ if(lday(q.time,r.sym)<=r.date)return {...r,price:q.price,chg:q.price/q.prev-1,spark:r.spark?.length?[...r.spark.slice(0,-1),q.price]:r.spark};
+ const L=liveState(r.lv,q.price);return {...r,price:q.price,chg:q.price/q.prev-1,state:L?L.st:r.state,mom:L?L.mom:r.mom,spark:r.spark?.length?[...r.spark.slice(1),q.price]:r.spark}});
 const spark=r=>{const a=r.spark||[];if(a.length<2)return'';const lo=Math.min(...a),hi=Math.max(...a),W=200,H=54,X=i=>i/(a.length-1)*W,Y=v=>H-3-(hi>lo?(v-lo)/(hi-lo):.5)*(H-6),up=a[a.length-1]>=a[0],col=up?'#059669':'#e11d48';
  const pts=a.map((v,i)=>X(i).toFixed(1)+','+Y(v).toFixed(1)).join(' ');
  const band=(z,c)=>z&&z.hi>=lo&&z.lo<=hi?`<rect x="0" y="${Y(Math.min(z.hi,hi))}" width="${W}" height="${Math.max(2,Y(Math.max(z.lo,lo))-Y(Math.min(z.hi,hi)))}" fill="${c}" opacity=".18"/>`:'';
