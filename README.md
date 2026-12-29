@@ -94,7 +94,7 @@ The `api/` folder holds Vercel serverless functions; Cloudflare Pages ignores it
 [ZycaScan](https://github.com/ZycaZel/ZycaScan) workflows on time (breakout alerts every 5 minutes
 in the New York session, the nightly scan after the close, and the Research Deck digest after prices
 update). Add the secret `GH_DISPATCH_TOKEN` in Cloudflare (Workers & Pages → research-deck →
-Settings → Variables and Secrets): a fine-grained GitHub token limited to ZycaZel/ZycaScan with
+Settings → Variables and Secrets): a fine-grained GitHub token limited to ZycaZel/ZycaScan and ZycaZel/Research-Deck with
 **Actions: Read and write**. Without it the triggers do nothing.
 
 ## Data files other tools read
