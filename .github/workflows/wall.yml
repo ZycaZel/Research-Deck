@@ -1,0 +1,34 @@
+# The Wall Street 100 (scripts/wall/run.py -> data/wall/): the SEC posts a new Form 13F bulk file about every three
+# months. This looks once a week and rebuilds only when there is a new one. The saved commit triggers the site build.
+name: wall
+on:
+  schedule:
+    - cron: '23 5 * * 2'   # Tuesdays
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: wall
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild if the SEC has a newer file
+        run: |
+          python3 scripts/wall/run.py /tmp/wall
+          if [ -n "$(git status --porcelain data/wall)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A data/wall
+            git commit -m "New quarter for the Wall Street 100 $(date -u +%Y-%m-%d)"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          else
+            echo "Nothing new."
+          fi

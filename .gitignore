@@ -9,3 +9,4 @@ _site/
 # Chart twins files are rebuilt from prices on every deploy
 data/twins/
 data/twins.json
+__pycache__/

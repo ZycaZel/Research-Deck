@@ -101,6 +101,35 @@ const server = http.createServer((req, res) => {
     }
     live = false;
   }
+  // The Wall Street 100: every card draws, a portfolio opens with its four tabs, the stock finder counts only the list shown
+  if (part === 1 % parts) {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    await ctx.addInitScript(() => localStorage.setItem('rd-lang', 'th'));
+    const page = await ctx.newPage(), errs = [];
+    page.on('pageerror', (e) => errs.push(e.message));
+    try {
+      const I = j('wall/index.json');
+      check(I.funds.filter((c) => c.f).length >= 85 && I.funds.filter((c) => c.b).length === 100, 'wall: a list is not complete');
+      check(I.funds.every((c) => fs.existsSync(path.join(ROOT, 'data', 'wall', `m-${c.id}.json`))), 'wall: a portfolio file is missing');
+      await page.goto(`${base}/reports/wall.html`, { waitUntil: 'load', timeout: 30000 });
+      for (const set of ['f', 'b']) {
+        await page.click(`[data-set=${set}]`); await page.click('#more');
+        const n = await page.locator('.pc').count(), want = I.funds.filter((c) => c[set]).length;
+        check(n === want, `wall: ${n} of ${want} cards in list ${set}`);
+      }
+      await page.click('[data-set=f]'); await page.fill('#q', 'NVDA'); await page.waitForSelector('#note:not([hidden])');
+      const held = await page.evaluate(() => [+document.querySelector('#note').innerText.match(/มีผู้ถือ (\d+)/)[1], document.querySelectorAll('.pc').length]);
+      check(held[0] > 0 && held[0] <= held[1] && held[1] <= 100, `wall: stock finder says ${held[0]} holders on ${held[1]} cards`);
+      await page.click('.pc'); await page.waitForSelector('.tiles');
+      for (const t of ['o', 'a', 'v', 'h']) { await page.click(`[data-tab=${t}]`); check((await page.locator('#tb').innerText()).trim().length > 20, `wall: tab ${t} is empty`); }
+      check(/[\u0E00-\u0E7F]/.test(await page.locator('.say').innerText()), 'wall: the portfolio summary is not in Thai');
+      check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'wall: a portfolio scrolls sideways on a phone');
+      await page.goBack(); await page.waitForSelector('.pc');
+      await page.goto(`${base}/reports/wall.html?old#1`); await page.waitForSelector('.pc', { timeout: 8000 });   // an old link to a fund that left the wall
+      check(!errs.length, 'wall: ' + errs[0]);
+    } catch (e) { fail.push(`wall: ${e.message}`); }
+    await ctx.close();
+  }
   // a shortlist stock's page must be in Thai when the site is in Thai
   if (part === 0) {
     const pick = j('shortlist.json').picks.reduce((x, y) => (y.date > x.date ? y : x));
