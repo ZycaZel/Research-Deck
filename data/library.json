@@ -817,6 +817,47 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "ASYS",
+   "sym": "ASYS",
+   "name": "Amtech Systems",
+   "sector": "AI chip packaging equipment",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Makes the ovens that join AI chips to their base. Orders rose 49% in one quarter to $42 million.",
+   "bull": [
+    "Orders waiting to be delivered doubled in a year to $41.2 million",
+    "$83.5 million of cash against a company value of about $235 million",
+    "Turned from a loss to a profit of $0.25 a share in fiscal 2026"
+   ],
+   "bear": [
+    "One customer makes up 65% of the orders waiting",
+    "Gross margin fell from 50.0% to 42.2% in one quarter",
+    "24% of sales come from China"
+   ],
+   "watch": [
+    "Early February: sales against $25.0 to $26.5 million",
+    "Gross margin back above 46%",
+    "A second big customer"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-29",
+   "th": {
+    "AI chip packaging equipment": "เครื่องจักรประกอบชิป AI",
+    "Makes the ovens that join AI chips to their base. Orders rose 49% in one quarter to $42 million.": "ผลิตเตาที่ใช้ติดชิป AI เข้ากับฐาน คำสั่งซื้อเพิ่ม 49% ในหนึ่งไตรมาสเป็น $42 ล้าน",
+    "Orders waiting to be delivered doubled in a year to $41.2 million": "คำสั่งซื้อที่รอส่งมอบเพิ่มเป็นสองเท่าในหนึ่งปี เป็น $41.2 ล้าน",
+    "$83.5 million of cash against a company value of about $235 million": "เงินสด $83.5 ล้าน เทียบกับมูลค่าบริษัทราว $235 ล้าน",
+    "Turned from a loss to a profit of $0.25 a share in fiscal 2026": "พลิกจากขาดทุนเป็นกำไร $0.25 ต่อหุ้นในปีบัญชี 2026",
+    "One customer makes up 65% of the orders waiting": "ลูกค้ารายเดียวคิดเป็น 65% ของคำสั่งซื้อที่รอส่งมอบ",
+    "Gross margin fell from 50.0% to 42.2% in one quarter": "อัตรากำไรขั้นต้นลดจาก 50.0% เหลือ 42.2% ในหนึ่งไตรมาส",
+    "24% of sales come from China": "ยอดขาย 24% มาจากจีน",
+    "Early February: sales against $25.0 to $26.5 million": "ต้นเดือนกุมภาพันธ์: ยอดขายเทียบกับเป้า $25.0 ถึง $26.5 ล้าน",
+    "Gross margin back above 46%": "อัตรากำไรขั้นต้นกลับไปเกิน 46%",
+    "A second big customer": "ลูกค้ารายใหญ่รายที่สอง"
+   }
+  },
+  {
    "bear": [
     "Hardware support is a 2027 roadmap item"
    ],
@@ -1826,6 +1867,48 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-21"
+  },
+  {
+   "id": "DDOG",
+   "sym": "DDOG",
+   "name": "Datadog, Inc.",
+   "sector": "Software that watches over other companies' apps and AI",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Software that warns companies when their apps, servers or AI tools break. Sales grew 35% last quarter, but its largest customer cut back, and the company expects almost no growth from the third quarter to the fourth.",
+   "bull": [
+    "Sales grew 35% in the third quarter of 2026, faster than the 29% of late 2025",
+    "Existing customers keep spending more: on average, a group of customers pays a little over 20% more than it did a year earlier",
+    "$5.2 billion in cash and investments, against about $1.3 billion of debt, and $1.1 billion of free cash flow over the last four quarters"
+   ],
+   "bear": [
+    "One customer matters a lot: the company itself warns that the lower usage by its largest customer may slow sales growth",
+    "Staff are paid heavily in shares: $654 million in the first nine months of 2026, about 20% of sales, which makes each existing share a smaller slice over time",
+    "Strong rivals: Cisco (owner of Splunk), Dynatrace, New Relic and Elastic, plus the built-in tools of Amazon, Microsoft and Google"
+   ],
+   "watch": [
+    "Fourth-quarter results and the first 2027 sales forecast, expected around mid-February 2027 (last year's were on Feb 10; the date is not confirmed)",
+    "Whether the largest customer spends above its minimum, and what management says about growth without it",
+    "Whether more AI customers reduce their usage"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "shortlist": "2026-12-30",
+   "updated": "2026-12-30",
+   "th": {
+    "Software that watches over other companies' apps and AI": "ซอฟต์แวร์ที่คอยเฝ้าดูแอปและ AI ของบริษัทอื่น",
+    "Software that warns companies when their apps, servers or AI tools break. Sales grew 35% last quarter, but its largest customer cut back, and the company expects almost no growth from the third quarter to the fourth.": "ซอฟต์แวร์ที่เตือนบริษัทต่าง ๆ เมื่อแอป เซิร์ฟเวอร์ หรือเครื่องมือ AI มีปัญหา ยอดขายไตรมาสล่าสุดโต 35% แต่ลูกค้ารายใหญ่ที่สุดใช้งานลดลง และบริษัทคาดว่ายอดขายไตรมาส 4 จะแทบไม่โตจากไตรมาส 3",
+    "Sales grew 35% in the third quarter of 2026, faster than the 29% of late 2025": "ยอดขายโต 35% ในไตรมาส 3 ปี 2026 เร็วกว่า 29% เมื่อปลายปี 2025",
+    "Existing customers keep spending more: on average, a group of customers pays a little over 20% more than it did a year earlier": "ลูกค้าเดิมใช้จ่ายเพิ่มต่อเนื่อง โดยเฉลี่ยลูกค้ากลุ่มเดิมจ่ายมากกว่าปีก่อนเกิน 20% เล็กน้อย",
+    "$5.2 billion in cash and investments, against about $1.3 billion of debt, and $1.1 billion of free cash flow over the last four quarters": "มีเงินสดและเงินลงทุน $5.2 พันล้าน เทียบกับหนี้ราว $1.3 พันล้าน และมีกระแสเงินสดอิสระ $1.1 พันล้านในสี่ไตรมาสล่าสุด",
+    "One customer matters a lot: the company itself warns that the lower usage by its largest customer may slow sales growth": "ลูกค้ารายเดียวมีผลมาก บริษัทเตือนเองว่าการใช้งานที่ลดลงของลูกค้ารายใหญ่ที่สุดอาจทำให้ยอดขายโตช้าลง",
+    "Staff are paid heavily in shares: $654 million in the first nine months of 2026, about 20% of sales, which makes each existing share a smaller slice over time": "จ่ายค่าตอบแทนพนักงานเป็นหุ้นจำนวนมาก $654 ล้านในเก้าเดือนแรกของปี 2026 หรือราว 20% ของยอดขาย ทำให้หุ้นเดิมแต่ละหุ้นมีส่วนแบ่งเล็กลงเรื่อย ๆ",
+    "Strong rivals: Cisco (owner of Splunk), Dynatrace, New Relic and Elastic, plus the built-in tools of Amazon, Microsoft and Google": "คู่แข่งแข็งแรง: Cisco (เจ้าของ Splunk) Dynatrace New Relic และ Elastic รวมถึงเครื่องมือที่มีมาให้ในคลาวด์ของ Amazon Microsoft และ Google",
+    "Fourth-quarter results and the first 2027 sales forecast, expected around mid-February 2027 (last year's were on Feb 10; the date is not confirmed)": "ผลประกอบการไตรมาส 4 และคาดการณ์ยอดขายปี 2027 ครั้งแรก คาดราวกลางเดือนกุมภาพันธ์ 2027 (ปีที่แล้วประกาศ 10 ก.พ. ยังไม่ยืนยันวันที่)",
+    "Whether the largest customer spends above its minimum, and what management says about growth without it": "ลูกค้ารายใหญ่ที่สุดใช้จ่ายเกินยอดขั้นต่ำหรือไม่ และผู้บริหารพูดถึงการเติบโตที่ไม่นับลูกค้ารายนี้อย่างไร",
+    "Whether more AI customers reduce their usage": "มีลูกค้า AI รายอื่นลดการใช้งานเพิ่มหรือไม่"
+   }
   },
   {
    "id": "DGXX",
@@ -4122,6 +4205,47 @@
    }
   },
   {
+   "id": "OC",
+   "sym": "OC",
+   "name": "Owens Corning",
+   "sector": "Roofing, insulation and doors",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Makes roof shingles, insulation and doors. A quiet storm year cut roofing sales 16% last quarter, and an activist investor wants the company sold or split.",
+   "bull": [
+    "After the very strong El Niño of 2015 to 2016, roofing sales rose 24% in 2016",
+    "Investor Ancora is pushing for a sale or a focus on roofing",
+    "About 15 times the last 12 months of adjusted earnings"
+   ],
+   "bear": [
+    "Roofing volume fell 17% last quarter",
+    "The doors business was written down by $1.2 billion in 2025 and $476 million last quarter",
+    "Only one of the last three strong El Niños was followed by a roofing jump"
+   ],
+   "watch": [
+    "Closes above $132.60 and $137.27, or below $127.65",
+    "Any answer from the board to Ancora",
+    "How fast El Niño fades, and the odds of La Niña"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-29",
+   "th": {
+    "Roofing, insulation and doors": "หลังคา ฉนวน และประตู",
+    "Makes roof shingles, insulation and doors. A quiet storm year cut roofing sales 16% last quarter, and an activist investor wants the company sold or split.": "ผลิตกระเบื้องหลังคา ฉนวน และประตู ปีที่พายุเงียบทำให้ยอดขายหลังคาลดลง 16% ในไตรมาสล่าสุด และมีนักลงทุนรายหนึ่งเรียกร้องให้ขายหรือแยกบริษัท",
+    "After the very strong El Niño of 2015 to 2016, roofing sales rose 24% in 2016": "หลัง El Niño ที่แรงมากในปี 2015 ถึง 2016 ยอดขายหลังคาเพิ่ม 24% ในปี 2016",
+    "Investor Ancora is pushing for a sale or a focus on roofing": "นักลงทุน Ancora ผลักดันให้ขายบริษัทหรือเน้นธุรกิจหลังคา",
+    "About 15 times the last 12 months of adjusted earnings": "ราคาราว 15 เท่าของกำไรแบบปรับแล้วใน 12 เดือนล่าสุด",
+    "Roofing volume fell 17% last quarter": "ปริมาณขายหลังคาลดลง 17% ในไตรมาสล่าสุด",
+    "The doors business was written down by $1.2 billion in 2025 and $476 million last quarter": "ธุรกิจประตูถูกลดมูลค่า $1.2 พันล้านในปี 2025 และ $476 ล้านในไตรมาสล่าสุด",
+    "Only one of the last three strong El Niños was followed by a roofing jump": "El Niño แรงสามครั้งล่าสุด มีเพียงครั้งเดียวที่ยอดขายหลังคาพุ่งตามมา",
+    "Closes above $132.60 and $137.27, or below $127.65": "ราคาปิดเหนือ $132.60 และ $137.27 หรือต่ำกว่า $127.65",
+    "Any answer from the board to Ancora": "คำตอบของคณะกรรมการต่อ Ancora",
+    "How fast El Niño fades, and the odds of La Niña": "El Niño อ่อนกำลังเร็วแค่ไหน และโอกาสเกิด La Niña"
+   }
+  },
+  {
    "id": "OIH",
    "sym": "OIH",
    "name": "VanEck Oil Services ETF",
@@ -4981,6 +5105,47 @@
    "updated": "2026-12-22"
   },
   {
+   "id": "SHMD",
+   "sym": "SHMD",
+   "name": "SCHMID Group",
+   "sector": "AI circuit board equipment",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "German maker of machines for the circuit boards under AI chips. Orders are soaring, but the number of shares grew about 60% in 2026.",
+   "bull": [
+    "Orders more than doubled in one quarter to €67.8 million",
+    "Expects more than €150 million of orders in 2026",
+    "Won a machine order for South Asia's first glass chip base factory"
+   ],
+   "bear": [
+    "The number of shares rose from 43.1 million to 68.8 million in 2026",
+    "Notes turn into more shares when the stock falls",
+    "Used €29.3 million of cash in its operations in the first half"
+   ],
+   "watch": [
+    "Mid-January: fourth-quarter update, sales above €30 million",
+    "The share count above 68.8 million",
+    "Cash from operations turning positive"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-29",
+   "th": {
+    "AI circuit board equipment": "เครื่องจักรผลิตแผงวงจร AI",
+    "German maker of machines for the circuit boards under AI chips. Orders are soaring, but the number of shares grew about 60% in 2026.": "บริษัทเยอรมันที่ผลิตเครื่องจักรสำหรับแผงวงจรใต้ชิป AI คำสั่งซื้อพุ่งขึ้น แต่จำนวนหุ้นเพิ่มขึ้นราว 60% ในปี 2026",
+    "Orders more than doubled in one quarter to €67.8 million": "คำสั่งซื้อเพิ่มมากกว่าเท่าตัวในหนึ่งไตรมาส เป็น €67.8 ล้าน",
+    "Expects more than €150 million of orders in 2026": "คาดคำสั่งซื้อเกิน €150 ล้านในปี 2026",
+    "Won a machine order for South Asia's first glass chip base factory": "ได้คำสั่งซื้อเครื่องจักรสำหรับโรงงานฐานรองชิปจากกระจกแห่งแรกในเอเชียใต้",
+    "The number of shares rose from 43.1 million to 68.8 million in 2026": "จำนวนหุ้นเพิ่มจาก 43.1 ล้านเป็น 68.8 ล้านหุ้นในปี 2026",
+    "Notes turn into more shares when the stock falls": "หุ้นกู้กลายเป็นหุ้นจำนวนมากขึ้นเมื่อราคาหุ้นลง",
+    "Used €29.3 million of cash in its operations in the first half": "การดำเนินงานใช้เงินสดไป €29.3 ล้านในครึ่งปีแรก",
+    "Mid-January: fourth-quarter update, sales above €30 million": "กลางเดือนมกราคม: รายงานไตรมาส 4 ดูยอดขายเกิน €30 ล้าน",
+    "The share count above 68.8 million": "จำนวนหุ้นที่เพิ่มเกิน 68.8 ล้าน",
+    "Cash from operations turning positive": "เงินสดจากการดำเนินงานพลิกเป็นบวก"
+   }
+  },
+  {
    "bear": [
     "A design win isn't a production order",
     "No SACA revenue, volume or margin guidance yet",
@@ -5218,6 +5383,47 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "TEM",
+   "sym": "TEM",
+   "name": "Tempus AI",
+   "sector": "AI cancer testing and medical data",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Runs cancer tests and sells the medical data behind them to drug companies. Sales grew 23% last quarter.",
+   "bull": [
+    "Blood tests that check whether cancer is coming back reached about 12,000 last quarter, four times a year earlier",
+    "Data sales to drug companies grew 33%",
+    "Adjusted EBITDA turned positive: $25.6 million last quarter"
+   ],
+   "bear": [
+    "Personalis, bought on Dec 1, is expected to lose about $86 million of adjusted EBITDA in 2027",
+    "One related company, Pathos, made up 23% of data sales in nine months",
+    "$1.2 billion of convertible debt, plus a new $385 million loan"
+   ],
+   "watch": [
+    "Jan 11, 2027: talk at the J.P. Morgan Healthcare Conference",
+    "The 2027 sales and profit outlook",
+    "Insurance payment for the cancer-return tests"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2026-12-29",
+   "th": {
+    "AI cancer testing and medical data": "การตรวจมะเร็งด้วย AI และข้อมูลการแพทย์",
+    "Runs cancer tests and sells the medical data behind them to drug companies. Sales grew 23% last quarter.": "ให้บริการตรวจมะเร็งและขายข้อมูลการแพทย์ให้บริษัทยา ยอดขายโต 23% ในไตรมาสล่าสุด",
+    "Blood tests that check whether cancer is coming back reached about 12,000 last quarter, four times a year earlier": "การตรวจเลือดเพื่อดูว่ามะเร็งกลับมาหรือไม่อยู่ที่ราว 12,000 ครั้งในไตรมาสล่าสุด เป็นสี่เท่าของปีก่อน",
+    "Data sales to drug companies grew 33%": "ยอดขายข้อมูลให้บริษัทยาโต 33%",
+    "Adjusted EBITDA turned positive: $25.6 million last quarter": "EBITDA แบบปรับแล้วเป็นบวก $25.6 ล้านในไตรมาสล่าสุด",
+    "Personalis, bought on Dec 1, is expected to lose about $86 million of adjusted EBITDA in 2027": "Personalis ที่ซื้อเสร็จเมื่อ 1 ธ.ค. คาดว่าจะมี EBITDA แบบปรับแล้วติดลบราว $86 ล้านในปี 2027",
+    "One related company, Pathos, made up 23% of data sales in nine months": "บริษัทที่เกี่ยวข้องกันอย่าง Pathos คิดเป็น 23% ของยอดขายข้อมูลในเก้าเดือน",
+    "$1.2 billion of convertible debt, plus a new $385 million loan": "หนี้แปลงสภาพ $1.2 พันล้าน และเงินกู้ใหม่อีก $385 ล้าน",
+    "Jan 11, 2027: talk at the J.P. Morgan Healthcare Conference": "11 ม.ค. 2027: ขึ้นพูดในงาน J.P. Morgan Healthcare Conference",
+    "The 2027 sales and profit outlook": "เป้าหมายยอดขายและกำไรปี 2027",
+    "Insurance payment for the cancer-return tests": "การจ่ายเงินของประกันสำหรับการตรวจการกลับมาของมะเร็ง"
+   }
   },
   {
    "id": "TFG-BK",
@@ -6001,170 +6207,6 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
-  },
-  {
-   "id": "TEM",
-   "sym": "TEM",
-   "name": "Tempus AI",
-   "sector": "AI cancer testing and medical data",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Runs cancer tests and sells the medical data behind them to drug companies. Sales grew 23% last quarter.",
-   "bull": [
-    "Blood tests that check whether cancer is coming back reached about 12,000 last quarter, four times a year earlier",
-    "Data sales to drug companies grew 33%",
-    "Adjusted EBITDA turned positive: $25.6 million last quarter"
-   ],
-   "bear": [
-    "Personalis, bought on Dec 1, is expected to lose about $86 million of adjusted EBITDA in 2027",
-    "One related company, Pathos, made up 23% of data sales in nine months",
-    "$1.2 billion of convertible debt, plus a new $385 million loan"
-   ],
-   "watch": [
-    "Jan 11, 2027: talk at the J.P. Morgan Healthcare Conference",
-    "The 2027 sales and profit outlook",
-    "Insurance payment for the cancer-return tests"
-   ],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-29",
-   "th": {
-    "AI cancer testing and medical data": "การตรวจมะเร็งด้วย AI และข้อมูลการแพทย์",
-    "Runs cancer tests and sells the medical data behind them to drug companies. Sales grew 23% last quarter.": "ให้บริการตรวจมะเร็งและขายข้อมูลการแพทย์ให้บริษัทยา ยอดขายโต 23% ในไตรมาสล่าสุด",
-    "Blood tests that check whether cancer is coming back reached about 12,000 last quarter, four times a year earlier": "การตรวจเลือดเพื่อดูว่ามะเร็งกลับมาหรือไม่อยู่ที่ราว 12,000 ครั้งในไตรมาสล่าสุด เป็นสี่เท่าของปีก่อน",
-    "Data sales to drug companies grew 33%": "ยอดขายข้อมูลให้บริษัทยาโต 33%",
-    "Adjusted EBITDA turned positive: $25.6 million last quarter": "EBITDA แบบปรับแล้วเป็นบวก $25.6 ล้านในไตรมาสล่าสุด",
-    "Personalis, bought on Dec 1, is expected to lose about $86 million of adjusted EBITDA in 2027": "Personalis ที่ซื้อเสร็จเมื่อ 1 ธ.ค. คาดว่าจะมี EBITDA แบบปรับแล้วติดลบราว $86 ล้านในปี 2027",
-    "One related company, Pathos, made up 23% of data sales in nine months": "บริษัทที่เกี่ยวข้องกันอย่าง Pathos คิดเป็น 23% ของยอดขายข้อมูลในเก้าเดือน",
-    "$1.2 billion of convertible debt, plus a new $385 million loan": "หนี้แปลงสภาพ $1.2 พันล้าน และเงินกู้ใหม่อีก $385 ล้าน",
-    "Jan 11, 2027: talk at the J.P. Morgan Healthcare Conference": "11 ม.ค. 2027: ขึ้นพูดในงาน J.P. Morgan Healthcare Conference",
-    "The 2027 sales and profit outlook": "เป้าหมายยอดขายและกำไรปี 2027",
-    "Insurance payment for the cancer-return tests": "การจ่ายเงินของประกันสำหรับการตรวจการกลับมาของมะเร็ง"
-   }
-  },
-  {
-   "id": "OC",
-   "sym": "OC",
-   "name": "Owens Corning",
-   "sector": "Roofing, insulation and doors",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Makes roof shingles, insulation and doors. A quiet storm year cut roofing sales 16% last quarter, and an activist investor wants the company sold or split.",
-   "bull": [
-    "After the very strong El Niño of 2015 to 2016, roofing sales rose 24% in 2016",
-    "Investor Ancora is pushing for a sale or a focus on roofing",
-    "About 15 times the last 12 months of adjusted earnings"
-   ],
-   "bear": [
-    "Roofing volume fell 17% last quarter",
-    "The doors business was written down by $1.2 billion in 2025 and $476 million last quarter",
-    "Only one of the last three strong El Niños was followed by a roofing jump"
-   ],
-   "watch": [
-    "Closes above $132.60 and $137.27, or below $127.65",
-    "Any answer from the board to Ancora",
-    "How fast El Niño fades, and the odds of La Niña"
-   ],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-29",
-   "th": {
-    "Roofing, insulation and doors": "หลังคา ฉนวน และประตู",
-    "Makes roof shingles, insulation and doors. A quiet storm year cut roofing sales 16% last quarter, and an activist investor wants the company sold or split.": "ผลิตกระเบื้องหลังคา ฉนวน และประตู ปีที่พายุเงียบทำให้ยอดขายหลังคาลดลง 16% ในไตรมาสล่าสุด และมีนักลงทุนรายหนึ่งเรียกร้องให้ขายหรือแยกบริษัท",
-    "After the very strong El Niño of 2015 to 2016, roofing sales rose 24% in 2016": "หลัง El Niño ที่แรงมากในปี 2015 ถึง 2016 ยอดขายหลังคาเพิ่ม 24% ในปี 2016",
-    "Investor Ancora is pushing for a sale or a focus on roofing": "นักลงทุน Ancora ผลักดันให้ขายบริษัทหรือเน้นธุรกิจหลังคา",
-    "About 15 times the last 12 months of adjusted earnings": "ราคาราว 15 เท่าของกำไรแบบปรับแล้วใน 12 เดือนล่าสุด",
-    "Roofing volume fell 17% last quarter": "ปริมาณขายหลังคาลดลง 17% ในไตรมาสล่าสุด",
-    "The doors business was written down by $1.2 billion in 2025 and $476 million last quarter": "ธุรกิจประตูถูกลดมูลค่า $1.2 พันล้านในปี 2025 และ $476 ล้านในไตรมาสล่าสุด",
-    "Only one of the last three strong El Niños was followed by a roofing jump": "El Niño แรงสามครั้งล่าสุด มีเพียงครั้งเดียวที่ยอดขายหลังคาพุ่งตามมา",
-    "Closes above $132.60 and $137.27, or below $127.65": "ราคาปิดเหนือ $132.60 และ $137.27 หรือต่ำกว่า $127.65",
-    "Any answer from the board to Ancora": "คำตอบของคณะกรรมการต่อ Ancora",
-    "How fast El Niño fades, and the odds of La Niña": "El Niño อ่อนกำลังเร็วแค่ไหน และโอกาสเกิด La Niña"
-   }
-  },
-  {
-   "id": "ASYS",
-   "sym": "ASYS",
-   "name": "Amtech Systems",
-   "sector": "AI chip packaging equipment",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "Makes the ovens that join AI chips to their base. Orders rose 49% in one quarter to $42 million.",
-   "bull": [
-    "Orders waiting to be delivered doubled in a year to $41.2 million",
-    "$83.5 million of cash against a company value of about $235 million",
-    "Turned from a loss to a profit of $0.25 a share in fiscal 2026"
-   ],
-   "bear": [
-    "One customer makes up 65% of the orders waiting",
-    "Gross margin fell from 50.0% to 42.2% in one quarter",
-    "24% of sales come from China"
-   ],
-   "watch": [
-    "Early February: sales against $25.0 to $26.5 million",
-    "Gross margin back above 46%",
-    "A second big customer"
-   ],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-29",
-   "th": {
-    "AI chip packaging equipment": "เครื่องจักรประกอบชิป AI",
-    "Makes the ovens that join AI chips to their base. Orders rose 49% in one quarter to $42 million.": "ผลิตเตาที่ใช้ติดชิป AI เข้ากับฐาน คำสั่งซื้อเพิ่ม 49% ในหนึ่งไตรมาสเป็น $42 ล้าน",
-    "Orders waiting to be delivered doubled in a year to $41.2 million": "คำสั่งซื้อที่รอส่งมอบเพิ่มเป็นสองเท่าในหนึ่งปี เป็น $41.2 ล้าน",
-    "$83.5 million of cash against a company value of about $235 million": "เงินสด $83.5 ล้าน เทียบกับมูลค่าบริษัทราว $235 ล้าน",
-    "Turned from a loss to a profit of $0.25 a share in fiscal 2026": "พลิกจากขาดทุนเป็นกำไร $0.25 ต่อหุ้นในปีบัญชี 2026",
-    "One customer makes up 65% of the orders waiting": "ลูกค้ารายเดียวคิดเป็น 65% ของคำสั่งซื้อที่รอส่งมอบ",
-    "Gross margin fell from 50.0% to 42.2% in one quarter": "อัตรากำไรขั้นต้นลดจาก 50.0% เหลือ 42.2% ในหนึ่งไตรมาส",
-    "24% of sales come from China": "ยอดขาย 24% มาจากจีน",
-    "Early February: sales against $25.0 to $26.5 million": "ต้นเดือนกุมภาพันธ์: ยอดขายเทียบกับเป้า $25.0 ถึง $26.5 ล้าน",
-    "Gross margin back above 46%": "อัตรากำไรขั้นต้นกลับไปเกิน 46%",
-    "A second big customer": "ลูกค้ารายใหญ่รายที่สอง"
-   }
-  },
-  {
-   "id": "SHMD",
-   "sym": "SHMD",
-   "name": "SCHMID Group",
-   "sector": "AI circuit board equipment",
-   "stance": "",
-   "conviction": 0,
-   "target": "",
-   "one": "German maker of machines for the circuit boards under AI chips. Orders are soaring, but the number of shares grew about 60% in 2026.",
-   "bull": [
-    "Orders more than doubled in one quarter to €67.8 million",
-    "Expects more than €150 million of orders in 2026",
-    "Won a machine order for South Asia's first glass chip base factory"
-   ],
-   "bear": [
-    "The number of shares rose from 43.1 million to 68.8 million in 2026",
-    "Notes turn into more shares when the stock falls",
-    "Used €29.3 million of cash in its operations in the first half"
-   ],
-   "watch": [
-    "Mid-January: fourth-quarter update, sales above €30 million",
-    "The share count above 68.8 million",
-    "Cash from operations turning positive"
-   ],
-   "buy": 0,
-   "stop": 0,
-   "updated": "2026-12-29",
-   "th": {
-    "AI circuit board equipment": "เครื่องจักรผลิตแผงวงจร AI",
-    "German maker of machines for the circuit boards under AI chips. Orders are soaring, but the number of shares grew about 60% in 2026.": "บริษัทเยอรมันที่ผลิตเครื่องจักรสำหรับแผงวงจรใต้ชิป AI คำสั่งซื้อพุ่งขึ้น แต่จำนวนหุ้นเพิ่มขึ้นราว 60% ในปี 2026",
-    "Orders more than doubled in one quarter to €67.8 million": "คำสั่งซื้อเพิ่มมากกว่าเท่าตัวในหนึ่งไตรมาส เป็น €67.8 ล้าน",
-    "Expects more than €150 million of orders in 2026": "คาดคำสั่งซื้อเกิน €150 ล้านในปี 2026",
-    "Won a machine order for South Asia's first glass chip base factory": "ได้คำสั่งซื้อเครื่องจักรสำหรับโรงงานฐานรองชิปจากกระจกแห่งแรกในเอเชียใต้",
-    "The number of shares rose from 43.1 million to 68.8 million in 2026": "จำนวนหุ้นเพิ่มจาก 43.1 ล้านเป็น 68.8 ล้านหุ้นในปี 2026",
-    "Notes turn into more shares when the stock falls": "หุ้นกู้กลายเป็นหุ้นจำนวนมากขึ้นเมื่อราคาหุ้นลง",
-    "Used €29.3 million of cash in its operations in the first half": "การดำเนินงานใช้เงินสดไป €29.3 ล้านในครึ่งปีแรก",
-    "Mid-January: fourth-quarter update, sales above €30 million": "กลางเดือนมกราคม: รายงานไตรมาส 4 ดูยอดขายเกิน €30 ล้าน",
-    "The share count above 68.8 million": "จำนวนหุ้นที่เพิ่มเกิน 68.8 ล้าน",
-    "Cash from operations turning positive": "เงินสดจากการดำเนินงานพลิกเป็นบวก"
-   }
   }
  ],
  "notes": [
@@ -43188,6 +43230,31 @@
     }
    ],
    "updated": "2026-12-29"
+  },
+  {
+   "id": "ddog-shortlist-2026-12-30",
+   "title": "Datadog, Inc. (DDOG): daily shortlist pick",
+   "date": "2026-12-30",
+   "author": "Pick by Zyca",
+   "source": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026069792/ex-991x20260930x8k.htm",
+   "summary": "Software that warns companies when their apps, servers or AI tools break. Sales grew 35% last quarter, but its largest customer cut back, and the company expects almost no growth from the third quarter to the fourth.",
+   "summaryTh": "ซอฟต์แวร์ที่เตือนบริษัทต่าง ๆ เมื่อแอป เซิร์ฟเวอร์ หรือเครื่องมือ AI มีปัญหา ยอดขายไตรมาสล่าสุดโต 35% แต่ลูกค้ารายใหญ่ที่สุดใช้งานลดลง และบริษัทคาดว่ายอดขายไตรมาส 4 จะแทบไม่โตจากไตรมาส 3",
+   "body": "Daily shortlist pick by Zyca. Educational, not a recommendation to buy or sell.\n## Why we picked it\nDatadog is a peer of two stocks on the desk, Palantir (PLTR) and Snowflake (SNOW). Our ZycaScan tool also flagged a bull flag on its chart on December 29, 2026, which means a pause after a quick rise. It is a good stock to learn from right now, because it shows what happens when one very big AI customer decides to spend less.\n## At a glance (numbers)\n- Price $195.04 (2026-12-29); 52-week range $102.61 to $293.26; 1-year change +42%\n- Market value $70.4B\n- Revenue, last 4 quarters $4.3B\n- Operating margin 2%; free cash flow $1.1B\n- Cash $5.2B; debt $1.3B\n- P/E about 269\n## What it does\nWhen an app is slow or a website goes down, engineers need to find the cause quickly. Datadog collects signals from servers, apps, security tools and AI models and shows them on one screen. Think of it as a dashboard with warning lights for a company's whole computer system. This is called observability. About 33,500 companies used it at the end of September 2026.\n## How it makes money\nCustomers pay a subscription, monthly or yearly, and the bill grows as they watch more servers, store more data or add more products. That means sales rise quickly when customers are busy, and can fall when they cut back. About 4,860 larger customers, each paying at a rate of $100,000 a year or more, bring in 91% of the business. Datadog keeps about 80 cents of each dollar of sales after the direct cost of running the service.\n## Why investors care\nThird-quarter 2026 sales were $1.20 billion, up 35% from a year earlier, and profit under standard accounting rules rose from $34 million to $118 million. AI companies are a big part of the growth: they added roughly 7 to 9 percentage points of that 35%. But the largest customer, which is one of those AI companies, used less in the quarter. Datadog's forecast for the fourth quarter is $1.19 to $1.20 billion, about the same as the third and roughly 25% above a year earlier. The stock fell 14% on the day of that report, November 4. Datadog has not named the customer. Several analysts and news reports say it is OpenAI, which is not confirmed.\n## What could go right\nThe largest customer keeps spending more than its minimum. The forecast counts only that minimum, so anything above it would be extra. On the November call, management said that without this customer, the forecast points to growth in the low to mid 30s percent. If that continues, one customer's cut becomes a small bump rather than a trend.\n- Sales grew 35% in the third quarter of 2026, faster than the 29% of late 2025\n- Existing customers keep spending more: on average, a group of customers pays a little over 20% more than it did a year earlier\n- $5.2 billion in cash and investments, against about $1.3 billion of debt, and $1.1 billion of free cash flow over the last four quarters\n## What could go wrong\nOther AI customers do the same thing: they grow fast, then look for ways to pay less or build their own tools. Growth slows to the 20s percent, and a share price that assumes strong growth for years comes down with it.\n- One customer matters a lot: the company itself warns that the lower usage by its largest customer may slow sales growth\n- Staff are paid heavily in shares: $654 million in the first nine months of 2026, about 20% of sales, which makes each existing share a smaller slice over time\n- Strong rivals: Cisco (owner of Splunk), Dynatrace, New Relic and Elastic, plus the built-in tools of Amazon, Microsoft and Google\n## Valuation\nAt $195.04 (Dec 29, 2026) and 361 million shares, Datadog is worth about $70 billion. That is about 16 times the sales it expects for 2026 ($4.52 billion) and about 63 times its free cash flow of the last four quarters ($1.1 billion). Free cash flow also looks better than it is, because pay in shares does not use cash. Those shares cost about $860 million over the same four quarters. Take that away and only about $250 million is left. The stock is about 33% below its October 9 high of $293.26 and about 90% above its February 23 low of $102.61, so expect big swings in both directions.\n## Coming up\n- **2027-02:** Fourth-quarter 2026 results and the first forecast for 2027 (date not confirmed)\n## Our take\nWorth a deeper look. The business is growing fast, makes real cash and has far more cash than debt, and the largest customer's cut is already in its forecast. But the price still assumes many years of strong growth. Questions to study: how fast do sales grow without the largest customer; are other AI customers starting to cut back; and how much of the cash flow is left after paying staff in shares. Not a recommendation to buy or sell.\n## What to watch\n- Fourth-quarter results and the first 2027 sales forecast, expected around mid-February 2027 (last year's were on Feb 10; the date is not confirmed)\n- Whether the largest customer spends above its minimum, and what management says about growth without it\n- Whether more AI customers reduce their usage\n## Sources\n- [1] Datadog third-quarter 2026 results and forecast (SEC 8-K, Exhibit 99.1), 2026-11-04: https://www.sec.gov/Archives/edgar/data/1561550/000162828026069792/ex-991x20260930x8k.htm\n- [2] Datadog Form 10-Q for the quarter ended Sep 30, 2026: customers, largest customer, share count (SEC), 2026-11: https://www.sec.gov/Archives/edgar/data/1561550/000162828026070292/ddog-20260930.htm\n- [3] Datadog annual report for 2025: competitors and risks (SEC 10-K), 2026-02: https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm\n- [4] Datadog fourth-quarter 2025 results, for the last-four-quarter totals (SEC 8-K, Exhibit 99.1), 2026-02-10: https://www.sec.gov/Archives/edgar/data/1561550/000162828026006645/ex-991x20251231x8k.htm\n- [5] Third-quarter 2026 earnings call: the forecast assumes the largest customer's minimum (Motley Fool transcript, read through a search summary), 2026-11-04: https://www.fool.com/earnings/call-transcripts/2026/11/04/datadog-ddog-q3-2026-earnings-call-transcript/\n- [6] Reports naming OpenAI as the likely largest customer, not confirmed by Datadog (AI Weekly, read through a search summary), 2026-11: https://aiweekly.co/alerts/datadog-slides-after-top-ai-customer-flags-q3-usage-cut\nNumbers from Yahoo Finance (free, unofficial) on 2026-12-30. Not investment advice.",
+   "bodyTh": "หุ้นคัดเลือกประจำวันโดย Zyca เพื่อการศึกษา ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## ทำไมเราเลือกตัวนี้\nDatadog เป็นคู่เทียบของหุ้นสองตัวบนเดสก์ คือ Palantir (PLTR) และ Snowflake (SNOW) และ ZycaScan ของเราพบรูปแบบธงขาขึ้น (bull flag) บนกราฟเมื่อ 29 ธ.ค. 2026 ซึ่งหมายถึงการพักตัวหลังราคาขึ้นเร็ว ตอนนี้เป็นหุ้นที่น่าเรียนรู้ เพราะแสดงให้เห็นว่าเกิดอะไรขึ้นเมื่อลูกค้า AI รายใหญ่มากรายหนึ่งตัดสินใจใช้จ่ายน้อยลง\n## ภาพรวม (ตัวเลข)\n- ราคา $195.04 (2026-12-29) ช่วง 52 สัปดาห์ $102.61 ถึง $293.26 เปลี่ยนแปลง 1 ปี +42%\n- มูลค่าตลาด $70.4B\n- รายได้ 4 ไตรมาสล่าสุด $4.3B\n- อัตรากำไรจากการดำเนินงาน 2%; กระแสเงินสดอิสระ $1.1B\n- เงินสด $5.2B; หนี้ $1.3B\n- P/E ประมาณ 269 เท่า\n## บริษัททำอะไร\nเมื่อแอปช้าหรือเว็บไซต์ล่ม วิศวกรต้องหาสาเหตุให้เจอเร็ว Datadog รวบรวมสัญญาณจากเซิร์ฟเวอร์ แอป เครื่องมือความปลอดภัย และโมเดล AI มาแสดงบนหน้าจอเดียว ลองนึกถึงแผงหน้าปัดที่มีไฟเตือนสำหรับระบบคอมพิวเตอร์ทั้งบริษัท งานแบบนี้เรียกว่า observability มีบริษัทใช้งานราว 33,500 แห่ง ณ สิ้นเดือนกันยายน 2026\n## หาเงินอย่างไร\nลูกค้าจ่ายค่าสมาชิกเป็นรายเดือนหรือรายปี และจ่ายมากขึ้นเมื่อดูแลเซิร์ฟเวอร์มากขึ้น เก็บข้อมูลมากขึ้น หรือใช้สินค้าเพิ่ม ยอดขายจึงขึ้นเร็วเมื่อลูกค้าใช้งานมาก และอาจลดลงเมื่อลูกค้าประหยัด ลูกค้ารายใหญ่ราว 4,860 ราย ซึ่งแต่ละรายจ่ายในอัตราปีละ $100,000 ขึ้นไป คิดเป็น 91% ของธุรกิจ หลังหักต้นทุนตรงของการให้บริการ Datadog เหลือราว 80 เซนต์จากยอดขายทุก 1 ดอลลาร์\n## ทำไมนักลงทุนสนใจ\nยอดขายไตรมาส 3 ปี 2026 อยู่ที่ $1.20 พันล้าน เพิ่ม 35% จากปีก่อน และกำไรตามมาตรฐานบัญชีเพิ่มจาก $34 ล้านเป็น $118 ล้าน บริษัท AI เป็นส่วนสำคัญของการเติบโต โดยคิดเป็นราว 7 ถึง 9 จุดของ 35% นั้น แต่ลูกค้ารายใหญ่ที่สุด ซึ่งเป็นหนึ่งในบริษัท AI เหล่านี้ ใช้งานลดลงในไตรมาสนี้ Datadog คาดยอดขายไตรมาส 4 ที่ $1.19 ถึง $1.20 พันล้าน พอ ๆ กับไตรมาส 3 และสูงกว่าปีก่อนราว 25% หุ้นลง 14% ในวันประกาศผล 4 พ.ย. Datadog ไม่ได้เปิดเผยชื่อลูกค้ารายนี้ นักวิเคราะห์และข่าวหลายแห่งบอกว่าเป็น OpenAI ซึ่งยังไม่ได้รับการยืนยัน\n## อะไรที่อาจไปได้ดี\nลูกค้ารายใหญ่ที่สุดยังใช้จ่ายเกินยอดขั้นต่ำ ตัวเลขคาดการณ์นับเฉพาะยอดขั้นต่ำ ส่วนที่เกินจึงเป็นโบนัส ในการประชุมเดือนพฤศจิกายน ผู้บริหารบอกว่าถ้าไม่นับลูกค้ารายนี้ ตัวเลขคาดการณ์หมายถึงการเติบโตราว 30% ต้น ๆ ถึงกลาง ๆ ถ้าเป็นแบบนี้ต่อไป การลดของลูกค้ารายเดียวจะเป็นแค่สะดุดเล็กน้อย ไม่ใช่แนวโน้ม\n- ยอดขายโต 35% ในไตรมาส 3 ปี 2026 เร็วกว่า 29% เมื่อปลายปี 2025\n- ลูกค้าเดิมใช้จ่ายเพิ่มต่อเนื่อง โดยเฉลี่ยลูกค้ากลุ่มเดิมจ่ายมากกว่าปีก่อนเกิน 20% เล็กน้อย\n- มีเงินสดและเงินลงทุน $5.2 พันล้าน เทียบกับหนี้ราว $1.3 พันล้าน และมีกระแสเงินสดอิสระ $1.1 พันล้านในสี่ไตรมาสล่าสุด\n## อะไรที่อาจผิดพลาด\nลูกค้า AI รายอื่นทำแบบเดียวกัน คือโตเร็ว แล้วหาทางจ่ายน้อยลงหรือสร้างเครื่องมือใช้เอง การเติบโตชะลอลงเหลือ 20% กว่า และราคาหุ้นที่คาดหวังการเติบโตสูงไปอีกหลายปีก็ลดลงตาม\n- ลูกค้ารายเดียวมีผลมาก บริษัทเตือนเองว่าการใช้งานที่ลดลงของลูกค้ารายใหญ่ที่สุดอาจทำให้ยอดขายโตช้าลง\n- จ่ายค่าตอบแทนพนักงานเป็นหุ้นจำนวนมาก $654 ล้านในเก้าเดือนแรกของปี 2026 หรือราว 20% ของยอดขาย ทำให้หุ้นเดิมแต่ละหุ้นมีส่วนแบ่งเล็กลงเรื่อย ๆ\n- คู่แข่งแข็งแรง: Cisco (เจ้าของ Splunk) Dynatrace New Relic และ Elastic รวมถึงเครื่องมือที่มีมาให้ในคลาวด์ของ Amazon Microsoft และ Google\n## มูลค่า\nที่ $195.04 (29 ธ.ค. 2026) และหุ้น 361 ล้านหุ้น Datadog มีมูลค่าราว $70 พันล้าน คิดเป็นราว 16 เท่าของยอดขายที่คาดไว้ในปี 2026 ($4.52 พันล้าน) และราว 63 เท่าของกระแสเงินสดอิสระสี่ไตรมาสล่าสุด ($1.1 พันล้าน) กระแสเงินสดอิสระยังดูดีกว่าความจริง เพราะการจ่ายพนักงานเป็นหุ้นไม่ใช้เงินสด หุ้นเหล่านี้มีต้นทุนราว $860 ล้านในช่วงเดียวกัน ถ้าหักออกจะเหลือเพียงราว $250 ล้าน ราคาหุ้นต่ำกว่าจุดสูงสุดวันที่ 9 ต.ค. ที่ $293.26 ราว 33% และสูงกว่าจุดต่ำสุดวันที่ 23 ก.พ. ที่ $102.61 ราว 90% จึงควรคาดว่าจะแกว่งแรงทั้งสองทาง\n## เหตุการณ์ที่กำลังจะมา\n- **2027-02:** ผลประกอบการไตรมาส 4 ปี 2026 และคาดการณ์ปี 2027 ครั้งแรก (ยังไม่ยืนยันวันที่)\n## มุมมองของเรา\nน่าศึกษาต่อให้ลึกขึ้น ธุรกิจโตเร็ว ทำเงินสดได้จริง และมีเงินสดมากกว่าหนี้มาก อีกทั้งการลดของลูกค้ารายใหญ่ที่สุดก็รวมอยู่ในตัวเลขคาดการณ์แล้ว แต่ราคาหุ้นยังคาดหวังการเติบโตสูงไปอีกหลายปี คำถามที่ควรศึกษา: ถ้าไม่นับลูกค้ารายใหญ่ที่สุด ยอดขายโตเร็วแค่ไหน ลูกค้า AI รายอื่นเริ่มลดการใช้งานหรือยัง และเหลือกระแสเงินสดเท่าไรหลังหักค่าตอบแทนที่จ่ายเป็นหุ้น ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n## สิ่งที่ต้องติดตาม\n- ผลประกอบการไตรมาส 4 และคาดการณ์ยอดขายปี 2027 ครั้งแรก คาดราวกลางเดือนกุมภาพันธ์ 2027 (ปีที่แล้วประกาศ 10 ก.พ. ยังไม่ยืนยันวันที่)\n- ลูกค้ารายใหญ่ที่สุดใช้จ่ายเกินยอดขั้นต่ำหรือไม่ และผู้บริหารพูดถึงการเติบโตที่ไม่นับลูกค้ารายนี้อย่างไร\n- มีลูกค้า AI รายอื่นลดการใช้งานเพิ่มหรือไม่\n## แหล่งข้อมูล\n- [1] Datadog third-quarter 2026 results and forecast (SEC 8-K, Exhibit 99.1), 2026-11-04: https://www.sec.gov/Archives/edgar/data/1561550/000162828026069792/ex-991x20260930x8k.htm\n- [2] Datadog Form 10-Q for the quarter ended Sep 30, 2026: customers, largest customer, share count (SEC), 2026-11: https://www.sec.gov/Archives/edgar/data/1561550/000162828026070292/ddog-20260930.htm\n- [3] Datadog annual report for 2025: competitors and risks (SEC 10-K), 2026-02: https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm\n- [4] Datadog fourth-quarter 2025 results, for the last-four-quarter totals (SEC 8-K, Exhibit 99.1), 2026-02-10: https://www.sec.gov/Archives/edgar/data/1561550/000162828026006645/ex-991x20251231x8k.htm\n- [5] Third-quarter 2026 earnings call: the forecast assumes the largest customer's minimum (Motley Fool transcript, read through a search summary), 2026-11-04: https://www.fool.com/earnings/call-transcripts/2026/11/04/datadog-ddog-q3-2026-earnings-call-transcript/\n- [6] Reports naming OpenAI as the likely largest customer, not confirmed by Datadog (AI Weekly, read through a search summary), 2026-11: https://aiweekly.co/alerts/datadog-slides-after-top-ai-customer-flags-q3-usage-cut\nตัวเลขจาก Yahoo Finance (ฟรี ไม่เป็นทางการ) วันที่ 2026-12-30 ไม่ใช่คำแนะนำการลงทุน",
+   "tickers": [
+    "DDOG"
+   ],
+   "sectors": [
+    "Software that watches over other companies' apps and AI"
+   ],
+   "takes": [
+    {
+     "sym": "DDOG",
+     "t": "Shortlist pick: Software that warns companies when their apps, servers or AI tools break. Sales grew 35% last quarter, but its largest customer cut back, and the company expects almost no growth from the third quarter to the fourth.",
+     "tTh": "หุ้นคัดเลือก: ซอฟต์แวร์ที่เตือนบริษัทต่าง ๆ เมื่อแอป เซิร์ฟเวอร์ หรือเครื่องมือ AI มีปัญหา ยอดขายไตรมาสล่าสุดโต 35% แต่ลูกค้ารายใหญ่ที่สุดใช้งานลดลง และบริษัทคาดว่ายอดขายไตรมาส 4 จะแทบไม่โตจากไตรมาส 3"
+    }
+   ],
+   "updated": "2026-12-30"
   }
  ]
 }

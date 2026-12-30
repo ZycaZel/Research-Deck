@@ -224,6 +224,22 @@
    "mcap": 6707367314.9,
    "note": "cgon-shortlist-2026-12-29",
    "credit": "Zyca"
+  },
+  {
+   "date": "2026-12-30",
+   "sym": "DDOG",
+   "name": "Datadog, Inc.",
+   "theme": "Software that watches over other companies' apps and AI",
+   "one": "Software that warns companies when their apps, servers or AI tools break. Sales grew 35% last quarter, but its largest customer cut back, and the company expects almost no growth from the third quarter to the fourth.",
+   "oneTh": "ซอฟต์แวร์ที่เตือนบริษัทต่าง ๆ เมื่อแอป เซิร์ฟเวอร์ หรือเครื่องมือ AI มีปัญหา ยอดขายไตรมาสล่าสุดโต 35% แต่ลูกค้ารายใหญ่ที่สุดใช้งานลดลง และบริษัทคาดว่ายอดขายไตรมาส 4 จะแทบไม่โตจากไตรมาส 3",
+   "why": "Datadog is a peer of two stocks on the desk, Palantir (PLTR) and Snowflake (SNOW). Our ZycaScan tool also flagged a bull flag on its chart on December 29, 2026, which means a pause after a quick rise. It is a good stock to learn from right now, because it shows what happens when one very big AI customer decides to spend less.",
+   "whyTh": "Datadog เป็นคู่เทียบของหุ้นสองตัวบนเดสก์ คือ Palantir (PLTR) และ Snowflake (SNOW) และ ZycaScan ของเราพบรูปแบบธงขาขึ้น (bull flag) บนกราฟเมื่อ 29 ธ.ค. 2026 ซึ่งหมายถึงการพักตัวหลังราคาขึ้นเร็ว ตอนนี้เป็นหุ้นที่น่าเรียนรู้ เพราะแสดงให้เห็นว่าเกิดอะไรขึ้นเมื่อลูกค้า AI รายใหญ่มากรายหนึ่งตัดสินใจใช้จ่ายน้อยลง",
+   "verdict": "Worth a deeper look. The business is growing fast, makes real cash and has far more cash than debt, and the largest customer's cut is already in its forecast. But the price still assumes many years of strong growth. Questions to study: how fast do sales grow without the largest customer; are other AI customers starting to cut back; and how much of the cash flow is left after paying staff in shares. Not a recommendation to buy or sell.",
+   "verdictTh": "น่าศึกษาต่อให้ลึกขึ้น ธุรกิจโตเร็ว ทำเงินสดได้จริง และมีเงินสดมากกว่าหนี้มาก อีกทั้งการลดของลูกค้ารายใหญ่ที่สุดก็รวมอยู่ในตัวเลขคาดการณ์แล้ว แต่ราคาหุ้นยังคาดหวังการเติบโตสูงไปอีกหลายปี คำถามที่ควรศึกษา: ถ้าไม่นับลูกค้ารายใหญ่ที่สุด ยอดขายโตเร็วแค่ไหน ลูกค้า AI รายอื่นเริ่มลดการใช้งานหรือยัง และเหลือกระแสเงินสดเท่าไรหลังหักค่าตอบแทนที่จ่ายเป็นหุ้น ไม่ใช่คำแนะนำให้ซื้อหรือขาย",
+   "price": 195.04,
+   "mcap": 70413952445.44,
+   "note": "ddog-shortlist-2026-12-30",
+   "credit": "Zyca"
   }
  ]
 }
