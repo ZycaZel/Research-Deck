@@ -1,65 +1,77 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "session": "close",
- "asof": "2026-12-29T21:51Z",
+ "asof": "2026-12-30T21:51Z",
  "mood": "down",
- "headline": "Stocks slip for a second day as chip stocks fall and bond yields climb",
- "headlineTh": "หุ้นสหรัฐฯ ย่อลงเป็นวันที่สอง หุ้นชิปปรับลง และผลตอบแทนพันธบัตรขยับขึ้น",
+ "headline": "Stocks fall for a third day as the Fed signals more rate increases, while security stocks jump",
+ "headlineTh": "หุ้นสหรัฐฯ ลงวันที่สาม หลังธนาคารกลางส่งสัญญาณขึ้นดอกเบี้ยอีก แต่หุ้นความปลอดภัยไซเบอร์พุ่ง",
  "points": [
   {
-   "t": "The S&P 500 fell about 0.3% to 7,393, the Nasdaq about 0.6% to 24,936 and the Dow about 0.1% to 50,456. It was a small, quiet drop in thin holiday trading.",
-   "tTh": "S&P 500 ลงราว 0.3% เป็น 7,393 Nasdaq ลงราว 0.6% เป็น 24,936 และ Dow ลงราว 0.1% เป็น 50,456 เป็นการย่อเล็กน้อยในวันที่การซื้อขายเบาบางช่วงวันหยุด"
+   "t": "The S&P 500 fell about 0.8% to 7,331, the Nasdaq about 0.8% to 24,730 and the Dow about 1.0% to 49,963. It was the third drop in a row, in thin holiday trading. Smaller companies fell more: the Russell 2000 lost about 1.5%.",
+   "tTh": "S&P 500 ลงราว 0.8% เป็น 7,331 Nasdaq ลงราว 0.8% เป็น 24,730 และ Dow ลงราว 1.0% เป็น 49,963 เป็นการลงวันที่สามติดต่อกันในช่วงวันหยุดที่ซื้อขายเบาบาง หุ้นบริษัทเล็กลงแรงกว่า โดย Russell 2000 ลงราว 1.5%"
   },
   {
-   "t": "Chip and big tech stocks were the main drag. Micron fell 4.5%, Alphabet 1.6% and Nvidia 1.2%, and the main chip index lost about 1.9%. Reports pointed to growing competition from the Chinese memory maker CXMT and to the new US law that tightens chip exports to China.",
-   "tTh": "หุ้นชิปและหุ้นเทคโนโลยีรายใหญ่เป็นตัวถ่วงหลัก Micron ลง 4.5% Alphabet ลง 1.6% และ Nvidia ลง 1.2% ส่วนดัชนีหุ้นชิปหลักลงราว 1.9% รายงานข่าวชี้ไปที่การแข่งขันจาก CXMT ผู้ผลิตชิปหน่วยความจำของจีน และกฎหมายใหม่ของสหรัฐฯ ที่คุมการส่งออกชิปไปจีนเข้มขึ้น"
+   "t": "Interest rates were the main worry. Notes from the Federal Reserve's December meeting, released at 2 p.m. New York time, showed that almost all officials expect more rate increases. Most said progress on lowering inflation had stalled. Stocks had already been sliding since the morning, so the notes were not the only reason.",
+   "tTh": "เรื่องหลักที่ตลาดกังวลคือดอกเบี้ย รายงานการประชุมเดือนธันวาคมของธนาคารกลางสหรัฐฯ ที่ออกตอน 14.00 น. ตามเวลานิวยอร์ก บอกว่าเจ้าหน้าที่เกือบทั้งหมดมองว่าจะต้องขึ้นดอกเบี้ยอีก และส่วนใหญ่บอกว่าเงินเฟ้อหยุดลดลงแล้ว แต่หุ้นค่อย ๆ ลงมาตั้งแต่เช้า รายงานนี้จึงไม่ใช่สาเหตุเดียว"
   },
   {
-   "t": "Bond yields rose too. The 10-year Treasury yield ended near 5.06% after briefly touching 5.10%, and a sale of 7-year government notes drew weak demand. Higher yields make borrowing cost more and tend to weigh on expensive growth stocks.",
-   "tTh": "ผลตอบแทนพันธบัตรก็ขยับขึ้น พันธบัตรสหรัฐฯ 10 ปีปิดใกล้ 5.06% หลังขึ้นไปแตะ 5.10% ช่วงสั้น ๆ และการประมูลพันธบัตร 7 ปีมีคนสนใจน้อย ผลตอบแทนที่สูงขึ้นทำให้ต้นทุนกู้ยืมแพงขึ้น และมักกดดันหุ้นเติบโตที่ราคาแพง"
+   "t": "Big tech and chip stocks pulled the market down. Nvidia fell 2.5%, Meta 2.3%, Micron 2.0% and Alphabet 1.2%, and the main chip index lost about 1.5%. Alphabet has now fallen three days in a row. On Tuesday it told investors that a hacker had copied code from two of its Gemini AI models.",
+   "tTh": "หุ้นเทคโนโลยีรายใหญ่และหุ้นชิปฉุดตลาดลง Nvidia ลง 2.5% Meta ลง 2.3% Micron ลง 2.0% และ Alphabet ลง 1.2% ส่วนดัชนีหุ้นชิปหลักลงราว 1.5% Alphabet ลงมาสามวันติดแล้ว เมื่อวันอังคารบริษัทแจ้งนักลงทุนว่ามีแฮกเกอร์คัดลอกโค้ดของโมเดล AI Gemini ไปสองรุ่น"
   },
   {
-   "t": "Quantum stocks bounced. IonQ rose 8% after S&P said it will join the S&P MidCap 400 index on Jan. 4, and Rigetti rose 3% after India's C-DAC accepted its 108-qubit computer. Both had been up much more in the morning.",
-   "tTh": "หุ้นควอนตัมเด้งขึ้น IonQ บวก 8% หลัง S&P ประกาศว่าจะเข้าดัชนี S&P MidCap 400 วันที่ 4 ม.ค. และ Rigetti บวก 3% หลัง C-DAC ของอินเดียรับมอบคอมพิวเตอร์ 108 คิวบิต ทั้งสองตัวเคยบวกมากกว่านี้มากในช่วงเช้า"
+   "t": "Security software stocks went the other way. Reports tied the jump to the Gemini theft and other holiday hacks. AvePoint rose 14%, BlackBerry 12%, Rubrik 10%, OneSpan 7%, and CrowdStrike and Palo Alto Networks about 3%.",
+   "tTh": "หุ้นซอฟต์แวร์ความปลอดภัยสวนทางขึ้น รายงานข่าวโยงกับการขโมยโค้ด Gemini และการแฮกอื่น ๆ ช่วงวันหยุด AvePoint บวก 14% BlackBerry บวก 12% Rubrik บวก 10% OneSpan บวก 7% ส่วน CrowdStrike และ Palo Alto Networks บวกราว 3%"
   },
   {
-   "t": "Rare earth stocks split after a big run. Critical Metals gained 19% and USA Rare Earth 5% on worry that China could limit exports. But TMC (−7%) and Energy Fuels (−6%) gave back part of their recent gains, and most of the group ended well below its morning highs.",
-   "tTh": "หุ้นแร่หายากไปคนละทางหลังวิ่งแรง Critical Metals +19% และ USA Rare Earth +5% จากความกังวลว่าจีนอาจจำกัดการส่งออก แต่ TMC (−7%) และ Energy Fuels (−6%) คืนกำไรบางส่วน และส่วนใหญ่ปิดต่ำกว่าจุดสูงสุดช่วงเช้าพอสมควร"
+   "t": "Rare earth stocks gave back part of their big run. Critical Metals fell 13%, United States Antimony and USA Rare Earth about 8% each, and MP Materials 2%. Reports pointed to investors taking profits. China has promised to answer the new US chip law, but advisers there expect it to start with small steps.",
+   "tTh": "หุ้นแร่หายากคืนกำไรบางส่วนหลังวิ่งแรง Critical Metals ลง 13% United States Antimony และ USA Rare Earth ลงราว 8% และ MP Materials ลง 2% รายงานข่าวชี้ไปที่การขายทำกำไร จีนบอกว่าจะตอบโต้กฎหมายชิปใหม่ของสหรัฐฯ แต่ที่ปรึกษาในจีนคาดว่าจะเริ่มจากมาตรการเล็ก ๆ ก่อน"
   },
   {
-   "t": "The VIX fear gauge stayed calm near 15.6. US oil fell about 1.5% to about $79 a barrel and gold about 1.3% to about $3,555. Other big moves among Research Deck stocks: Velo3D +11% and Quantum Corporation +9%, while Digi Power X (−13%), WhiteFiber (−11%) and Fermi (−9%) fell (our price data).",
-   "tTh": "ดัชนีความกลัว VIX ยังสงบ ใกล้ 15.6 น้ำมันสหรัฐฯ ลงราว 1.5% เหลือราว $79 ต่อบาร์เรล และทองคำลงราว 1.3% เหลือราว $3,555 หุ้นอื่นใน Research Deck ที่ขยับแรง: Velo3D +11% และ Quantum Corporation +9% ส่วน Digi Power X (−13%) WhiteFiber (−11%) และ Fermi (−9%) ปรับลง (จากข้อมูลราคาของเรา)"
+   "t": "The VIX fear gauge rose to about 16.8, still a calm level. US oil fell about 2% to about $77 a barrel after a report of a large rise in US crude supplies, and gold slipped about 0.9% to about $3,532. AI data center stocks were weak: New Era Energy & Digital (−17%), Fermi (−16%), TeraWulf and IREN (−8% each) and SharonAI (−7%). Arqit Quantum rose 18% (our price data).",
+   "tTh": "ดัชนีความกลัว VIX ขึ้นเป็นราว 16.8 ซึ่งยังถือว่าสงบ น้ำมันสหรัฐฯ ลงราว 2% เหลือราว $77 ต่อบาร์เรล หลังมีรายงานว่าสต็อกน้ำมันดิบสหรัฐฯ เพิ่มขึ้นมาก และทองคำลงราว 0.9% เหลือราว $3,532 หุ้นศูนย์ข้อมูล AI อ่อนแรง: New Era Energy & Digital (−17%) Fermi (−16%) TeraWulf และ IREN (−8% ทั้งคู่) และ SharonAI (−7%) ส่วน Arqit Quantum บวก 18% (จากข้อมูลราคาของเรา)"
   }
  ],
- "watch": "The Federal Reserve's meeting minutes on Wednesday, Dec. 30 at 2 p.m. New York time, and any reply from China on rare earth exports. US markets are closed on Friday, Jan. 1.",
- "watchTh": "รายงานการประชุมของธนาคารกลางสหรัฐฯ วันพุธที่ 30 ธ.ค. เวลา 14.00 น. ตามเวลานิวยอร์ก และท่าทีของจีนเรื่องการส่งออกแร่หายาก ตลาดสหรัฐฯ ปิดวันศุกร์ที่ 1 ม.ค.",
+ "watch": "Thursday, Dec. 31 is the last trading day of 2026, and US markets are closed on Friday, Jan. 1. The new US chip law takes effect around then, so watch for China's reply. The Fed's next meeting is Jan. 26 and 27.",
+ "watchTh": "วันพฤหัสบดีที่ 31 ธ.ค. เป็นวันซื้อขายสุดท้ายของปี 2026 และตลาดสหรัฐฯ ปิดวันศุกร์ที่ 1 ม.ค. กฎหมายชิปใหม่ของสหรัฐฯ จะมีผลในช่วงนั้น จึงต้องดูว่าจีนจะตอบโต้อย่างไร ส่วนการประชุมธนาคารกลางครั้งถัดไปคือ 26 ถึง 27 ม.ค.",
  "sources": [
   [
-   "How major US stock indexes fared Tuesday 12/29/2026 (AP via Yahoo Finance)",
-   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+   "How major US stock indexes fared Wednesday 12/30/2026 (AP via The Seattle Times)",
+   "https://seattletimes.com/business/how-major-us-stock-indexes-fared-wednesday-12-30-2026"
   ],
   [
-   "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market (AP via CP24), Dec 29, 2026",
-   "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+   "Wall Street's losses mount as U.S. stocks fall for third straight day (BNN Bloomberg), Dec 30, 2026",
+   "https://bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day"
   ],
   [
-   "Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise (Yahoo Finance), Dec 29, 2026",
-   "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+   "Fed officials see more rate hikes ahead, minutes show (CNBC), Dec 30, 2026",
+   "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
   ],
   [
-   "U.S. stocks slip as yields rise and AI shares face pressure (Eurasia Business News), Dec 29, 2026",
-   "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"
+   "Fed December meeting minutes show strong lean to more rate hikes (Reuters via WHTC), Dec 30, 2026",
+   "https://whtc.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/"
   ],
   [
-   "Flex set to join S&P 500; IonQ to join S&P MidCap 400 (S&P Dow Jones Indices via Yahoo Finance), Dec 28, 2026",
-   "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html"
+   "BlackBerry soars as Google's Gemini code theft lifts cyber stocks (Yahoo Finance), Dec 30, 2026",
+   "https://finance.yahoo.com/markets/stocks/articles/blackberry-soars-12-google-gemini-174730107.html"
   ],
   [
-   "Rigetti deploys 108-qubit quantum computer at India's C-DAC (StockTitan), Dec 29, 2026",
-   "https://www.stocktitan.net/news/RGTI/rigetti-deploys-india-s-largest-operational-quantum-computer-108-bc1ko1raj5xq.html"
+   "Alphabet's filing about the Gemini hack (SEC 8-K), Dec 29, 2026",
+   "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
   ],
   [
-   "Yahoo Finance index, yield, oil, gold and stock closes, Dec 29, 2026",
+   "USA Rare Earth stock is falling today (The Motley Fool), Dec 30, 2026",
+   "https://www.fool.com/investing/2026/12/30/usa-rare-earth-stock-is-falling-today-what-comes-next/"
+  ],
+  [
+   "China is likely to start small in retaliation over U.S. chip curbs (Quartz), Dec 30, 2026",
+   "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
+  ],
+  [
+   "Oil prices fall more than 2% as surging U.S. crude inventories outweigh supply risks (EnergyNow), Dec 30, 2026",
+   "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-surging-u-s-crude-inventories-outweigh-middle-eastern-supply-risks/"
+  ],
+  [
+   "Yahoo Finance index, yield, oil, gold and stock closes, Dec 30, 2026",
    "https://finance.yahoo.com/quote/%5EGSPC/"
   ]
  ],
@@ -67,59 +79,66 @@
   {
    "id": "SPY",
    "name": "S&P 500",
-   "last": 7393.4,
-   "chg": -0.00345
+   "last": 7331.44,
+   "chg": -0.00838
   },
   {
    "id": "QQQ",
    "name": "Nasdaq",
-   "last": 24936.33,
-   "chg": -0.00615
+   "last": 24729.82,
+   "chg": -0.00828
   },
   {
    "id": "YM-F",
    "name": "Dow",
-   "last": 50455.94,
-   "chg": -0.00051
+   "last": 49962.51,
+   "chg": -0.00978
   },
   {
    "id": "RTY-F",
    "name": "Russell 2000",
-   "last": 2686.33,
-   "chg": -0.00218
+   "last": 2645.17,
+   "chg": -0.01532
   },
   {
    "id": "VIX",
    "name": "VIX",
-   "last": 15.55,
-   "chg": 0.00778
+   "last": 16.82,
+   "chg": 0.08167
   },
   {
    "id": "TNX",
    "name": "10Y yield",
-   "last": 5.064,
-   "chg": 0.00556
+   "last": 5.056,
+   "chg": -0.00158
   },
   {
    "id": "CL-F",
    "name": "Crude oil",
-   "last": 78.72,
-   "chg": -0.01465
+   "last": 77.07,
+   "chg": -0.02357
   },
   {
    "id": "GC-F",
    "name": "Gold",
-   "last": 3555.9,
-   "chg": -0.0131
+   "last": 3532.4,
+   "chg": -0.00892
   },
   {
    "id": "BTC-USD",
    "name": "Bitcoin",
-   "last": 47978.37,
-   "chg": -0.02016
+   "last": 48950.71,
+   "chg": 0.01909
   }
  ],
  "past": [
+  {
+   "date": "2026-12-29",
+   "session": "close",
+   "mood": "down",
+   "headline": "Stocks slip for a second day as chip stocks fall and bond yields climb",
+   "headlineTh": "หุ้นสหรัฐฯ ย่อลงเป็นวันที่สอง หุ้นชิปปรับลง และผลตอบแทนพันธบัตรขยับขึ้น"
+  },
   {
    "date": "2026-12-28",
    "session": "close",
