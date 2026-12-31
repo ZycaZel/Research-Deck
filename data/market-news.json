@@ -1,77 +1,81 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "session": "close",
- "asof": "2026-12-30T21:51Z",
+ "asof": "2026-12-31T21:51Z",
  "mood": "down",
- "headline": "Stocks fall for a third day as the Fed signals more rate increases, while security stocks jump",
- "headlineTh": "หุ้นสหรัฐฯ ลงวันที่สาม หลังธนาคารกลางส่งสัญญาณขึ้นดอกเบี้ยอีก แต่หุ้นความปลอดภัยไซเบอร์พุ่ง",
+ "headline": "Stocks end 2026 with a fourth straight drop as oil and interest rates jump, while copper soars",
+ "headlineTh": "หุ้นสหรัฐฯ ปิดปี 2026 ด้วยการลงวันที่สี่ติด หลังน้ำมันและดอกเบี้ยพุ่ง ขณะที่ทองแดงทะยาน",
  "points": [
   {
-   "t": "The S&P 500 fell about 0.8% to 7,331, the Nasdaq about 0.8% to 24,730 and the Dow about 1.0% to 49,963. It was the third drop in a row, in thin holiday trading. Smaller companies fell more: the Russell 2000 lost about 1.5%.",
-   "tTh": "S&P 500 ลงราว 0.8% เป็น 7,331 Nasdaq ลงราว 0.8% เป็น 24,730 และ Dow ลงราว 1.0% เป็น 49,963 เป็นการลงวันที่สามติดต่อกันในช่วงวันหยุดที่ซื้อขายเบาบาง หุ้นบริษัทเล็กลงแรงกว่า โดย Russell 2000 ลงราว 1.5%"
+   "t": "The S&P 500 fell about 0.9% to 7,266, the Nasdaq about 1.0% to 24,493 and the Dow about 0.9% to 49,521. It was the fourth drop in a row, in thin holiday trading. All three still finished 2026 higher: the S&P 500 by about 6%, the Nasdaq by about 5% and the Dow by about 3%. It was their weakest year since 2022.",
+   "tTh": "S&P 500 ลงราว 0.9% เป็น 7,266 Nasdaq ลงราว 1.0% เป็น 24,493 และ Dow ลงราว 0.9% เป็น 49,521 เป็นการลงวันที่สี่ติดต่อกันในช่วงวันหยุดที่ซื้อขายเบาบาง แต่ทั้งปี 2026 ทั้งสามดัชนียังบวก โดย S&P 500 ขึ้นราว 6% Nasdaq ราว 5% และ Dow ราว 3% ถือเป็นปีที่อ่อนที่สุดตั้งแต่ปี 2022"
   },
   {
-   "t": "Interest rates were the main worry. Notes from the Federal Reserve's December meeting, released at 2 p.m. New York time, showed that almost all officials expect more rate increases. Most said progress on lowering inflation had stalled. Stocks had already been sliding since the morning, so the notes were not the only reason.",
-   "tTh": "เรื่องหลักที่ตลาดกังวลคือดอกเบี้ย รายงานการประชุมเดือนธันวาคมของธนาคารกลางสหรัฐฯ ที่ออกตอน 14.00 น. ตามเวลานิวยอร์ก บอกว่าเจ้าหน้าที่เกือบทั้งหมดมองว่าจะต้องขึ้นดอกเบี้ยอีก และส่วนใหญ่บอกว่าเงินเฟ้อหยุดลดลงแล้ว แต่หุ้นค่อย ๆ ลงมาตั้งแต่เช้า รายงานนี้จึงไม่ใช่สาเหตุเดียว"
+   "t": "Oil was the main shock. US oil jumped more than 5% to about $81 a barrel, and Brent rose about 4% to about $90. Reports said President Trump is weighing new strikes on Iran. Trump said no decision had been made.",
+   "tTh": "ตัวจุดชนวนหลักคือน้ำมัน น้ำมันสหรัฐฯ พุ่งกว่า 5% เป็นราว $81 ต่อบาร์เรล และ Brent ขึ้นราว 4% เป็นราว $90 หลังมีรายงานว่าประธานาธิบดีทรัมป์กำลังพิจารณาโจมตีอิหร่านรอบใหม่ โดยทรัมป์บอกว่ายังไม่ได้ตัดสินใจ"
   },
   {
-   "t": "Big tech and chip stocks pulled the market down. Nvidia fell 2.5%, Meta 2.3%, Micron 2.0% and Alphabet 1.2%, and the main chip index lost about 1.5%. Alphabet has now fallen three days in a row. On Tuesday it told investors that a hacker had copied code from two of its Gemini AI models.",
-   "tTh": "หุ้นเทคโนโลยีรายใหญ่และหุ้นชิปฉุดตลาดลง Nvidia ลง 2.5% Meta ลง 2.3% Micron ลง 2.0% และ Alphabet ลง 1.2% ส่วนดัชนีหุ้นชิปหลักลงราว 1.5% Alphabet ลงมาสามวันติดแล้ว เมื่อวันอังคารบริษัทแจ้งนักลงทุนว่ามีแฮกเกอร์คัดลอกโค้ดของโมเดล AI Gemini ไปสองรุ่น"
+   "t": "Borrowing costs jumped too. The 10-year US Treasury yield rose from about 5.06% to 5.20%, the highest year-end level since 1999. Higher oil can push up inflation, and this week's Federal Reserve notes already showed that almost all officials expect more rate increases.",
+   "tTh": "ต้นทุนการกู้ยืมก็พุ่งขึ้นด้วย ผลตอบแทนพันธบัตรสหรัฐฯ อายุ 10 ปีขึ้นจากราว 5.06% เป็น 5.20% สูงที่สุดของวันสิ้นปีตั้งแต่ปี 1999 น้ำมันที่แพงขึ้นอาจดันเงินเฟ้อ และรายงานการประชุมของธนาคารกลางที่ออกสัปดาห์นี้ก็บอกอยู่แล้วว่าเจ้าหน้าที่เกือบทั้งหมดมองว่าจะต้องขึ้นดอกเบี้ยอีก"
   },
   {
-   "t": "Security software stocks went the other way. Reports tied the jump to the Gemini theft and other holiday hacks. AvePoint rose 14%, BlackBerry 12%, Rubrik 10%, OneSpan 7%, and CrowdStrike and Palo Alto Networks about 3%.",
-   "tTh": "หุ้นซอฟต์แวร์ความปลอดภัยสวนทางขึ้น รายงานข่าวโยงกับการขโมยโค้ด Gemini และการแฮกอื่น ๆ ช่วงวันหยุด AvePoint บวก 14% BlackBerry บวก 12% Rubrik บวก 10% OneSpan บวก 7% ส่วน CrowdStrike และ Palo Alto Networks บวกราว 3%"
+   "t": "Copper was the big winner. The US set a 15% tax on imports of refined copper from January 1, rising to 30% in 2028. US copper prices jumped about 11%. Freeport-McMoRan rose about 13% and Southern Copper 4.5%, and the copper funds CPER and COPX gained 10% and 7%.",
+   "tTh": "ทองแดงคือผู้ชนะของวัน สหรัฐฯ ประกาศเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% ตั้งแต่ 1 มกราคม และจะเพิ่มเป็น 30% ในปี 2028 ราคาทองแดงในสหรัฐฯ พุ่งราว 11% Freeport-McMoRan ขึ้นราว 13% Southern Copper บวก 4.5% ส่วนกองทุนทองแดง CPER และ COPX บวก 10% และ 7%"
   },
   {
-   "t": "Rare earth stocks gave back part of their big run. Critical Metals fell 13%, United States Antimony and USA Rare Earth about 8% each, and MP Materials 2%. Reports pointed to investors taking profits. China has promised to answer the new US chip law, but advisers there expect it to start with small steps.",
-   "tTh": "หุ้นแร่หายากคืนกำไรบางส่วนหลังวิ่งแรง Critical Metals ลง 13% United States Antimony และ USA Rare Earth ลงราว 8% และ MP Materials ลง 2% รายงานข่าวชี้ไปที่การขายทำกำไร จีนบอกว่าจะตอบโต้กฎหมายชิปใหม่ของสหรัฐฯ แต่ที่ปรึกษาในจีนคาดว่าจะเริ่มจากมาตรการเล็ก ๆ ก่อน"
+   "t": "Chip and big tech stocks fell again. The main chip index lost about 1.6%, Micron 2.6%, Nvidia 1.3% and Microsoft 1.1%. Among the main S&P 500 sector funds, only energy rose, and only by 0.1%. The VIX fear gauge climbed to about 17.7, still a fairly calm level.",
+   "tTh": "หุ้นชิปและหุ้นเทคโนโลยีรายใหญ่ลงอีก ดัชนีหุ้นชิปหลักลงราว 1.6% Micron ลง 2.6% Nvidia ลง 1.3% และ Microsoft ลง 1.1% ในบรรดากองทุนหลักรายกลุ่มของ S&P 500 มีเพียงกลุ่มพลังงานที่ขึ้น และขึ้นแค่ 0.1% ดัชนีความกลัว VIX ขึ้นเป็นราว 17.7 ซึ่งยังถือว่าค่อนข้างสงบ"
   },
   {
-   "t": "The VIX fear gauge rose to about 16.8, still a calm level. US oil fell about 2% to about $77 a barrel after a report of a large rise in US crude supplies, and gold slipped about 0.9% to about $3,532. AI data center stocks were weak: New Era Energy & Digital (−17%), Fermi (−16%), TeraWulf and IREN (−8% each) and SharonAI (−7%). Arqit Quantum rose 18% (our price data).",
-   "tTh": "ดัชนีความกลัว VIX ขึ้นเป็นราว 16.8 ซึ่งยังถือว่าสงบ น้ำมันสหรัฐฯ ลงราว 2% เหลือราว $77 ต่อบาร์เรล หลังมีรายงานว่าสต็อกน้ำมันดิบสหรัฐฯ เพิ่มขึ้นมาก และทองคำลงราว 0.9% เหลือราว $3,532 หุ้นศูนย์ข้อมูล AI อ่อนแรง: New Era Energy & Digital (−17%) Fermi (−16%) TeraWulf และ IREN (−8% ทั้งคู่) และ SharonAI (−7%) ส่วน Arqit Quantum บวก 18% (จากข้อมูลราคาของเรา)"
+   "t": "Other big moves on our list (our price data): Novonix lost another 45%, to $0.85, a day after it said it was in default on its debt. Hertz fell 9%, Fermi 8% and SharonAI 6%. indie Semiconductor rose 10% and SELLAS Life Sciences 7.5%. Gold rose about 1.4% to about $3,585.",
+   "tTh": "หุ้นอื่นในรายการของเราที่เคลื่อนไหวแรง (จากข้อมูลราคาของเรา): Novonix ลงอีก 45% เหลือ $0.85 หนึ่งวันหลังแจ้งว่าผิดนัดชำระหนี้ Hertz ลง 9% Fermi ลง 8% และ SharonAI ลง 6% ส่วน indie Semiconductor บวก 10% และ SELLAS Life Sciences บวก 7.5% ทองคำขึ้นราว 1.4% เป็นราว $3,585"
   }
  ],
- "watch": "Thursday, Dec. 31 is the last trading day of 2026, and US markets are closed on Friday, Jan. 1. The new US chip law takes effect around then, so watch for China's reply. The Fed's next meeting is Jan. 26 and 27.",
- "watchTh": "วันพฤหัสบดีที่ 31 ธ.ค. เป็นวันซื้อขายสุดท้ายของปี 2026 และตลาดสหรัฐฯ ปิดวันศุกร์ที่ 1 ม.ค. กฎหมายชิปใหม่ของสหรัฐฯ จะมีผลในช่วงนั้น จึงต้องดูว่าจีนจะตอบโต้อย่างไร ส่วนการประชุมธนาคารกลางครั้งถัดไปคือ 26 ถึง 27 ม.ค.",
+ "watch": "US markets are closed on Friday, Jan. 1 and open again on Monday, Jan. 4. Watch for any decision on Iran, and for China's reply to the new US chip law, which takes effect around Jan. 1. The December jobs report is due on Friday, Jan. 8.",
+ "watchTh": "ตลาดสหรัฐฯ ปิดวันศุกร์ที่ 1 ม.ค. และเปิดอีกครั้งวันจันทร์ที่ 4 ม.ค. ต้องติดตามการตัดสินใจเรื่องอิหร่าน และท่าทีของจีนต่อกฎหมายชิปใหม่ของสหรัฐฯ ที่จะมีผลราว 1 ม.ค. ส่วนรายงานการจ้างงานเดือนธันวาคมจะออกวันศุกร์ที่ 8 ม.ค.",
  "sources": [
   [
-   "How major US stock indexes fared Wednesday 12/30/2026 (AP via The Seattle Times)",
-   "https://seattletimes.com/business/how-major-us-stock-indexes-fared-wednesday-12-30-2026"
+   "Dow, S&P 500 and Nasdaq tumble as oil surges and copper tariffs shake Wall Street (The Motley Fool), Dec 31, 2026",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
   ],
   [
-   "Wall Street's losses mount as U.S. stocks fall for third straight day (BNN Bloomberg), Dec 30, 2026",
-   "https://bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day"
+   "Stock market live updates for the last trading day of 2026 (CNBC)",
+   "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
   ],
   [
-   "Fed officials see more rate hikes ahead, minutes show (CNBC), Dec 30, 2026",
-   "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+   "Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance), Dec 31, 2026",
+   "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
   ],
   [
-   "Fed December meeting minutes show strong lean to more rate hikes (Reuters via WHTC), Dec 30, 2026",
-   "https://whtc.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/"
+   "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report (CNBC), Dec 31, 2026",
+   "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
   ],
   [
-   "BlackBerry soars as Google's Gemini code theft lifts cyber stocks (Yahoo Finance), Dec 30, 2026",
-   "https://finance.yahoo.com/markets/stocks/articles/blackberry-soars-12-google-gemini-174730107.html"
+   "The US benchmark yield is set to end the year at 25-year peak (Bloomberg), Dec 31, 2026",
+   "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak"
   ],
   [
-   "Alphabet's filing about the Gemini hack (SEC 8-K), Dec 29, 2026",
-   "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+   "Oil prices jump as Trump says he hasn't made decision on further strikes in Iran (Forbes), Dec 31, 2026",
+   "https://www.forbes.com/sites/zacharyfolk/2026/12/31/oil-prices-jump-as-trump-says-he-hasnt-made-decision-on-further-strikes-in-iran/"
   ],
   [
-   "USA Rare Earth stock is falling today (The Motley Fool), Dec 30, 2026",
-   "https://www.fool.com/investing/2026/12/30/usa-rare-earth-stock-is-falling-today-what-comes-next/"
+   "Oil prices spike after reports Trump considering new strikes on Iran (Al Jazeera), Dec 31, 2026",
+   "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
   ],
   [
-   "China is likely to start small in retaliation over U.S. chip curbs (Quartz), Dec 30, 2026",
-   "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
+   "Copper jumps after U.S. sets 15% tariff on refined copper imports (Quartz), Dec 31, 2026",
+   "https://qz.com/copper-jumps-us-tariff-refined-copper-imports-123126"
   ],
   [
-   "Oil prices fall more than 2% as surging U.S. crude inventories outweigh supply risks (EnergyNow), Dec 30, 2026",
-   "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-surging-u-s-crude-inventories-outweigh-middle-eastern-supply-risks/"
+   "Novonix says it is in default (SEC 6-K, Exhibit 99.1), Dec 30, 2026",
+   "https://www.sec.gov/Archives/edgar/data/1859795/000119312526513773/nvx-ex99_1.htm"
   ],
   [
-   "Yahoo Finance index, yield, oil, gold and stock closes, Dec 30, 2026",
+   "The week ahead: December jobs report kicks off 2027 (Schaeffer's), Dec 31, 2026",
+   "https://www.schaeffersresearch.com/content/news/2026/12/31/the-week-ahead-december-jobs-report-kicks-off-2027"
+  ],
+  [
+   "Yahoo Finance index, yield, oil, copper, gold and stock closes, Dec 31, 2026",
    "https://finance.yahoo.com/quote/%5EGSPC/"
   ]
  ],
@@ -79,59 +83,66 @@
   {
    "id": "SPY",
    "name": "S&P 500",
-   "last": 7331.44,
-   "chg": -0.00838
+   "last": 7265.61,
+   "chg": -0.00898
   },
   {
    "id": "QQQ",
    "name": "Nasdaq",
-   "last": 24729.82,
-   "chg": -0.00828
+   "last": 24493.17,
+   "chg": -0.00957
   },
   {
    "id": "YM-F",
    "name": "Dow",
-   "last": 49962.51,
-   "chg": -0.00978
+   "last": 49520.78,
+   "chg": -0.00884
   },
   {
    "id": "RTY-F",
    "name": "Russell 2000",
-   "last": 2645.17,
-   "chg": -0.01532
+   "last": 2621.44,
+   "chg": -0.00897
   },
   {
    "id": "VIX",
    "name": "VIX",
-   "last": 16.82,
-   "chg": 0.08167
+   "last": 17.69,
+   "chg": 0.05172
   },
   {
    "id": "TNX",
    "name": "10Y yield",
-   "last": 5.056,
-   "chg": -0.00158
+   "last": 5.2,
+   "chg": 0.02848
   },
   {
    "id": "CL-F",
    "name": "Crude oil",
-   "last": 77.07,
-   "chg": -0.02357
+   "last": 80.63,
+   "chg": 0.05592
   },
   {
    "id": "GC-F",
    "name": "Gold",
-   "last": 3532.4,
-   "chg": -0.00892
+   "last": 3584.8,
+   "chg": 0.01449
   },
   {
    "id": "BTC-USD",
    "name": "Bitcoin",
-   "last": 48950.71,
-   "chg": 0.01909
+   "last": 49344.98,
+   "chg": -0.01194
   }
  ],
  "past": [
+  {
+   "date": "2026-12-30",
+   "session": "close",
+   "mood": "down",
+   "headline": "Stocks fall for a third day as the Fed signals more rate increases, while security stocks jump",
+   "headlineTh": "หุ้นสหรัฐฯ ลงวันที่สาม หลังธนาคารกลางส่งสัญญาณขึ้นดอกเบี้ยอีก แต่หุ้นความปลอดภัยไซเบอร์พุ่ง"
+  },
   {
    "date": "2026-12-29",
    "session": "close",
