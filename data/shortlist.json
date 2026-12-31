@@ -240,6 +240,22 @@
    "mcap": 70413952445.44,
    "note": "ddog-shortlist-2026-12-30",
    "credit": "Zyca"
+  },
+  {
+   "date": "2026-12-31",
+   "sym": "ILPT",
+   "name": "Industrial Logistics Properties Trust",
+   "theme": "Warehouse landlord with a lot of debt",
+   "one": "A landlord that rents warehouses to companies like FedEx and Amazon, and industrial land in Hawaii. The buildings are 98% full, but the company has $4.2 billion of debt and its shares are worth only about $405 million.",
+   "oneTh": "บริษัทให้เช่าโกดังแก่ลูกค้าอย่าง FedEx และ Amazon และให้เช่าที่ดินอุตสาหกรรมในฮาวาย พื้นที่มีคนเช่าแล้ว 98% แต่บริษัทมีหนี้ $4.2 พันล้าน ขณะที่หุ้นทั้งหมดมีมูลค่าเพียงราว $405 ล้าน",
+   "why": "The chair of ILPT's board, Adam Portnoy, bought 150,000 shares on December 11, 14 and 15, 2026 for about $887,000, and our ZycaAlgo tool flagged it as qualifying insider buying. Three of ILPT's ten biggest tenants are also on the desk: Amazon (AMZN), Home Depot (HD) and Berkshire Hathaway (BRK-B). It is a good stock to learn from because it shows how debt can make a small stock swing much more than the buildings behind it.",
+   "whyTh": "Adam Portnoy ประธานคณะกรรมการของ ILPT ซื้อหุ้น 150,000 หุ้นเมื่อวันที่ 11, 14 และ 15 ธ.ค. 2026 รวมราว $887,000 และ ZycaAlgo ของเราจับได้ว่าเป็นการซื้อของคนในที่เข้าเกณฑ์ ผู้เช่ารายใหญ่ 3 ใน 10 รายแรกของ ILPT ก็อยู่บนเดสก์ด้วย คือ Amazon (AMZN) Home Depot (HD) และ Berkshire Hathaway (BRK-B) หุ้นตัวนี้น่าเรียนรู้ เพราะแสดงให้เห็นว่าหนี้ทำให้หุ้นตัวเล็กแกว่งแรงกว่ามูลค่าอาคารที่อยู่เบื้องหลังได้มากแค่ไหน",
+   "verdict": "Watch from a distance. The buildings are nearly full, the loans are fixed until 2029, and the chair is buying. But with this much debt, the stock depends more on interest rates and building values than on how well the warehouses are run. The manager's record is also a reason for care: another property company run by RMR, Office Properties Income Trust, went through bankruptcy and its old shares were cancelled in June 2026. Questions to study: is ILPT paying down debt or only waiting; what happens to profit when the 2029 loan is replaced; and does the chair keep buying. Not a recommendation to buy or sell.",
+   "verdictTh": "ดูอยู่ห่าง ๆ ก่อน อาคารเกือบเต็ม ดอกเบี้ยคงที่จนถึงปี 2029 และประธานกำลังซื้อหุ้น แต่เมื่อหนี้มากขนาดนี้ หุ้นจะขึ้นกับดอกเบี้ยและมูลค่าอาคารมากกว่าฝีมือการบริหารโกดัง ประวัติของผู้จัดการก็เป็นเหตุผลให้ระวัง บริษัทอสังหาริมทรัพย์อีกแห่งที่ RMR บริหาร คือ Office Properties Income Trust ผ่านการล้มละลาย และหุ้นเดิมถูกยกเลิกในเดือนมิถุนายน 2026 คำถามที่ควรศึกษา: ILPT กำลังลดหนี้จริงหรือแค่รอเวลา กำไรจะเป็นอย่างไรเมื่อต้องกู้ใหม่แทนเงินกู้ปี 2029 และประธานยังซื้อเพิ่มหรือไม่ ไม่ใช่คำแนะนำให้ซื้อหรือขาย",
+   "price": 6.05,
+   "mcap": 405357308.4,
+   "note": "ilpt-shortlist-2026-12-31",
+   "credit": "Zyca"
   }
  ]
 }
