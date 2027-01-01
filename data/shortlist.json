@@ -256,6 +256,22 @@
    "mcap": 405357308.4,
    "note": "ilpt-shortlist-2026-12-31",
    "credit": "Zyca"
+  },
+  {
+   "date": "2027-01-01",
+   "sym": "UBER",
+   "name": "Uber Technologies, Inc.",
+   "theme": "Ride and delivery app facing the robotaxi question",
+   "one": "The app that 215 million people use each month for rides and food delivery. It is growing and makes a lot of cash, but investors worry that self-driving taxis will take its riders away.",
+   "oneTh": "แอปที่มีคนใช้ 215 ล้านคนต่อเดือนเพื่อเรียกรถและสั่งอาหาร ธุรกิจกำลังโตและสร้างเงินสดได้มาก แต่นักลงทุนกังวลว่าแท็กซี่ไร้คนขับจะแย่งผู้โดยสารไป",
+   "why": "Uber is a peer of Hertz (HTZ), which is on the desk. It also works with and competes against two other stocks we follow: Alphabet (GOOGL), which owns the robotaxi company Waymo, and Tesla (TSLA). It is a good stock to learn from right now because the business and the share price went in opposite directions in 2026: bookings grew about 20%, but the stock fell about 29%.",
+   "whyTh": "Uber อยู่ในกลุ่มเดียวกับ Hertz (HTZ) ที่อยู่บนเดสก์ และยังเป็นทั้งพันธมิตรและคู่แข่งของหุ้นอีกสองตัวที่เราติดตาม คือ Alphabet (GOOGL) เจ้าของแท็กซี่ไร้คนขับ Waymo และ Tesla (TSLA) หุ้นตัวนี้น่าเรียนรู้ตอนนี้ เพราะในปี 2026 ธุรกิจกับราคาหุ้นไปคนละทาง ยอดใช้จ่ายผ่านแอปโตราว 20% แต่หุ้นลงราว 29%",
+   "verdict": "Worth a deeper look. The business is growing, makes real cash and is priced well below its past highs. But the big question, whether robotaxis will use Uber or replace it, cannot be answered from its results yet. Questions to study: what happens to Uber's rides in cities where Waymo already has its own app; how much profit Uber makes on a robotaxi ride; and how much debt it will have after Delivery Hero. Not a recommendation to buy or sell.",
+   "verdictTh": "น่าศึกษาต่อ ธุรกิจกำลังโต สร้างเงินสดได้จริง และราคาต่ำกว่าจุดสูงสุดเดิมมาก แต่คำถามใหญ่ว่าแท็กซี่ไร้คนขับจะมาใช้ Uber หรือมาแทนที่ Uber ยังตอบจากผลประกอบการไม่ได้ คำถามที่ควรศึกษา: การเรียกรถของ Uber เป็นอย่างไรในเมืองที่ Waymo มีแอปของตัวเองแล้ว Uber ได้กำไรเท่าไรจากการเดินทางด้วยแท็กซี่ไร้คนขับ และจะมีหนี้เท่าไรหลังซื้อ Delivery Hero ไม่ใช่คำแนะนำให้ซื้อหรือขาย",
+   "price": 58.37,
+   "mcap": 119033065450.0,
+   "note": "uber-shortlist-2027-01-01",
+   "credit": "Zyca"
   }
  ]
 }
