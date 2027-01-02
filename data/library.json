@@ -6825,6 +6825,416 @@
    "buy": 0,
    "stop": 0,
    "updated": "2026-12-14"
+  },
+  {
+   "id": "SM",
+   "sym": "SM",
+   "name": "SM Energy Company",
+   "sector": "Oil and gas",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Pumps oil and gas in the US, mainly in Texas, New Mexico and the Rocky Mountain states. It roughly doubled in size in early 2026 by merging with Civitas.",
+   "bull": [
+    "It beat the market on all 12 days when oil jumped during the Iran war in 2026",
+    "It is selling its South Texas land for $2 billion and plans to use all of the cash left after costs to cut debt",
+    "The Civitas merger is saving about $400 million a year, twice the first target"
+   ],
+   "bear": [
+    "About a third of its 2027 oil is already tied to prices of roughly $69 to $72 a barrel or less, so it misses part of any jump",
+    "It had $6.0 billion of net debt at the end of September 2026",
+    "It falls hard when oil drops: about 6% on average on days when oil crashed"
+   ],
+   "watch": [
+    "The $2 billion land sale, expected to close by the end of March 2027",
+    "October to December results, likely in late February 2027 (last year they came on Feb 25)",
+    "The US oil price"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2027-01-02",
+   "th": {
+    "Oil and gas": "น้ำมันและก๊าซ",
+    "Pumps oil and gas in the US, mainly in Texas, New Mexico and the Rocky Mountain states. It roughly doubled in size in early 2026 by merging with Civitas.": "ผลิตน้ำมันและก๊าซในสหรัฐฯ โดยเฉพาะเท็กซัส นิวเม็กซิโก และรัฐแถบเทือกเขาร็อกกี ขนาดโตขึ้นราวเท่าตัวเมื่อต้นปี 2026 จากการควบรวมกับ Civitas",
+    "It beat the market on all 12 days when oil jumped during the Iran war in 2026": "ชนะตลาดครบทั้ง 12 วันที่น้ำมันพุ่งระหว่างสงครามอิหร่านในปี 2026",
+    "It is selling its South Texas land for $2 billion and plans to use all of the cash left after costs to cut debt": "กำลังขายที่ดินในเท็กซัสใต้ $2,000 ล้าน และจะใช้เงินที่เหลือหลังหักค่าใช้จ่ายทั้งหมดไปลดหนี้",
+    "The Civitas merger is saving about $400 million a year, twice the first target": "การควบรวมกับ Civitas ช่วยประหยัดราว $400 ล้านต่อปี เป็นสองเท่าของเป้าแรก",
+    "About a third of its 2027 oil is already tied to prices of roughly $69 to $72 a barrel or less, so it misses part of any jump": "น้ำมันราวหนึ่งในสามของปี 2027 ผูกราคาไว้แล้วที่ไม่เกินราว $69 ถึง $72 ต่อบาร์เรล จึงพลาดกำไรบางส่วนถ้าราคาพุ่ง",
+    "It had $6.0 billion of net debt at the end of September 2026": "มีหนี้สุทธิ $6,000 ล้าน ณ สิ้นเดือนกันยายน 2026",
+    "It falls hard when oil drops: about 6% on average on days when oil crashed": "ลงแรงเมื่อน้ำมันร่วง เฉลี่ยราว 6% ในวันที่น้ำมันดิ่ง",
+    "The $2 billion land sale, expected to close by the end of March 2027": "การขายที่ดิน $2,000 ล้าน คาดว่าจะเสร็จภายในสิ้นเดือนมีนาคม 2027",
+    "October to December results, likely in late February 2027 (last year they came on Feb 25)": "ผลประกอบการไตรมาสตุลาคมถึงธันวาคม น่าจะออกปลายเดือนกุมภาพันธ์ 2027 (ปีก่อนออกวันที่ 25 ก.พ.)",
+    "The US oil price": "ราคาน้ำมันสหรัฐฯ"
+   }
+  },
+  {
+   "id": "EQNR",
+   "sym": "EQNR",
+   "name": "Equinor ASA",
+   "sector": "Oil and gas",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Norway's state-controlled oil and gas company. It is one of Europe's biggest gas suppliers, and its gas does not pass near the Gulf.",
+   "bull": [
+    "Its Norwegian gas sold for $18.07 per unit in the July to September 2026 quarter, up from $9.98 a year earlier",
+    "Very little debt: net debt was 3.8% of its capital at the end of September 2026, down from 17.8% nine months earlier",
+    "It raised its 2026 output growth goal to about 4% from 3%"
+   ],
+   "bear": [
+    "Norway taxes oil heavily. About $12 billion of operating profit became $2.5 billion of net profit in the quarter",
+    "Gas prices in Europe could fall if Qatar ships normally again",
+    "The stock ended 2026 about 19% below its October high"
+   ],
+   "watch": [
+    "October to December results on February 3, 2027",
+    "The price of gas in Europe",
+    "How much it plans to spend buying back its own shares in 2027 (up to $3 billion in 2026)"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2027-01-02",
+   "th": {
+    "Oil and gas": "น้ำมันและก๊าซ",
+    "Norway's state-controlled oil and gas company. It is one of Europe's biggest gas suppliers, and its gas does not pass near the Gulf.": "บริษัทน้ำมันและก๊าซที่รัฐบาลนอร์เวย์ถือหุ้นใหญ่ เป็นหนึ่งในผู้ส่งก๊าซรายใหญ่ที่สุดของยุโรป และก๊าซของบริษัทไม่ต้องผ่านอ่าวเปอร์เซีย",
+    "Its Norwegian gas sold for $18.07 per unit in the July to September 2026 quarter, up from $9.98 a year earlier": "ก๊าซจากนอร์เวย์ขายได้ $18.07 ต่อหน่วยในไตรมาสกรกฎาคมถึงกันยายน 2026 จาก $9.98 เมื่อปีก่อน",
+    "Very little debt: net debt was 3.8% of its capital at the end of September 2026, down from 17.8% nine months earlier": "หนี้น้อยมาก หนี้สุทธิเป็น 3.8% ของเงินทุน ณ สิ้นเดือนกันยายน 2026 ลดจาก 17.8% เมื่อเก้าเดือนก่อน",
+    "It raised its 2026 output growth goal to about 4% from 3%": "ปรับเป้าการเติบโตของการผลิตปี 2026 ขึ้นเป็นราว 4% จาก 3%",
+    "Norway taxes oil heavily. About $12 billion of operating profit became $2.5 billion of net profit in the quarter": "นอร์เวย์เก็บภาษีน้ำมันสูงมาก กำไรจากการดำเนินงานราว $12,000 ล้าน เหลือกำไรสุทธิ $2,500 ล้านในไตรมาสนั้น",
+    "Gas prices in Europe could fall if Qatar ships normally again": "ราคาก๊าซในยุโรปอาจลดลงถ้ากาตาร์กลับมาส่งก๊าซได้ตามปกติ",
+    "The stock ended 2026 about 19% below its October high": "หุ้นปิดปี 2026 ต่ำกว่าจุดสูงสุดในเดือนตุลาคมราว 19%",
+    "October to December results on February 3, 2027": "ผลประกอบการไตรมาสตุลาคมถึงธันวาคม วันที่ 3 กุมภาพันธ์ 2027",
+    "The price of gas in Europe": "ราคาก๊าซในยุโรป",
+    "How much it plans to spend buying back its own shares in 2027 (up to $3 billion in 2026)": "แผนซื้อหุ้นคืนปี 2027 (ปี 2026 ซื้อได้สูงสุด $3,000 ล้าน)"
+   }
+  },
+  {
+   "id": "PARR",
+   "sym": "PARR",
+   "name": "Par Pacific Holdings, Inc.",
+   "sector": "Oil refining",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "A small company that makes and sells fuel in Hawaii, Washington, Montana and Wyoming.",
+   "bull": [
+    "Net profit rose to $353 million in the July to September 2026 quarter, from $263 million a year earlier",
+    "A measure of fuel profit in Hawaii averaged $38 a barrel, up from $10 a year earlier",
+    "It had more cash ($731 million) than long-term loans ($505 million) at the end of September 2026"
+   ],
+   "bear": [
+    "It has few plants, so one breakdown can spoil a quarter",
+    "A US government waiver for small refineries added $187 million to its adjusted profit in the quarter, and it may not get one every year",
+    "Fuel profits tend to shrink when supply returns to normal"
+   ],
+   "watch": [
+    "October to December results, likely in late February 2027 (last year they came on Feb 24)",
+    "Fuel profit per barrel in Hawaii",
+    "The sale of its share of Laramie Energy, a gas company, for about $120 million"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2027-01-02",
+   "th": {
+    "Oil refining": "โรงกลั่นน้ำมัน",
+    "A small company that makes and sells fuel in Hawaii, Washington, Montana and Wyoming.": "บริษัทขนาดเล็กที่กลั่นและขายน้ำมันในฮาวาย วอชิงตัน มอนแทนา และไวโอมิง",
+    "Net profit rose to $353 million in the July to September 2026 quarter, from $263 million a year earlier": "กำไรสุทธิเพิ่มเป็น $353 ล้านในไตรมาสกรกฎาคมถึงกันยายน 2026 จาก $263 ล้านเมื่อปีก่อน",
+    "A measure of fuel profit in Hawaii averaged $38 a barrel, up from $10 a year earlier": "ตัวชี้วัดกำไรการกลั่นในฮาวายเฉลี่ย $38 ต่อบาร์เรล จาก $10 เมื่อปีก่อน",
+    "It had more cash ($731 million) than long-term loans ($505 million) at the end of September 2026": "มีเงินสด ($731 ล้าน) มากกว่าเงินกู้ระยะยาว ($505 ล้าน) ณ สิ้นเดือนกันยายน 2026",
+    "It has few plants, so one breakdown can spoil a quarter": "มีโรงกลั่นไม่กี่แห่ง ถ้าเสียแค่แห่งเดียวก็ทำให้ทั้งไตรมาสแย่ได้",
+    "A US government waiver for small refineries added $187 million to its adjusted profit in the quarter, and it may not get one every year": "การยกเว้นของรัฐบาลสหรัฐฯ สำหรับโรงกลั่นขนาดเล็กเพิ่มกำไรปรับปรุง $187 ล้านในไตรมาสนั้น และอาจไม่ได้ทุกปี",
+    "Fuel profits tend to shrink when supply returns to normal": "กำไรจากการกลั่นมักลดลงเมื่อน้ำมันในตลาดกลับสู่ปกติ",
+    "October to December results, likely in late February 2027 (last year they came on Feb 24)": "ผลประกอบการไตรมาสตุลาคมถึงธันวาคม น่าจะออกปลายเดือนกุมภาพันธ์ 2027 (ปีก่อนออกวันที่ 24 ก.พ.)",
+    "Fuel profit per barrel in Hawaii": "กำไรการกลั่นต่อบาร์เรลในฮาวาย",
+    "The sale of its share of Laramie Energy, a gas company, for about $120 million": "การขายหุ้นใน Laramie Energy ซึ่งเป็นบริษัทก๊าซ ราว $120 ล้าน"
+   }
+  },
+  {
+   "id": "APA",
+   "sym": "APA",
+   "name": "APA Corporation",
+   "sector": "Oil and gas",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Produces oil and gas in Texas, Egypt and the North Sea, and is helping build a large oil project off Suriname.",
+   "bull": [
+    "Its latest report lists no locked-in oil prices, so it should get most of a price jump",
+    "It expected about $2.9 billion of spare cash in 2026",
+    "Total debt fell by $2.8 billion between the end of 2024 and September 2026"
+   ],
+   "bear": [
+    "Under its contract in Egypt, it receives fewer barrels when oil gets expensive",
+    "The Suriname project needs years of spending, and its first oil is not due until mid-2028",
+    "The stock ended 2026 about 19% below its October high"
+   ],
+   "watch": [
+    "October to December results, likely in late February 2027 (last year they came on Feb 25)",
+    "Progress toward its net debt goal of $2 billion (it was $3.2 billion in September 2026)",
+    "Brent oil, the world price"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2027-01-02",
+   "th": {
+    "Oil and gas": "น้ำมันและก๊าซ",
+    "Produces oil and gas in Texas, Egypt and the North Sea, and is helping build a large oil project off Suriname.": "ผลิตน้ำมันและก๊าซในเท็กซัส อียิปต์ และทะเลเหนือ และร่วมสร้างโครงการน้ำมันขนาดใหญ่นอกชายฝั่งซูรินาม",
+    "Its latest report lists no locked-in oil prices, so it should get most of a price jump": "รายงานล่าสุดไม่มีรายการผูกราคาน้ำมันไว้ล่วงหน้า จึงน่าจะได้ประโยชน์เกือบเต็มที่เมื่อราคาพุ่ง",
+    "It expected about $2.9 billion of spare cash in 2026": "คาดว่าปี 2026 จะมีเงินสดเหลือใช้ราว $2,900 ล้าน",
+    "Total debt fell by $2.8 billion between the end of 2024 and September 2026": "หนี้รวมลดลง $2,800 ล้านระหว่างสิ้นปี 2024 ถึงเดือนกันยายน 2026",
+    "Under its contract in Egypt, it receives fewer barrels when oil gets expensive": "ตามสัญญาในอียิปต์ เมื่อน้ำมันแพงขึ้น บริษัทจะได้ส่วนแบ่งเป็นจำนวนบาร์เรลน้อยลง",
+    "The Suriname project needs years of spending, and its first oil is not due until mid-2028": "โครงการซูรินามต้องใช้เงินอีกหลายปี และจะได้น้ำมันครั้งแรกราวกลางปี 2028",
+    "The stock ended 2026 about 19% below its October high": "หุ้นปิดปี 2026 ต่ำกว่าจุดสูงสุดในเดือนตุลาคมราว 19%",
+    "October to December results, likely in late February 2027 (last year they came on Feb 25)": "ผลประกอบการไตรมาสตุลาคมถึงธันวาคม น่าจะออกปลายเดือนกุมภาพันธ์ 2027 (ปีก่อนออกวันที่ 25 ก.พ.)",
+    "Progress toward its net debt goal of $2 billion (it was $3.2 billion in September 2026)": "ความคืบหน้าสู่เป้าหนี้สุทธิ $2,000 ล้าน (เดือนกันยายน 2026 อยู่ที่ $3,200 ล้าน)",
+    "Brent oil, the world price": "ราคาน้ำมัน Brent ซึ่งเป็นราคาตลาดโลก"
+   }
+  },
+  {
+   "id": "MPC",
+   "sym": "MPC",
+   "name": "Marathon Petroleum Corporation",
+   "sector": "Oil refining",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "One of the biggest US fuel makers. It turns crude oil into petrol and diesel, and controls a large pipeline company, MPLX.",
+   "bull": [
+    "Net profit was $7.4 billion in the July to September 2026 quarter, up from $1.4 billion a year earlier",
+    "It returned $3.3 billion to shareholders in that quarter and approved another $5 billion of share buybacks",
+    "Its pipeline company is expected to pay it about $3.1 billion a year, and that money depends less on fuel prices"
+   ],
+   "bear": [
+    "The stock has almost doubled since the Iran war began in February 2026, so a lot of good news is in the price",
+    "Fuel profits tend to shrink when supply returns to normal",
+    "Governments can limit fuel exports or add taxes when prices get too high"
+   ],
+   "watch": [
+    "October to December results, likely in early February 2027 (last year they came on Feb 3)",
+    "The gap between the price of crude oil and the price of fuel",
+    "The $4.2 billion sale of two refineries in Minnesota and North Dakota"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2027-01-02",
+   "th": {
+    "Oil refining": "โรงกลั่นน้ำมัน",
+    "One of the biggest US fuel makers. It turns crude oil into petrol and diesel, and controls a large pipeline company, MPLX.": "หนึ่งในผู้กลั่นน้ำมันรายใหญ่ที่สุดของสหรัฐฯ เปลี่ยนน้ำมันดิบเป็นเบนซินและดีเซล และควบคุมบริษัทท่อส่ง MPLX",
+    "Net profit was $7.4 billion in the July to September 2026 quarter, up from $1.4 billion a year earlier": "กำไรสุทธิ $7,400 ล้านในไตรมาสกรกฎาคมถึงกันยายน 2026 จาก $1,400 ล้านเมื่อปีก่อน",
+    "It returned $3.3 billion to shareholders in that quarter and approved another $5 billion of share buybacks": "คืนเงินให้ผู้ถือหุ้น $3,300 ล้านในไตรมาสนั้น และอนุมัติซื้อหุ้นคืนเพิ่มอีก $5,000 ล้าน",
+    "Its pipeline company is expected to pay it about $3.1 billion a year, and that money depends less on fuel prices": "บริษัทท่อส่งน่าจะจ่ายเงินให้ราว $3,100 ล้านต่อปี และเงินส่วนนี้ขึ้นกับราคาน้ำมันน้อยกว่า",
+    "The stock has almost doubled since the Iran war began in February 2026, so a lot of good news is in the price": "หุ้นขึ้นเกือบเท่าตัวตั้งแต่สงครามอิหร่านเริ่มในเดือนกุมภาพันธ์ 2026 ข่าวดีจึงอยู่ในราคาไปมากแล้ว",
+    "Fuel profits tend to shrink when supply returns to normal": "กำไรจากการกลั่นมักลดลงเมื่อน้ำมันในตลาดกลับสู่ปกติ",
+    "Governments can limit fuel exports or add taxes when prices get too high": "รัฐบาลอาจจำกัดการส่งออกหรือเก็บภาษีเพิ่มเมื่อราคาน้ำมันแพงเกินไป",
+    "October to December results, likely in early February 2027 (last year they came on Feb 3)": "ผลประกอบการไตรมาสตุลาคมถึงธันวาคม น่าจะออกต้นเดือนกุมภาพันธ์ 2027 (ปีก่อนออกวันที่ 3 ก.พ.)",
+    "The gap between the price of crude oil and the price of fuel": "ส่วนต่างระหว่างราคาน้ำมันดิบกับราคาน้ำมันสำเร็จรูป",
+    "The $4.2 billion sale of two refineries in Minnesota and North Dakota": "การขายโรงกลั่นสองแห่งในมินนิโซตาและนอร์ทดาโคตา มูลค่า $4,200 ล้าน"
+   }
+  },
+  {
+   "id": "TALO",
+   "sym": "TALO",
+   "name": "Talos Energy Inc.",
+   "sector": "Oil and gas",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "A small company that pumps oil from deep water off the US Gulf coast.",
+   "bull": [
+    "It beat the market on all 12 days when oil jumped during the Iran war in 2026",
+    "It bought deepwater fields from Shell for $420 million in September 2026",
+    "It had $410 million of cash in September 2026, and its banks raised its credit line to $1 billion in December"
+   ],
+   "bear": [
+    "About half of its early 2027 oil is capped at roughly $75 to $78 a barrel, so it misses gains above that",
+    "It lost $81 million in the July to September 2026 quarter",
+    "Storms can stop its work, as Hurricane Isaias did in October 2026"
+   ],
+   "watch": [
+    "October to December results, likely in late February 2027 (last year they came on Feb 25)",
+    "Output from the fields it bought from Shell",
+    "The US oil price"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2027-01-02",
+   "th": {
+    "Oil and gas": "น้ำมันและก๊าซ",
+    "A small company that pumps oil from deep water off the US Gulf coast.": "บริษัทขนาดเล็กที่ผลิตน้ำมันจากทะเลลึกนอกชายฝั่งอ่าวของสหรัฐฯ",
+    "It beat the market on all 12 days when oil jumped during the Iran war in 2026": "ชนะตลาดครบทั้ง 12 วันที่น้ำมันพุ่งระหว่างสงครามอิหร่านในปี 2026",
+    "It bought deepwater fields from Shell for $420 million in September 2026": "ซื้อแหล่งน้ำมันทะเลลึกจาก Shell มูลค่า $420 ล้านในเดือนกันยายน 2026",
+    "It had $410 million of cash in September 2026, and its banks raised its credit line to $1 billion in December": "มีเงินสด $410 ล้านในเดือนกันยายน 2026 และธนาคารเพิ่มวงเงินกู้เป็น $1,000 ล้านในเดือนธันวาคม",
+    "About half of its early 2027 oil is capped at roughly $75 to $78 a barrel, so it misses gains above that": "น้ำมันราวครึ่งหนึ่งของต้นปี 2027 ถูกจำกัดราคาไว้ที่ราว $75 ถึง $78 ต่อบาร์เรล จึงไม่ได้กำไรส่วนที่สูงกว่านั้น",
+    "It lost $81 million in the July to September 2026 quarter": "ขาดทุน $81 ล้านในไตรมาสกรกฎาคมถึงกันยายน 2026",
+    "Storms can stop its work, as Hurricane Isaias did in October 2026": "พายุอาจทำให้ต้องหยุดผลิต เช่น เฮอริเคน Isaias ในเดือนตุลาคม 2026",
+    "October to December results, likely in late February 2027 (last year they came on Feb 25)": "ผลประกอบการไตรมาสตุลาคมถึงธันวาคม น่าจะออกปลายเดือนกุมภาพันธ์ 2027 (ปีก่อนออกวันที่ 25 ก.พ.)",
+    "Output from the fields it bought from Shell": "ปริมาณผลิตจากแหล่งที่ซื้อมาจาก Shell",
+    "The US oil price": "ราคาน้ำมันสหรัฐฯ"
+   }
+  },
+  {
+   "id": "PBR",
+   "sym": "PBR",
+   "name": "Petróleo Brasileiro S.A. - Petrobras",
+   "sector": "Oil and gas",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Brazil's state-controlled oil giant. It pumps most of its oil from deep water off Brazil, far from the Gulf.",
+   "bull": [
+    "Record output of 3.5 million barrels a day, counting gas as oil, in the July to September 2026 quarter",
+    "Net profit rose 28% from a year earlier to $7.7 billion in that quarter",
+    "It had $6.6 billion of spare cash in the quarter, which helps pay dividends"
+   ],
+   "bear": [
+    "The government controls it, so politics can affect fuel prices and dividends",
+    "Brazil kept its 12% tax on oil exports for 60 more days from January 1, 2027",
+    "The stock ended 2026 about 37% below its October high"
+   ],
+   "watch": [
+    "Whether the export tax is extended again around the start of March 2027",
+    "October to December results, likely in early March 2027 (last year they came on Mar 5)",
+    "The size of the next dividend"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2027-01-02",
+   "th": {
+    "Oil and gas": "น้ำมันและก๊าซ",
+    "Brazil's state-controlled oil giant. It pumps most of its oil from deep water off Brazil, far from the Gulf.": "ยักษ์ใหญ่น้ำมันที่รัฐบาลบราซิลควบคุม ผลิตน้ำมันส่วนใหญ่จากทะเลลึกนอกชายฝั่งบราซิล ไกลจากอ่าวเปอร์เซีย",
+    "Record output of 3.5 million barrels a day, counting gas as oil, in the July to September 2026 quarter": "ผลิตได้สูงสุดเป็นประวัติการณ์ 3.5 ล้านบาร์เรลต่อวันเมื่อรวมก๊าซ ในไตรมาสกรกฎาคมถึงกันยายน 2026",
+    "Net profit rose 28% from a year earlier to $7.7 billion in that quarter": "กำไรสุทธิในไตรมาสนั้นโต 28% จากปีก่อนเป็น $7,700 ล้าน",
+    "It had $6.6 billion of spare cash in the quarter, which helps pay dividends": "มีเงินสดเหลือใช้ $6,600 ล้านในไตรมาสนั้น ซึ่งช่วยให้จ่ายปันผลได้",
+    "The government controls it, so politics can affect fuel prices and dividends": "รัฐบาลควบคุมบริษัท การเมืองจึงกระทบราคาน้ำมันและเงินปันผลได้",
+    "Brazil kept its 12% tax on oil exports for 60 more days from January 1, 2027": "บราซิลต่ออายุภาษีส่งออกน้ำมัน 12% ไปอีก 60 วันนับจากวันที่ 1 มกราคม 2027",
+    "The stock ended 2026 about 37% below its October high": "หุ้นปิดปี 2026 ต่ำกว่าจุดสูงสุดในเดือนตุลาคมราว 37%",
+    "Whether the export tax is extended again around the start of March 2027": "ภาษีส่งออกจะถูกต่ออายุอีกหรือไม่ราวต้นเดือนมีนาคม 2027",
+    "October to December results, likely in early March 2027 (last year they came on Mar 5)": "ผลประกอบการไตรมาสตุลาคมถึงธันวาคม น่าจะออกต้นเดือนมีนาคม 2027 (ปีก่อนออกวันที่ 5 มี.ค.)",
+    "The size of the next dividend": "ขนาดของเงินปันผลงวดถัดไป"
+   }
+  },
+  {
+   "id": "VG",
+   "sym": "VG",
+   "name": "Venture Global, Inc.",
+   "sector": "Liquefied natural gas",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Chills US natural gas into liquid and ships it abroad from Louisiana.",
+   "bull": [
+    "Sales rose 43% to $4.8 billion in the July to September 2026 quarter",
+    "It jumped about 6.5% on average on days when oil jumped during the Iran war, because its rival Qatar ships through the Strait of Hormuz",
+    "A new plant, called CP2, is due to start making liquefied gas around mid-2027"
+   ],
+   "bear": [
+    "BP is claiming $3.7 billion to more than $6 billion after winning a contract ruling against it. Venture Global disputes the amount",
+    "One of its plants began supplying long-term customers at lower fixed prices on October 31, 2026",
+    "It has about $45 billion of debt"
+   ],
+   "watch": [
+    "The hearing on how much it must pay BP, set for May 2027",
+    "October to December results, likely in early March 2027 (last year they came on Mar 2)",
+    "Gas shipments from Qatar"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2027-01-02",
+   "th": {
+    "Liquefied natural gas": "ก๊าซธรรมชาติเหลว",
+    "Chills US natural gas into liquid and ships it abroad from Louisiana.": "ทำก๊าซธรรมชาติของสหรัฐฯ ให้เป็นของเหลวแล้วส่งออกทางเรือจากลุยเซียนา",
+    "Sales rose 43% to $4.8 billion in the July to September 2026 quarter": "ยอดขายโต 43% เป็น $4,800 ล้านในไตรมาสกรกฎาคมถึงกันยายน 2026",
+    "It jumped about 6.5% on average on days when oil jumped during the Iran war, because its rival Qatar ships through the Strait of Hormuz": "ขึ้นเฉลี่ยราว 6.5% ในวันที่น้ำมันพุ่งระหว่างสงครามอิหร่าน เพราะกาตาร์ซึ่งเป็นคู่แข่งต้องส่งก๊าซผ่านช่องแคบฮอร์มุซ",
+    "A new plant, called CP2, is due to start making liquefied gas around mid-2027": "โรงงานใหม่ชื่อ CP2 จะเริ่มผลิตราวกลางปี 2027",
+    "BP is claiming $3.7 billion to more than $6 billion after winning a contract ruling against it. Venture Global disputes the amount": "BP เรียกค่าเสียหาย $3,700 ล้านถึงกว่า $6,000 ล้าน หลังชนะคำตัดสินเรื่องสัญญา ทาง Venture Global โต้แย้งจำนวนเงิน",
+    "One of its plants began supplying long-term customers at lower fixed prices on October 31, 2026": "โรงงานแห่งหนึ่งเริ่มส่งก๊าซให้ลูกค้าระยะยาวในราคาคงที่ที่ต่ำกว่าตั้งแต่วันที่ 31 ตุลาคม 2026",
+    "It has about $45 billion of debt": "มีหนี้ราว $45,000 ล้าน",
+    "The hearing on how much it must pay BP, set for May 2027": "การไต่สวนเรื่องจำนวนเงินที่ต้องจ่าย BP กำหนดไว้เดือนพฤษภาคม 2027",
+    "October to December results, likely in early March 2027 (last year they came on Mar 2)": "ผลประกอบการไตรมาสตุลาคมถึงธันวาคม น่าจะออกต้นเดือนมีนาคม 2027 (ปีก่อนออกวันที่ 2 มี.ค.)",
+    "Gas shipments from Qatar": "ปริมาณก๊าซที่ส่งออกจากกาตาร์"
+   }
+  },
+  {
+   "id": "MEOH",
+   "sym": "MEOH",
+   "name": "Methanex Corporation",
+   "sector": "Methanol",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "The world's largest seller of methanol, a basic chemical used in fuel, plastics and paint.",
+   "bull": [
+    "The war cut methanol supply from Iran, one of the world's big producers",
+    "Net profit was $265 million in the July to September 2026 quarter",
+    "It expected to sell at $525 to $550 a tonne in October and November 2026, up from $510 in the quarter before"
+   ],
+   "bear": [
+    "Methanol prices could fall if Iran's plants return",
+    "It expects to stop its New Zealand plants in early 2027, and one plant in Trinidad is already idle",
+    "It cost about 13 times last year's profit at the end of 2026, more than most energy stocks we compared it with"
+   ],
+   "watch": [
+    "October to December results, likely in early March 2027 (last year they came on Mar 5)",
+    "The methanol price it announces each month",
+    "Whether it has paid off the last $400 million of its 2027 bonds, as planned"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2027-01-02",
+   "th": {
+    "Methanol": "เมทานอล",
+    "The world's largest seller of methanol, a basic chemical used in fuel, plastics and paint.": "ผู้ขายเมทานอลรายใหญ่ที่สุดของโลก เมทานอลเป็นสารเคมีพื้นฐานที่ใช้ในเชื้อเพลิง พลาสติก และสี",
+    "The war cut methanol supply from Iran, one of the world's big producers": "สงครามทำให้เมทานอลจากอิหร่าน ซึ่งเป็นผู้ผลิตรายใหญ่ของโลก หายไปจากตลาด",
+    "Net profit was $265 million in the July to September 2026 quarter": "กำไรสุทธิ $265 ล้านในไตรมาสกรกฎาคมถึงกันยายน 2026",
+    "It expected to sell at $525 to $550 a tonne in October and November 2026, up from $510 in the quarter before": "คาดว่าจะขายได้ $525 ถึง $550 ต่อตันในเดือนตุลาคมและพฤศจิกายน 2026 จาก $510 ในไตรมาสก่อน",
+    "Methanol prices could fall if Iran's plants return": "ราคาเมทานอลอาจลดลงถ้าโรงงานของอิหร่านกลับมาผลิต",
+    "It expects to stop its New Zealand plants in early 2027, and one plant in Trinidad is already idle": "คาดว่าจะหยุดโรงงานในนิวซีแลนด์ต้นปี 2027 และโรงงานแห่งหนึ่งในตรินิแดดก็หยุดไปแล้ว",
+    "It cost about 13 times last year's profit at the end of 2026, more than most energy stocks we compared it with": "หุ้นมีราคาราว 13 เท่าของกำไรปีล่าสุด ณ สิ้นปี 2026 สูงกว่าหุ้นพลังงานส่วนใหญ่ที่เรานำมาเทียบ",
+    "October to December results, likely in early March 2027 (last year they came on Mar 5)": "ผลประกอบการไตรมาสตุลาคมถึงธันวาคม น่าจะออกต้นเดือนมีนาคม 2027 (ปีก่อนออกวันที่ 5 มี.ค.)",
+    "The methanol price it announces each month": "ราคาเมทานอลที่บริษัทประกาศทุกเดือน",
+    "Whether it has paid off the last $400 million of its 2027 bonds, as planned": "จ่ายคืนพันธบัตรปี 2027 ก้อนสุดท้าย $400 ล้านตามแผนหรือยัง"
+   }
+  },
+  {
+   "id": "HAFN",
+   "sym": "HAFN",
+   "name": "Hafnia Limited",
+   "sector": "Fuel tanker ships",
+   "stance": "",
+   "conviction": 0,
+   "target": "",
+   "one": "Runs one of the world's largest fleets of ships that carry petrol, diesel and other fuels.",
+   "bull": [
+    "By mid-November 2026 it had booked 74% of its fourth-quarter days at about $55,100 a day, up from $32,700 in the quarter before",
+    "Low debt: net loans were 11.9% of the value of its ships in September 2026",
+    "When tankers avoid the Gulf they sail longer routes, which can raise the price of hiring ships"
+   ],
+   "bear": [
+    "Ship hire prices swing a lot and can fall quickly",
+    "In December 2026 it gave shareholders TORM shares worth about $1.40 a share. That replaces its cash dividends for two quarters",
+    "Ships face real danger near Iran"
+   ],
+   "watch": [
+    "October to December results on February 25, 2027",
+    "Daily hire prices for fuel tankers",
+    "Whether it buys another shipping company, after giving up on TORM"
+   ],
+   "buy": 0,
+   "stop": 0,
+   "updated": "2027-01-02",
+   "th": {
+    "Fuel tanker ships": "เรือขนส่งน้ำมันสำเร็จรูป",
+    "Runs one of the world's largest fleets of ships that carry petrol, diesel and other fuels.": "เจ้าของกองเรือขนเบนซิน ดีเซล และเชื้อเพลิงอื่นรายใหญ่ที่สุดรายหนึ่งของโลก",
+    "By mid-November 2026 it had booked 74% of its fourth-quarter days at about $55,100 a day, up from $32,700 in the quarter before": "ถึงกลางเดือนพฤศจิกายน 2026 จองงานไตรมาสสี่แล้ว 74% ที่ราว $55,100 ต่อวัน จาก $32,700 ในไตรมาสก่อน",
+    "Low debt: net loans were 11.9% of the value of its ships in September 2026": "หนี้ต่ำ เงินกู้สุทธิเป็น 11.9% ของมูลค่าเรือในเดือนกันยายน 2026",
+    "When tankers avoid the Gulf they sail longer routes, which can raise the price of hiring ships": "เมื่อเรือเลี่ยงอ่าวเปอร์เซียต้องวิ่งไกลขึ้น ซึ่งอาจทำให้ค่าเช่าเรือแพงขึ้น",
+    "Ship hire prices swing a lot and can fall quickly": "ค่าเช่าเรือแกว่งแรงและอาจลดลงเร็ว",
+    "In December 2026 it gave shareholders TORM shares worth about $1.40 a share. That replaces its cash dividends for two quarters": "เดือนธันวาคม 2026 แจกหุ้น TORM มูลค่าราว $1.40 ต่อหุ้นให้ผู้ถือหุ้น แทนเงินปันผลของสองไตรมาส",
+    "Ships face real danger near Iran": "เรือเสี่ยงอันตรายจริงเมื่ออยู่ใกล้อิหร่าน",
+    "October to December results on February 25, 2027": "ผลประกอบการไตรมาสตุลาคมถึงธันวาคม วันที่ 25 กุมภาพันธ์ 2027",
+    "Daily hire prices for fuel tankers": "ค่าเช่าเรือขนน้ำมันสำเร็จรูปต่อวัน",
+    "Whether it buys another shipping company, after giving up on TORM": "จะซื้อบริษัทเรือรายอื่นหรือไม่ หลังเลิกแผนซื้อ TORM"
+   }
   }
  ],
  "notes": [
@@ -45906,10 +46316,20 @@
    "source": "Own research, built on news reports, company filings and our own price tests",
    "summary": "The US and Israel struck Iran again, and Iran says tankers may no longer load oil in the Gulf. We tested 111 stocks on 12 days when oil jumped during this war. Oil, gas and fuel companies far from the Gulf gained most. Drone makers and gold mostly did not.",
    "summaryTh": "สหรัฐฯ และอิสราเอลโจมตีอิหร่านอีกครั้ง และอิหร่านประกาศห้ามเรือเข้ารับน้ำมันในอ่าว เราทดสอบหุ้น 111 ตัวใน 12 วันที่น้ำมันพุ่งระหว่างสงครามนี้ บริษัทน้ำมัน ก๊าซ และโรงกลั่นที่อยู่ไกลจากอ่าวได้ประโยชน์มากที่สุด ส่วนหุ้นโดรนและทองคำส่วนใหญ่ไม่ได้",
-   "body": "## What happened (Jan 2, 2027)\nOn Saturday the US and Israel launched new strikes on Iran, and Iran hit back [1]. Then Iran's Revolutionary Guard said oil tankers may **no longer load at terminals in the Gulf and the Gulf of Oman**. It called any terminal that ignores this a target [2].\n\nOne report says it is not clear that Iran can enforce this outside its own waters [3]. We found no proof yet that loading has stopped. Even so, US oil rose nearly **8%** in weekend trading at one broker [5].\n\nUS stocks were closed. They reopen on **Monday at 9:30 pm Thai time**.\n\n## The short answer\nThe winners are companies that sell the same things as the Gulf but **ship them from somewhere else**. We tested 111 US-listed stocks on the 12 days since the war began when oil jumped 5% or more. These ten came out best under our rules.\n\n| Stock | What it sells | Average day when oil jumped | Average day when oil crashed | Since the war began |\n|---|---|---|---|---|\n| 1. SM Energy (SM) | US oil | +4.1% | -6.1% | +33% |\n| 2. Equinor (EQNR) | Norwegian oil and gas | +4.5% | -5.3% | +37% |\n| 3. Par Pacific (PARR) | Fuel made in Hawaii and the US West | +4.4% | -4.0% | +57% |\n| 4. APA (APA) | Oil in Texas, Egypt and the North Sea | +3.3% | -4.8% | +43% |\n| 5. Marathon Petroleum (MPC) | US fuel maker | +2.7% | -2.3% | +93% |\n| 6. Talos Energy (TALO) | Oil off the US Gulf coast | +3.3% | -5.1% | +15% |\n| 7. Petrobras (PBR) | Brazilian oil | +2.8% | -3.0% | +9% |\n| 8. Venture Global (VG) | US liquefied gas | +6.5% | -6.0% | +20% |\n| 9. Methanex (MEOH) | Methanol, a basic chemical | +2.4% | -3.7% | +23% |\n| 10. Hafnia (HAFN) | Ships that carry fuel | +0.8% | -2.0% | +38% |\n| S&P 500 fund, to compare | 500 big US companies | -0.7% | +1.2% | +7% |\n\n\"Since the war began\" runs from February 27 to December 31, 2026, with dividends included. **Compare the two oil-day numbers for each stock.** What these stocks win on bad news, they tend to give back when peace news arrives.\n\n## The ten, one by one\n**1. SM Energy.** It pumps oil in the US, far from the war. It beat the market on all 12 oil-jump days. **The catch:** about a third of its 2027 oil is already tied to prices of roughly $69 to $72 a barrel or less [8]. US oil is near $81, so it misses part of the gain. It also has $6.0 billion of net debt [7].\n\n**2. Equinor.** Norway sends oil and gas to Europe without going near the Gulf. Its Norwegian gas sold for $18.07 per unit last quarter, up from $9.98 a year earlier [9]. **The catch:** taxes take most of it. About $12 billion of operating profit became $2.5 billion of net profit [9].\n\n**3. Par Pacific.** This small company makes fuel in Hawaii, Washington, Montana and Wyoming. Its measure of fuel profit in Hawaii rose to $38 a barrel from $10 a year earlier [10]. **The catch:** one plant problem can spoil a quarter. Some of its Hawaii sales also use older prices, which hurts when fuel prices are rising [10].\n\n**4. APA.** It produces about 450,000 barrels a day, counting gas as oil [11]. Its latest report lists no locked-in oil prices, so it should get most of a price jump [12]. **The catch:** part of its output is in Egypt. Under its contract there, it receives fewer barrels when oil gets expensive [11].\n\n**5. Marathon Petroleum.** It turns crude oil into petrol and diesel. It made about $34 a barrel last quarter before taxes, interest and some other costs, up from $6 a year earlier [13]. **The catch:** the stock has almost doubled, and refining profits tend to fall when fuel supply returns. US refiners had one of their best years in 2026 [23].\n\n**6. Talos Energy.** It pumps about 69,000 barrels of oil a day off the US coast [14]. It is small, at about $2.3 billion. **The catch:** about half of its early 2027 oil is capped at roughly $75 to $78 a barrel [14]. It also lost $81 million last quarter, and storms can stop its work.\n\n**7. Petrobras.** Brazil's oil giant raised its 2026 output goal to 2.7 to 2.8 million barrels a day [15]. **The catch:** politics. Brazil kept its 12% tax on oil exports for 60 more days from January 1 [16].\n\n**8. Venture Global.** It ships liquefied gas from Louisiana. Its big rival Qatar must pass through the Strait of Hormuz, and that flow fell 47% in December [6]. This stock had the biggest average jump of the ten. **The catch:** on October 31 one of its plants began supplying long-term customers at lower fixed prices, so it has less gas to sell at crisis prices [17]. It also has about $45 billion of debt [18].\n\n**9. Methanex.** Iran is one of the world's big methanol makers, and much of its supply has been lost [20]. Methanex sold at $510 a tonne last quarter and expected $525 to $550 for October and November [19]. **The catch:** it is less of a bargain, at about 13 times last year's profit. It also has a plant in Egypt.\n\n**10. Hafnia.** Its ships carry petrol and diesel. By mid-November it had booked 74% of its fourth-quarter days at about $55,100 a day, up from $32,700 last quarter [21]. **The catch:** it barely moves on the day itself. The gain came in the weeks after. Ships also face real danger near Iran.\n\n## The surprise: what did not work\nMany people buy weapons and drone makers on war news. In this war, most of them have been poor choices.\n\n| Stock | Days it beat the market, out of 12 | Since the war began |\n|---|---|---|\n| Lockheed Martin | 8 | -2% |\n| Northrop Grumman | 8 | -18% |\n| AeroVironment (drones) | 6 | -50% |\n| Ondas (drones) | 6 | -52% |\n| Kratos (drones) | 5 | -63% |\n\n- **Gold** also fell on most of these days. Higher oil can push interest rates up, which hurts gold.\n- **Airlines** did worst. An airline fund lagged the market on all 12 days.\n- **Battalion Oil** is the warning story. This tiny stock more than doubled on the first day of the war. It is now down 87%.\n\n## Just missed the list\n- **Cheniere** (liquefied gas): almost tied with Hafnia.\n- **CF Industries** (fertilizer): it jumps hard on the day, then lagged the market over the next month. CF says only about half of the usual Middle East urea has left the Gulf since the war began [22].\n- **Exxon ($XOM)** and **Chevron ($CVX)**: steadier, but they rose only about 1.6% on oil-jump days.\n\n## Is it too late by Monday?\nThe closest match is March 2, 2026. That was also a Monday after weekend strikes.\n\n- The ten stocks **opened about 6% higher**, before most people could trade.\n- From that open, they gained only 0.1% by the close and about 3% after five trading days.\n- After 20 trading days they were up about 28%. But oil had climbed from about $73 to $118 by late March.\n\nAcross all 12 oil-jump days, the ten rose about 3% in the five trading days after the open. They were higher 8 times and lower 4 times.\n\n**One big difference today:** oil starts near **$90**, not $73. A lot of fear is already in the price.\n\n## How it could play out (scenarios, not forecasts)\n- **Tankers keep loading.** The threat proves hard to enforce and oil gives back its jump. On past days when oil crashed, these ten fell about 4% on average.\n- **Tankers stay away for weeks.** Oil, gas and fuel prices climb. The oil producers and fuel makers gain first, and the shipping company later.\n- **A deal is reached.** This is the worst case for the list. On May 6, when oil fell 8%, the ten dropped between 4% and 10% in one day.\n\n## The catch\n- **We picked winners by looking back.** The ten look good partly because we chose them for doing well. Twelve days is also a small test, and all of them come from one war.\n- **They are mostly the same bet.** Five are oil producers. If oil falls, they will probably fall together.\n- **They look cheap for a reason.** Eight of the ten trade at about 3.5 to 8 times last year's profit. That profit came from war prices, which may not last.\n- **Governments can step in** with export limits or extra taxes when fuel gets expensive.\n\n## What to watch\n- **Are ships still loading?** This matters most, above all at Fujairah in the UAE.\n- **Oil when trading restarts:** Monday at 6 am Thai time. If Brent quickly drops back to $90, the fear is fading.\n- **Qatar's gas shipments,** for Venture Global.\n- **Any word of talks.** It can wipe out a week of gains in a day.\n\n## Trading these in Dime\nAll ten are listed in New York, on the NYSE or Nasdaq. Dime says it offers US trading 24 hours a day, five days a week [24]. We could not see its full stock list, so search each symbol in the app first. Few people trade outside normal US hours, so prices then can be poor.\n\n**Our view:** the strongest evidence is for companies that produce oil, gas and fuel far from the Gulf. It is weakest for weapons, drones and gold. The risk is paying Monday's price for Saturday's news. This is research, not a recommendation to buy or sell.\n\n## Fact check (Jan 2, 2027)\n- **Confirmed by several news outlets:** the new strikes, Iran's response, the tanker ban and the weekend oil jump.\n- **One report:** a death in Dubai during Iran's attacks [4].\n- **Not confirmed:** we found no January report of British Airways cancelling flights. The reports we found were from 2026.\n- **Checked in company filings:** every company result and price lock above.\n- **News read through search summaries:** all news reports, the Qatar figure, the Brazil tax and Dime's trading hours.\n- **Our own math:** the stock tests, the share of oil with locked prices, market values and price-to-profit figures. An oil jump or crash means a move of 5% or more in BNO, a US fund that follows Brent oil. December 31 was also a jump, but we left it out because we cannot see yet what came next.\n- **How we ranked:** four equal parts. They are the average gain against the market on oil-jump days, how often the stock beat the market, the next 20 trading days, and the total gain since the war began. We kept stocks that trade at least $15 million a day, already sell the product and are up since the war began. We allowed two of each kind and five oil producers at most.\n\n## Sources\n[1] US and Israel strike Iran, Tehran responds (France 24), Jan 2, 2027: https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds\n[2] Iran bans oil tankers from Gulf terminals (BusinessToday), Jan 2, 2027: https://www.businesstoday.in/world/story/us-israel-strikes-on-iran-irgc-bans-oil-tankers-from-docking-at-persian-gulf-gulf-of-oman-global-supplies-likely-to-be-impacted-576802-2027-01-02\n[3] What the tanker ban covers and how far Iran can enforce it (Marketcalls), Jan 2, 2027: https://www.marketcalls.in/commodities/irgc-tanker-ban-bars-gulf-oil-terminals-from-7-pm-ist.html\n[4] Indian national killed in Dubai (Oneindia), Jan 2, 2027: https://www.oneindia.com/international/indian-national-killed-in-dubai-amid-irans-retaliation-against-us-israeli-strikes-iran-blocks-oil-8306403.html\n[5] Crude jumps nearly 8% in weekend trading (Free Press Journal), Jan 2, 2027: https://www.freepressjournal.in/business/crude-oil-prices-surge-nearly-8-in-weekend-trading-after-us-israel-airstrikes-on-iran\n[6] Qatar's gas shipments slow after tanker attacks (Energy Intelligence), Dec 31, 2026: https://www.energyintel.com/000001a2-cc0a-d38d-adfe-fc0aa58e0000\n[7] SM Energy results, July to September 2026 (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/893538/000089353826000143/exhibit99111032026er.htm\n[8] SM Energy quarterly report, oil price locks (SEC 10-Q), Nov 4, 2026: https://www.sec.gov/Archives/edgar/data/893538/000089353826000147/sm-20260930.htm\n[9] Equinor results, July to September 2026 (SEC 6-K), Oct 28, 2026: https://www.sec.gov/Archives/edgar/data/1140625/000114062526000027/equinorfinancialstatements.htm\n[10] Par Pacific results, July to September 2026 (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/821483/000162828026069724/a20260930991earningsreleas.htm\n[11] APA results, July to September 2026 (SEC), Nov 4, 2026: https://www.sec.gov/Archives/edgar/data/1841666/000184166626000063/exhibit9913q26earningsrele.htm\n[12] APA quarterly report, price locks (SEC 10-Q), Nov 5, 2026: https://www.sec.gov/Archives/edgar/data/1841666/000184166626000071/apa-20260930.htm\n[13] Marathon Petroleum results, July to September 2026 (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm\n[14] Talos Energy results and price locks (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/1724965/000119312526445597/talo-ex99_1.htm\n[15] Petrobras raises its 2026 output goal (SEC 6-K), Nov 10, 2026: https://www.sec.gov/Archives/edgar/data/1119639/000129281426005231/pbr20261110_6k1.htm\n[16] Brazil's oil export tax runs into 2027 (Brazil Stock Guide), Dec 2026: https://brazilstockguide.com/commodities/brazil-oil-export-tax-extension-2027/\n[17] Venture Global results, July to September 2026 (SEC), Nov 10, 2026: https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm\n[18] Venture Global quarterly report, debt (SEC 10-Q), Nov 10, 2026: https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm\n[19] Methanex results, July to September 2026 (SEC 6-K), Oct 29, 2026: https://www.sec.gov/Archives/edgar/data/886977/000162828026068305/mdafsnotes_q32026.htm\n[20] The Iran conflict and methanol (OPIS), 2026: https://www.opis.com/resources/energy-market-news-from-opis/the-impact-of-us-iran-conflict-on-methanol-markets/\n[21] Hafnia results, July to September 2026 (SEC 6-K), Nov 18, 2026: https://www.sec.gov/Archives/edgar/data/1815779/000114036126044586/ef20085731_ex99-2.htm\n[22] CF Industries results and fertilizer outlook (SEC), Nov 4, 2026: https://www.sec.gov/Archives/edgar/data/1324404/000132440426000023/cf-11042026_ex991xearnings.htm\n[23] US refiners in 2026 (BOE Report, from Reuters), Dec 31, 2026: https://boereport.com/2026/12/31/no-cracks-just-spreads-us-refiners-shine-in-2026/\n[24] US trading hours in the Dime app (Dime), Dec 2026: https://dime.co.th/en/articles/24-5-us-stock-trading-sessions\nMarket data: Yahoo Finance, closing prices to Dec 31, 2026: https://finance.yahoo.com/quote/BNO\n",
-   "bodyTh": "## เกิดอะไรขึ้น (2 ม.ค. 2027)\nวันเสาร์ สหรัฐฯ และอิสราเอลโจมตีอิหร่านรอบใหม่ และอิหร่านโจมตีกลับ [1] จากนั้นกองกำลังพิทักษ์การปฏิวัติของอิหร่านประกาศว่าเรือบรรทุกน้ำมัน **ห้ามเข้ารับน้ำมันที่ท่าในอ่าวเปอร์เซียและอ่าวโอมาน** ท่าเรือใดฝ่าฝืนจะถือเป็นเป้าโจมตี [2]\n\nรายงานหนึ่งระบุว่ายังไม่ชัดว่าอิหร่านจะบังคับใช้นอกน่านน้ำของตัวเองได้จริงไหม [3] เรายังไม่พบหลักฐานว่าการขนถ่ายหยุดลงแล้ว แต่ราคาน้ำมันสหรัฐฯ ขึ้นเกือบ **8%** ในการซื้อขายวันหยุดที่โบรกเกอร์แห่งหนึ่ง [5]\n\nตลาดหุ้นสหรัฐฯ ปิดอยู่ จะเปิดอีกครั้ง **วันจันทร์ 21:30 น. เวลาไทย**\n\n## คำตอบสั้น ๆ\nผู้ได้ประโยชน์คือบริษัทที่ขายของแบบเดียวกับประเทศในอ่าว แต่ **ส่งออกจากที่อื่น** เราทดสอบหุ้นในตลาดสหรัฐฯ 111 ตัว ใน 12 วันตั้งแต่เริ่มสงครามที่น้ำมันพุ่ง 5% ขึ้นไป สิบตัวนี้ทำได้ดีที่สุดตามเกณฑ์ของเรา\n\n| หุ้น | ขายอะไร | เฉลี่ยวันที่น้ำมันพุ่ง | เฉลี่ยวันที่น้ำมันร่วง | ตั้งแต่เริ่มสงคราม |\n|---|---|---|---|---|\n| 1. SM Energy (SM) | น้ำมันในสหรัฐฯ | +4.1% | -6.1% | +33% |\n| 2. Equinor (EQNR) | น้ำมันและก๊าซนอร์เวย์ | +4.5% | -5.3% | +37% |\n| 3. Par Pacific (PARR) | โรงกลั่นในฮาวายและฝั่งตะวันตกของสหรัฐฯ | +4.4% | -4.0% | +57% |\n| 4. APA (APA) | น้ำมันในเท็กซัส อียิปต์ และทะเลเหนือ | +3.3% | -4.8% | +43% |\n| 5. Marathon Petroleum (MPC) | โรงกลั่นรายใหญ่ในสหรัฐฯ | +2.7% | -2.3% | +93% |\n| 6. Talos Energy (TALO) | น้ำมันนอกชายฝั่งสหรัฐฯ | +3.3% | -5.1% | +15% |\n| 7. Petrobras (PBR) | น้ำมันบราซิล | +2.8% | -3.0% | +9% |\n| 8. Venture Global (VG) | ก๊าซธรรมชาติเหลวสหรัฐฯ | +6.5% | -6.0% | +20% |\n| 9. Methanex (MEOH) | เมทานอล สารเคมีพื้นฐาน | +2.4% | -3.7% | +23% |\n| 10. Hafnia (HAFN) | เรือขนน้ำมันสำเร็จรูป | +0.8% | -2.0% | +38% |\n| กองทุน S&P 500 ไว้เทียบ | บริษัทใหญ่สหรัฐฯ 500 แห่ง | -0.7% | +1.2% | +7% |\n\n\"ตั้งแต่เริ่มสงคราม\" นับจาก 27 ก.พ. ถึง 31 ธ.ค. 2026 รวมเงินปันผล **ให้เทียบตัวเลขวันที่น้ำมันพุ่งกับวันที่น้ำมันร่วงของแต่ละตัว** สิ่งที่หุ้นกลุ่มนี้ได้ในวันข่าวร้าย มักคืนกลับไปเมื่อมีข่าวสันติภาพ\n\n## ทีละตัว\n**1. SM Energy** ผลิตน้ำมันในสหรัฐฯ ห่างไกลสงคราม ชนะตลาดครบทั้ง 12 วันที่น้ำมันพุ่ง **ข้อควรระวัง:** น้ำมันราวหนึ่งในสามของปี 2027 ผูกราคาไว้แล้วที่ไม่เกินราว $69 ถึง $72 ต่อบาร์เรล [8] ขณะที่น้ำมันสหรัฐฯ อยู่ราว $81 จึงพลาดกำไรส่วนหนึ่ง และมีหนี้สุทธิ $6,000 ล้าน [7]\n\n**2. Equinor** นอร์เวย์ส่งน้ำมันและก๊าซให้ยุโรปโดยไม่ต้องผ่านอ่าวเลย ก๊าซจากนอร์เวย์ขายได้ $18.07 ต่อหน่วยในไตรมาสล่าสุด จาก $9.98 เมื่อปีก่อน [9] **ข้อควรระวัง:** ภาษีกินไปเกือบหมด กำไรจากการดำเนินงานราว $12,000 ล้าน เหลือกำไรสุทธิ $2,500 ล้าน [9]\n\n**3. Par Pacific** บริษัทเล็กที่กลั่นน้ำมันในฮาวาย วอชิงตัน มอนแทนา และไวโอมิง ตัวชี้วัดกำไรการกลั่นในฮาวายขึ้นเป็น $38 ต่อบาร์เรล จาก $10 เมื่อปีก่อน [10] **ข้อควรระวัง:** โรงกลั่นมีปัญหาแค่แห่งเดียวก็ทำให้ทั้งไตรมาสเสียได้ และยอดขายบางส่วนในฮาวายใช้ราคาย้อนหลัง ซึ่งเสียเปรียบตอนราคาน้ำมันกำลังขึ้น [10]\n\n**4. APA** ผลิตราว 450,000 บาร์เรลต่อวันเมื่อรวมก๊าซ [11] รายงานล่าสุดไม่มีรายการผูกราคาน้ำมันไว้ล่วงหน้า จึงน่าจะได้ประโยชน์จากราคาที่พุ่งเกือบเต็มที่ [12] **ข้อควรระวัง:** การผลิตส่วนหนึ่งอยู่ในอียิปต์ ตามสัญญาที่นั่น เมื่อน้ำมันแพงขึ้น บริษัทจะได้ส่วนแบ่งเป็นจำนวนบาร์เรลน้อยลง [11]\n\n**5. Marathon Petroleum** กลั่นน้ำมันดิบเป็นเบนซินและดีเซล ไตรมาสล่าสุดทำกำไรได้ราว $34 ต่อบาร์เรล ก่อนหักภาษี ดอกเบี้ย และค่าใช้จ่ายบางส่วน จาก $6 เมื่อปีก่อน [13] **ข้อควรระวัง:** หุ้นขึ้นมาเกือบเท่าตัวแล้ว และกำไรการกลั่นมักลดลงเมื่อน้ำมันสำเร็จรูปกลับเข้าตลาด ปี 2026 เป็นหนึ่งในปีที่ดีที่สุดของโรงกลั่นสหรัฐฯ [23]\n\n**6. Talos Energy** ผลิตน้ำมันราว 69,000 บาร์เรลต่อวันนอกชายฝั่งสหรัฐฯ [14] เป็นบริษัทเล็ก มูลค่าราว $2,300 ล้าน **ข้อควรระวัง:** น้ำมันราวครึ่งหนึ่งของต้นปี 2027 ถูกจำกัดราคาไว้ที่ราว $75 ถึง $78 ต่อบาร์เรล [14] ไตรมาสล่าสุดขาดทุน $81 ล้าน และพายุอาจทำให้ต้องหยุดงาน\n\n**7. Petrobras** ยักษ์น้ำมันบราซิลปรับเป้าผลิตปี 2026 ขึ้นเป็น 2.7 ถึง 2.8 ล้านบาร์เรลต่อวัน [15] **ข้อควรระวัง:** การเมือง บราซิลต่ออายุภาษีส่งออกน้ำมัน 12% ไปอีก 60 วันนับจาก 1 มกราคม [16]\n\n**8. Venture Global** ส่งออกก๊าซธรรมชาติเหลวจากลุยเซียนา คู่แข่งรายใหญ่อย่างกาตาร์ต้องผ่านช่องแคบฮอร์มุซ และปริมาณที่ผ่านลดลง 47% ในเดือนธันวาคม [6] ตัวนี้ขึ้นเฉลี่ยแรงที่สุดในสิบตัว **ข้อควรระวัง:** วันที่ 31 ตุลาคม โรงงานแห่งหนึ่งเริ่มส่งก๊าซให้ลูกค้าระยะยาวในราคาคงที่ที่ต่ำกว่า จึงเหลือก๊าซขายในราคาช่วงวิกฤตน้อยลง [17] และมีหนี้ราว $45,000 ล้าน [18]\n\n**9. Methanex** อิหร่านเป็นผู้ผลิตเมทานอลรายใหญ่ของโลก และผลผลิตส่วนใหญ่หายไปจากตลาด [20] Methanex ขายได้ $510 ต่อตันในไตรมาสล่าสุด และคาดว่าเดือนตุลาคมกับพฤศจิกายนจะได้ $525 ถึง $550 [19] **ข้อควรระวัง:** ราคาหุ้นไม่ถูกเท่าตัวอื่น อยู่ที่ราว 13 เท่าของกำไรปีล่าสุด และมีโรงงานในอียิปต์ด้วย\n\n**10. Hafnia** เรือของบริษัทขนเบนซินและดีเซล ถึงกลางเดือนพฤศจิกายนจองงานไตรมาสสี่ไปแล้ว 74% ที่ราว $55,100 ต่อวัน จาก $32,700 ในไตรมาสก่อน [21] **ข้อควรระวัง:** หุ้นแทบไม่ขยับในวันที่มีข่าว กำไรมาในสัปดาห์ต่อ ๆ มา และเรือก็เสี่ยงอันตรายจริงเมื่ออยู่ใกล้อิหร่าน\n\n## เรื่องที่น่าแปลกใจ: อะไรที่ไม่ได้ผล\nหลายคนซื้อหุ้นอาวุธและโดรนเมื่อมีข่าวสงคราม แต่ในสงครามนี้ส่วนใหญ่ให้ผลไม่ดี\n\n| หุ้น | จำนวนวันที่ชนะตลาด จาก 12 วัน | ตั้งแต่เริ่มสงคราม |\n|---|---|---|\n| Lockheed Martin | 8 | -2% |\n| Northrop Grumman | 8 | -18% |\n| AeroVironment (โดรน) | 6 | -50% |\n| Ondas (โดรน) | 6 | -52% |\n| Kratos (โดรน) | 5 | -63% |\n\n- **ทองคำ** ก็ลงในวันเหล่านี้เป็นส่วนใหญ่ น้ำมันที่แพงขึ้นอาจดันดอกเบี้ยขึ้น ซึ่งไม่ดีต่อทอง\n- **สายการบิน** แย่ที่สุด กองทุนหุ้นสายการบินแพ้ตลาดครบทั้ง 12 วัน\n- **Battalion Oil** คืออุทาหรณ์ หุ้นเล็กมากตัวนี้ขึ้นกว่าเท่าตัวในวันแรกของสงคราม ตอนนี้ลดลง 87%\n\n## ตัวที่พลาดไปนิดเดียว\n- **Cheniere** (ก๊าซธรรมชาติเหลว): คะแนนเกือบเท่า Hafnia\n- **CF Industries** (ปุ๋ย): พุ่งแรงในวันที่มีข่าว แต่แพ้ตลาดในเดือนถัดมา CF บอกว่าปุ๋ยยูเรียจากตะวันออกกลางออกจากอ่าวได้เพียงราวครึ่งหนึ่งของปกติตั้งแต่เริ่มสงคราม [22]\n- **Exxon ($XOM)** และ **Chevron ($CVX)**: นิ่งกว่า แต่ขึ้นเพียงราว 1.6% ในวันที่น้ำมันพุ่ง\n\n## ถึงวันจันทร์จะสายไปไหม\nเหตุการณ์ที่คล้ายที่สุดคือวันที่ 2 มีนาคม 2026 ซึ่งเป็นวันจันทร์หลังการโจมตีช่วงสุดสัปดาห์เหมือนกัน\n\n- หุ้นสิบตัวนี้ **เปิดตลาดสูงขึ้นราว 6%** ก่อนที่คนส่วนใหญ่จะได้ซื้อขาย\n- นับจากราคาเปิด ขึ้นเพียง 0.1% เมื่อปิดตลาด และราว 3% หลังผ่านไปห้าวันทำการ\n- หลัง 20 วันทำการ ขึ้นราว 28% แต่ตอนนั้นน้ำมันขึ้นจากราว $73 ไปถึง $118 ในปลายเดือนมีนาคม\n\nเมื่อดูครบทั้ง 12 วันที่น้ำมันพุ่ง หุ้นสิบตัวนี้ขึ้นราว 3% ในห้าวันทำการนับจากราคาเปิด เป็นบวก 8 ครั้ง และติดลบ 4 ครั้ง\n\n**ความต่างสำคัญในวันนี้:** น้ำมันเริ่มต้นที่ราว **$90** ไม่ใช่ $73 ความกลัวจำนวนมากอยู่ในราคาแล้ว\n\n## อาจเกิดอะไรขึ้นได้บ้าง (เป็นฉากทัศน์ ไม่ใช่คำทำนาย)\n- **เรือยังรับน้ำมันได้** คำขู่บังคับใช้ได้ยาก และน้ำมันคืนส่วนที่พุ่งขึ้น ในวันที่น้ำมันร่วงที่ผ่านมา สิบตัวนี้ลงเฉลี่ยราว 4%\n- **เรือหายไปหลายสัปดาห์** ราคาน้ำมัน ก๊าซ และน้ำมันสำเร็จรูปขึ้น ผู้ผลิตน้ำมันและโรงกลั่นได้ก่อน ส่วนบริษัทเรือได้ทีหลัง\n- **มีข้อตกลง** กรณีนี้แย่ที่สุดสำหรับรายชื่อนี้ วันที่ 6 พฤษภาคมที่น้ำมันลง 8% สิบตัวนี้ร่วงระหว่าง 4% ถึง 10% ในวันเดียว\n\n## ข้อควรระวัง\n- **เราเลือกผู้ชนะจากการมองย้อนหลัง** สิบตัวนี้ดูดีส่วนหนึ่งเพราะเราเลือกตัวที่ทำได้ดี และ 12 วันเป็นการทดสอบที่เล็ก ทั้งหมดมาจากสงครามเดียว\n- **ส่วนใหญ่คือเดิมพันเดียวกัน** ห้าตัวเป็นผู้ผลิตน้ำมัน ถ้าน้ำมันลงก็มีแนวโน้มลงพร้อมกัน\n- **ดูถูกเพราะมีเหตุผล** แปดในสิบตัวมีราคาราว 3.5 ถึง 8 เท่าของกำไรปีล่าสุด แต่กำไรนั้นมาจากราคาช่วงสงคราม ซึ่งอาจไม่อยู่ตลอด\n- **รัฐบาลอาจเข้าแทรกแซง** ด้วยการจำกัดการส่งออกหรือเก็บภาษีเพิ่มเมื่อน้ำมันแพง\n\n## สิ่งที่ต้องจับตา\n- **เรือยังเข้ารับน้ำมันอยู่ไหม** ข้อนี้สำคัญที่สุด โดยเฉพาะที่ฟูไจราห์ในสหรัฐอาหรับเอมิเรตส์\n- **ราคาน้ำมันเมื่อเปิดซื้อขายอีกครั้ง:** วันจันทร์ 06:00 น. เวลาไทย ถ้า Brent กลับลงมาที่ $90 เร็ว แปลว่าความกลัวกำลังจาง\n- **การส่งออกก๊าซของกาตาร์** สำหรับ Venture Global\n- **ข่าวการเจรจา** อาจลบกำไรทั้งสัปดาห์ได้ในวันเดียว\n\n## ซื้อขายใน Dime\nทั้งสิบตัวจดทะเบียนในนิวยอร์ก ใน NYSE หรือ Nasdaq ทาง Dime ระบุว่าซื้อขายหุ้นสหรัฐฯ ได้ 24 ชั่วโมง ห้าวันต่อสัปดาห์ [24] เราไม่เห็นรายชื่อหุ้นทั้งหมดของ Dime จึงควรค้นหาชื่อย่อในแอปก่อน นอกเวลาตลาดปกติมีคนซื้อขายน้อย ราคาที่ได้อาจไม่ดี\n\n**มุมมองของเรา:** หลักฐานแข็งแรงที่สุดอยู่ที่บริษัทผลิตน้ำมัน ก๊าซ และน้ำมันสำเร็จรูปที่อยู่ไกลจากอ่าว และอ่อนที่สุดที่หุ้นอาวุธ โดรน และทองคำ ความเสี่ยงคือการจ่ายราคาวันจันทร์ให้กับข่าวของวันเสาร์ นี่คืองานวิจัย ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n\n## ตรวจสอบข้อเท็จจริง (2 ม.ค. 2027)\n- **ยืนยันจากหลายสำนักข่าว:** การโจมตีรอบใหม่ การตอบโต้ของอิหร่าน คำสั่งห้ามเรือ และราคาน้ำมันที่พุ่งช่วงวันหยุด\n- **มีรายงานเดียว:** ผู้เสียชีวิตในดูไบระหว่างการโจมตีของอิหร่าน [4]\n- **ยังไม่ยืนยัน:** เราไม่พบรายงานในเดือนมกราคมว่า British Airways ยกเลิกเที่ยวบิน รายงานที่พบเป็นของปี 2026\n- **ตรวจกับเอกสารบริษัทแล้ว:** ผลประกอบการและการผูกราคาทุกรายการข้างต้น\n- **ข่าวที่อ่านผ่านสรุปผลการค้นหา:** รายงานข่าวทั้งหมด ตัวเลขกาตาร์ ภาษีบราซิล และเวลาซื้อขายของ Dime\n- **เราคำนวณเอง:** การทดสอบหุ้น สัดส่วนน้ำมันที่ผูกราคา มูลค่าบริษัท และราคาเทียบกำไร คำว่าน้ำมันพุ่งหรือร่วงหมายถึง BNO กองทุนสหรัฐฯ ที่ตามราคาน้ำมัน Brent ขยับ 5% ขึ้นไป วันที่ 31 ธันวาคมน้ำมันก็พุ่งเช่นกัน แต่เราไม่นับ เพราะยังไม่เห็นผลหลังจากนั้น\n- **วิธีจัดอันดับ:** สี่ส่วนเท่ากัน คือกำไรเฉลี่ยเทียบตลาดในวันที่น้ำมันพุ่ง จำนวนวันที่ชนะตลาด ผลใน 20 วันทำการถัดไป และกำไรรวมตั้งแต่เริ่มสงคราม เราเลือกเฉพาะหุ้นที่ซื้อขายอย่างน้อยวันละ $15 ล้าน มีสินค้าขายแล้ว และราคาขึ้นตั้งแต่เริ่มสงคราม โดยจำกัดประเภทละไม่เกินสองตัว และผู้ผลิตน้ำมันไม่เกินห้าตัว\n\n## แหล่งข้อมูล\n[1] US and Israel strike Iran, Tehran responds (France 24), Jan 2, 2027: https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds\n[2] Iran bans oil tankers from Gulf terminals (BusinessToday), Jan 2, 2027: https://www.businesstoday.in/world/story/us-israel-strikes-on-iran-irgc-bans-oil-tankers-from-docking-at-persian-gulf-gulf-of-oman-global-supplies-likely-to-be-impacted-576802-2027-01-02\n[3] What the tanker ban covers and how far Iran can enforce it (Marketcalls), Jan 2, 2027: https://www.marketcalls.in/commodities/irgc-tanker-ban-bars-gulf-oil-terminals-from-7-pm-ist.html\n[4] Indian national killed in Dubai (Oneindia), Jan 2, 2027: https://www.oneindia.com/international/indian-national-killed-in-dubai-amid-irans-retaliation-against-us-israeli-strikes-iran-blocks-oil-8306403.html\n[5] Crude jumps nearly 8% in weekend trading (Free Press Journal), Jan 2, 2027: https://www.freepressjournal.in/business/crude-oil-prices-surge-nearly-8-in-weekend-trading-after-us-israel-airstrikes-on-iran\n[6] Qatar's gas shipments slow after tanker attacks (Energy Intelligence), Dec 31, 2026: https://www.energyintel.com/000001a2-cc0a-d38d-adfe-fc0aa58e0000\n[7] SM Energy results, July to September 2026 (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/893538/000089353826000143/exhibit99111032026er.htm\n[8] SM Energy quarterly report, oil price locks (SEC 10-Q), Nov 4, 2026: https://www.sec.gov/Archives/edgar/data/893538/000089353826000147/sm-20260930.htm\n[9] Equinor results, July to September 2026 (SEC 6-K), Oct 28, 2026: https://www.sec.gov/Archives/edgar/data/1140625/000114062526000027/equinorfinancialstatements.htm\n[10] Par Pacific results, July to September 2026 (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/821483/000162828026069724/a20260930991earningsreleas.htm\n[11] APA results, July to September 2026 (SEC), Nov 4, 2026: https://www.sec.gov/Archives/edgar/data/1841666/000184166626000063/exhibit9913q26earningsrele.htm\n[12] APA quarterly report, price locks (SEC 10-Q), Nov 5, 2026: https://www.sec.gov/Archives/edgar/data/1841666/000184166626000071/apa-20260930.htm\n[13] Marathon Petroleum results, July to September 2026 (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm\n[14] Talos Energy results and price locks (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/1724965/000119312526445597/talo-ex99_1.htm\n[15] Petrobras raises its 2026 output goal (SEC 6-K), Nov 10, 2026: https://www.sec.gov/Archives/edgar/data/1119639/000129281426005231/pbr20261110_6k1.htm\n[16] Brazil's oil export tax runs into 2027 (Brazil Stock Guide), Dec 2026: https://brazilstockguide.com/commodities/brazil-oil-export-tax-extension-2027/\n[17] Venture Global results, July to September 2026 (SEC), Nov 10, 2026: https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm\n[18] Venture Global quarterly report, debt (SEC 10-Q), Nov 10, 2026: https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm\n[19] Methanex results, July to September 2026 (SEC 6-K), Oct 29, 2026: https://www.sec.gov/Archives/edgar/data/886977/000162828026068305/mdafsnotes_q32026.htm\n[20] The Iran conflict and methanol (OPIS), 2026: https://www.opis.com/resources/energy-market-news-from-opis/the-impact-of-us-iran-conflict-on-methanol-markets/\n[21] Hafnia results, July to September 2026 (SEC 6-K), Nov 18, 2026: https://www.sec.gov/Archives/edgar/data/1815779/000114036126044586/ef20085731_ex99-2.htm\n[22] CF Industries results and fertilizer outlook (SEC), Nov 4, 2026: https://www.sec.gov/Archives/edgar/data/1324404/000132440426000023/cf-11042026_ex991xearnings.htm\n[23] US refiners in 2026 (BOE Report, from Reuters), Dec 31, 2026: https://boereport.com/2026/12/31/no-cracks-just-spreads-us-refiners-shine-in-2026/\n[24] US trading hours in the Dime app (Dime), Dec 2026: https://dime.co.th/en/articles/24-5-us-stock-trading-sessions\nข้อมูลตลาด: Yahoo Finance ราคาปิดถึงวันที่ 31 ธ.ค. 2026: https://finance.yahoo.com/quote/BNO\n",
+   "body": "## What happened (Jan 2, 2027)\nOn Saturday the US and Israel launched new strikes on Iran, and Iran hit back [1]. Then Iran's Revolutionary Guard said oil tankers may **no longer load at terminals in the Gulf and the Gulf of Oman**. It called any terminal that ignores this a target [2].\n\nOne report says it is not clear that Iran can enforce this outside its own waters [3]. We found no proof yet that loading has stopped. Even so, US oil rose nearly **8%** in weekend trading at one broker [5].\n\nUS stocks were closed. They reopen on **Monday at 9:30 pm Thai time**.\n\n## The short answer\nThe winners are companies that sell the same things as the Gulf but **ship them from somewhere else**. We tested 111 US-listed stocks on the 12 days since the war began when oil jumped 5% or more. These ten came out best under our rules.\n\n| Stock | What it sells | Average day when oil jumped | Average day when oil crashed | Since the war began |\n|---|---|---|---|---|\n| 1. SM Energy (SM) | US oil | +4.1% | -6.1% | +33% |\n| 2. Equinor (EQNR) | Norwegian oil and gas | +4.5% | -5.3% | +37% |\n| 3. Par Pacific (PARR) | Fuel made in Hawaii and the US West | +4.4% | -4.0% | +57% |\n| 4. APA (APA) | Oil in Texas, Egypt and the North Sea | +3.3% | -4.8% | +43% |\n| 5. Marathon Petroleum (MPC) | US fuel maker | +2.7% | -2.3% | +93% |\n| 6. Talos Energy (TALO) | Oil off the US Gulf coast | +3.3% | -5.1% | +15% |\n| 7. Petrobras (PBR) | Brazilian oil | +2.8% | -3.0% | +9% |\n| 8. Venture Global (VG) | US liquefied gas | +6.5% | -6.0% | +20% |\n| 9. Methanex (MEOH) | Methanol, a basic chemical | +2.4% | -3.7% | +23% |\n| 10. Hafnia (HAFN) | Ships that carry fuel | +0.8% | -2.0% | +61% |\n| S&P 500 fund, to compare | 500 big US companies | -0.7% | +1.2% | +7% |\n\n\"Since the war began\" runs from February 27 to December 31, 2026, with dividends included. For Hafnia, that also counts the TORM shares it gave out in December [25]. **Compare the two oil-day numbers for each stock.** What these stocks win on bad news, they tend to give back when peace news arrives.\n\n## The ten, one by one\n**1. SM Energy ($SM).** It pumps oil in the US, far from the war. It beat the market on all 12 oil-jump days. **The catch:** about a third of its 2027 oil is already tied to prices of roughly $69 to $72 a barrel or less [8]. US oil is near $81, so it misses part of the gain. It also had $6.0 billion of net debt in September [7]. A $2 billion land sale, due by the end of March, should cut that [26].\n\n**2. Equinor ($EQNR).** Norway sends oil and gas to Europe without going near the Gulf. Its Norwegian gas sold for $18.07 per unit last quarter, up from $9.98 a year earlier [9]. **The catch:** taxes take most of it. About $12 billion of operating profit became $2.5 billion of net profit [9].\n\n**3. Par Pacific ($PARR).** This small company makes fuel in Hawaii, Washington, Montana and Wyoming. Its measure of fuel profit in Hawaii rose to $38 a barrel from $10 a year earlier [10]. **The catch:** one plant problem can spoil a quarter. Some of its Hawaii sales also use older prices, which hurts when fuel prices are rising [10].\n\n**4. APA ($APA).** It produces about 450,000 barrels a day, counting gas as oil [11]. Its latest report lists no locked-in oil prices, so it should get most of a price jump [12]. **The catch:** part of its output is in Egypt. Under its contract there, it receives fewer barrels when oil gets expensive [11].\n\n**5. Marathon Petroleum ($MPC).** It turns crude oil into petrol and diesel. It made about $34 a barrel last quarter before taxes, interest and some other costs, up from $6 a year earlier [13]. **The catch:** the stock has almost doubled, and refining profits tend to fall when fuel supply returns. US refiners had one of their best years in 2026 [23].\n\n**6. Talos Energy ($TALO).** It pumps about 69,000 barrels of oil a day off the US coast [14]. It is small, at about $2.3 billion. **The catch:** about half of its early 2027 oil is capped at roughly $75 to $78 a barrel [14]. It also lost $81 million last quarter, and storms can stop its work.\n\n**7. Petrobras ($PBR).** Brazil's oil giant raised its 2026 output goal to 2.7 to 2.8 million barrels a day [15]. **The catch:** politics. Brazil kept its 12% tax on oil exports for 60 more days from January 1 [16].\n\n**8. Venture Global ($VG).** It ships liquefied gas from Louisiana. Its big rival Qatar must pass through the Strait of Hormuz, and that flow fell 47% in December [6]. This stock had the biggest average jump of the ten. **The catch:** on October 31 one of its plants began supplying long-term customers at lower fixed prices, so it has less gas to sell at crisis prices [17]. It also has about $45 billion of debt, and BP is claiming $3.7 billion to more than $6 billion from it in a contract dispute [18].\n\n**9. Methanex ($MEOH).** Iran is one of the world's big methanol makers, and much of its supply has been lost [20]. Methanex sold at $510 a tonne last quarter and expected $525 to $550 for October and November [19]. **The catch:** it is less of a bargain, at about 13 times last year's profit. It also has a plant in Egypt.\n\n**10. Hafnia ($HAFN).** Its ships carry petrol and diesel. By mid-November it had booked 74% of its fourth-quarter days at about $55,100 a day, up from $32,700 last quarter [21]. **The catch:** it barely moves on the day itself. The gain came in the weeks after. In December it also gave shareholders TORM shares worth about $1.40 a share, which replaces its cash dividends for two quarters [25]. Ships also face real danger near Iran.\n\n## The surprise: what did not work\nMany people buy weapons and drone makers on war news. In this war, most of them have been poor choices.\n\n| Stock | Days it beat the market, out of 12 | Since the war began |\n|---|---|---|\n| Lockheed Martin | 8 | -2% |\n| Northrop Grumman | 8 | -18% |\n| AeroVironment (drones) | 6 | -50% |\n| Ondas (drones) | 6 | -52% |\n| Kratos (drones) | 5 | -63% |\n\n- **Gold** also fell on most of these days. Higher oil can push interest rates up, which hurts gold.\n- **Airlines** did worst. An airline fund lagged the market on all 12 days.\n- **Battalion Oil** is the warning story. This tiny stock more than doubled on the first day of the war. It is now down 87%.\n\n## Just missed the list\n- **Cheniere** (liquefied gas): just behind Hafnia.\n- **CF Industries** (fertilizer): it jumps hard on the day, then lagged the market over the next month. CF says only about half of the usual Middle East urea has left the Gulf since the war began [22].\n- **Exxon ($XOM)** and **Chevron ($CVX)**: steadier, but they rose only about 1.6% on oil-jump days.\n\n## Is it too late by Monday?\nThe closest match is March 2, 2026. That was also a Monday after weekend strikes.\n\n- The ten stocks **opened about 6% higher**, before most people could trade.\n- From that open, they gained only 0.1% by the close and about 3% after five trading days.\n- After 20 trading days they were up about 28%. But oil had climbed from about $73 to $118 by late March.\n\nAcross all 12 oil-jump days, the ten rose about 3% in the five trading days after the open. They were higher 8 times and lower 4 times.\n\n**One big difference today:** oil starts near **$90**, not $73. A lot of fear is already in the price.\n\n## How it could play out (scenarios, not forecasts)\n- **Tankers keep loading.** The threat proves hard to enforce and oil gives back its jump. On past days when oil crashed, these ten fell about 4% on average.\n- **Tankers stay away for weeks.** Oil, gas and fuel prices climb. The oil producers and fuel makers gain first, and the shipping company later.\n- **A deal is reached.** This is the worst case for the list. On May 6, when oil fell 8%, the ten dropped between 4% and 10% in one day.\n\n## The catch\n- **We picked winners by looking back.** The ten look good partly because we chose them for doing well. Twelve days is also a small test, and all of them come from one war.\n- **They are mostly the same bet.** Five are oil producers. If oil falls, they will probably fall together.\n- **They look cheap for a reason.** Eight of the ten trade at about 3.5 to 8 times last year's profit. That profit came from war prices, which may not last.\n- **Governments can step in** with export limits or extra taxes when fuel gets expensive.\n\n## What to watch\n- **Are ships still loading?** This matters most, above all at Fujairah in the UAE.\n- **Oil when trading restarts:** Monday at 6 am Thai time. If Brent quickly drops back to $90, the fear is fading.\n- **Qatar's gas shipments,** for Venture Global.\n- **Any word of talks.** It can wipe out a week of gains in a day.\n\n## Trading these in Dime\nAll ten are listed in New York, on the NYSE or Nasdaq. Dime says it offers US trading 24 hours a day, five days a week [24]. We could not see its full stock list, so search each symbol in the app first. Few people trade outside normal US hours, so prices then can be poor.\n\n**Our view:** the strongest evidence is for companies that produce oil, gas and fuel far from the Gulf. It is weakest for weapons, drones and gold. The risk is paying Monday's price for Saturday's news. This is research, not a recommendation to buy or sell.\n\n## Fact check (Jan 2, 2027)\n- **Confirmed by several news outlets:** the new strikes, Iran's response, the tanker ban and the weekend oil jump.\n- **One report:** a death in Dubai during Iran's attacks [4].\n- **Not confirmed:** we found no January report of British Airways cancelling flights. The reports we found were from 2026.\n- **Checked in company filings:** every company result and price lock above.\n- **News read through search summaries:** all news reports, the Qatar figure, the Brazil tax and Dime's trading hours.\n- **Our own math:** the stock tests, the share of oil with locked prices, market values and price-to-profit figures. An oil jump or crash means a move of 5% or more in BNO, a US fund that follows Brent oil. December 31 was also a jump, but we left it out because we cannot see yet what came next.\n- **How we ranked:** four equal parts. They are the average gain against the market on oil-jump days, how often the stock beat the market, the next 20 trading days, and the total gain since the war began. We kept stocks that trade at least $15 million a day, already sell the product and are up since the war began. We allowed two of each kind and five oil producers at most.\n\n## Sources\n[1] US and Israel strike Iran, Tehran responds (France 24), Jan 2, 2027: https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds\n[2] Iran bans oil tankers from Gulf terminals (BusinessToday), Jan 2, 2027: https://www.businesstoday.in/world/story/us-israel-strikes-on-iran-irgc-bans-oil-tankers-from-docking-at-persian-gulf-gulf-of-oman-global-supplies-likely-to-be-impacted-576802-2027-01-02\n[3] What the tanker ban covers and how far Iran can enforce it (Marketcalls), Jan 2, 2027: https://www.marketcalls.in/commodities/irgc-tanker-ban-bars-gulf-oil-terminals-from-7-pm-ist.html\n[4] Indian national killed in Dubai (Oneindia), Jan 2, 2027: https://www.oneindia.com/international/indian-national-killed-in-dubai-amid-irans-retaliation-against-us-israeli-strikes-iran-blocks-oil-8306403.html\n[5] Crude jumps nearly 8% in weekend trading (Free Press Journal), Jan 2, 2027: https://www.freepressjournal.in/business/crude-oil-prices-surge-nearly-8-in-weekend-trading-after-us-israel-airstrikes-on-iran\n[6] Qatar's gas shipments slow after tanker attacks (Energy Intelligence), Dec 31, 2026: https://www.energyintel.com/000001a2-cc0a-d38d-adfe-fc0aa58e0000\n[7] SM Energy results, July to September 2026 (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/893538/000089353826000143/exhibit99111032026er.htm\n[8] SM Energy quarterly report, oil price locks (SEC 10-Q), Nov 4, 2026: https://www.sec.gov/Archives/edgar/data/893538/000089353826000147/sm-20260930.htm\n[9] Equinor results, July to September 2026 (SEC 6-K), Oct 28, 2026: https://www.sec.gov/Archives/edgar/data/1140625/000114062526000027/equinorfinancialstatements.htm\n[10] Par Pacific results, July to September 2026 (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/821483/000162828026069724/a20260930991earningsreleas.htm\n[11] APA results, July to September 2026 (SEC), Nov 4, 2026: https://www.sec.gov/Archives/edgar/data/1841666/000184166626000063/exhibit9913q26earningsrele.htm\n[12] APA quarterly report, price locks (SEC 10-Q), Nov 5, 2026: https://www.sec.gov/Archives/edgar/data/1841666/000184166626000071/apa-20260930.htm\n[13] Marathon Petroleum results, July to September 2026 (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm\n[14] Talos Energy results and price locks (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/1724965/000119312526445597/talo-ex99_1.htm\n[15] Petrobras raises its 2026 output goal (SEC 6-K), Nov 10, 2026: https://www.sec.gov/Archives/edgar/data/1119639/000129281426005231/pbr20261110_6k1.htm\n[16] Brazil's oil export tax runs into 2027 (Brazil Stock Guide), Dec 2026: https://brazilstockguide.com/commodities/brazil-oil-export-tax-extension-2027/\n[17] Venture Global results, July to September 2026 (SEC), Nov 10, 2026: https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm\n[18] Venture Global quarterly report, debt (SEC 10-Q), Nov 10, 2026: https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm\n[19] Methanex results, July to September 2026 (SEC 6-K), Oct 29, 2026: https://www.sec.gov/Archives/edgar/data/886977/000162828026068305/mdafsnotes_q32026.htm\n[20] The Iran conflict and methanol (OPIS), 2026: https://www.opis.com/resources/energy-market-news-from-opis/the-impact-of-us-iran-conflict-on-methanol-markets/\n[21] Hafnia results, July to September 2026 (SEC 6-K), Nov 18, 2026: https://www.sec.gov/Archives/edgar/data/1815779/000114036126044586/ef20085731_ex99-2.htm\n[22] CF Industries results and fertilizer outlook (SEC), Nov 4, 2026: https://www.sec.gov/Archives/edgar/data/1324404/000132440426000023/cf-11042026_ex991xearnings.htm\n[23] US refiners in 2026 (BOE Report, from Reuters), Dec 31, 2026: https://boereport.com/2026/12/31/no-cracks-just-spreads-us-refiners-shine-in-2026/\n[24] US trading hours in the Dime app (Dime), Dec 2026: https://dime.co.th/en/articles/24-5-us-stock-trading-sessions\n[25] Hafnia's payout of TORM shares (SEC 6-K), Dec 9, 2026: https://www.sec.gov/Archives/edgar/data/1815779/000114036126047440/ef20087356_ex99-3.htm\n[26] SM Energy sells its South Texas land for $2 billion (SEC), Dec 7, 2026: https://www.sec.gov/Archives/edgar/data/893538/000089353826000159/exhibit99112072026.htm\nMarket data: Yahoo Finance, closing prices to Dec 31, 2026: https://finance.yahoo.com/quote/BNO\n",
+   "bodyTh": "## เกิดอะไรขึ้น (2 ม.ค. 2027)\nวันเสาร์ สหรัฐฯ และอิสราเอลโจมตีอิหร่านรอบใหม่ และอิหร่านโจมตีกลับ [1] จากนั้นกองกำลังพิทักษ์การปฏิวัติของอิหร่านประกาศว่าเรือบรรทุกน้ำมัน **ห้ามเข้ารับน้ำมันที่ท่าในอ่าวเปอร์เซียและอ่าวโอมาน** ท่าเรือใดฝ่าฝืนจะถือเป็นเป้าโจมตี [2]\n\nรายงานหนึ่งระบุว่ายังไม่ชัดว่าอิหร่านจะบังคับใช้นอกน่านน้ำของตัวเองได้จริงไหม [3] เรายังไม่พบหลักฐานว่าการขนถ่ายหยุดลงแล้ว แต่ราคาน้ำมันสหรัฐฯ ขึ้นเกือบ **8%** ในการซื้อขายวันหยุดที่โบรกเกอร์แห่งหนึ่ง [5]\n\nตลาดหุ้นสหรัฐฯ ปิดอยู่ จะเปิดอีกครั้ง **วันจันทร์ 21:30 น. เวลาไทย**\n\n## คำตอบสั้น ๆ\nผู้ได้ประโยชน์คือบริษัทที่ขายของแบบเดียวกับประเทศในอ่าว แต่ **ส่งออกจากที่อื่น** เราทดสอบหุ้นในตลาดสหรัฐฯ 111 ตัว ใน 12 วันตั้งแต่เริ่มสงครามที่น้ำมันพุ่ง 5% ขึ้นไป สิบตัวนี้ทำได้ดีที่สุดตามเกณฑ์ของเรา\n\n| หุ้น | ขายอะไร | เฉลี่ยวันที่น้ำมันพุ่ง | เฉลี่ยวันที่น้ำมันร่วง | ตั้งแต่เริ่มสงคราม |\n|---|---|---|---|---|\n| 1. SM Energy (SM) | น้ำมันในสหรัฐฯ | +4.1% | -6.1% | +33% |\n| 2. Equinor (EQNR) | น้ำมันและก๊าซนอร์เวย์ | +4.5% | -5.3% | +37% |\n| 3. Par Pacific (PARR) | โรงกลั่นในฮาวายและฝั่งตะวันตกของสหรัฐฯ | +4.4% | -4.0% | +57% |\n| 4. APA (APA) | น้ำมันในเท็กซัส อียิปต์ และทะเลเหนือ | +3.3% | -4.8% | +43% |\n| 5. Marathon Petroleum (MPC) | โรงกลั่นรายใหญ่ในสหรัฐฯ | +2.7% | -2.3% | +93% |\n| 6. Talos Energy (TALO) | น้ำมันนอกชายฝั่งสหรัฐฯ | +3.3% | -5.1% | +15% |\n| 7. Petrobras (PBR) | น้ำมันบราซิล | +2.8% | -3.0% | +9% |\n| 8. Venture Global (VG) | ก๊าซธรรมชาติเหลวสหรัฐฯ | +6.5% | -6.0% | +20% |\n| 9. Methanex (MEOH) | เมทานอล สารเคมีพื้นฐาน | +2.4% | -3.7% | +23% |\n| 10. Hafnia (HAFN) | เรือขนน้ำมันสำเร็จรูป | +0.8% | -2.0% | +61% |\n| กองทุน S&P 500 ไว้เทียบ | บริษัทใหญ่สหรัฐฯ 500 แห่ง | -0.7% | +1.2% | +7% |\n\n\"ตั้งแต่เริ่มสงคราม\" นับจาก 27 ก.พ. ถึง 31 ธ.ค. 2026 รวมเงินปันผล สำหรับ Hafnia นับหุ้น TORM ที่แจกในเดือนธันวาคมด้วย [25] **ให้เทียบตัวเลขวันที่น้ำมันพุ่งกับวันที่น้ำมันร่วงของแต่ละตัว** สิ่งที่หุ้นกลุ่มนี้ได้ในวันข่าวร้าย มักคืนกลับไปเมื่อมีข่าวสันติภาพ\n\n## ทีละตัว\n**1. SM Energy ($SM)** ผลิตน้ำมันในสหรัฐฯ ห่างไกลสงคราม ชนะตลาดครบทั้ง 12 วันที่น้ำมันพุ่ง **ข้อควรระวัง:** น้ำมันราวหนึ่งในสามของปี 2027 ผูกราคาไว้แล้วที่ไม่เกินราว $69 ถึง $72 ต่อบาร์เรล [8] ขณะที่น้ำมันสหรัฐฯ อยู่ราว $81 จึงพลาดกำไรส่วนหนึ่ง และมีหนี้สุทธิ $6,000 ล้านในเดือนกันยายน [7] การขายที่ดิน $2,000 ล้านซึ่งคาดว่าจะเสร็จภายในสิ้นเดือนมีนาคมน่าจะช่วยลดหนี้ได้ [26]\n\n**2. Equinor ($EQNR)** นอร์เวย์ส่งน้ำมันและก๊าซให้ยุโรปโดยไม่ต้องผ่านอ่าวเลย ก๊าซจากนอร์เวย์ขายได้ $18.07 ต่อหน่วยในไตรมาสล่าสุด จาก $9.98 เมื่อปีก่อน [9] **ข้อควรระวัง:** ภาษีกินไปเกือบหมด กำไรจากการดำเนินงานราว $12,000 ล้าน เหลือกำไรสุทธิ $2,500 ล้าน [9]\n\n**3. Par Pacific ($PARR)** บริษัทเล็กที่กลั่นน้ำมันในฮาวาย วอชิงตัน มอนแทนา และไวโอมิง ตัวชี้วัดกำไรการกลั่นในฮาวายขึ้นเป็น $38 ต่อบาร์เรล จาก $10 เมื่อปีก่อน [10] **ข้อควรระวัง:** โรงกลั่นมีปัญหาแค่แห่งเดียวก็ทำให้ทั้งไตรมาสเสียได้ และยอดขายบางส่วนในฮาวายใช้ราคาย้อนหลัง ซึ่งเสียเปรียบตอนราคาน้ำมันกำลังขึ้น [10]\n\n**4. APA ($APA)** ผลิตราว 450,000 บาร์เรลต่อวันเมื่อรวมก๊าซ [11] รายงานล่าสุดไม่มีรายการผูกราคาน้ำมันไว้ล่วงหน้า จึงน่าจะได้ประโยชน์จากราคาที่พุ่งเกือบเต็มที่ [12] **ข้อควรระวัง:** การผลิตส่วนหนึ่งอยู่ในอียิปต์ ตามสัญญาที่นั่น เมื่อน้ำมันแพงขึ้น บริษัทจะได้ส่วนแบ่งเป็นจำนวนบาร์เรลน้อยลง [11]\n\n**5. Marathon Petroleum ($MPC)** กลั่นน้ำมันดิบเป็นเบนซินและดีเซล ไตรมาสล่าสุดทำกำไรได้ราว $34 ต่อบาร์เรล ก่อนหักภาษี ดอกเบี้ย และค่าใช้จ่ายบางส่วน จาก $6 เมื่อปีก่อน [13] **ข้อควรระวัง:** หุ้นขึ้นมาเกือบเท่าตัวแล้ว และกำไรการกลั่นมักลดลงเมื่อน้ำมันสำเร็จรูปกลับเข้าตลาด ปี 2026 เป็นหนึ่งในปีที่ดีที่สุดของโรงกลั่นสหรัฐฯ [23]\n\n**6. Talos Energy ($TALO)** ผลิตน้ำมันราว 69,000 บาร์เรลต่อวันนอกชายฝั่งสหรัฐฯ [14] เป็นบริษัทเล็ก มูลค่าราว $2,300 ล้าน **ข้อควรระวัง:** น้ำมันราวครึ่งหนึ่งของต้นปี 2027 ถูกจำกัดราคาไว้ที่ราว $75 ถึง $78 ต่อบาร์เรล [14] ไตรมาสล่าสุดขาดทุน $81 ล้าน และพายุอาจทำให้ต้องหยุดงาน\n\n**7. Petrobras ($PBR)** ยักษ์น้ำมันบราซิลปรับเป้าผลิตปี 2026 ขึ้นเป็น 2.7 ถึง 2.8 ล้านบาร์เรลต่อวัน [15] **ข้อควรระวัง:** การเมือง บราซิลต่ออายุภาษีส่งออกน้ำมัน 12% ไปอีก 60 วันนับจาก 1 มกราคม [16]\n\n**8. Venture Global ($VG)** ส่งออกก๊าซธรรมชาติเหลวจากลุยเซียนา คู่แข่งรายใหญ่อย่างกาตาร์ต้องผ่านช่องแคบฮอร์มุซ และปริมาณที่ผ่านลดลง 47% ในเดือนธันวาคม [6] ตัวนี้ขึ้นเฉลี่ยแรงที่สุดในสิบตัว **ข้อควรระวัง:** วันที่ 31 ตุลาคม โรงงานแห่งหนึ่งเริ่มส่งก๊าซให้ลูกค้าระยะยาวในราคาคงที่ที่ต่ำกว่า จึงเหลือก๊าซขายในราคาช่วงวิกฤตน้อยลง [17] มีหนี้ราว $45,000 ล้าน และ BP เรียกค่าเสียหาย $3,700 ล้านถึงกว่า $6,000 ล้านจากข้อพิพาทเรื่องสัญญา [18]\n\n**9. Methanex ($MEOH)** อิหร่านเป็นผู้ผลิตเมทานอลรายใหญ่ของโลก และผลผลิตส่วนใหญ่หายไปจากตลาด [20] Methanex ขายได้ $510 ต่อตันในไตรมาสล่าสุด และคาดว่าเดือนตุลาคมกับพฤศจิกายนจะได้ $525 ถึง $550 [19] **ข้อควรระวัง:** ราคาหุ้นไม่ถูกเท่าตัวอื่น อยู่ที่ราว 13 เท่าของกำไรปีล่าสุด และมีโรงงานในอียิปต์ด้วย\n\n**10. Hafnia ($HAFN)** เรือของบริษัทขนเบนซินและดีเซล ถึงกลางเดือนพฤศจิกายนจองงานไตรมาสสี่ไปแล้ว 74% ที่ราว $55,100 ต่อวัน จาก $32,700 ในไตรมาสก่อน [21] **ข้อควรระวัง:** หุ้นแทบไม่ขยับในวันที่มีข่าว กำไรมาในสัปดาห์ต่อ ๆ มา เดือนธันวาคมบริษัทแจกหุ้น TORM มูลค่าราว $1.40 ต่อหุ้นให้ผู้ถือหุ้น แทนเงินปันผลของสองไตรมาส [25] และเรือก็เสี่ยงอันตรายจริงเมื่ออยู่ใกล้อิหร่าน\n\n## เรื่องที่น่าแปลกใจ: อะไรที่ไม่ได้ผล\nหลายคนซื้อหุ้นอาวุธและโดรนเมื่อมีข่าวสงคราม แต่ในสงครามนี้ส่วนใหญ่ให้ผลไม่ดี\n\n| หุ้น | จำนวนวันที่ชนะตลาด จาก 12 วัน | ตั้งแต่เริ่มสงคราม |\n|---|---|---|\n| Lockheed Martin | 8 | -2% |\n| Northrop Grumman | 8 | -18% |\n| AeroVironment (โดรน) | 6 | -50% |\n| Ondas (โดรน) | 6 | -52% |\n| Kratos (โดรน) | 5 | -63% |\n\n- **ทองคำ** ก็ลงในวันเหล่านี้เป็นส่วนใหญ่ น้ำมันที่แพงขึ้นอาจดันดอกเบี้ยขึ้น ซึ่งไม่ดีต่อทอง\n- **สายการบิน** แย่ที่สุด กองทุนหุ้นสายการบินแพ้ตลาดครบทั้ง 12 วัน\n- **Battalion Oil** คืออุทาหรณ์ หุ้นเล็กมากตัวนี้ขึ้นกว่าเท่าตัวในวันแรกของสงคราม ตอนนี้ลดลง 87%\n\n## ตัวที่พลาดไปนิดเดียว\n- **Cheniere** (ก๊าซธรรมชาติเหลว): คะแนนตามหลัง Hafnia เพียงเล็กน้อย\n- **CF Industries** (ปุ๋ย): พุ่งแรงในวันที่มีข่าว แต่แพ้ตลาดในเดือนถัดมา CF บอกว่าปุ๋ยยูเรียจากตะวันออกกลางออกจากอ่าวได้เพียงราวครึ่งหนึ่งของปกติตั้งแต่เริ่มสงคราม [22]\n- **Exxon ($XOM)** และ **Chevron ($CVX)**: นิ่งกว่า แต่ขึ้นเพียงราว 1.6% ในวันที่น้ำมันพุ่ง\n\n## ถึงวันจันทร์จะสายไปไหม\nเหตุการณ์ที่คล้ายที่สุดคือวันที่ 2 มีนาคม 2026 ซึ่งเป็นวันจันทร์หลังการโจมตีช่วงสุดสัปดาห์เหมือนกัน\n\n- หุ้นสิบตัวนี้ **เปิดตลาดสูงขึ้นราว 6%** ก่อนที่คนส่วนใหญ่จะได้ซื้อขาย\n- นับจากราคาเปิด ขึ้นเพียง 0.1% เมื่อปิดตลาด และราว 3% หลังผ่านไปห้าวันทำการ\n- หลัง 20 วันทำการ ขึ้นราว 28% แต่ตอนนั้นน้ำมันขึ้นจากราว $73 ไปถึง $118 ในปลายเดือนมีนาคม\n\nเมื่อดูครบทั้ง 12 วันที่น้ำมันพุ่ง หุ้นสิบตัวนี้ขึ้นราว 3% ในห้าวันทำการนับจากราคาเปิด เป็นบวก 8 ครั้ง และติดลบ 4 ครั้ง\n\n**ความต่างสำคัญในวันนี้:** น้ำมันเริ่มต้นที่ราว **$90** ไม่ใช่ $73 ความกลัวจำนวนมากอยู่ในราคาแล้ว\n\n## อาจเกิดอะไรขึ้นได้บ้าง (เป็นฉากทัศน์ ไม่ใช่คำทำนาย)\n- **เรือยังรับน้ำมันได้** คำขู่บังคับใช้ได้ยาก และน้ำมันคืนส่วนที่พุ่งขึ้น ในวันที่น้ำมันร่วงที่ผ่านมา สิบตัวนี้ลงเฉลี่ยราว 4%\n- **เรือหายไปหลายสัปดาห์** ราคาน้ำมัน ก๊าซ และน้ำมันสำเร็จรูปขึ้น ผู้ผลิตน้ำมันและโรงกลั่นได้ก่อน ส่วนบริษัทเรือได้ทีหลัง\n- **มีข้อตกลง** กรณีนี้แย่ที่สุดสำหรับรายชื่อนี้ วันที่ 6 พฤษภาคมที่น้ำมันลง 8% สิบตัวนี้ร่วงระหว่าง 4% ถึง 10% ในวันเดียว\n\n## ข้อควรระวัง\n- **เราเลือกผู้ชนะจากการมองย้อนหลัง** สิบตัวนี้ดูดีส่วนหนึ่งเพราะเราเลือกตัวที่ทำได้ดี และ 12 วันเป็นการทดสอบที่เล็ก ทั้งหมดมาจากสงครามเดียว\n- **ส่วนใหญ่คือเดิมพันเดียวกัน** ห้าตัวเป็นผู้ผลิตน้ำมัน ถ้าน้ำมันลงก็มีแนวโน้มลงพร้อมกัน\n- **ดูถูกเพราะมีเหตุผล** แปดในสิบตัวมีราคาราว 3.5 ถึง 8 เท่าของกำไรปีล่าสุด แต่กำไรนั้นมาจากราคาช่วงสงคราม ซึ่งอาจไม่อยู่ตลอด\n- **รัฐบาลอาจเข้าแทรกแซง** ด้วยการจำกัดการส่งออกหรือเก็บภาษีเพิ่มเมื่อน้ำมันแพง\n\n## สิ่งที่ต้องจับตา\n- **เรือยังเข้ารับน้ำมันอยู่ไหม** ข้อนี้สำคัญที่สุด โดยเฉพาะที่ฟูไจราห์ในสหรัฐอาหรับเอมิเรตส์\n- **ราคาน้ำมันเมื่อเปิดซื้อขายอีกครั้ง:** วันจันทร์ 06:00 น. เวลาไทย ถ้า Brent กลับลงมาที่ $90 เร็ว แปลว่าความกลัวกำลังจาง\n- **การส่งออกก๊าซของกาตาร์** สำหรับ Venture Global\n- **ข่าวการเจรจา** อาจลบกำไรทั้งสัปดาห์ได้ในวันเดียว\n\n## ซื้อขายใน Dime\nทั้งสิบตัวจดทะเบียนในนิวยอร์ก ใน NYSE หรือ Nasdaq ทาง Dime ระบุว่าซื้อขายหุ้นสหรัฐฯ ได้ 24 ชั่วโมง ห้าวันต่อสัปดาห์ [24] เราไม่เห็นรายชื่อหุ้นทั้งหมดของ Dime จึงควรค้นหาชื่อย่อในแอปก่อน นอกเวลาตลาดปกติมีคนซื้อขายน้อย ราคาที่ได้อาจไม่ดี\n\n**มุมมองของเรา:** หลักฐานแข็งแรงที่สุดอยู่ที่บริษัทผลิตน้ำมัน ก๊าซ และน้ำมันสำเร็จรูปที่อยู่ไกลจากอ่าว และอ่อนที่สุดที่หุ้นอาวุธ โดรน และทองคำ ความเสี่ยงคือการจ่ายราคาวันจันทร์ให้กับข่าวของวันเสาร์ นี่คืองานวิจัย ไม่ใช่คำแนะนำให้ซื้อหรือขาย\n\n## ตรวจสอบข้อเท็จจริง (2 ม.ค. 2027)\n- **ยืนยันจากหลายสำนักข่าว:** การโจมตีรอบใหม่ การตอบโต้ของอิหร่าน คำสั่งห้ามเรือ และราคาน้ำมันที่พุ่งช่วงวันหยุด\n- **มีรายงานเดียว:** ผู้เสียชีวิตในดูไบระหว่างการโจมตีของอิหร่าน [4]\n- **ยังไม่ยืนยัน:** เราไม่พบรายงานในเดือนมกราคมว่า British Airways ยกเลิกเที่ยวบิน รายงานที่พบเป็นของปี 2026\n- **ตรวจกับเอกสารบริษัทแล้ว:** ผลประกอบการและการผูกราคาทุกรายการข้างต้น\n- **ข่าวที่อ่านผ่านสรุปผลการค้นหา:** รายงานข่าวทั้งหมด ตัวเลขกาตาร์ ภาษีบราซิล และเวลาซื้อขายของ Dime\n- **เราคำนวณเอง:** การทดสอบหุ้น สัดส่วนน้ำมันที่ผูกราคา มูลค่าบริษัท และราคาเทียบกำไร คำว่าน้ำมันพุ่งหรือร่วงหมายถึง BNO กองทุนสหรัฐฯ ที่ตามราคาน้ำมัน Brent ขยับ 5% ขึ้นไป วันที่ 31 ธันวาคมน้ำมันก็พุ่งเช่นกัน แต่เราไม่นับ เพราะยังไม่เห็นผลหลังจากนั้น\n- **วิธีจัดอันดับ:** สี่ส่วนเท่ากัน คือกำไรเฉลี่ยเทียบตลาดในวันที่น้ำมันพุ่ง จำนวนวันที่ชนะตลาด ผลใน 20 วันทำการถัดไป และกำไรรวมตั้งแต่เริ่มสงคราม เราเลือกเฉพาะหุ้นที่ซื้อขายอย่างน้อยวันละ $15 ล้าน มีสินค้าขายแล้ว และราคาขึ้นตั้งแต่เริ่มสงคราม โดยจำกัดประเภทละไม่เกินสองตัว และผู้ผลิตน้ำมันไม่เกินห้าตัว\n\n## แหล่งข้อมูล\n[1] US and Israel strike Iran, Tehran responds (France 24), Jan 2, 2027: https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds\n[2] Iran bans oil tankers from Gulf terminals (BusinessToday), Jan 2, 2027: https://www.businesstoday.in/world/story/us-israel-strikes-on-iran-irgc-bans-oil-tankers-from-docking-at-persian-gulf-gulf-of-oman-global-supplies-likely-to-be-impacted-576802-2027-01-02\n[3] What the tanker ban covers and how far Iran can enforce it (Marketcalls), Jan 2, 2027: https://www.marketcalls.in/commodities/irgc-tanker-ban-bars-gulf-oil-terminals-from-7-pm-ist.html\n[4] Indian national killed in Dubai (Oneindia), Jan 2, 2027: https://www.oneindia.com/international/indian-national-killed-in-dubai-amid-irans-retaliation-against-us-israeli-strikes-iran-blocks-oil-8306403.html\n[5] Crude jumps nearly 8% in weekend trading (Free Press Journal), Jan 2, 2027: https://www.freepressjournal.in/business/crude-oil-prices-surge-nearly-8-in-weekend-trading-after-us-israel-airstrikes-on-iran\n[6] Qatar's gas shipments slow after tanker attacks (Energy Intelligence), Dec 31, 2026: https://www.energyintel.com/000001a2-cc0a-d38d-adfe-fc0aa58e0000\n[7] SM Energy results, July to September 2026 (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/893538/000089353826000143/exhibit99111032026er.htm\n[8] SM Energy quarterly report, oil price locks (SEC 10-Q), Nov 4, 2026: https://www.sec.gov/Archives/edgar/data/893538/000089353826000147/sm-20260930.htm\n[9] Equinor results, July to September 2026 (SEC 6-K), Oct 28, 2026: https://www.sec.gov/Archives/edgar/data/1140625/000114062526000027/equinorfinancialstatements.htm\n[10] Par Pacific results, July to September 2026 (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/821483/000162828026069724/a20260930991earningsreleas.htm\n[11] APA results, July to September 2026 (SEC), Nov 4, 2026: https://www.sec.gov/Archives/edgar/data/1841666/000184166626000063/exhibit9913q26earningsrele.htm\n[12] APA quarterly report, price locks (SEC 10-Q), Nov 5, 2026: https://www.sec.gov/Archives/edgar/data/1841666/000184166626000071/apa-20260930.htm\n[13] Marathon Petroleum results, July to September 2026 (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm\n[14] Talos Energy results and price locks (SEC), Nov 3, 2026: https://www.sec.gov/Archives/edgar/data/1724965/000119312526445597/talo-ex99_1.htm\n[15] Petrobras raises its 2026 output goal (SEC 6-K), Nov 10, 2026: https://www.sec.gov/Archives/edgar/data/1119639/000129281426005231/pbr20261110_6k1.htm\n[16] Brazil's oil export tax runs into 2027 (Brazil Stock Guide), Dec 2026: https://brazilstockguide.com/commodities/brazil-oil-export-tax-extension-2027/\n[17] Venture Global results, July to September 2026 (SEC), Nov 10, 2026: https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm\n[18] Venture Global quarterly report, debt (SEC 10-Q), Nov 10, 2026: https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm\n[19] Methanex results, July to September 2026 (SEC 6-K), Oct 29, 2026: https://www.sec.gov/Archives/edgar/data/886977/000162828026068305/mdafsnotes_q32026.htm\n[20] The Iran conflict and methanol (OPIS), 2026: https://www.opis.com/resources/energy-market-news-from-opis/the-impact-of-us-iran-conflict-on-methanol-markets/\n[21] Hafnia results, July to September 2026 (SEC 6-K), Nov 18, 2026: https://www.sec.gov/Archives/edgar/data/1815779/000114036126044586/ef20085731_ex99-2.htm\n[22] CF Industries results and fertilizer outlook (SEC), Nov 4, 2026: https://www.sec.gov/Archives/edgar/data/1324404/000132440426000023/cf-11042026_ex991xearnings.htm\n[23] US refiners in 2026 (BOE Report, from Reuters), Dec 31, 2026: https://boereport.com/2026/12/31/no-cracks-just-spreads-us-refiners-shine-in-2026/\n[24] US trading hours in the Dime app (Dime), Dec 2026: https://dime.co.th/en/articles/24-5-us-stock-trading-sessions\n[25] Hafnia's payout of TORM shares (SEC 6-K), Dec 9, 2026: https://www.sec.gov/Archives/edgar/data/1815779/000114036126047440/ef20087356_ex99-3.htm\n[26] SM Energy sells its South Texas land for $2 billion (SEC), Dec 7, 2026: https://www.sec.gov/Archives/edgar/data/893538/000089353826000159/exhibit99112072026.htm\nข้อมูลตลาด: Yahoo Finance ราคาปิดถึงวันที่ 31 ธ.ค. 2026: https://finance.yahoo.com/quote/BNO\n",
    "tickers": [
     "XOM",
+    "SM",
+    "EQNR",
+    "PARR",
+    "APA",
+    "MPC",
+    "TALO",
+    "PBR",
+    "VG",
+    "MEOH",
+    "HAFN",
     "CVX",
     "LMT",
     "AVAV",
@@ -45917,6 +46337,10 @@
    ],
    "sectors": [
     "Oil and gas",
+    "Oil refining",
+    "Liquefied natural gas",
+    "Methanol",
+    "Fuel tanker ships",
     "Defense",
     "Defense drones"
    ],
@@ -45925,6 +46349,56 @@
      "sym": "XOM",
      "t": "Exxon beat the market on 11 of 12 days when oil jumped, but it rose only about 1.6% on average. Smaller producers outside the Gulf gained two to three times as much, and fell harder when oil dropped.",
      "tTh": "Exxon ชนะตลาด 11 จาก 12 วันที่น้ำมันพุ่ง แต่ขึ้นเฉลี่ยเพียงราว 1.6% ผู้ผลิตรายเล็กนอกอ่าวขึ้นมากกว่าสองถึงสามเท่า และลงแรงกว่าเมื่อน้ำมันร่วง"
+    },
+    {
+     "sym": "SM",
+     "t": "Ranked first of the ten. It beat the market on all 12 oil-jump days, but about a third of its 2027 oil is already tied to lower prices.",
+     "tTh": "อันดับหนึ่งในสิบตัว ชนะตลาดครบทั้ง 12 วันที่น้ำมันพุ่ง แต่น้ำมันราวหนึ่งในสามของปี 2027 ผูกไว้ที่ราคาต่ำกว่าแล้ว"
+    },
+    {
+     "sym": "EQNR",
+     "t": "It rose about 4.5% on average on oil-jump days. Its gas reaches Europe without passing the Gulf, but Norway taxes most of the profit.",
+     "tTh": "ขึ้นเฉลี่ยราว 4.5% ในวันที่น้ำมันพุ่ง ก๊าซของบริษัทไปถึงยุโรปโดยไม่ผ่านอ่าว แต่นอร์เวย์เก็บภาษีกำไรไปส่วนใหญ่"
+    },
+    {
+     "sym": "PARR",
+     "t": "This small fuel maker rose about 4.4% on average on oil-jump days. One plant problem could spoil a quarter.",
+     "tTh": "โรงกลั่นขนาดเล็กรายนี้ขึ้นเฉลี่ยราว 4.4% ในวันที่น้ำมันพุ่ง แต่ถ้าโรงกลั่นเสียแค่แห่งเดียวก็ทำให้ทั้งไตรมาสแย่ได้"
+    },
+    {
+     "sym": "APA",
+     "t": "Its latest report lists no locked-in oil prices, so it should get most of a jump. Its Egypt contract gives it fewer barrels when oil gets expensive.",
+     "tTh": "รายงานล่าสุดไม่มีรายการผูกราคาน้ำมัน จึงน่าจะได้ประโยชน์เกือบเต็มที่ แต่สัญญาในอียิปต์ทำให้ได้จำนวนบาร์เรลน้อยลงเมื่อน้ำมันแพง"
+    },
+    {
+     "sym": "MPC",
+     "t": "Up about 93% since the war began, the most of the ten. Much of the good news may already be in the price.",
+     "tTh": "ขึ้นราว 93% ตั้งแต่เริ่มสงคราม มากที่สุดในสิบตัว ข่าวดีส่วนใหญ่อาจอยู่ในราคาแล้ว"
+    },
+    {
+     "sym": "TALO",
+     "t": "It beat the market on all 12 oil-jump days, but about half of its early 2027 oil is capped at roughly $75 to $78 a barrel.",
+     "tTh": "ชนะตลาดครบทั้ง 12 วันที่น้ำมันพุ่ง แต่น้ำมันราวครึ่งหนึ่งของต้นปี 2027 ถูกจำกัดราคาไว้ที่ราว $75 ถึง $78 ต่อบาร์เรล"
+    },
+    {
+     "sym": "PBR",
+     "t": "It beat the market on all 12 oil-jump days, yet it is up only 9% since the war began. Politics in Brazil is the main risk.",
+     "tTh": "ชนะตลาดครบทั้ง 12 วันที่น้ำมันพุ่ง แต่ขึ้นเพียง 9% ตั้งแต่เริ่มสงคราม ความเสี่ยงหลักคือการเมืองในบราซิล"
+    },
+    {
+     "sym": "VG",
+     "t": "It had the biggest average jump of the ten, about 6.5%, and one of the biggest falls when oil crashed, about 6%.",
+     "tTh": "ขึ้นเฉลี่ยแรงที่สุดในสิบตัว ราว 6.5% และเป็นหนึ่งในตัวที่ลงแรงที่สุดเมื่อน้ำมันร่วง ราว 6%"
+    },
+    {
+     "sym": "MEOH",
+     "t": "The war took much of the Iranian methanol supply off the market. The stock rose about 2.4% on average on oil-jump days.",
+     "tTh": "สงครามทำให้เมทานอลจากอิหร่านหายไปจากตลาดจำนวนมาก หุ้นขึ้นเฉลี่ยราว 2.4% ในวันที่น้ำมันพุ่ง"
+    },
+    {
+     "sym": "HAFN",
+     "t": "It barely moves on the day itself. Its gain of about 61% since the war began came in the weeks after oil jumped.",
+     "tTh": "แทบไม่ขยับในวันที่มีข่าว กำไรราว 61% ตั้งแต่เริ่มสงครามมาในช่วงหลังจากวันที่น้ำมันพุ่ง"
     },
     {
      "sym": "CVX",
