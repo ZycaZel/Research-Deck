@@ -272,6 +272,22 @@
    "mcap": 119033065450.0,
    "note": "uber-shortlist-2027-01-01",
    "credit": "Zyca"
+  },
+  {
+   "date": "2027-01-02",
+   "sym": "COHU",
+   "name": "Cohu, Inc.",
+   "theme": "Chip testing machines",
+   "one": "Makes machines that handle, heat and cool chips while they are tested. AI chips brought it back to profit in 2026, but the stock has halved since October.",
+   "oneTh": "ทำเครื่องที่หยิบจับชิปและคุมอุณหภูมิระหว่างทดสอบ ชิป AI ช่วยให้กลับมามีกำไรในปี 2026 แต่หุ้นลงมาครึ่งหนึ่งจากเดือนตุลาคม",
+   "why": "Cohu is a peer of three stocks on the desk: Teradyne (TER), Aehr (AEHR) and Trio-Tech (TRT). It is useful to study now because orders and the share price are moving in opposite directions. New orders more than doubled last quarter, while the stock has fallen about 50% since early October.",
+   "whyTh": "Cohu อยู่ในกลุ่มเดียวกับหุ้นสามตัวบนเดสก์ คือ Teradyne (TER), Aehr (AEHR) และ Trio-Tech (TRT) ตอนนี้น่าเรียนรู้ เพราะคำสั่งซื้อกับราคาหุ้นไปคนละทาง คำสั่งซื้อใหม่ไตรมาสล่าสุดเพิ่มขึ้นกว่าเท่าตัว แต่หุ้นลงราว 50% จากต้นเดือนตุลาคม",
+   "verdict": "Worth a deeper look. Orders, profit and cash are all moving the right way, and the price has already come down a lot. But one good quarter of profit is not proof, and the 2027 plan depends on AI spending that Cohu does not control. Questions to study: how much of the $1 billion list turns into signed orders; whether margins recover above 46%; and how steady the recurring sales stay if machine orders slow. Not a recommendation to buy or sell.",
+   "verdictTh": "ควรศึกษาต่อ คำสั่งซื้อ กำไร และเงินสดไปในทางที่ดีทั้งหมด และราคาก็ลงมามากแล้ว แต่กำไรดีไตรมาสเดียวยังพิสูจน์ไม่ได้ และแผนปี 2027 ขึ้นกับการลงทุน AI ที่ Cohu ควบคุมเองไม่ได้ คำถามที่ควรศึกษา: รายการ $1,000 ล้านจะกลายเป็นคำสั่งซื้อจริงเท่าไร อัตรากำไรจะกลับไปเกิน 46% ไหม และรายได้ประจำจะมั่นคงแค่ไหนถ้าคำสั่งซื้อเครื่องจักรชะลอ ไม่ใช่คำแนะนำให้ซื้อหรือขาย",
+   "price": 37.12,
+   "mcap": 1757202632.9599998,
+   "note": "cohu-shortlist-2027-01-02",
+   "credit": "Zyca"
   }
  ]
 }
